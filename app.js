@@ -33,7 +33,9 @@
 
   async function fetchDiscographyText(options) {
     const baseUrl = scriptEl && scriptEl.src ? scriptEl.src : window.location.href;
-    const response = await fetch(new URL(DATA_PATH, baseUrl), options);
+    // The host marks every file as fresh for ten minutes; always check with
+    // the server so an edit shows on the next load, not ten minutes later.
+    const response = await fetch(new URL(DATA_PATH, baseUrl), Object.assign({ cache: 'no-cache' }, options));
     if (!response.ok) {
       throw new Error(`Discography data request failed with HTTP ${response.status}.`);
     }
@@ -78,6 +80,14 @@
 
   document.addEventListener('visibilitychange', refreshIfStale);
   window.addEventListener('online', refreshIfStale);
+
+  // On a slow connection the service worker shows its saved copy at once
+  // and keeps downloading; it says so here when that download was newer.
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.addEventListener('message', (event) => {
+      if (event.data && event.data.type === 'arr-updated' && !isBusy()) window.location.reload();
+    });
+  }
 
   function showDataError(error) {
     console.error('Unable to load discography data:', error);

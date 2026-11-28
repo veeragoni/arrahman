@@ -62,6 +62,7 @@ PROVIDER_NAMES = {
 EMPTY_ANSWERS = {"", "_no response_", "no response", "none", "n/a", "-"}
 # Share/tracking parameters that are not part of the address.
 TRACKING_PARAMS = {"si", "feature", "pp", "uo", "app", "ls", "utm_source", "utm_medium", "utm_campaign"}
+YOUTUBE_HOSTS = {"www.youtube.com", "youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"}
 URL_PATTERN = re.compile(r"https?://[^\s<>\"')\]]+")
 MAX_FIELD_LENGTH = 300
 
@@ -110,6 +111,11 @@ def clean_url(text):
     if host == "music.apple.com":
         # Keep ?i=<track id> out too: entries link albums.
         return urllib.parse.urlunsplit(("https", host, parts.path, "", ""))
+    if host in YOUTUBE_HOSTS and (host == "youtu.be" or any(key == "v" for key, _ in query)):
+        # A "list=RD..." on a video is YouTube's auto-generated mix for
+        # whoever copied the link, not part of the video's address.
+        if any(key == "list" and value.startswith("RD") for key, value in query):
+            query = [(key, value) for key, value in query if key not in {"list", "start_radio", "index"}]
     return urllib.parse.urlunsplit(("https", host, parts.path, urllib.parse.urlencode(query), ""))
 
 

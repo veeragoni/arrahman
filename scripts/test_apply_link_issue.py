@@ -94,6 +94,22 @@ class ParseTests(unittest.TestCase):
         )
         self.assertEqual(clean("no link here"), "")
 
+    def test_clean_url_drops_the_auto_mix_but_keeps_a_real_playlist(self) -> None:
+        clean = apply_link_issue.clean_url
+        self.assertEqual(
+            clean("https://www.youtube.com/watch?v=9-0l8PFBePQ&list=RD9-0l8PFBePQ&start_radio=1"),
+            "https://www.youtube.com/watch?v=9-0l8PFBePQ",
+        )
+        self.assertEqual(clean("https://youtu.be/FtpOCFGn2QU?list=RDFtpOCFGn2QU"), "https://youtu.be/FtpOCFGn2QU")
+        self.assertEqual(
+            clean("https://www.youtube.com/watch?v=abc&list=PLxyz"),
+            "https://www.youtube.com/watch?v=abc&list=PLxyz",
+        )
+        self.assertEqual(
+            clean("https://music.youtube.com/playlist?list=OLAK5uy_n_NfLX"),
+            "https://music.youtube.com/playlist?list=OLAK5uy_n_NfLX",
+        )
+
 
 class ApplyTests(unittest.TestCase):
     def setUp(self) -> None:

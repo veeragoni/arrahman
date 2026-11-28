@@ -6,7 +6,7 @@
  * are served from cache. Everything else (album covers, analytics, provider
  * links) is left to the browser. */
 
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL_CACHE = `arr-shell-${VERSION}`;
 const FONT_CACHE = 'arr-fonts-v1';
 const SLOW_NETWORK_MS = 3500;
@@ -44,15 +44,34 @@ async function networkFirst(request) {
   const cached = await cache.match(request, { ignoreSearch: true })
     || (request.mode === 'navigate' ? await cache.match('./index.html') : undefined);
 
-  const network = fetch(request).then((response) => {
+  // GitHub Pages serves everything with "max-age=600", so a plain fetch
+  // would be answered from the browser's own cache for ten minutes after a
+  // change. "no-cache" makes the browser check with the server every time;
+  // an unchanged file costs only a small "not modified" reply.
+  const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }).then((response) => {
     if (response.ok) cache.put(request, response.clone());
     return response;
   });
 
   if (!cached) return network;
-  // Offline, or a connection too slow to wait for: show what we have.
-  const slow = new Promise((resolve) => setTimeout(() => resolve(cached), SLOW_NETWORK_MS));
+  // Offline, or a connection too slow to wait for: show what we have, and
+  // tell the page if the network copy turns out to be newer once it lands.
+  let servedCached = false;
+  const slow = new Promise((resolve) => setTimeout(() => {
+    servedCached = true;
+    resolve(cached);
+  }, SLOW_NETWORK_MS));
+  network.then((response) => {
+    if (servedCached && response.ok && response.headers.get('etag') !== cached.headers.get('etag')) {
+      announceUpdate(request.url);
+    }
+  }).catch(() => {});
   return Promise.race([network.catch(() => cached), slow]);
+}
+
+async function announceUpdate(url) {
+  const clients = await self.clients.matchAll({ type: 'window' });
+  clients.forEach((client) => client.postMessage({ type: 'arr-updated', url }));
 }
 
 async function cacheFirst(request) {
