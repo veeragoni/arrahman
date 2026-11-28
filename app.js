@@ -1185,10 +1185,14 @@
 
   suggestFields.innerHTML = SUGGEST_PROVIDERS.map(provider => `
     <div class="suggest-field">
-      <label class="suggest-name" for="suggest-${provider.field}">${provider.name}</label>
+      <div class="suggest-field-head">
+        <label class="suggest-name" for="suggest-${provider.field}">${provider.name}</label>
+        <a class="suggest-search" data-search="${provider.field}" href="#" target="_blank" rel="noopener">Find on ${provider.name}
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9"/></svg></a>
+      </div>
       <div class="suggest-current" data-current="${provider.field}"></div>
       <input class="suggest-input" id="suggest-${provider.field}" data-field="${provider.field}" type="url" inputmode="url"
-        autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Paste a ${provider.name} link">
+        autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Paste the ${provider.name} link">
     </div>`).join('');
 
   function providerForUrl(url) {
@@ -1220,15 +1224,19 @@
     suggestItem = item;
     document.getElementById('suggest-album').textContent =
       item.label + (item.language ? ` · ${item.language}` : '');
+    // The same search the tile's provider icon runs when it has no link:
+    // find the album there, copy its link, come back and paste.
+    const searchQuery = filmProviderQuery(item.label, item.language);
     SUGGEST_PROVIDERS.forEach(provider => {
       const current = (item.links || {})[provider.key] || '';
+      suggestFields.querySelector(`[data-search="${provider.field}"]`).href = providers[provider.key].search(searchQuery);
       const box = suggestFields.querySelector(`[data-current="${provider.field}"]`);
       box.innerHTML = current
         ? `Now: <a href="${escapeHtml(current)}" target="_blank" rel="noopener">${escapeHtml(current.replace(/^https?:\/\//, ''))}</a>`
-        : 'No link yet';
+        : 'No link yet — find it, copy its link, then paste it here.';
       const input = document.getElementById(`suggest-${provider.field}`);
       input.value = '';
-      input.placeholder = current ? `Paste a ${provider.name} link to replace it` : `Paste a ${provider.name} link`;
+      input.placeholder = current ? `Paste a new ${provider.name} link to replace it` : `Paste the ${provider.name} link`;
     });
     suggestDate.value = item.date || '';
     suggestHint.textContent = '';

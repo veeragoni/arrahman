@@ -1391,6 +1391,14 @@
 
   .suggest-field { margin-bottom: 16px; }
 
+  .suggest-field-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0 4px 2px;
+  }
+
   .suggest-name {
     display: block;
     margin: 0 4px 4px;
@@ -1398,6 +1406,26 @@
     font-size: 14px;
     font-weight: 600;
   }
+
+  .suggest-field-head .suggest-name { margin: 0; }
+
+  /* Opens the provider's own search for this album in a new tab. */
+  .suggest-search {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 36px;
+    padding: 0 2px;
+    color: var(--accent-bright);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .suggest-search svg { width: 11px; height: 11px; }
+  .suggest-search:hover { text-decoration: underline; }
+  .suggest-search:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 2px; border-radius: 4px; }
 
   .suggest-current {
     margin: 0 4px 6px;
