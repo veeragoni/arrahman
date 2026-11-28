@@ -10,7 +10,7 @@ A searchable archive of A. R. Rahman's work: film scores and their dubs, albums,
 
 ## Contributing
 
-**No coding? Use the pencil.** Every album on the site has a small pencil icon (each language row of a film has its own). It opens a short form already filled in with that album's current links and release date. Add or correct whatever you know — a Spotify, Apple Music, YouTube Music or YouTube link, the date, or several at once — and submit. All it needs is a free GitHub account.
+**No coding? Use the pencil.** Every album on the site has a small pencil icon (each language row of a film has its own). It opens a short form with that album already identified. Fill in whatever you want to add or correct — a Spotify, Apple Music, YouTube Music or YouTube link, the date, or several at once — and submit. All it needs is a free GitHub account.
 
 What happens next is automatic:
 

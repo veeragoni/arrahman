@@ -390,7 +390,7 @@
       return `<div class="entry-version" data-language="${escapeHtml(languageKey(versionLanguage))}" data-year="${escapeHtml(versionYear)}" data-search="${escapeHtml(versionSearch)}">
         <span class="lang ${escapeHtml(langClass(versionLanguage))}">${escapeHtml(versionLanguage)}</span>
         <span class="version-title${title === primaryTitle ? ' same-title' : ''}">${highlight(title)}</span>
-        <span class="version-actions">${renderProviderLinks(filmProviderQuery(title, version.language), version.links, version.providers || film.providers || subsectionProviders)}${renderSuggestEdit(title, version.language || '', version)}</span>
+        <span class="version-actions">${renderProviderLinks(filmProviderQuery(title, version.language), version.links, version.providers || film.providers || subsectionProviders)}${renderSuggestEdit(title, version.language || '')}</span>
       </div>`;
     }).join('');
 
@@ -431,7 +431,7 @@
         <div class="entry-top">
           <div class="entry-title">${highlight(title)}${noteHtml}</div>
           <div class="entry-year">${meta}</div>
-          ${renderSuggestEdit(title, '', item)}
+          ${renderSuggestEdit(title, '')}
         </div>
         ${renderCredits(director, credits)}
         <div class="entry-actions">
@@ -525,20 +525,17 @@
 
   function suggestLinkUrl(item) {
     const label = item.label || '';
-    const links = item.links || {};
-    // Keys are the field ids of .github/ISSUE_TEMPLATE/add-link.yml. What
-    // the entry already has is filled in, so a correction is an edit.
+    // Keys are the field ids of .github/ISSUE_TEMPLATE/add-link.yml. Only
+    // the fields that identify the album are filled in. The link and date
+    // fields are deliberately left empty: GitHub submitted the pre-filled
+    // value instead of what the visitor typed whenever a pre-filled field
+    // was changed, so a correction silently arrived as "no change".
     const params = new URLSearchParams({
       template: 'add-link.yml',
       title: `Suggestion: ${label}${item.language ? ` (${item.language})` : ''}`,
       entry: label,
       language: item.language || '',
       section: [item.category, item.subsection].filter(Boolean).join(' / '),
-      'release-date': /^\d{2}-\d{2}-\d{4}$/.test(item.date || '') ? item.date : '',
-      spotify: links.spotify || '',
-      'apple-music': links.appleMusic || '',
-      'youtube-music': links.youtubeMusic || '',
-      youtube: links.youtube || '',
     });
     // Leave empty fields out so the form shows its placeholders.
     Array.from(params.keys()).forEach(key => { if (!params.get(key)) params.delete(key); });
@@ -550,15 +547,13 @@
   const EDIT_ICON = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3.5l3 3L7 16l-3.6.6L4 13z"/></svg>';
 
   // A small pencil on every album tile (every language row of a film):
-  // opens the suggestion form filled in with that album's current data.
-  function renderSuggestEdit(label, language, target) {
+  // opens the suggestion form with that album already identified.
+  function renderSuggestEdit(label, language) {
     const url = suggestLinkUrl({
       label,
       language,
       category: renderContext.category,
       subsection: renderContext.subsection,
-      date: target.date,
-      links: target.links,
     });
     const name = label + (language ? ` (${language})` : '');
     return `<a class="entry-edit" href="${escapeHtml(url)}" target="_blank" rel="noopener" aria-label="Suggest a link or fix for ${escapeHtml(name)}" title="Suggest a link or fix">${EDIT_ICON}</a>`;

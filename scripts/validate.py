@@ -157,9 +157,18 @@ def validate_suggestion_form() -> None:
     form = form_path.read_text(encoding="utf-8")
     app_js = (ROOT / "app.js").read_text(encoding="utf-8")
     require("template: 'add-link.yml'" in app_js, "app.js must open the add-link.yml issue form")
-    for field_id in ("entry", "language", "section", "release-date", "spotify", "apple-music", "youtube-music", "youtube"):
+    prefilled = ("entry", "language", "section")
+    # Never pre-fill a field the visitor is meant to change: GitHub submits
+    # the pre-filled value instead of the edit, so the correction is lost.
+    editable = ("release-date", "spotify", "apple-music", "youtube-music", "youtube")
+    start = app_js.index("function suggestLinkUrl")
+    builder = app_js[start:app_js.index("\n  }\n", start)]
+    for field_id in prefilled + editable:
         require(re.search(rf"^\s+id: {field_id}$", form, re.MULTILINE), f"add-link.yml must keep the field id {field_id}")
-        require(re.search(rf"['\s]{field_id}'?:", app_js), f"app.js must pre-fill the {field_id} field")
+    for field_id in prefilled:
+        require(re.search(rf"\b{field_id}:", builder), f"app.js must pre-fill the {field_id} field")
+    for field_id in editable:
+        require(not re.search(rf"['\s]{field_id}'?:", builder), f"app.js must not pre-fill the editable {field_id} field")
     for label in ("Entry", "Language", "Section", "Release date", "Spotify link", "Apple Music link",
                   "YouTube Music link", "YouTube link", "Source or notes"):
         require(f"label: {label}\n" in form, f"add-link.yml must keep the field label {label!r}")

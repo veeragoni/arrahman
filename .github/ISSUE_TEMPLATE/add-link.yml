@@ -6,8 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping! Fill in only what you want to add or correct and leave the rest empty.
-        One entry per suggestion. For films, please link the **album**, not a single song.
+        Thanks for helping! The first three fields say which album this is — leave them as they are.
+        Then fill in **only what you want to add or change**. Anything you leave empty stays as it is on the site, and a link you enter replaces the current one.
+        One album per suggestion. For films, please link the **album**, not a single song.
         A new link that checks out is published automatically; corrections are reviewed first.
   - type: input
     id: entry
@@ -33,7 +34,7 @@ body:
     id: release-date
     attributes:
       label: Release date
-      description: Only if it is missing or wrong on the site.
+      description: Only if it is missing or wrong on the site. Leave empty to keep the current date.
       placeholder: DD-MM-YYYY
   - type: input
     id: spotify
