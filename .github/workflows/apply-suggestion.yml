@@ -5,9 +5,13 @@ name: Apply suggestion
 # links and a release date. This workflow writes them into data/source and
 # then either:
 #   - commits to main and publishes, when every change is a new link that
-#     was confirmed against the provider's own page title; or
-#   - opens a pull request for review, for anything else: a link that could
-#     not be confirmed, a replacement for an existing link, or a date.
+#     was confirmed against the provider's own page title, or when whoever
+#     opened or last edited the issue has write access to this repository
+#     (a maintainer's suggestion is its own review); or
+#   - opens a pull request for review, for anything else from a visitor: a
+#     link that could not be confirmed, a replacement for an existing link,
+#     or a date. The bot posts the pull request link on the issue; merging
+#     it publishes the change and closes the issue.
 #
 # The issue body is untrusted. It reaches the job only as an environment
 # variable written to a file and parsed by scripts/apply_link_issue.py; it
@@ -66,6 +70,18 @@ jobs:
           echo "applied=$applied" >> "$GITHUB_OUTPUT"
           echo "verified=$verified" >> "$GITHUB_OUTPUT"
 
+      # A maintainer opening or editing the issue has already reviewed it.
+      - name: Check whether a maintainer submitted it
+        id: trust
+        env:
+          SENDER: ${{ github.event.sender.login }}
+        run: |
+          permission=$(gh api "repos/${GITHUB_REPOSITORY}/collaborators/${SENDER}/permission" --jq .permission 2>/dev/null || echo none)
+          case "$permission" in
+            admin|maintain|write) echo "trusted=true" >> "$GITHUB_OUTPUT" ;;
+            *) echo "trusted=false" >> "$GITHUB_OUTPUT" ;;
+          esac
+
       - name: Explain why nothing was added
         if: steps.apply.outputs.applied == '0'
         run: |
@@ -89,9 +105,11 @@ jobs:
           git add data/source
           git commit -m "data: apply suggestion #${ISSUE_NUMBER}"
 
-      # Confirmed links go straight out.
-      - name: Publish confirmed links
-        if: steps.apply.outputs.applied != '0' && steps.apply.outputs.verified == 'true'
+      # Confirmed links, and anything a maintainer submitted, go straight out.
+      - name: Publish
+        if: >-
+          steps.apply.outputs.applied != '0' &&
+          (steps.apply.outputs.verified == 'true' || steps.trust.outputs.trusted == 'true')
         run: |
           git pull --rebase origin main
           git push origin HEAD:main
@@ -103,17 +121,21 @@ jobs:
             printf '\nThank you! This is merged and will be on the site in a few minutes.\n'
           } > "$RUNNER_TEMP/comment.md"
           gh issue close "$ISSUE_NUMBER" --reason completed --comment "$(cat "$RUNNER_TEMP/comment.md")"
+          # An earlier attempt at this issue may have left a review branch.
+          gh pr close "$BRANCH" --delete-branch --comment "Published directly from the issue." 2>/dev/null || true
 
       # Anything unconfirmed waits for a maintainer.
       - name: Open a pull request for review
-        if: steps.apply.outputs.applied != '0' && steps.apply.outputs.verified != 'true'
+        if: >-
+          steps.apply.outputs.applied != '0' &&
+          steps.apply.outputs.verified != 'true' && steps.trust.outputs.trusted != 'true'
         run: |
           git push --force origin "HEAD:refs/heads/${BRANCH}"
           {
             cat "$RUNNER_TEMP/summary.md"
             printf '\nCloses #%s\n' "$ISSUE_NUMBER"
           } > "$RUNNER_TEMP/pr.md"
-          review="A maintainer will review the pull request before it goes live."
+          review=""
           if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
             # Needs the repository setting "Allow GitHub Actions to create
             # and approve pull requests"; without it, point at the branch.
@@ -122,6 +144,10 @@ jobs:
                 --body-file "$RUNNER_TEMP/pr.md"; then
               review="The change is on the branch \`${BRANCH}\` for a maintainer to review: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1"
             fi
+          fi
+          if [ -z "$review" ]; then
+            pr_url=$(gh pr list --head "$BRANCH" --state open --json url --jq '.[0].url')
+            review="Maintainers: review and merge it here to publish — ${pr_url}"
           fi
           {
             cat "$RUNNER_TEMP/summary.md"
