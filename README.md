@@ -24,9 +24,11 @@ A searchable web archive of A. R. Rahman's film scores, dubs, singles, albums, a
 │   │   └── 06-new-releases.json # auto-discovered releases pending curation
 │   ├── provider-links.json # generated/direct provider link cache
 │   ├── discovery-state.json # Spotify album ids already processed by discovery
+│   ├── wikipedia-discography.json # structured extract of the Wikipedia discography; generated
 │   └── discography.json    # generated site data; do not edit by hand
 ├── scripts/
 │   ├── build.py            # generates data/discography.json and dist HTML
+│   ├── wikipedia_discography.py # Wikipedia discography extraction + film list sync
 │   ├── discover_albums.py  # weekly release discovery + Apple Music link resolution
 │   ├── audit_pdf_sources.py # historical: checked source JSON against the source PDFs
 │   ├── migrate_legacy_data.py
@@ -326,6 +328,26 @@ Optional Google Programmable Search credentials are still supported for higher-q
 GOOGLE_API_KEY=... GOOGLE_CSE_ID=... python3 scripts/build.py --resolve-links --search-engine google
 ```
 
+Sync the film list from Wikipedia. The [A. R. Rahman discography](https://en.wikipedia.org/wiki/A._R._Rahman_discography) article lists films long before a soundtrack reaches a streaming provider, so it is the source for *which* films exist; the providers are only searched for the albums. The script needs no credentials and does two things:
+
+1. **Extraction.** Every table in the article is flattened (row/column spans expanded, footnotes dropped) into `data/wikipedia-discography.json`: film scores by decade, the Upcoming table, the per-language soundtrack title matrix, singer/lyricist credits, studio albums, and singles. The file is rewritten only when the extracted data changes.
+2. **Reconciliation** against `data/source/01-films.json`:
+   - a film waiting under Forthcoming, Announced, or No Latest Updates that Wikipedia now lists as released moves to **Films**, keeping any links, date, note, and sources it had;
+   - a released film with no curated entry is added to **Films**, with one version per language from the soundtrack matrix;
+   - an unreleased film with no curated entry is added to **Forthcoming**.
+
+Titles are matched loosely (transliteration, spacing, subtitles, `Part 1` / `: I` numbering), so `Pudhiya Mugam` is recognised as the curated `Puthiya Mugam`. Released films older than last year that still match nothing are printed for manual review instead of being added, because for old titles a spelling the matcher missed is far likelier than a missing film; pass `--min-year` to widen that.
+
+Spotify is a second trigger for the same move: `discover_albums.py --graduate-forthcoming` moves a Forthcoming film into **Films** as soon as the Spotify link on it points at the full soundtrack album (not a pre-release single, remix, compilation, or an older album of the same name), even if Wikipedia still lists the film as upcoming. Discovery's promotion step is what puts that album link on the Forthcoming entry.
+
+Moving a film into **Films** is what makes providers get searched: the Spotify, Apple Music, and YouTube Music backfills skip the pending subsections, and they try the newest link-less entries first on every run before spending the rest of their budget on the shuffled backlog.
+
+```bash
+python3 scripts/wikipedia_discography.py --dry-run       # report only
+python3 scripts/wikipedia_discography.py                 # extract + update data/source
+python3 scripts/wikipedia_discography.py --extract-only  # refresh the JSON extract only
+```
+
 Discover new releases and resolve exact Apple Music links. Discovery walks the full Spotify artist catalog (albums and singles in every language), skips entries already curated anywhere in `data/source/`, and appends the rest to `data/source/06-new-releases.json`. Releases are filtered and bucketed:
 
 - Multi-composer compilations are rejected: Rahman must be credited on at least 60% of tracks (`--min-track-share`).
@@ -349,7 +371,7 @@ python3 scripts/validate.py
 Run the unit tests:
 
 ```bash
-cd scripts && python3 -m unittest test_build_links test_discover_albums
+cd scripts && python3 -m unittest test_build_links test_discover_albums test_wikipedia_discography
 ```
 
 ---
@@ -358,7 +380,7 @@ cd scripts && python3 -m unittest test_build_links test_discover_albums
 
 The workflow at `.github/workflows/pages.yml` publishes automatically on every push to `main`. It builds from committed source JSON plus `data/provider-links.json`, then uses `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` repository secrets to resolve only missing film Spotify album links before publishing.
 
-The workflow at `.github/workflows/weekly-update.yml` runs every Monday (and on demand via **Run workflow**, where the discovery window and Apple backfill limit can be overridden). It discovers new releases across all languages from the Spotify artist catalog, resolves exact Apple Music links through the public iTunes API, re-audits previously auto-added entries (removing compilations and singles that a since-released album has absorbed), backfills missing Apple Music links on existing entries, rebuilds and validates the site, commits any changes, and dispatches the Pages deployment. It uses the same two Spotify repository secrets; no Apple credentials are required. To backfill the whole catalog at once, dispatch it manually with the backfill limit set to `0`.
+The workflow at `.github/workflows/weekly-update.yml` runs every Monday (and on demand via **Run workflow**, where the discovery window and Apple backfill limit can be overridden). It first syncs the film list from the Wikipedia discography (adding new films and moving released ones out of Forthcoming; a Wikipedia failure is reported on that step but does not stop the run). It then discovers new releases across all languages from the Spotify artist catalog, resolves exact Apple Music links through the public iTunes API, re-audits previously auto-added entries (removing compilations and singles that a since-released album has absorbed), backfills missing Apple Music links on existing entries, rebuilds and validates the site, commits any changes, and dispatches the Pages deployment. It uses the same two Spotify repository secrets; no Apple credentials are required. To backfill the whole catalog at once, dispatch it manually with the backfill limit set to `0`.
 
 If the Spotify secrets are not configured, the build skips Spotify album resolution and still publishes with committed direct links plus fallback searches. If you resolve Spotify links locally, commit the updated `data/source/*.json` along with regenerated `data/discography.json` and `dist/arrahman-discography.html`. If you use the generic provider resolver, also commit the updated `data/provider-links.json`.
 

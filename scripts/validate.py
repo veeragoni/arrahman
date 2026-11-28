@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_JSON = ROOT / "data" / "discography.json"
 SOURCE_DIR = ROOT / "data" / "source"
 LINK_CACHE = ROOT / "data" / "provider-links.json"
+WIKIPEDIA_SNAPSHOT = ROOT / "data" / "wikipedia-discography.json"
 INDEX_HTML = ROOT / "index.html"
 DIST_HTML = ROOT / "dist" / "arrahman-discography.html"
 WORKFLOW = ROOT / ".github" / "workflows" / "pages.yml"
@@ -111,6 +112,24 @@ def validate_link_cache() -> None:
             require(provider_url_pattern(provider, category_id).search(url), f"provider-links.json {key}.{provider}.url must be a direct provider URL")
 
 
+def validate_wikipedia_snapshot() -> None:
+    if not WIKIPEDIA_SNAPSHOT.exists():
+        return
+    snapshot = json.loads(WIKIPEDIA_SNAPSHOT.read_text(encoding="utf-8"))
+    require(snapshot.get("schemaVersion") == 1, "wikipedia-discography.json must use schemaVersion 1")
+    sections = snapshot.get("sections")
+    require(isinstance(sections, list) and sections, "wikipedia-discography.json must contain sections")
+    require(
+        any(section.get("kind") == "film" for section in sections),
+        "wikipedia-discography.json must contain film score sections",
+    )
+    for section in sections:
+        require(section.get("id"), "wikipedia-discography.json sections must have ids")
+        require(isinstance(section.get("entries"), list), f"wikipedia section {section.get('id')} must list entries")
+        for entry in section["entries"]:
+            require(entry.get("title"), f"wikipedia section {section['id']} has an entry without a title")
+
+
 def find_provider_link(categories: list[dict], title: str, provider: str) -> str:
     for category in categories:
         for subsection in category.get("subsections", []):
@@ -187,6 +206,7 @@ def validate_source_category(category: dict, source_name: str) -> None:
 def main() -> None:
     require(SOURCE_DIR.exists(), "missing data/source")
     validate_link_cache()
+    validate_wikipedia_snapshot()
     source_files = sorted(SOURCE_DIR.glob("*.json"))
     require(source_files, "data/source must contain category JSON files")
     source_ids = set()

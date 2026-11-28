@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedFrom": "data/source/*.json",
-  "generatedAt": "23-11-2026",
+  "generatedAt": "28-11-2026",
   "categories": [
     {
       "id": "films",
@@ -6590,6 +6590,73 @@
                   "art": "https://i.scdn.co/image/ab67616d00001e02320d8311f82163512e3a4850"
                 }
               ]
+            },
+            {
+              "type": "film",
+              "year": 2021,
+              "note": "Listed as released on Wikipedia",
+              "versions": [
+                {
+                  "language": "Other",
+                  "title": "No Land's Man",
+                  "sources": [
+                    "https://en.wikipedia.org/wiki/No_Land%27s_Man"
+                  ],
+                  "providers": [
+                    "spotify",
+                    "youtubeMusic",
+                    "appleMusic",
+                    "youtube"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "film",
+              "year": 2026,
+              "note": "Listed as released on Wikipedia",
+              "versions": [
+                {
+                  "language": "Hindi",
+                  "title": "Batwara 1947",
+                  "date": "22-07-2026",
+                  "links": {
+                    "spotify": "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna",
+                    "appleMusic": "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514"
+                  },
+                  "sources": [
+                    "https://en.wikipedia.org/wiki/Batwara_1947",
+                    "https://en.wikipedia.org/wiki/A._R._Rahman_discography#Upcoming"
+                  ],
+                  "providers": [
+                    "spotify",
+                    "youtubeMusic",
+                    "appleMusic",
+                    "youtube"
+                  ],
+                  "art": "https://i.scdn.co/image/ab67616d00001e02650198524db1bdf8657cc39f"
+                }
+              ]
+            },
+            {
+              "type": "film",
+              "year": 2026,
+              "note": "Nitesh Tiwari + Hans Zimmer · 2026 · Listed as released on Wikipedia",
+              "versions": [
+                {
+                  "language": "Hindi",
+                  "title": "Ramayana: Part 1",
+                  "sources": [
+                    "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+                  ],
+                  "providers": [
+                    "spotify",
+                    "youtubeMusic",
+                    "appleMusic",
+                    "youtube"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -7318,38 +7385,8 @@
             },
             {
               "type": "work",
-              "title": "Batwara 1947",
-              "date": "22-07-2026",
-              "links": {
-                "spotify": "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna",
-                "appleMusic": "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514"
-              },
-              "sources": [
-                "https://en.wikipedia.org/wiki/A._R._Rahman_discography#Upcoming"
-              ],
-              "providers": [
-                "spotify",
-                "youtubeMusic",
-                "appleMusic",
-                "youtube"
-              ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02650198524db1bdf8657cc39f"
-            },
-            {
-              "type": "work",
               "title": "Gandhi — Web Series",
               "note": "Hansal Mehta",
-              "providers": [
-                "spotify",
-                "youtubeMusic",
-                "appleMusic",
-                "youtube"
-              ]
-            },
-            {
-              "type": "work",
-              "title": "Ramayana 1",
-              "note": "Nitesh Tiwari + Hans Zimmer · 2026",
               "providers": [
                 "spotify",
                 "youtubeMusic",
@@ -7403,16 +7440,6 @@
             },
             {
               "type": "work",
-              "title": "No Land's Man",
-              "providers": [
-                "spotify",
-                "youtubeMusic",
-                "appleMusic",
-                "youtube"
-              ]
-            },
-            {
-              "type": "work",
               "title": "D56 / Mari Selvaraj + Dhanush + Ishari Ganesh Film",
               "sources": [
                 "https://en.wikipedia.org/wiki/A._R._Rahman_discography#Upcoming"
@@ -7454,6 +7481,35 @@
               "type": "work",
               "title": "Kamal aur Meena",
               "note": "Siddharth Malhotra · 2025",
+              "providers": [
+                "spotify",
+                "youtubeMusic",
+                "appleMusic",
+                "youtube"
+              ]
+            },
+            {
+              "type": "work",
+              "title": "Inji Vellam",
+              "year": 2027,
+              "note": "Dir. Mani Ratnam · Post-Production · Auto-added from Wikipedia discography",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Inji_Vellam"
+              ],
+              "providers": [
+                "spotify",
+                "youtubeMusic",
+                "appleMusic",
+                "youtube"
+              ]
+            },
+            {
+              "type": "work",
+              "title": "Banaras",
+              "note": "Dir. BharatBala · Completed · Auto-added from Wikipedia discography",
+              "sources": [
+                "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+              ],
               "providers": [
                 "spotify",
                 "youtubeMusic",
@@ -14777,6 +14833,40 @@
       {
         "categoryId": "films",
         "category": "Film Compositions",
+        "subsectionId": "films-main",
+        "subsection": "Films",
+        "entryIndex": 167,
+        "versionIndex": 1,
+        "type": "filmVersion",
+        "label": "Batwara 1947",
+        "language": "Hindi",
+        "year": 2026,
+        "missing": [
+          "youtubeMusic",
+          "youtube"
+        ]
+      },
+      {
+        "categoryId": "films",
+        "category": "Film Compositions",
+        "subsectionId": "films-main",
+        "subsection": "Films",
+        "entryIndex": 168,
+        "versionIndex": 1,
+        "type": "filmVersion",
+        "label": "Ramayana: Part 1",
+        "language": "Hindi",
+        "year": 2026,
+        "missing": [
+          "spotify",
+          "youtubeMusic",
+          "appleMusic",
+          "youtube"
+        ]
+      },
+      {
+        "categoryId": "films",
+        "category": "Film Compositions",
         "subsectionId": "foreign-ost",
         "subsection": "Foreign Language OST",
         "entryIndex": 18,
@@ -16150,6 +16240,24 @@
         "language": "Hindi",
         "year": 2021,
         "missing": [
+          "youtube"
+        ]
+      },
+      {
+        "categoryId": "films",
+        "category": "Film Compositions",
+        "subsectionId": "films-main",
+        "subsection": "Films",
+        "entryIndex": 166,
+        "versionIndex": 1,
+        "type": "filmVersion",
+        "label": "No Land's Man",
+        "language": "Other",
+        "year": 2021,
+        "missing": [
+          "spotify",
+          "youtubeMusic",
+          "appleMusic",
           "youtube"
         ]
       },
@@ -30571,7 +30679,7 @@
         "category": "Film Compositions",
         "subsectionId": "forthcoming",
         "subsection": "Forthcoming — In Progress",
-        "entryIndex": 5,
+        "entryIndex": 4,
         "type": "work",
         "label": "Gandhi — Web Series"
       },
@@ -30580,16 +30688,7 @@
         "category": "Film Compositions",
         "subsectionId": "forthcoming",
         "subsection": "Forthcoming — In Progress",
-        "entryIndex": 6,
-        "type": "work",
-        "label": "Ramayana 1"
-      },
-      {
-        "categoryId": "films",
-        "category": "Film Compositions",
-        "subsectionId": "forthcoming",
-        "subsection": "Forthcoming — In Progress",
-        "entryIndex": 7,
+        "entryIndex": 5,
         "type": "work",
         "label": "Ramayana 2"
       },
@@ -30598,7 +30697,7 @@
         "category": "Film Compositions",
         "subsectionId": "forthcoming",
         "subsection": "Forthcoming — In Progress",
-        "entryIndex": 8,
+        "entryIndex": 6,
         "type": "work",
         "label": "KHOJ"
       },
@@ -30607,7 +30706,7 @@
         "category": "Film Compositions",
         "subsectionId": "forthcoming",
         "subsection": "Forthcoming — In Progress",
-        "entryIndex": 9,
+        "entryIndex": 7,
         "type": "work",
         "label": "Killer"
       },
@@ -30616,16 +30715,7 @@
         "category": "Film Compositions",
         "subsectionId": "forthcoming",
         "subsection": "Forthcoming — In Progress",
-        "entryIndex": 10,
-        "type": "work",
-        "label": "No Land's Man"
-      },
-      {
-        "categoryId": "films",
-        "category": "Film Compositions",
-        "subsectionId": "forthcoming",
-        "subsection": "Forthcoming — In Progress",
-        "entryIndex": 14,
+        "entryIndex": 11,
         "type": "work",
         "label": "Kamal aur Meena"
       },

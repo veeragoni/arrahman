@@ -30,6 +30,13 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      # Wikipedia is the "what exists" signal: it adds new films and moves
+      # released ones out of Forthcoming so the provider backfills below look
+      # for their albums. A Wikipedia outage must not block Spotify discovery.
+      - name: Sync film list from Wikipedia discography
+        continue-on-error: true
+        run: python3 scripts/wikipedia_discography.py
+
       - name: Discover new releases and resolve Apple Music links
         run: >
           python3 scripts/discover_albums.py
@@ -42,6 +49,7 @@ jobs:
           --backfill-artwork
           --backfill-limit "${{ github.event.inputs.backfill_limit || '25' }}"
           --relocate-forthcoming
+          --graduate-forthcoming
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}

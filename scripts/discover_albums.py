@@ -36,6 +36,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import build
+import wikipedia_discography
 from build import (
     DEFAULT_PROVIDERS,
     SOURCE_DIR,
@@ -655,9 +656,19 @@ def existing_release_index(categories):
         if url:
             spotify_urls.add(url.split("?")[0])
         label = subject.get("label", "")
-        if label:
+        # A film still waiting under Forthcoming/Announced is not a curated
+        # *release*: its album must reach promotion (which links it and lets
+        # graduate_forthcoming_albums move it to Films), not be skipped here.
+        if label and not is_pending_film(subject):
             labels.append((label, subject.get("versionYear") or subject.get("year")))
     return spotify_urls, labels
+
+
+def is_pending_film(subject):
+    return (
+        subject.get("categoryId") == "films"
+        and subject.get("subsectionId") in build.FILM_LINK_AUDIT_EXCLUDED_SUBSECTIONS
+    )
 
 
 def is_existing_release(album, spotify_urls, labels):
@@ -936,6 +947,30 @@ def provider_backfill_targets(provider, require_provider=None):
     return targets
 
 
+# Entries this recent are tried on every run, ahead of the shuffled backlog.
+BACKFILL_PRIORITY_YEARS = 1
+
+
+def order_backfill_targets(targets, limit=0, today=None, rng=random):
+    """Order link-less entries for a backfill run and apply the per-run limit.
+
+    The newest entries — films that just released, typically added by the
+    Wikipedia sync without any links — go first, newest year first, so a new
+    soundtrack is looked up on the first run after it appears instead of
+    waiting for its turn in the lottery. The older backlog is shuffled so the
+    same unresolved titles do not monopolise every run's limited budget."""
+    today = today or date.today()
+    recent, backlog = [], []
+    for pair in targets:
+        subject = pair[0]
+        year = subject.get("versionYear") or subject.get("year") or 0
+        (recent if int(year) >= today.year - BACKFILL_PRIORITY_YEARS else backlog).append(pair)
+    recent.sort(key=lambda pair: -int(pair[0].get("versionYear") or pair[0].get("year") or 0))
+    rng.shuffle(backlog)
+    ordered = recent + backlog
+    return ordered[:limit] if limit else ordered
+
+
 def subject_context_suffix(subject):
     context = ", ".join(
         str(part)
@@ -949,11 +984,7 @@ def backfill_spotify_links(spotify, limit, dry_run=False):
     """Retry Spotify album search for every entry still missing a direct link."""
     targets = provider_backfill_targets("spotify")
     total = len(targets)
-    # Rotate which entries we attempt each run so the same unresolved titles at
-    # the top of the catalog don't monopolise every run's limited budget.
-    random.shuffle(targets)
-    if limit:
-        targets = targets[:limit]
+    targets = order_backfill_targets(targets, limit)
     print(f"Spotify backfill: checking {len(targets)} of {total} entries missing Spotify links.", file=sys.stderr)
 
     resolved = 0
@@ -1001,9 +1032,7 @@ def backfill_ytmusic_links(ytmusic, limit, dry_run=False):
     """Resolve missing YouTube Music album links via InnerTube search."""
     targets = provider_backfill_targets("youtubeMusic")
     total = len(targets)
-    random.shuffle(targets)
-    if limit:
-        targets = targets[:limit]
+    targets = order_backfill_targets(targets, limit)
     print(f"YouTube Music backfill: checking {len(targets)} of {total} entries missing links.", file=sys.stderr)
 
     resolved = 0
@@ -1382,6 +1411,117 @@ def relocate_released_forthcoming(dry_run=False):
     return moved
 
 
+FILMS_MAIN_SUBSECTION_ID = "films-main"
+RELEASED_NOTE = "Soundtrack released"
+KNOWN_FILM_LANGUAGES = ("Tamil", "Telugu", "Hindi", "Malayalam", "Kannada")
+
+
+def album_is_soundtrack_of(album, title, today=None,
+                           min_track_share=RAHMAN_TRACK_SHARE_MINIMUM):
+    """True when a Spotify release is the full soundtrack album of the film
+    ``title`` — not a pre-release single, not a remix/alternate edition, not
+    a multi-composer compilation, and not an old album that merely shares
+    the name (speculative links to those exist on a few pending entries)."""
+    today = today or date.today()
+    if is_single(album) or is_alternate_version_title(album.get("name", "")) or is_companion_album(album):
+        return False
+    label = normalize_search_text(title)
+    if not label or label not in normalize_search_text(album.get("name", "")):
+        return False
+    release_year = extract_year(album.get("release_date", ""))
+    if not release_year or release_year < today.year - 1:
+        return False
+    return classify_album(album, min_track_share=min_track_share)[0]
+
+
+def film_language_for(title, album, wikipedia_sections=()):
+    """Language of a newly released film: Wikipedia's film tables first,
+    otherwise whatever language the Spotify album names."""
+    for section in wikipedia_sections:
+        if section.get("kind") not in {"film", "film-upcoming"}:
+            continue
+        for entry in section.get("entries", []):
+            if wikipedia_discography.titles_match(entry.get("title", ""), title):
+                return wikipedia_discography.version_languages(entry.get("language", ""))[0]
+    haystack = " ".join([album.get("name", "")] + [t.get("name", "") for t in album_track_items(album)])
+    detected = sorted(language.title() for language in detected_spotify_languages(haystack))
+    known = [language for language in detected if language in KNOWN_FILM_LANGUAGES]
+    return known[0] if len(known) == 1 else "Other"
+
+
+def released_film_item(item, album, language):
+    """Convert a Forthcoming work entry into a Films entry for its album."""
+    year, release_date = spotify_release_date_parts(album)
+    version = {"language": language, "title": item.get("title", "")}
+    if release_date:
+        version["date"] = release_date
+    elif item.get("date"):
+        version["date"] = item["date"]
+    if item.get("links"):
+        version["links"] = dict(item["links"])
+    if item.get("sources"):
+        version["sources"] = list(item["sources"])
+    note = " · ".join(part for part in (item.get("note", ""), RELEASED_NOTE) if part)
+    return {"type": "film", "year": int(year or item.get("year") or date.today().year), "note": note, "versions": [version]}
+
+
+def graduate_forthcoming_albums(spotify, dry_run=False, today=None,
+                                min_track_share=RAHMAN_TRACK_SHARE_MINIMUM, source_dir=None):
+    """Move Forthcoming films into Films once their full soundtrack album is
+    on Spotify, without waiting for Wikipedia to list the film as released.
+    The album link gets onto the Forthcoming entry through discovery's
+    promotion step (or by hand); this pass checks what that link points at.
+    Returns the number of entries moved."""
+    source_dir = source_dir or SOURCE_DIR
+    path, category = build.find_source_category(source_dir, "films")
+    if not path or not category:
+        print("Graduate: films source not found.", file=sys.stderr)
+        return 0
+    subsections = {s.get("id"): s for s in category.get("subsections", [])}
+    forthcoming = subsections.get(FORTHCOMING_SUBSECTION_ID)
+    films_main = subsections.get(FILMS_MAIN_SUBSECTION_ID)
+    if not forthcoming or not films_main:
+        print("Graduate: Films or Forthcoming subsection missing.", file=sys.stderr)
+        return 0
+
+    candidates = []
+    for item in forthcoming.get("items", []):
+        album_id = spotify_album_id_from_url((item.get("links") or {}).get("spotify", ""))
+        if album_id:
+            candidates.append((item, album_id))
+    if not candidates:
+        print("Graduate: no forthcoming entries with a Spotify album link.", file=sys.stderr)
+        return 0
+
+    albums_by_id = {
+        album["id"]: album
+        for album in spotify.full_albums(sorted({album_id for _, album_id in candidates}))
+        if album.get("id")
+    }
+    wikipedia_sections = wikipedia_discography.load_snapshot().get("sections", [])
+
+    moved = 0
+    for item, album_id in candidates:
+        album = albums_by_id.get(album_id)
+        title = item.get("title", "")
+        if not album or not album_is_soundtrack_of(album, title, today=today, min_track_share=min_track_share):
+            continue
+        language = film_language_for(title, album, wikipedia_sections)
+        print(
+            f"  release (forthcoming -> {FILMS_MAIN_SUBSECTION_ID}): {title} "
+            f"[{language}; album {album.get('name', '')!r}]",
+            file=sys.stderr,
+        )
+        forthcoming["items"] = [other for other in forthcoming["items"] if other is not item]
+        films_main["items"].append(released_film_item(item, album, language))
+        moved += 1
+
+    if moved and not dry_run:
+        path.write_text(json.dumps(category, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Graduate: moved {moved} forthcoming film{'' if moved == 1 else 's'} with a released album.", file=sys.stderr)
+    return moved
+
+
 def reaudit_new_releases(spotify, min_track_share=RAHMAN_TRACK_SHARE_MINIMUM, dry_run=False):
     """Re-check previously auto-added releases: drop multi-composer
     compilations and singles whose tracks all live on a known album, and move
@@ -1474,9 +1614,7 @@ def backfill_apple_links(spotify, itunes, limit, dry_run=False):
         targets.append((subject, album_id))
 
     total = len(targets)
-    random.shuffle(targets)
-    if limit:
-        targets = targets[:limit]
+    targets = order_backfill_targets(targets, limit)
     print(f"Apple backfill: checking {len(targets)} of {total} entries missing Apple Music links.", file=sys.stderr)
 
     upc_by_album_id = {}
@@ -1535,6 +1673,8 @@ def main():
                         help="Maximum existing entries to backfill per run; 0 for no limit")
     parser.add_argument("--relocate-forthcoming", action="store_true",
                         help="Move released forthcoming entries into their releaseTarget subsection")
+    parser.add_argument("--graduate-forthcoming", action="store_true",
+                        help="Move forthcoming films into Films once their full album is on Spotify")
     parser.add_argument("--itunes-delay", type=float, default=ITUNES_REQUEST_DELAY,
                         help="Seconds between iTunes API requests")
     parser.add_argument("--dry-run", action="store_true",
@@ -1554,6 +1694,10 @@ def main():
         relocate_released_forthcoming(dry_run=args.dry_run)
     if args.reaudit:
         reaudit_new_releases(spotify, min_track_share=args.min_track_share, dry_run=args.dry_run)
+    # After discovery and reaudit (both can link an album to a forthcoming
+    # film) and before the backfills, which only search entries under Films.
+    if args.graduate_forthcoming:
+        graduate_forthcoming_albums(spotify, dry_run=args.dry_run, min_track_share=args.min_track_share)
     if args.backfill_spotify:
         backfill_spotify_links(spotify, args.backfill_limit, dry_run=args.dry_run)
     if args.backfill_apple:

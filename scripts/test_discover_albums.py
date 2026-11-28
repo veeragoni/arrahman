@@ -509,5 +509,122 @@ class NewReleasesCategoryTests(unittest.TestCase):
         self.assertEqual(titles, ["New", "Old"])
 
 
+class GraduateForthcomingTests(unittest.TestCase):
+    TODAY = __import__("datetime").date(2026, 11, 28)
+
+    def album(self, **overrides):
+        album = spotify_album(
+            id="full1",
+            name="Inji Vellam (Original Motion Picture Soundtrack)",
+            release_date="2026-11-20",
+            tracks={"items": [
+                {"name": "Song One", "artists": [{"name": "A.R. Rahman"}]},
+                {"name": "Song Two", "artists": [{"name": "A.R. Rahman"}]},
+            ]},
+        )
+        album.update(overrides)
+        return album
+
+    def test_full_album_qualifies(self) -> None:
+        self.assertTrue(discover_albums.album_is_soundtrack_of(self.album(), "Inji Vellam", today=self.TODAY))
+
+    def test_single_remix_other_title_old_and_compilation_do_not(self) -> None:
+        check = lambda album, title="Inji Vellam": discover_albums.album_is_soundtrack_of(
+            album, title, today=self.TODAY)
+        self.assertFalse(check(self.album(album_type="single")))
+        self.assertFalse(check(self.album(name="Inji Vellam (Lofi Remix)")))
+        self.assertFalse(check(self.album(), "Dilkashi"))
+        self.assertFalse(check(self.album(release_date="1991-07-29")))
+        self.assertFalse(check(self.album(tracks={"items": [
+            {"name": "A", "artists": [{"name": "Someone Else"}]},
+            {"name": "B", "artists": [{"name": "Another"}]},
+        ]})))
+
+    def test_language_prefers_wikipedia_then_spotify(self) -> None:
+        sections = [{"kind": "film-upcoming", "entries": [{"title": "Inji Vellam", "language": "Tamil"}]}]
+        self.assertEqual(discover_albums.film_language_for("Inji Vellam", self.album(), sections), "Tamil")
+        telugu = self.album(name="Inji Vellam (Telugu) (Original Motion Picture Soundtrack)")
+        self.assertEqual(discover_albums.film_language_for("Inji Vellam", telugu), "Telugu")
+        self.assertEqual(discover_albums.film_language_for("Inji Vellam", self.album()), "Other")
+
+    def test_moves_only_entries_whose_link_is_a_full_album(self) -> None:
+        import json
+        import tempfile
+        from pathlib import Path
+
+        class FakeSpotify:
+            def full_albums(_, ids):
+                albums = {"full1": self.album(), "single1": self.album(id="single1", album_type="single")}
+                return [albums[album_id] for album_id in ids]
+
+        category = {
+            "id": "films", "num": "01", "title": "Film Compositions",
+            "subsections": [
+                {"id": "films-main", "num": "1", "title": "Films", "type": "films", "items": []},
+                {"id": "forthcoming", "num": "8", "title": "Forthcoming", "type": "list", "items": [
+                    {"type": "work", "title": "Inji Vellam", "note": "Dir. Mani Ratnam",
+                     "links": {"spotify": "https://open.spotify.com/album/full1"},
+                     "sources": ["https://en.wikipedia.org/wiki/Inji_Vellam"]},
+                    {"type": "work", "title": "Inji Vellam 2",
+                     "links": {"spotify": "https://open.spotify.com/album/single1"}},
+                    {"type": "work", "title": "No Link Yet"},
+                ]},
+            ],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "01-films.json"
+            path.write_text(json.dumps(category), encoding="utf-8")
+            moved = discover_albums.graduate_forthcoming_albums(
+                FakeSpotify(), today=self.TODAY, source_dir=Path(tmp))
+            saved = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(moved, 1)
+        main, forthcoming = (subsection["items"] for subsection in saved["subsections"])
+        self.assertEqual([item["title"] for item in forthcoming], ["Inji Vellam 2", "No Link Yet"])
+        self.assertEqual(main[0]["year"], 2026)
+        self.assertEqual(main[0]["note"], "Dir. Mani Ratnam · Soundtrack released")
+        self.assertEqual(main[0]["versions"][0]["title"], "Inji Vellam")
+        self.assertEqual(main[0]["versions"][0]["date"], "20-11-2026")
+        self.assertEqual(main[0]["versions"][0]["links"], {"spotify": "https://open.spotify.com/album/full1"})
+
+    def test_pending_film_labels_do_not_mark_an_album_as_already_curated(self) -> None:
+        categories = [{
+            "id": "films", "title": "Films",
+            "subsections": [
+                {"id": "forthcoming", "title": "Forthcoming", "items": [{"type": "work", "title": "Inji Vellam"}]},
+                {"id": "films-main", "title": "Films", "items": [{"type": "work", "title": "Peddi", "year": 2026}]},
+            ],
+        }]
+        _, labels = discover_albums.existing_release_index(categories)
+        self.assertEqual([label for label, _ in labels], ["Peddi"])
+
+
+class BackfillOrderTests(unittest.TestCase):
+    def targets(self):
+        return [
+            ({"label": "Roja", "year": 1992}, {}),
+            ({"label": "Peddi", "year": 2026, "versionYear": 2026}, {}),
+            ({"label": "Bombay", "year": 1995}, {}),
+            ({"label": "Thug Life", "year": 2025}, {}),
+            ({"label": "Undated"}, {}),
+        ]
+
+    def order(self, limit=0):
+        from datetime import date
+        import random
+
+        ordered = discover_albums.order_backfill_targets(
+            self.targets(), limit, today=date(2026, 11, 28), rng=random.Random(7),
+        )
+        return [subject["label"] for subject, _ in ordered]
+
+    def test_recent_entries_go_first_newest_first(self) -> None:
+        ordered = self.order()
+        self.assertEqual(ordered[:2], ["Peddi", "Thug Life"])
+        self.assertEqual(sorted(ordered[2:]), ["Bombay", "Roja", "Undated"])
+
+    def test_limit_keeps_recent_entries(self) -> None:
+        self.assertEqual(self.order(limit=2), ["Peddi", "Thug Life"])
+
+
 if __name__ == "__main__":
     unittest.main()

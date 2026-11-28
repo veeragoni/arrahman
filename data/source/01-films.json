@@ -4167,6 +4167,54 @@
               "date": "10-06-2026"
             }
           ]
+        },
+        {
+          "type": "film",
+          "year": 2021,
+          "note": "Listed as released on Wikipedia",
+          "versions": [
+            {
+              "language": "Other",
+              "title": "No Land's Man",
+              "sources": [
+                "https://en.wikipedia.org/wiki/No_Land%27s_Man"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "film",
+          "year": 2026,
+          "note": "Listed as released on Wikipedia",
+          "versions": [
+            {
+              "language": "Hindi",
+              "title": "Batwara 1947",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Batwara_1947",
+                "https://en.wikipedia.org/wiki/A._R._Rahman_discography#Upcoming"
+              ],
+              "links": {
+                "spotify": "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna",
+                "appleMusic": "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514"
+              },
+              "date": "22-07-2026"
+            }
+          ]
+        },
+        {
+          "type": "film",
+          "year": 2026,
+          "note": "Nitesh Tiwari + Hans Zimmer · 2026 · Listed as released on Wikipedia",
+          "versions": [
+            {
+              "language": "Hindi",
+              "title": "Ramayana: Part 1",
+              "sources": [
+                "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -4586,25 +4634,8 @@
         },
         {
           "type": "work",
-          "title": "Batwara 1947",
-          "sources": [
-            "https://en.wikipedia.org/wiki/A._R._Rahman_discography#Upcoming"
-          ],
-          "links": {
-            "spotify": "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna",
-            "appleMusic": "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514"
-          },
-          "date": "22-07-2026"
-        },
-        {
-          "type": "work",
           "title": "Gandhi — Web Series",
           "note": "Hansal Mehta"
-        },
-        {
-          "type": "work",
-          "title": "Ramayana 1",
-          "note": "Nitesh Tiwari + Hans Zimmer · 2026"
         },
         {
           "type": "work",
@@ -4632,10 +4663,6 @@
         },
         {
           "type": "work",
-          "title": "No Land's Man"
-        },
-        {
-          "type": "work",
           "title": "D56 / Mari Selvaraj + Dhanush + Ishari Ganesh Film",
           "sources": [
             "https://en.wikipedia.org/wiki/A._R._Rahman_discography#Upcoming"
@@ -4659,6 +4686,23 @@
           "type": "work",
           "title": "Kamal aur Meena",
           "note": "Siddharth Malhotra · 2025"
+        },
+        {
+          "type": "work",
+          "title": "Inji Vellam",
+          "note": "Dir. Mani Ratnam · Post-Production · Auto-added from Wikipedia discography",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Inji_Vellam"
+          ],
+          "year": 2027
+        },
+        {
+          "type": "work",
+          "title": "Banaras",
+          "note": "Dir. BharatBala · Completed · Auto-added from Wikipedia discography",
+          "sources": [
+            "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+          ]
         }
       ]
     },
