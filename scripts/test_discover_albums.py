@@ -624,6 +624,41 @@ class SequelTitleMatchTests(unittest.TestCase):
         self.assertFalse(discover_albums.build.label_in_name("Gandhi Talks", "Gandhi"))
 
 
+class CreditsTests(unittest.TestCase):
+    def test_splits_combined_artist_credit_and_drops_the_composer(self) -> None:
+        self.assertEqual(
+            discover_albums.split_artist_names("A.R. Rahman, Shreya Ghoshal & Arijit Singh feat. Kumar Vishwas"),
+            ["Shreya Ghoshal", "Arijit Singh", "Kumar Vishwas"],
+        )
+        # A different Rahman is a performer, not the composer.
+        self.assertEqual(discover_albums.split_artist_names("A.R. Rahman & A.R. Ameen"), ["A.R. Ameen"])
+
+    def test_track_names_lose_the_from_film_decoration(self) -> None:
+        self.assertEqual(discover_albums.clean_track_name('Sukoon (From "Tere Ishk Mein")'), "Sukoon")
+        self.assertEqual(discover_albums.clean_track_name("Jai Jai Ram (Orchestral)"), "Jai Jai Ram (Orchestral)")
+
+    def test_artists_are_ordered_by_number_of_tracks(self) -> None:
+        credits = discover_albums.build_credits([
+            ("Song One", "A.R. Rahman, Guest Singer"),
+            ("Song Two", "A.R. Rahman, Lead Singer"),
+            ("Song Three", "Lead Singer & A.R. Rahman"),
+            ("Song One", "A.R. Rahman, Guest Singer"),
+        ])
+        self.assertEqual(credits["artists"], ["Lead Singer", "Guest Singer"])
+        self.assertEqual(credits["tracks"], ["Song One", "Song Two", "Song Three"])
+
+    def test_credits_from_spotify_and_itunes_payloads(self) -> None:
+        album = spotify_album(tracks={"items": [
+            {"name": 'Title (From "Film")', "artists": [{"name": "A.R. Rahman"}, {"name": "Singer A"}]},
+        ]})
+        self.assertEqual(discover_albums.spotify_album_credits(album), {"artists": ["Singer A"], "tracks": ["Title"]})
+        payload = {"results": [
+            {"wrapperType": "collection", "artistName": "A.R. Rahman"},
+            {"wrapperType": "track", "trackName": "Title", "artistName": "A.R. Rahman & Singer B"},
+        ]}
+        self.assertEqual(discover_albums.itunes_album_credits(payload), {"artists": ["Singer B"], "tracks": ["Title"]})
+
+
 class BackfillOrderTests(unittest.TestCase):
     def targets(self):
         return [

@@ -47,6 +47,7 @@ jobs:
           --backfill-youtube-music
           --backfill-dates
           --backfill-artwork
+          --backfill-credits
           --backfill-limit "${{ github.event.inputs.backfill_limit || '25' }}"
           --relocate-forthcoming
           --graduate-forthcoming

@@ -54,6 +54,7 @@ from build import (
 ROOT = Path(__file__).resolve().parent.parent
 STATE_PATH = ROOT / "data" / "discovery-state.json"
 ARTWORK_PATH = ROOT / "data" / "artwork.json"
+CREDITS_PATH = ROOT / "data" / "credits.json"
 NEW_RELEASES_PATH = SOURCE_DIR / "06-new-releases.json"
 SPOTIFY_API = "https://api.spotify.com/v1"
 ITUNES_SEARCH_ENDPOINT = "https://itunes.apple.com/search"
@@ -1152,6 +1153,170 @@ def backfill_artwork(spotify, itunes, dry_run=False):
     return added
 
 
+# ---------------------------------------------------------------------------
+# Credits: who performs on each album, and what the songs are called
+# ---------------------------------------------------------------------------
+
+ARTIST_SPLIT_PATTERN = re.compile(r"\s*(?:,|&|\bfeat\.?|\bfeaturing\b|\bwith\b|/|;)\s*", re.IGNORECASE)
+# The composer is on every album, so listing him adds nothing to search.
+COMPOSER_NAME_KEYS = {"a r rahman", "ar rahman", "a r rahman", "rahman"}
+CREDITS_MAX_ARTISTS = 40
+CREDITS_MAX_TRACKS = 60
+
+
+def split_artist_names(text):
+    """Individual names from a combined credit such as
+    "A.R. Rahman, Shreya Ghoshal & Arijit Singh"."""
+    names = []
+    for part in ARTIST_SPLIT_PATTERN.split(text or ""):
+        name = " ".join(part.split())
+        if name and normalize_search_text(name) not in COMPOSER_NAME_KEYS:
+            names.append(name)
+    return names
+
+
+def clean_track_name(name):
+    """Track title without the '(From "Film")' decoration."""
+    cleaned = FROM_HINT_PATTERN.sub("", name or "")
+    cleaned = re.sub(r"[(\[]\s*[)\]]", "", cleaned)   # brackets the hint left empty
+    cleaned = re.sub(r'["”]\s*[)\]]', "", cleaned)     # its trailing quote + bracket
+    return " ".join(cleaned.split()).strip(" -–")
+
+
+def build_credits(track_pairs):
+    """{"artists": [...], "tracks": [...]} from (track name, artist text)
+    pairs. Artists are ordered by how many tracks they appear on, so the
+    principal voices of an album come first."""
+    counts = {}
+    display = {}
+    tracks = []
+    seen_tracks = set()
+    for position, (track_name, artist_text) in enumerate(track_pairs):
+        name = clean_track_name(track_name)
+        key = slugify(name)
+        if key in seen_tracks:
+            continue  # the same song listed twice counts once
+        if key:
+            seen_tracks.add(key)
+            tracks.append(name)
+        for artist in split_artist_names(artist_text):
+            artist_key = slugify(artist)
+            if not artist_key:
+                continue
+            display.setdefault(artist_key, artist)
+            first_seen = counts.get(artist_key, (0, position))[1]
+            counts[artist_key] = (counts.get(artist_key, (0, position))[0] + 1, first_seen)
+    ordered = sorted(counts, key=lambda key: (-counts[key][0], counts[key][1]))
+    return {
+        "artists": [display[key] for key in ordered[:CREDITS_MAX_ARTISTS]],
+        "tracks": tracks[:CREDITS_MAX_TRACKS],
+    }
+
+
+def spotify_album_credits(album):
+    return build_credits(
+        (
+            track.get("name", ""),
+            ", ".join(artist.get("name", "") for artist in track.get("artists", []) if isinstance(artist, dict)),
+        )
+        for track in album_track_items(album)
+    )
+
+
+def itunes_album_credits(payload):
+    results = payload.get("results", []) if isinstance(payload, dict) else []
+    return build_credits(
+        (result.get("trackName", ""), result.get("artistName", ""))
+        for result in results
+        if isinstance(result, dict) and result.get("wrapperType") == "track"
+    )
+
+
+def load_credits_cache(path=CREDITS_PATH):
+    if path.exists():
+        cache = json.loads(path.read_text(encoding="utf-8"))
+        cache.setdefault("schemaVersion", 1)
+        cache.setdefault("byUrl", {})
+        return cache
+    return {"schemaVersion": 1, "byUrl": {}}
+
+
+def save_credits_cache(cache, path=CREDITS_PATH):
+    path.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def backfill_credits(spotify, itunes, limit=0, dry_run=False, path=CREDITS_PATH):
+    """Cache performers and track names for linked albums into
+    data/credits.json, keyed by provider link, so the site can be searched by
+    singer or song. Spotify is asked first (twenty albums per request);
+    entries with only an Apple Music link go through the iTunes lookup,
+    which is rate limited and therefore honours ``limit``."""
+    categories = load_source_categories()
+    cache = load_credits_cache(path)
+    by_url = cache["byUrl"]
+
+    spotify_urls_by_id = {}
+    apple_urls = []
+    for _subject, target in iter_link_targets(categories):
+        links = target.get("links", {})
+        spotify_url = (links.get("spotify") or "").split("?")[0]
+        album_id = spotify_album_id_from_url(spotify_url)
+        apple_url = links.get("appleMusic", "")
+        if spotify_url in by_url or (apple_url and apple_url in by_url):
+            continue  # one provider's listing of the album is enough
+        if spotify and spotify.available and album_id:
+            spotify_urls_by_id[album_id] = spotify_url
+        elif apple_url and apple_url not in apple_urls:
+            apple_urls.append(apple_url)
+
+    if limit:
+        apple_urls = apple_urls[:limit]
+    print(
+        f"Credits backfill: {len(spotify_urls_by_id)} Spotify albums, "
+        f"{len(apple_urls)} Apple Music albums to fetch.",
+        file=sys.stderr,
+    )
+    added = 0
+    if spotify_urls_by_id:
+        for album in spotify.full_albums(sorted(spotify_urls_by_id)):
+            url = spotify_urls_by_id.get(album.get("id", ""))
+            if url:
+                by_url[url] = spotify_album_credits(album)
+                added += 1
+
+    failures = 0
+    for index, apple_url in enumerate(apple_urls, start=1):
+        collection_id, storefront = apple_lookup_params(apple_url)
+        if not collection_id:
+            continue
+        try:
+            payload = itunes._get(ITUNES_LOOKUP_ENDPOINT, {
+                "id": collection_id,
+                "entity": "song",
+                "limit": 200,
+                "country": storefront or "IN",
+            })
+        except Exception as exc:
+            print(f"      WARNING: iTunes credits lookup failed: {exc}", file=sys.stderr)
+            failures += 1
+            if failures >= 5:
+                print("Stopping credits backfill after repeated failures.", file=sys.stderr)
+                break
+            continue
+        failures = 0
+        by_url[apple_url] = itunes_album_credits(payload)
+        added += 1
+        if index % 25 == 0:
+            print(f"  [{index}/{len(apple_urls)}] fetched", file=sys.stderr)
+            if not dry_run:
+                save_credits_cache(cache, path)
+
+    if not dry_run and added:
+        save_credits_cache(cache, path)
+    print(f"Credits backfill: cached {added} albums ({len(by_url)} total).", file=sys.stderr)
+    return added
+
+
 def backfill_release_dates(spotify, dry_run=False):
     """Fill missing dates from the linked Spotify album's release date so
     newest-first ordering reflects actual release days."""
@@ -1667,6 +1832,8 @@ def main():
                         help="Fill missing release dates from linked Spotify albums")
     parser.add_argument("--backfill-artwork", action="store_true",
                         help="Cache album cover URLs for linked albums into data/artwork.json")
+    parser.add_argument("--backfill-credits", action="store_true",
+                        help="Cache performers and track names for linked albums into data/credits.json")
     parser.add_argument("--backfill-limit", type=int, default=25,
                         help="Maximum existing entries to backfill per run; 0 for no limit")
     parser.add_argument("--relocate-forthcoming", action="store_true",
@@ -1706,6 +1873,8 @@ def main():
         backfill_release_dates(spotify, dry_run=args.dry_run)
     if args.backfill_artwork:
         backfill_artwork(spotify, itunes, dry_run=args.dry_run)
+    if args.backfill_credits:
+        backfill_credits(spotify, itunes, limit=args.backfill_limit, dry_run=args.dry_run)
     return 0
 
 

@@ -26,13 +26,58 @@
       return normalizeDiscography(JSON.parse(embedded.textContent || '{}'));
     }
 
+    const text = await fetchDiscographyText();
+    loadedSignature = textSignature(text);
+    return normalizeDiscography(JSON.parse(text));
+  }
+
+  async function fetchDiscographyText(options) {
     const baseUrl = scriptEl && scriptEl.src ? scriptEl.src : window.location.href;
-    const response = await fetch(new URL(DATA_PATH, baseUrl));
+    const response = await fetch(new URL(DATA_PATH, baseUrl), options);
     if (!response.ok) {
       throw new Error(`Discography data request failed with HTTP ${response.status}.`);
     }
-    return normalizeDiscography(await response.json());
+    return response.text();
   }
+
+  // Cheap fingerprint of the data file, to tell whether a newer one is out.
+  let loadedSignature = '';
+  function textSignature(text) {
+    let hash = 5381;
+    for (let i = 0; i < text.length; i++) hash = ((hash << 5) + hash + text.charCodeAt(i)) | 0;
+    return `${text.length}:${hash}`;
+  }
+
+  // ---------- Staying current without a reload button ----------
+  // An installed app has no refresh control and can sit in the background
+  // for days. Whenever it comes back to the foreground, check whether the
+  // published data changed and, if so, reload — but never while the visitor
+  // is in the middle of a search or has the filter sheet open; the check
+  // simply runs again the next time the app is opened.
+  const REFRESH_CHECK_INTERVAL_MS = 5 * 60 * 1000;
+  let lastRefreshCheck = Date.now();
+
+  function isBusy() {
+    const search = document.getElementById('search');
+    const sheet = document.getElementById('filter-sheet');
+    return Boolean((search && search.value) || (sheet && sheet.open)
+      || document.querySelector('.cat-pill.active:not([data-cat="all"]), .filter-menu.active'));
+  }
+
+  async function refreshIfStale() {
+    if (!loadedSignature || document.visibilityState !== 'visible') return;
+    if (Date.now() - lastRefreshCheck < REFRESH_CHECK_INTERVAL_MS) return;
+    lastRefreshCheck = Date.now();
+    try {
+      const fresh = textSignature(await fetchDiscographyText({ cache: 'no-store' }));
+      if (fresh !== loadedSignature && !isBusy()) window.location.reload();
+    } catch (error) {
+      // Offline or flaky network: keep showing what we have.
+    }
+  }
+
+  document.addEventListener('visibilitychange', refreshIfStale);
+  window.addEventListener('online', refreshIfStale);
 
   function showDataError(error) {
     console.error('Unable to load discography data:', error);
@@ -274,6 +319,46 @@
     return [title, usefulLanguage].filter(Boolean).join(' ');
   }
 
+  // ---------- Credits (performers, songs, director) ----------
+  const CREDITS_SHOWN = 4;
+  const creditsStore = [];
+
+  function creditText(target) {
+    return [].concat(target.artists || [], target.tracks || []).join(' ');
+  }
+
+  // Performers and songs across all of an entry's albums, de-duplicated.
+  function mergeCredits(targets) {
+    const merged = { artists: [], tracks: [] };
+    ['artists', 'tracks'].forEach(key => {
+      const seen = new Set();
+      targets.forEach(target => (target[key] || []).forEach(value => {
+        const id = value.toLowerCase();
+        if (!seen.has(id)) { seen.add(id); merged[key].push(value); }
+      }));
+    });
+    return merged;
+  }
+
+  // Song lists are kept out of the DOM; entries point at them by index.
+  function registerCredits(credits) {
+    creditsStore.push(credits);
+    return creditsStore.length - 1;
+  }
+
+  function renderCredits(director, credits) {
+    const parts = [];
+    if (director) parts.push(`Dir. ${escapeHtml(director)}`);
+    if (credits.artists.length) {
+      const shown = credits.artists.slice(0, CREDITS_SHOWN).map(escapeHtml).join(', ');
+      const more = credits.artists.length - CREDITS_SHOWN;
+      parts.push(shown + (more > 0 ? ` +${more}` : ''));
+    }
+    const line = parts.length ? `<div class="entry-credits">${parts.join(' · ')}</div>` : '';
+    // Filled in while searching: the songs and performers the query matched.
+    return line + '<div class="entry-match" hidden></div>';
+  }
+
   function renderFilmEntry(film, idx, subsectionProviders) {
     const versions = Array.isArray(film.versions) ? film.versions : legacyVersions(film);
     if (!versions.length) return '';
@@ -283,11 +368,15 @@
     const languageKeys = versions.map(version => languageKey(version.language || 'Version'));
     const uniqueLanguageKeys = Array.from(new Set(languageKeys));
 
-    // searchable text (used for filter)
+    // searchable text (used for filter): titles, languages, dates, notes,
+    // the director, and every performer and song on each language's album.
+    const director = film.director || '';
     const searchText = (
-      versions.map(v => [v.language, v.title, v.date].join(' ')).join(' ') + ' ' + (film.note || '') + ' ' + (film.year || film.y || '')
+      versions.map(v => [v.language, v.title, v.date, formatDisplayDate(v.date), creditText(v)].join(' ')).join(' ')
+      + ' ' + (film.note || '') + ' ' + (film.year || film.y || '') + ' ' + director
     ).toLowerCase();
-    const entryMeta = ((film.note || '') + ' ' + (film.year || film.y || '')).toLowerCase();
+    const entryMeta = ((film.note || '') + ' ' + (film.year || film.y || '') + ' ' + director).toLowerCase();
+    const credits = mergeCredits(versions);
 
     const yearStr = film.year || film.y || '';
     const noteHtml = film.note ? `<div class="entry-note">${highlight(film.note)}</div>` : '';
@@ -296,7 +385,7 @@
       const title = version.title || '';
       const date = version.date || '';
       const versionLanguage = version.language || 'Version';
-      const versionSearch = [versionLanguage, title, date, formatDisplayDate(date)].join(' ').toLowerCase();
+      const versionSearch = [versionLanguage, title, date, formatDisplayDate(date), creditText(version)].join(' ').toLowerCase();
       const versionYear = releaseYear(date, film.year || film.y);
       return `<div class="entry-version" data-language="${escapeHtml(languageKey(versionLanguage))}" data-year="${escapeHtml(versionYear)}" data-search="${escapeHtml(versionSearch)}">
         <span class="lang ${escapeHtml(langClass(versionLanguage))}">${escapeHtml(versionLanguage)}</span>
@@ -306,7 +395,7 @@
     }).join('');
 
     const art = versions.map(version => version.art || '').find(Boolean) || film.art || '';
-    return `<div class="entry" data-search="${escapeHtml(searchText)}" data-entry-meta="${escapeHtml(entryMeta)}" data-languages="${escapeHtml(uniqueLanguageKeys.join(' '))}">
+    return `<div class="entry" data-credits="${registerCredits(credits)}" data-search="${escapeHtml(searchText)}" data-entry-meta="${escapeHtml(entryMeta)}" data-languages="${escapeHtml(uniqueLanguageKeys.join(' '))}">
       ${art ? `<img class="entry-art" loading="lazy" alt="" src="${escapeHtml(art)}">` : ''}
       <div class="entry-body">
         <div class="entry-top">
@@ -316,6 +405,7 @@
         <div class="entry-versions">
           ${versionsHtml}
         </div>
+        ${renderCredits(director, credits)}
         ${noteHtml}
       </div>
     </div>`;
@@ -328,18 +418,21 @@
     const year = item.year || item.y || '';
     const note = item.note || '';
     const meta = year || releaseYear(date, '') || '—';
-    const searchText = (title + ' ' + date + ' ' + formatDisplayDate(date) + ' ' + year + ' ' + note).toLowerCase();
+    const director = item.director || '';
+    const credits = mergeCredits([item]);
+    const searchText = [title, date, formatDisplayDate(date), year, note, director, creditText(item)].join(' ').toLowerCase();
     const noteHtml = note ? ` <em style="color:var(--ink-faint);font-style:italic;">· ${highlight(note)}</em>` : '';
     const q = title;
     const entryYear = releaseYear(date, year);
     const art = item.art || '';
-    return `<div class="entry" data-year="${escapeHtml(entryYear)}" data-search="${escapeHtml(searchText)}">
+    return `<div class="entry" data-credits="${registerCredits(credits)}" data-year="${escapeHtml(entryYear)}" data-search="${escapeHtml(searchText)}">
       ${art ? `<img class="entry-art" loading="lazy" alt="" src="${escapeHtml(art)}">` : ''}
       <div class="entry-body">
         <div class="entry-top">
           <div class="entry-title">${highlight(title)}${noteHtml}</div>
           <div class="entry-year">${meta}</div>
         </div>
+        ${renderCredits(director, credits)}
         <div class="entry-actions">
           ${renderProviderLinks(q, item.links, item.providers || subsectionProviders)}
         </div>
@@ -727,13 +820,15 @@
     const query = searchInput.value.trim().toLowerCase();
     const previousQuery = currentQuery;
     currentQuery = query;
+    // Every word must match somewhere in the entry: "shreya tamil 2010".
+    const terms = searchTerms(query);
     let visibleCount = 0;
 
     // First pass: entries
     allEntries.forEach(el => {
       const matchesLanguage = syncVersionRows(el);
       const text = entrySearchText(el);
-      const matchesQuery = !query || text.indexOf(query) !== -1;
+      const matchesQuery = terms.every(term => text.indexOf(term) !== -1);
       if (matchesLanguage && matchesQuery) {
         el.classList.remove('hidden');
         visibleCount++;
@@ -803,16 +898,46 @@
       reHighlight(query);
     } else {
       removeHighlights();
+      showCreditMatches([]);
     }
   }
 
   // Highlight: walk through visible entries' relevant text nodes and wrap matches in <mark>
+  function searchTerms(query) {
+    return (query || '').toLowerCase().split(/\s+/).filter(Boolean);
+  }
+
+  // Show which songs and performers a search hit when they are not already
+  // on the card, so a match on a track name is never a mystery.
+  const MATCHES_SHOWN = 4;
+  function showCreditMatches(terms) {
+    const words = terms.filter(term => term.length >= 2);
+    allEntries.forEach(el => {
+      const box = el.querySelector('.entry-match');
+      if (!box) return;
+      const credits = creditsStore[el.getAttribute('data-credits')];
+      const hits = [];
+      if (words.length && credits && !el.classList.contains('hidden')) {
+        const matches = value => words.some(word => value.toLowerCase().indexOf(word) !== -1);
+        credits.tracks.filter(matches).forEach(track => hits.push('♪ ' + track));
+        credits.artists.slice(CREDITS_SHOWN).filter(matches).forEach(artist => hits.push(artist));
+      }
+      box.hidden = hits.length === 0;
+      const more = hits.length - MATCHES_SHOWN;
+      box.textContent = hits.slice(0, MATCHES_SHOWN).join(' · ') + (more > 0 ? ` · +${more} more` : '');
+    });
+  }
+
   function reHighlight(query) {
     removeHighlights();
-    if (!query) return;
-    const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const re = new RegExp('(' + escaped + ')', 'gi');
-    const selectors = '.entry:not(.hidden) .entry-title, .entry:not(.hidden) .entry-note, .entry:not(.hidden) .entry-version:not(.hidden) .version-title, .entry:not(.hidden) .missing-list';
+    const terms = searchTerms(query);
+    showCreditMatches(terms);
+    if (!terms.length) return;
+    const escaped = terms
+      .sort((a, b) => b.length - a.length)
+      .map(term => term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    const re = new RegExp('(' + escaped.join('|') + ')', 'gi');
+    const selectors = '.entry:not(.hidden) .entry-title, .entry:not(.hidden) .entry-note, .entry:not(.hidden) .entry-credits, .entry:not(.hidden) .entry-match, .entry:not(.hidden) .entry-version:not(.hidden) .version-title, .entry:not(.hidden) .missing-list';
     document.querySelectorAll(selectors).forEach(el => {
       // skip if already highlighted
       if (el.querySelector('mark')) return;
@@ -1006,6 +1131,68 @@
       const end = searchInput.value.length;
       searchInput.setSelectionRange(end, end);
     }
+  }
+
+  // ---------- Pull down to search (installed app) ----------
+  // In the installed app there is no browser pull-to-refresh, so pulling
+  // down at the top of the page reveals a hint and, past the threshold,
+  // focuses the search field on release. Left off in a browser tab, where
+  // that gesture belongs to the browser.
+  const isInstalled = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches)
+    || navigator.standalone === true;
+  if (isInstalled && 'ontouchstart' in window) {
+    const PULL_THRESHOLD = 72;
+    const pullHint = document.createElement('div');
+    pullHint.className = 'pull-hint';
+    pullHint.setAttribute('aria-hidden', 'true');
+    pullHint.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span></span>';
+    const pullLabel = pullHint.querySelector('span');
+    document.body.appendChild(pullHint);
+    let pullStartY = null;
+    let pullDistance = 0;
+
+    function renderPull() {
+      const armed = pullDistance >= PULL_THRESHOLD;
+      const progress = Math.min(pullDistance / PULL_THRESHOLD, 1);
+      pullHint.style.opacity = progress;
+      // The hint follows the finger with resistance, like a system pull.
+      pullHint.style.transform = `translate(-50%, ${Math.min(pullDistance * 0.5, 64) - 48}px)`;
+      pullHint.classList.toggle('armed', armed);
+      pullLabel.textContent = armed ? 'Release to search' : 'Pull to search';
+    }
+
+    function resetPull() {
+      pullStartY = null;
+      pullDistance = 0;
+      pullHint.style.opacity = 0;
+      pullHint.style.transform = 'translate(-50%, -48px)';
+      pullHint.classList.remove('armed');
+    }
+
+    document.addEventListener('touchstart', (e) => {
+      const blocked = sheet.open || e.touches.length !== 1 || window.scrollY > 0 || isEditable(document.activeElement);
+      pullStartY = blocked ? null : e.touches[0].clientY;
+      pullDistance = 0;
+    }, { passive: true });
+
+    document.addEventListener('touchmove', (e) => {
+      if (pullStartY === null) return;
+      // Scrolling down the page (or a second finger) is not a pull.
+      if (window.scrollY > 0 || e.touches.length !== 1) { resetPull(); return; }
+      pullDistance = Math.max(0, e.touches[0].clientY - pullStartY);
+      renderPull();
+    }, { passive: true });
+
+    document.addEventListener('touchend', () => {
+      const armed = pullStartY !== null && pullDistance >= PULL_THRESHOLD;
+      resetPull();
+      if (!armed) return;
+      // Focus inside the touch handler so the keyboard is allowed to open.
+      focusSearch({ select: true });
+      if (stickyBar) stickyBar.scrollIntoView({ block: 'start' });
+    });
+    document.addEventListener('touchcancel', resetPull);
+    resetPull();
   }
 
   document.addEventListener('keydown', (e) => {

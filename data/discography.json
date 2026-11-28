@@ -39,7 +39,23 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0283649d5e66a8f71effb05975"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0283649d5e66a8f71effb05975",
+                  "artists": [
+                    "Minmini",
+                    "S.P. Balasubrahmanyam",
+                    "Sujatha",
+                    "CHITRA",
+                    "Unni Menon",
+                    "Hariharan"
+                  ],
+                  "tracks": [
+                    "Chinna Chinna Asai",
+                    "Rukkumani Rukkumani",
+                    "Kaadhal Rojave",
+                    "Pudhu Vellai Mazhai",
+                    "Thamizha Thamizha",
+                    "Chinna Chinna Asai - Bit"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -56,7 +72,22 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e022e4c783a0cdc98cfadac1cb3"
+                  "art": "https://i.scdn.co/image/ab67616d00001e022e4c783a0cdc98cfadac1cb3",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Minmini",
+                    "Sujatha",
+                    "CHITRA",
+                    "Mano"
+                  ],
+                  "tracks": [
+                    "Chinna Chinna Aasha",
+                    "Nagamani Nagamani",
+                    "Na Cheli Rojave",
+                    "Paruvam Vanaga",
+                    "Chinna Chinna Aasha - Part 2",
+                    "Vinaraa Vinaraa"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -73,7 +104,29 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e020a6413faed4599fdcbf15c37"
+                  "art": "https://i.scdn.co/image/ab67616d00001e020a6413faed4599fdcbf15c37",
+                  "artists": [
+                    "K.S. Chithra",
+                    "S.P. Balasubrahmanyam",
+                    "Minmini",
+                    "Hariharan",
+                    "Baba Sehgal",
+                    "Shweta Shetty"
+                  ],
+                  "tracks": [
+                    "Chhoti Si Aasha (Version, 1)",
+                    "Rukmani Rukmani",
+                    "Roja (Version, 1)",
+                    "Yeh Haseen Vadiyan Yeh Khula Aasman",
+                    "Roja (Version, 2)",
+                    "Chhoti Si Aasha (Version, 2)",
+                    "Bharat Humko Jaan Se Pyara Hai",
+                    "Chhoti Si Aasha (Instrumental)",
+                    "Rukmani Rukmani (Instrumental)",
+                    "Roja (Instrumental)",
+                    "Yeh Haseen Vadiyan Yeh Khula Aasman (Instrumental)",
+                    "Bharat Humko Jaan Se Pyara Hai (Instrumental)"
+                  ]
                 },
                 {
                   "language": "Malayalam",
@@ -90,7 +143,22 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0213c394df20c9bf58d19bd93e"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0213c394df20c9bf58d19bd93e",
+                  "artists": [
+                    "Unni Menon",
+                    "Sujatha",
+                    "K.S. Chithra",
+                    "Biju Narayanan",
+                    "G. Venugopal"
+                  ],
+                  "tracks": [
+                    "Oru Mandasmitham",
+                    "Chella Chella Aasha (Version, 1)",
+                    "Omel Poonkuyile",
+                    "Thangamanee Thangamanee",
+                    "Bharatham Ente",
+                    "Chella Chella Aasha (Version, 2)"
+                  ]
                 },
                 {
                   "language": "Other",
@@ -106,9 +174,28 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0254a96780005294f3e2ef5ab9"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0254a96780005294f3e2ef5ab9",
+                  "artists": [
+                    "Suresh Wadkar",
+                    "Uttara Kelkar",
+                    "Sudesh Bhosle",
+                    "Shweta Shetty",
+                    "K.S. Chithra",
+                    "Anupama Deshpande",
+                    "Ravindra Sathe"
+                  ],
+                  "tracks": [
+                    "Bhole Man Majhe (Version, 1)",
+                    "Rukamani Rukamani (Marathi Version)",
+                    "Roja (Marathi Version, 1)",
+                    "Dhundh Varshav Ha",
+                    "Roja (Marathi Version, 2)",
+                    "Bhole Man Majhe (Version, 2)",
+                    "Bharath Majha"
+                  ]
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -128,7 +215,25 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0265db933a54ca6d8142df8932"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0265db933a54ca6d8142df8932",
+                  "artists": [
+                    "Sujatha",
+                    "Unni Menon",
+                    "Malgudi Shubha",
+                    "Minmini",
+                    "Revathi",
+                    "P. Susheela",
+                    "S.P. Balasubrahmanyam",
+                    "Anupama"
+                  ],
+                  "tracks": [
+                    "Netru Illatha Maatram",
+                    "Sambo Sambo",
+                    "Kannukku Mai Azhagu (Male)",
+                    "Ithuthan Vaazhkai Embada",
+                    "Kannukku Mai Azhagu (Female)",
+                    "July Matham"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -157,7 +262,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e022b0c0ae90ca3c14fa2204c61"
                 }
-              ]
+              ],
+              "director": "Suresh Chandra Menon"
             },
             {
               "type": "film",
@@ -177,7 +283,26 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02f341723f1a2cfd549d4844e3"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02f341723f1a2cfd549d4844e3",
+                  "artists": [
+                    "Sujatha Mohan",
+                    "Mano",
+                    "K.S. Chithra",
+                    "Malaysia Vasudevan",
+                    "S. Janaki",
+                    "P. Jayachandran",
+                    "S.P. Balasubrahmanyam",
+                    "Shahul Hameed",
+                    "T. K. Kala",
+                    "Sunandha"
+                  ],
+                  "tracks": [
+                    "Aathangarai Maramea Adhil (Original Motion Picture Soundtrack)",
+                    "Thean Kizhakku Cheemaielea (Original Motion Picture Soundtrack)",
+                    "Kathaazha Kaattu Vazhi (Original Motion Picture Soundtrack)",
+                    "Maanoothu Mandhaielea (Original Motion Picture Soundtrack)",
+                    "Yeadhukku Pondaatti (Original Motion Picture Soundtrack)"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -193,9 +318,31 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02649c78a1a5dd60b637abf6a8"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02649c78a1a5dd60b637abf6a8",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Mano",
+                    "Sujatha",
+                    "K. J. Yesudas",
+                    "K.S. Chithra",
+                    "T K Kala",
+                    "P. Sunanda",
+                    "Vandemataram Srinivas",
+                    "Malgudi Shubha",
+                    "Suresh Peters",
+                    "Srinivas"
+                  ],
+                  "tracks": [
+                    "Raagaala Silakaa",
+                    "Neelimabbu Kondallona",
+                    "Idigo Peddapuram",
+                    "Maagaani Gattumeeda",
+                    "Bandenaka Bandi",
+                    "O'silku Papa"
+                  ]
                 }
-              ]
+              ],
+              "director": "Bharathiraja"
             },
             {
               "type": "film",
@@ -215,7 +362,23 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0240c3996bd929f9a16deacc06"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0240c3996bd929f9a16deacc06",
+                  "artists": [
+                    "Mano",
+                    "K.S. Chithra",
+                    "Shahul Hameed",
+                    "Anupama",
+                    "Unni Menon",
+                    "Carolene"
+                  ],
+                  "tracks": [
+                    "Kannum Kannum",
+                    "Rasathi",
+                    "Konjam Nilavu",
+                    "Veerapandi Kotayyile",
+                    "Putham Puthu Bhoomi",
+                    "Thee Thee"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -231,7 +394,28 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e025368ab18616beccc1d84c5f8"
+                  "art": "https://i.scdn.co/image/ab67616d00001e025368ab18616beccc1d84c5f8",
+                  "artists": [
+                    "Mano",
+                    "K.S. Chithra",
+                    "Unni Menon",
+                    "G.V. Prakash Kumar",
+                    "Anupama",
+                    "Srinivas",
+                    "Suresh Peters",
+                    "Saleh Hamed",
+                    "Sujatha"
+                  ],
+                  "tracks": [
+                    "Veera Bobbili Kotalo",
+                    "Kanulu Kanulanu",
+                    "Kotta Bangaru Lokam",
+                    "Aakatayi Okkadanta",
+                    "Konchem Neeru Konchem Nippu",
+                    "Eatilona Sepalanta",
+                    "Seetaaloo Nuvveleka",
+                    "Thee Thee Theeyanee"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -247,9 +431,31 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e025705ae8a9b503b63d489725f"
+                  "art": "https://i.scdn.co/image/ab67616d00001e025705ae8a9b503b63d489725f",
+                  "artists": [
+                    "Udit Narayan",
+                    "Mano",
+                    "K.S. Chithra",
+                    "Anupama",
+                    "Srinivas",
+                    "Suresh Peters",
+                    "S.P. Balasubrahmanyam",
+                    "G.V. Prakash Kumar",
+                    "Sujatha"
+                  ],
+                  "tracks": [
+                    "Chor Chor Theme (Instrumental)",
+                    "Chandralekha",
+                    "Zor Lagaa",
+                    "Pyar Kabhi Na Todenge",
+                    "Jhoom Jhoom Nacho",
+                    "Chor Chor",
+                    "Dil Hai Sanam Dil",
+                    "Hum Bhi Tum Bhi"
+                  ]
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -270,9 +476,29 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e023a53bd146c7b836242796df9"
+                  "art": "https://i.scdn.co/image/ab67616d00001e023a53bd146c7b836242796df9",
+                  "artists": [
+                    "Vaali",
+                    "K.S. Chithra",
+                    "S.P. Balasubrahmanyam",
+                    "G.V. Prakash Kumar",
+                    "K. J. Yesudas",
+                    "Kathir",
+                    "Shahul Hameed",
+                    "Sujatha",
+                    "Swarnalatha"
+                  ],
+                  "tracks": [
+                    "Pennalla Pennalla Oothapoo",
+                    "Maari Mazhai Peyyatho",
+                    "Kaathu Kaathu Dhinam Kaathu",
+                    "Kangalil Enna Eeramo",
+                    "Ennatha Ponnatha",
+                    "Raa Kozhi Rendum"
+                  ]
                 }
-              ]
+              ],
+              "director": "Kathir"
             },
             {
               "type": "film",
@@ -296,9 +522,23 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02ee2fbc7f4a20e081f1a35092"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02ee2fbc7f4a20e081f1a35092",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "K.S. Chithra",
+                    "Chorus"
+                  ],
+                  "tracks": [
+                    "Gulebakavali Kavalikatho",
+                    "Hai Shabba",
+                    "Kamuni Patnam",
+                    "Timentha",
+                    "Randi Kadali Randi",
+                    "Raavayya"
+                  ]
                 }
-              ]
+              ],
+              "director": "A. Kodandarami Reddy"
             },
             {
               "type": "film",
@@ -318,7 +558,16 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e021713ffbc0b67d7f126729329"
+                  "art": "https://i.scdn.co/image/ab67616d00001e021713ffbc0b67d7f126729329",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "K.S. Chithra"
+                  ],
+                  "tracks": [
+                    "Kulu Kulu Endru",
+                    "Om Kari",
+                    "Nilavuku Pakkam"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -335,7 +584,19 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02ae2274b3b6b9de93e7a7bbc9"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02ae2274b3b6b9de93e7a7bbc9",
+                  "artists": [
+                    "K. J. Yesudas",
+                    "Sujatha Mohan",
+                    "M. G. Sreekumar",
+                    "Malgudi Subha"
+                  ],
+                  "tracks": [
+                    "Maampoove",
+                    "Padakaali",
+                    "Yoddha Theme",
+                    "Kunu Kune"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -351,7 +612,15 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02472aebdc30a8cf9e03dcacb7"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02472aebdc30a8cf9e03dcacb7",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "K.S. Chithra"
+                  ],
+                  "tracks": [
+                    "Main Delhi Ka Shehzada",
+                    "Mujhko Yeh Lagta Hai"
+                  ]
                 },
                 {
                   "language": "Malayalam",
@@ -367,9 +636,22 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02ae2274b3b6b9de93e7a7bbc9"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02ae2274b3b6b9de93e7a7bbc9",
+                  "artists": [
+                    "K. J. Yesudas",
+                    "Sujatha Mohan",
+                    "M. G. Sreekumar",
+                    "Malgudi Subha"
+                  ],
+                  "tracks": [
+                    "Maampoove",
+                    "Padakaali",
+                    "Yoddha Theme",
+                    "Kunu Kune"
+                  ]
                 }
-              ]
+              ],
+              "director": "Sangeeth Sivan"
             },
             {
               "type": "film",
@@ -390,7 +672,24 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e025271cf375a0db38800b51a0f"
+                  "art": "https://i.scdn.co/image/ab67616d00001e025271cf375a0db38800b51a0f",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "S. Janaki",
+                    "Sujatha",
+                    "Sure Peters",
+                    "N.I.L",
+                    "Min Mini",
+                    "Shahul Hameed",
+                    "Swarnalatha"
+                  ],
+                  "tracks": [
+                    "Ottagtha Katikko",
+                    "En Veettu Thottathil",
+                    "Chikkubukku Chikkubukku Railea",
+                    "Paarkadhe Paarkadhe",
+                    "Usilambatti Pen Kutti Muthu"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -406,7 +705,25 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0214b7be02ed66175d2f89aed6"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0214b7be02ed66175d2f89aed6",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Sujatha",
+                    "Sahul Hameed",
+                    "Swarnalatha",
+                    "Malgudi Shubha",
+                    "Suresh Peters",
+                    "Mst.G.V.Prakash Kumar",
+                    "Minmini",
+                    "S. Janaki"
+                  ],
+                  "tracks": [
+                    "Naa Intimundunna",
+                    "Mudinepalli",
+                    "Chiku Buku Raile",
+                    "Mavele Mavele",
+                    "Kontegadni Kattuko"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -423,7 +740,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e023e165820a7fd29b2af22c188"
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -443,7 +761,23 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e024b8739c625750eb4e52338f6"
+                  "art": "https://i.scdn.co/image/ab67616d00001e024b8739c625750eb4e52338f6",
+                  "artists": [
+                    "Swarnalatha",
+                    "Shaghulhameeth",
+                    "Malkudi Subha",
+                    "S.P. Balasubrahmanyam",
+                    "Vani Jairam",
+                    "Jayachandran",
+                    "Minmini"
+                  ],
+                  "tracks": [
+                    "Senthamizh Nattu Thamizhachiea",
+                    "Kattu Panamanram Pola",
+                    "Ada Kondaiyam",
+                    "Idhu Sugam Sugam",
+                    "Chithirai Nilavu"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -459,9 +793,24 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02700b8f91332781ed0fc4717b"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02700b8f91332781ed0fc4717b",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Sujatha",
+                    "Malgudi Shubha",
+                    "CHITRA",
+                    "S. Janaki"
+                  ],
+                  "tracks": [
+                    "Accha Telugu",
+                    "Muddu Mama",
+                    "Singarayya Konda",
+                    "Tholi Sukham Sukham",
+                    "Tharaka Cheluvu"
+                  ]
                 }
-              ]
+              ],
+              "director": "Manoj Kumar"
             },
             {
               "type": "film",
@@ -482,7 +831,36 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e028dab18a69b086f5b29d80dc2"
+                  "art": "https://i.scdn.co/image/ab67616d00001e028dab18a69b086f5b29d80dc2",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "K.S. Chithra",
+                    "Prabhu",
+                    "P. Susheela",
+                    "Sirija",
+                    "R. Prasanna",
+                    "Sujatha",
+                    "K J Jesudass",
+                    "Khatri Gopalanath",
+                    "Noel James",
+                    "Kathri Gopalnath",
+                    "T K Kala"
+                  ],
+                  "tracks": [
+                    "Anjali Anjali",
+                    "Mettuppodu Mettuppodu",
+                    "Kavidhaikku Porul Thandha",
+                    "Sithathinaal",
+                    "Kathirikka Kathirikka",
+                    "Vennilaavin Thearil Yeari",
+                    "Naan Paadum Sandham",
+                    "En Kaadhale En Kaadhale-Male",
+                    "Duet Theme",
+                    "En Kaadhale En Kaadhale-Female",
+                    "Love Is Torture",
+                    "Sax Lullaby",
+                    "Kulichaa Kuthaalam-Duet"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -498,7 +876,22 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0236c4dd9696bd3fb8b4de1c01"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0236c4dd9696bd3fb8b4de1c01",
+                  "artists": [
+                    "K.S. Chithra",
+                    "Sujatha",
+                    "Mano"
+                  ],
+                  "tracks": [
+                    "Kodite Kolatam",
+                    "Kalame Kammaga Sage",
+                    "Anjali Anjali",
+                    "Nepade Geetham",
+                    "Gauti Vanki",
+                    "Vendimabhu Therumeeda",
+                    "Neenecheli Neenecheli",
+                    "Anjali Anjali (Sad Song)"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -514,9 +907,25 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02193a8d700a01fec468de8a15"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02193a8d700a01fec468de8a15",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Sujata",
+                    "Nabarun Ghosh",
+                    "K.S. Chithra",
+                    "P. Susheela"
+                  ],
+                  "tracks": [
+                    "Dil Ka Raja",
+                    "Sun Le O Janam",
+                    "Anjali Anjali",
+                    "Aye Chandni",
+                    "Geeton Mein Hardum",
+                    "Mohabbat Me Teri"
+                  ]
                 }
-              ]
+              ],
+              "director": "K. Balachander"
             },
             {
               "type": "film",
@@ -536,7 +945,27 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0258c056f6be57814757c9a48a"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0258c056f6be57814757c9a48a",
+                  "artists": [
+                    "G.V. Prakash Kumar",
+                    "Shahul Hameed",
+                    "Swarnalatha",
+                    "Shobha Shanker",
+                    "Jayachandran",
+                    "K.S. Chithra",
+                    "Sunandha",
+                    "T K Kala",
+                    "S.P. Balasubrahmanyam",
+                    "Noell"
+                  ],
+                  "tracks": [
+                    "Madrasa Suthi Paakka",
+                    "Maargazhi Poovea",
+                    "En Meal Vizhundha Mazhai",
+                    "Aadi Paaru Mangaatha",
+                    "Minnalea En Vazhvin",
+                    "Paalakaattu Machaanukku"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -564,7 +993,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0267c5ef7a2c4971b5e1080f99"
                 }
-              ]
+              ],
+              "director": "Balu"
             },
             {
               "type": "film",
@@ -584,7 +1014,34 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e027ae90d945639a36ad9ffcce7"
+                  "art": "https://i.scdn.co/image/ab67616d00001e027ae90d945639a36ad9ffcce7",
+                  "artists": [
+                    "Suresh Peters",
+                    "Shahul Hameed",
+                    "S.P. Balasubrahmanyam",
+                    "Unni Krishnan",
+                    "S. Janaki",
+                    "Sujatha",
+                    "Theanee Kunjaramma",
+                    "Sunanda",
+                    "Minmini",
+                    "Udit Narayan",
+                    "B. Pallavi",
+                    "P. Jayachandran",
+                    "Mano",
+                    "Swarnalatha"
+                  ],
+                  "tracks": [
+                    "Urvashi Uravashi (Tamil)",
+                    "Ennavale Adi Ennavale",
+                    "Errani Kurrathanni (Koli Kunju)",
+                    "Katru Kuthirayile",
+                    "Pettai Rap",
+                    "Indiraiyo Ival Sundariyo",
+                    "Kathalikkum Penin Kaikal",
+                    "Kollaiyele Thennai Vaithu",
+                    "Mukkala Mukkabla (Tamil)"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -601,7 +1058,25 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0251ed1a6797fb19db1b6c9371"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0251ed1a6797fb19db1b6c9371",
+                  "artists": [
+                    "Suresh Peters",
+                    "Shaul Hamid",
+                    "S.P. Balasubrahmanyam",
+                    "S. Janki",
+                    "Udit Narayan",
+                    "P. Unnikrishnan",
+                    "Mano",
+                    "Swarna Latha"
+                  ],
+                  "tracks": [
+                    "Ooravasi Ooravasi",
+                    "Mandapeta Malakpeta",
+                    "Yerani Kurradani",
+                    "Andamanani Premarani",
+                    "O Cheliya",
+                    "Mukabala Mukabala"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -617,9 +1092,36 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02deb4e6c86ebc878c124d1dcd"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02deb4e6c86ebc878c124d1dcd",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Noel James",
+                    "Shankar Mahadevan",
+                    "S. Janaki",
+                    "Sujatha",
+                    "MAÑO",
+                    "Swarnalatha",
+                    "Suresh Peters",
+                    "Udit Narayan",
+                    "Pallavi",
+                    "Sunanda",
+                    "Minmini",
+                    "Hariharan"
+                  ],
+                  "tracks": [
+                    "Gopala Gopala (Jhankar)",
+                    "Maine Bheja Hai Sandesh (Jhankar)",
+                    "Muqabala Muqabala (Jhankar)",
+                    "Patti Rap (Jhankar)",
+                    "Phoolon Jaise Pyari Pyari (Jhankar)",
+                    "Premika Ne Pyar Se (Jhankar)",
+                    "Sagar Se Milne (Jhankar)",
+                    "Sun Ri Sakhi (Jhankar)",
+                    "Urvashi Urvashi (Jhankar)"
+                  ]
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -640,7 +1142,27 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02fb0ab8c73a4ead54a95d77ac"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02fb0ab8c73a4ead54a95d77ac",
+                  "artists": [
+                    "Unni Menon",
+                    "Sujatha",
+                    "Shahul Hameed",
+                    "Minmini",
+                    "UnniKrishnan",
+                    "K.S. Chithra",
+                    "T K Kala",
+                    "Bharathiraja",
+                    "Malaysia Vasudevan",
+                    "Swarnalatha"
+                  ],
+                  "tracks": [
+                    "Poralea Ponnu Thai-Happy",
+                    "Pachai Kili Paadum Paattu",
+                    "Theanmearkku Paruva",
+                    "Aararo Ariraro",
+                    "Kaadu Pottal Kaadu",
+                    "Poralea Ponnu Thai-Sad"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -657,7 +1179,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e029c0dc156a78631097bff8c42"
                 }
-              ]
+              ],
+              "director": "Bharathiraja"
             },
             {
               "type": "film",
@@ -677,9 +1200,25 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0264c9af51e36087de0fa64f42"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0264c9af51e36087de0fa64f42",
+                  "artists": [
+                    "K.S. Chithra",
+                    "Mano",
+                    "Pallavi",
+                    "Shahul Hameed",
+                    "Swarnalatha",
+                    "UnniKrishnan"
+                  ],
+                  "tracks": [
+                    "Sevvaanam",
+                    "Eeachampazham",
+                    "Mottu Vittadha",
+                    "Azhagu Nilave",
+                    "Uyirum Neeyeh"
+                  ]
                 }
-              ]
+              ],
+              "director": "K. Subash"
             },
             {
               "type": "film",
@@ -696,7 +1235,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Vikraman"
             },
             {
               "type": "film",
@@ -717,7 +1257,25 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02f082b458d10008bf7e718d1a"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02f082b458d10008bf7e718d1a",
+                  "artists": [
+                    "Vairamuthu",
+                    "S.P. Balasubrahmanyam",
+                    "K.S. Chithra",
+                    "Mano",
+                    "Swarnalatha",
+                    "Anupama",
+                    "Suresh Peters",
+                    "Sujatha",
+                    "S. Janaki"
+                  ],
+                  "tracks": [
+                    "Manmatha Nee Yaarada",
+                    "Mama Love Pannuga",
+                    "Chinna Kuttiyo Singariyo",
+                    "Pakka Gentleman",
+                    "Muthamma Muthamma"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -734,7 +1292,23 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e020981ab22666dd79de750f13b"
+                  "art": "https://i.scdn.co/image/ab67616d00001e020981ab22666dd79de750f13b",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "K.S. Chithra",
+                    "Mano",
+                    "Suresh Peters",
+                    "Anupama",
+                    "Sujatha",
+                    "Janaki"
+                  ],
+                  "tracks": [
+                    "Super Police",
+                    "Boboo Love Cheyya",
+                    "Telu Konica Terailo",
+                    "Pakka Gentleman",
+                    "Mukambe Mukambe"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -750,9 +1324,29 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02ec648792548624b1609d580d"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02ec648792548624b1609d580d",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "S. Janaki",
+                    "Udit Narayan",
+                    "Alka Yagnik",
+                    "Shweta Shetty",
+                    "Suresh Peters",
+                    "Swaranlata",
+                    "Hariharan",
+                    "Asha Bhosle",
+                    "Kavita Krishnamurthy"
+                  ],
+                  "tracks": [
+                    "Chumma De Chumma De",
+                    "Dil Se Dil Jara Mila Hi Lo",
+                    "Khel Hai Ye Khiladi Ka",
+                    "Pakka Dilbar Jani Main",
+                    "Babu Lo Chal Gaya"
+                  ]
                 }
-              ]
+              ],
+              "director": "K. Murali Mohana Rao"
             },
             {
               "type": "film",
@@ -772,7 +1366,22 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02def3e1ec58e64e0508a7dc81"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02def3e1ec58e64e0508a7dc81",
+                  "artists": [
+                    "Mano",
+                    "K.S. Chithra",
+                    "Minmini",
+                    "Swaralatha",
+                    "Sujatha"
+                  ],
+                  "tracks": [
+                    "Enna Mogham Hannarama",
+                    "Kisu Kisu",
+                    "Hallo Hallo",
+                    "Enn Naal",
+                    "Kili Errandu",
+                    "Nee Etti Etti"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -788,9 +1397,26 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02f3785b234bd8fcf740d542a5"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02f3785b234bd8fcf740d542a5",
+                  "artists": [
+                    "Mano",
+                    "K.S. Chithra",
+                    "S.P. Balasubrahmanyam",
+                    "Sujatha",
+                    "Minimi",
+                    "Swarlatha"
+                  ],
+                  "tracks": [
+                    "Nagumomu Nagma",
+                    "Misa Misalade Missandam",
+                    "Hello Hello Premalekha",
+                    "Baddara Giri Seethammaku",
+                    "Kila Kilala Kokilala",
+                    "Aa Siggu Eggulenthavaracku"
+                  ]
                 }
-              ]
+              ],
+              "director": "B. Gopal"
             },
             {
               "type": "film",
@@ -810,7 +1436,36 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0266ad9d4af93282eb3ad8c75e"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0266ad9d4af93282eb3ad8c75e",
+                  "artists": [
+                    "Sujatha Mohan",
+                    "Noel James",
+                    "Anuradha Sriram",
+                    "Chorus",
+                    "K.S. Chithra",
+                    "Swarnalatha",
+                    "Hariharan",
+                    "G.V. Prakash Kumar",
+                    "Srinivas",
+                    "Sivanesan",
+                    "Ganga Sreenivasan",
+                    "Renuka",
+                    "Suresh Peters",
+                    "Sharadha",
+                    "Anupama",
+                    "Malgudi Subha"
+                  ],
+                  "tracks": [
+                    "Bombay Theme",
+                    "Idhu Annai Bhoomi",
+                    "Malarodu Malaringu",
+                    "Kannalane",
+                    "Andha Arabi Kadaloram",
+                    "Uyire Uyire",
+                    "Kuchi Kuchi Rakkamma",
+                    "Poovukku Enna Poottu",
+                    "Bombay Theme 2"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -827,7 +1482,26 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e028781a30caf821309aef5f871"
+                  "art": "https://i.scdn.co/image/ab67616d00001e028781a30caf821309aef5f871",
+                  "artists": [
+                    "K.S. Chithra",
+                    "Hariharan",
+                    "Remo Fernandes",
+                    "G.V. Prakash Kumar",
+                    "Shweta",
+                    "Swarnlatha",
+                    "Pallavi",
+                    "Anupama",
+                    "Shuba"
+                  ],
+                  "tracks": [
+                    "Kannanule",
+                    "Adi Arabi Kadalandam",
+                    "Vurike Chilakaa",
+                    "Kuchi Kuchi Konamma",
+                    "Poolakundi Komma",
+                    "Bombay Theme"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -843,9 +1517,39 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02a14cd8823a92895e7140eab8"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02a14cd8823a92895e7140eab8",
+                  "artists": [
+                    "Sujatha Mohan",
+                    "Noel James",
+                    "Anuradha Sriram",
+                    "Chorus",
+                    "K.S. Chithra",
+                    "Swarnalatha",
+                    "Hariharan",
+                    "G.V. Prakash Kumar",
+                    "Srinivas",
+                    "Sivanesan",
+                    "Ganga Sreenivasan",
+                    "Renuka",
+                    "Suresh Peters",
+                    "Sharadha",
+                    "Anupama",
+                    "Malgudi Subha"
+                  ],
+                  "tracks": [
+                    "Bombay Theme",
+                    "Idhu Annai Bhoomi",
+                    "Malarodu Malaringu",
+                    "Kannalane",
+                    "Andha Arabi Kadaloram",
+                    "Uyire Uyire",
+                    "Kuchi Kuchi Rakkamma",
+                    "Poovukku Enna Poottu",
+                    "Bombay Theme 2"
+                  ]
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -866,7 +1570,29 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02015ba8caf21465ad6153a19f"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02015ba8caf21465ad6153a19f",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "G.V. Prakash Kumar",
+                    "Sujatha",
+                    "Anuradha Sriram",
+                    "Swetha",
+                    "Esther",
+                    "Sharadha",
+                    "Seerkazhi Sivachidambaram",
+                    "CHITRA",
+                    "Harini",
+                    "T L Maharajan",
+                    "Swarnalatha",
+                    "Hariharan"
+                  ],
+                  "tracks": [
+                    "Acham Acham Illai",
+                    "Odakaara",
+                    "Thoda Thoda",
+                    "Nila Kaaigiradhu",
+                    "Munnerudhan"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -883,7 +1609,28 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02579fbe417b9b0a37cd55b953"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02579fbe417b9b0a37cd55b953",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Eeshwar",
+                    "G.V. Prakash Kumar",
+                    "Sujatha",
+                    "Swetha",
+                    "Anuradha Sriram",
+                    "Sharada",
+                    "K.S. Chithra",
+                    "Harini",
+                    "T.L. Maharajan",
+                    "Swarnalatha",
+                    "Hariharan"
+                  ],
+                  "tracks": [
+                    "Jai Andamantha",
+                    "Ea Balla Kattu",
+                    "Tholi Tholi",
+                    "Laali Laali",
+                    "Earuvaka"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -899,9 +1646,34 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0244f141ff95c73201a13a3850"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0244f141ff95c73201a13a3850",
+                  "artists": [
+                    "MAÑO",
+                    "Hariharan",
+                    "S.P. Balasubrahmanyam",
+                    "Chitra",
+                    "Swarnalatha",
+                    "Harini",
+                    "Udit Narayan",
+                    "Sujatha",
+                    "Anuradha Shweta",
+                    "G.V. Prakash Kumar",
+                    "Shradha",
+                    "Aditya Narayan"
+                  ],
+                  "tracks": [
+                    "Barasnewali Hai Barkha (Jhankar)",
+                    "Khili Chandni Humein Keh Rahi (Female Version) [Jhankar]",
+                    "Khili Chandni Humein Keh Rahi (Male Version) [Jhankar]",
+                    "Koi Yahan Bhanumati (Jhankar)",
+                    "Koi Yahan Roopmati (Jhankar)",
+                    "Thoda Thoda Pyar (Hariharan Version) [Jhankar]",
+                    "Thoda Thoda Pyar (S. P. Balasubramaniam Version) [Jhankar]",
+                    "Yeh Jaati Paati Kaisi (Jhankar)"
+                  ]
                 }
-              ]
+              ],
+              "director": "Suhasini Maniratnam"
             },
             {
               "type": "film",
@@ -922,7 +1694,29 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02ca1347ec897ef81082fac4b6"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02ca1347ec897ef81082fac4b6",
+                  "artists": [
+                    "Hariharan",
+                    "Swarnalatha",
+                    "Udit Narayan",
+                    "Asha Bhosle",
+                    "Shwetha Shetty",
+                    "Suresh Wadkar",
+                    "Kavita Krishnamurthy",
+                    "Aditya Narayan",
+                    "Chitra"
+                  ],
+                  "tracks": [
+                    "Hai Rama",
+                    "Kya Kare Kya Na Kare",
+                    "Mangta Hai Kya",
+                    "Pyaar Yeh Jaane Kaise",
+                    "Rangeela Re",
+                    "Spirit Of Rangeela (Instrumental)",
+                    "Tanha Tanha Yahan Pe Jeena",
+                    "Yaaron Sun Lo Zara",
+                    "Hai Rama (Remix)"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -938,7 +1732,24 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0291d91b35d55a11a9adc862b1"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0291d91b35d55a11a9adc862b1",
+                  "artists": [
+                    "Annupamaa",
+                    "Hariharan",
+                    "S. Janaki",
+                    "Mano",
+                    "Kavita Krishnamurthy",
+                    "Swarnalatha"
+                  ],
+                  "tracks": [
+                    "Aiyayo",
+                    "Dinakatha",
+                    "Yemi Cheyyavachu",
+                    "Yemito Yemo",
+                    "Yepudokapudu Kalanthu",
+                    "Hai Rama",
+                    "Yaayire"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -955,9 +1766,32 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02ca1347ec897ef81082fac4b6"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02ca1347ec897ef81082fac4b6",
+                  "artists": [
+                    "Hariharan",
+                    "Swarnalatha",
+                    "Udit Narayan",
+                    "Asha Bhosle",
+                    "Shwetha Shetty",
+                    "Suresh Wadkar",
+                    "Kavita Krishnamurthy",
+                    "Aditya Narayan",
+                    "Chitra"
+                  ],
+                  "tracks": [
+                    "Hai Rama",
+                    "Kya Kare Kya Na Kare",
+                    "Mangta Hai Kya",
+                    "Pyaar Yeh Jaane Kaise",
+                    "Rangeela Re",
+                    "Spirit Of Rangeela (Instrumental)",
+                    "Tanha Tanha Yahan Pe Jeena",
+                    "Yaaron Sun Lo Zara",
+                    "Hai Rama (Remix)"
+                  ]
                 }
-              ]
+              ],
+              "director": "Ram Gopal Varma"
             },
             {
               "type": "film",
@@ -978,7 +1812,27 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02d8d161bfdac298332e887dd3"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02d8d161bfdac298332e887dd3",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Makumba",
+                    "Udit Narayan",
+                    "CHITRA",
+                    "Kalayanimenon",
+                    "G.V. Prakash Kumar",
+                    "Hariharan",
+                    "Theni Kunjaramma",
+                    "Mano",
+                    "Sujatha"
+                  ],
+                  "tracks": [
+                    "Oruvan Oruvan Mudalali",
+                    "Kulu Valilay",
+                    "Vidu Kadhaiya",
+                    "Muthu Theme Music",
+                    "Koku Saiva Koku",
+                    "Thilana"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -995,7 +1849,27 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02d8d161bfdac298332e887dd3"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02d8d161bfdac298332e887dd3",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Makumba",
+                    "Udit Narayan",
+                    "CHITRA",
+                    "Kalayanimenon",
+                    "G.V. Prakash Kumar",
+                    "Hariharan",
+                    "Theni Kunjaramma",
+                    "Mano",
+                    "Sujatha"
+                  ],
+                  "tracks": [
+                    "Oruvan Oruvan Mudalali",
+                    "Kulu Valilay",
+                    "Vidu Kadhaiya",
+                    "Muthu Theme Music",
+                    "Koku Saiva Koku",
+                    "Thilana"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -1012,9 +1886,27 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e0238ac34b2d334baa471783821"
+                  "art": "https://i.scdn.co/image/ab67616d00001e0238ac34b2d334baa471783821",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Udit Narayan",
+                    "K.S. Chithra",
+                    "G.V. Prakash Kumar",
+                    "Ila Arun",
+                    "Mano",
+                    "Sujatha",
+                    "Hariharan"
+                  ],
+                  "tracks": [
+                    "Phulwali Ne Loota Mujh Ko",
+                    "Ooparwala Malik Hai",
+                    "Koi Samjha De",
+                    "Rangeela Rangeela",
+                    "Chhod Chala Nirmohi"
+                  ]
                 }
-              ]
+              ],
+              "director": "K. S. Ravikumar"
             },
             {
               "type": "film",
@@ -1066,9 +1958,27 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02e69a7308b6e6df2d0d2e39c7"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02e69a7308b6e6df2d0d2e39c7",
+                  "artists": [
+                    "S.P. Balasubrahmanyam",
+                    "Swarnalatha",
+                    "Sadhana Sargam",
+                    "Suchitra Krishnamurthy",
+                    "K. J. Yesudas",
+                    "Hariharan",
+                    "Kavita Krishnamurthy"
+                  ],
+                  "tracks": [
+                    "Kashtiyan Bhi (Jhankar)",
+                    "Latka (Jhankar)",
+                    "Latka Swarnalatha (Jhankar)",
+                    "Maya Machindra (Jhankar)",
+                    "Pyare Panchi Baahon Mein (Jhankar)",
+                    "Telephone (Jhankar)"
+                  ]
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -1088,7 +1998,22 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e029b4aa7b8be49feba6875eb11"
+                  "art": "https://i.scdn.co/image/ab67616d00001e029b4aa7b8be49feba6875eb11",
+                  "artists": [
+                    "Aslam Mustafa",
+                    "K.S. Chithra",
+                    "Hariharan",
+                    "Mano",
+                    "Unni Krishnan",
+                    "Sujatha"
+                  ],
+                  "tracks": [
+                    "Samba Samba",
+                    "No Problem",
+                    "Malargalae",
+                    "Come On",
+                    "Naalai Ulagam"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -1104,7 +2029,22 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e029b4aa7b8be49feba6875eb11"
+                  "art": "https://i.scdn.co/image/ab67616d00001e029b4aa7b8be49feba6875eb11",
+                  "artists": [
+                    "Aslam Mustafa",
+                    "K.S. Chithra",
+                    "Hariharan",
+                    "Mano",
+                    "Unni Krishnan",
+                    "Sujatha"
+                  ],
+                  "tracks": [
+                    "Samba Samba",
+                    "No Problem",
+                    "Malargalae",
+                    "Come On",
+                    "Naalai Ulagam"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -1120,9 +2060,25 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e029b4aa7b8be49feba6875eb11"
+                  "art": "https://i.scdn.co/image/ab67616d00001e029b4aa7b8be49feba6875eb11",
+                  "artists": [
+                    "Aslam Mustafa",
+                    "K.S. Chithra",
+                    "Hariharan",
+                    "Mano",
+                    "Unni Krishnan",
+                    "Sujatha"
+                  ],
+                  "tracks": [
+                    "Samba Samba",
+                    "No Problem",
+                    "Malargalae",
+                    "Come On",
+                    "Naalai Ulagam"
+                  ]
                 }
-              ]
+              ],
+              "director": "P. Vasu"
             },
             {
               "type": "film",
@@ -1154,7 +2110,25 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e02964d6b6215ac9d2c6ecdf2d0"
+                  "art": "https://i.scdn.co/image/ab67616d00001e02964d6b6215ac9d2c6ecdf2d0",
+                  "artists": [
+                    "P. Unnikrishnan",
+                    "KK",
+                    "Mano",
+                    "Hariharan",
+                    "S.P. Balasubrahmanyam",
+                    "O.S. Arun",
+                    "Srinivas",
+                    "Noel James"
+                  ],
+                  "tracks": [
+                    "Mustafa Mustafa",
+                    "O Vennela (Version 1)",
+                    "College Style",
+                    "O Vennela (Version 2)",
+                    "Prema Prema",
+                    "Hello Doctor"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -1167,7 +2141,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Kathir"
             },
             {
               "type": "film",
@@ -1188,7 +2163,29 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e026741335d7ec7a0a2b28436e6"
+                  "art": "https://i.scdn.co/image/ab67616d00001e026741335d7ec7a0a2b28436e6",
+                  "artists": [
+                    "Noel James",
+                    "Anto",
+                    "Chandran",
+                    "Srinivas",
+                    "Kavita Krishnamurthy",
+                    "S.P. Balasubrahmanyam",
+                    "Swarnalatha",
+                    "Sadhana Sargam",
+                    "Sonu Nigam",
+                    "Raquib Alam",
+                    "Ila Arun",
+                    "Hariharan"
+                  ],
+                  "tracks": [
+                    "Kaun Hai Yeh Apsara",
+                    "Machli Paani Bina",
+                    "Mil Hi Gaye",
+                    "Monalisa",
+                    "Paas Aaja Baalam",
+                    "Romeo Teri Kismat"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -1205,7 +2202,29 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e026741335d7ec7a0a2b28436e6"
+                  "art": "https://i.scdn.co/image/ab67616d00001e026741335d7ec7a0a2b28436e6",
+                  "artists": [
+                    "Noel James",
+                    "Anto",
+                    "Chandran",
+                    "Srinivas",
+                    "Kavita Krishnamurthy",
+                    "S.P. Balasubrahmanyam",
+                    "Swarnalatha",
+                    "Sadhana Sargam",
+                    "Sonu Nigam",
+                    "Raquib Alam",
+                    "Ila Arun",
+                    "Hariharan"
+                  ],
+                  "tracks": [
+                    "Kaun Hai Yeh Apsara",
+                    "Machli Paani Bina",
+                    "Mil Hi Gaye",
+                    "Monalisa",
+                    "Paas Aaja Baalam",
+                    "Romeo Teri Kismat"
+                  ]
                 },
                 {
                   "language": "Hindi",
@@ -1221,9 +2240,32 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e026741335d7ec7a0a2b28436e6"
+                  "art": "https://i.scdn.co/image/ab67616d00001e026741335d7ec7a0a2b28436e6",
+                  "artists": [
+                    "Noel James",
+                    "Anto",
+                    "Chandran",
+                    "Srinivas",
+                    "Kavita Krishnamurthy",
+                    "S.P. Balasubrahmanyam",
+                    "Swarnalatha",
+                    "Sadhana Sargam",
+                    "Sonu Nigam",
+                    "Raquib Alam",
+                    "Ila Arun",
+                    "Hariharan"
+                  ],
+                  "tracks": [
+                    "Kaun Hai Yeh Apsara",
+                    "Machli Paani Bina",
+                    "Mil Hi Gaye",
+                    "Monalisa",
+                    "Paas Aaja Baalam",
+                    "Romeo Teri Kismat"
+                  ]
                 }
-              ]
+              ],
+              "director": "K. S. Ravi"
             },
             {
               "type": "film",
@@ -1240,7 +2282,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Bharathiraja"
             },
             {
               "type": "film",
@@ -1261,7 +2304,28 @@
                     "appleMusic",
                     "youtube"
                   ],
-                  "art": "https://i.scdn.co/image/ab67616d00001e027742ee06ff5b29a4c803452f"
+                  "art": "https://i.scdn.co/image/ab67616d00001e027742ee06ff5b29a4c803452f",
+                  "artists": [
+                    "M. Vasudevan",
+                    "Sujatha",
+                    "Unnimenon",
+                    "Shreeni",
+                    "K.S. Chithra",
+                    "Anuradha Sriram",
+                    "S.P. Balasubrahmanyam",
+                    "Krishnakumar",
+                    "Febi Mani",
+                    "Hariharan",
+                    "Sadana Sargam"
+                  ],
+                  "tracks": [
+                    "Poo Pookkum Osai Adhai",
+                    "Huu Huu Lalala-Manamadurai",
+                    "Anbendru Mazhaieley Agilangal",
+                    "Thanga Thamari Magale",
+                    "Strawberry Kanne Vinveli Penne",
+                    "Vennilave Vennilave Vinnai"
+                  ]
                 },
                 {
                   "language": "Telugu",
@@ -1296,7 +2360,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02de7ef371366a10a3d675845b"
                 }
-              ]
+              ],
+              "director": "Rajiv Menon"
             },
             {
               "type": "film",
@@ -1335,7 +2400,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02cc5e50e791af07352ae2294a"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -1390,7 +2456,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02d761de24438cec2c50185eb9"
                 }
-              ]
+              ],
+              "director": "Ram Gopal Varma"
             },
             {
               "type": "film",
@@ -1427,7 +2494,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e025196555871c0a4bff34b1654"
                 }
-              ]
+              ],
+              "director": "Praveen Gandhi"
             },
             {
               "type": "film",
@@ -1465,7 +2533,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02dea65f460b5a4a7bc8757172"
                 }
-              ]
+              ],
+              "director": "Priyadarshan"
             },
             {
               "type": "film",
@@ -1521,7 +2590,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0200b773776b63147151191d5c"
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -1576,7 +2646,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e024e2aa94e199e50bc8e10646f"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -1598,7 +2669,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02bc9aaf4bd6a66988ac9a07b2"
                 }
-              ]
+              ],
+              "director": "Deepa Mehta"
             },
             {
               "type": "film",
@@ -1665,7 +2737,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Priyadarshan"
             },
             {
               "type": "film",
@@ -1693,7 +2766,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "K. S. Ravi"
             },
             {
               "type": "film",
@@ -1731,7 +2805,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02ea90b0bbdefdccc987cd6982"
                 }
-              ]
+              ],
+              "director": "K. S. Ravikumar"
             },
             {
               "type": "film",
@@ -1787,7 +2862,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02b9488b8618661cbc4745c8c6"
                 }
-              ]
+              ],
+              "director": "Kathir"
             },
             {
               "type": "film",
@@ -1820,7 +2896,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0298754a3b7cbff68a9ccbd5de"
                 }
-              ]
+              ],
+              "director": "Subhash Ghai"
             },
             {
               "type": "film",
@@ -1875,7 +2952,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0274f7728e935de4666f7db971"
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -1898,7 +2976,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02628e829a8ae438360159d9bd"
                 }
-              ]
+              ],
+              "director": "Suresh Krishna"
             },
             {
               "type": "film",
@@ -1920,7 +2999,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e028e456ef97c8729d03f4dbd25"
                 }
-              ]
+              ],
+              "director": "Bharathiraja"
             },
             {
               "type": "film",
@@ -1943,7 +3023,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02528fe17315330515d7fc962f"
                 }
-              ]
+              ],
+              "director": "Deepa Mehta"
             },
             {
               "type": "film",
@@ -1965,7 +3046,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02daf46c69d26f79a2434b08fb"
                 }
-              ]
+              ],
+              "director": "Govind Nihalani"
             },
             {
               "type": "film",
@@ -2014,7 +3096,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02fb2bce3c5716f9bd1f0aaad7"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -2048,7 +3131,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Rajiv Menon"
             },
             {
               "type": "film",
@@ -2087,7 +3171,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0209d5fcf501957e3356af840b"
                 }
-              ]
+              ],
+              "director": "Vasanth"
             },
             {
               "type": "film",
@@ -2120,7 +3205,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e028867541e68459170e0eecf03"
                 }
-              ]
+              ],
+              "director": "K. S. Ravikumar"
             },
             {
               "type": "film",
@@ -2142,7 +3228,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e024bdaa9e52dc96a9def7a083b"
                 }
-              ]
+              ],
+              "director": "Rajkumar Santoshi"
             },
             {
               "type": "film",
@@ -2165,7 +3252,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0255a25cd90c0ad5c22be34e38"
                 }
-              ]
+              ],
+              "director": "Khalid Mohammed"
             },
             {
               "type": "film",
@@ -2199,7 +3287,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Praveen Gandhi"
             },
             {
               "type": "film",
@@ -2232,7 +3321,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02f804281aa7f3dd9204a61f47"
                 }
-              ]
+              ],
+              "director": "K. Balachander"
             },
             {
               "type": "film",
@@ -2255,7 +3345,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e028b0cf882235c7ef59eb77a5f"
                 }
-              ]
+              ],
+              "director": "Shyam Benegal"
             },
             {
               "type": "film",
@@ -2276,7 +3367,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02811498d63691d9d07a026ac2"
                 }
-              ]
+              ],
+              "director": "Shashilal K. Nair"
             },
             {
               "type": "film",
@@ -2298,7 +3390,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02c435f8cb3717f5765bfdb4aa"
                 }
-              ]
+              ],
+              "director": "Ashutosh Gowariker"
             },
             {
               "type": "film",
@@ -2320,7 +3413,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0274f7728e935de4666f7db971"
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -2357,7 +3451,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e023b75a63cc876862be03c80e9"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -2395,7 +3490,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02ed0b40238a5fc92a3370650f"
                 }
-              ]
+              ],
+              "director": "Suresh Krissna"
             },
             {
               "type": "film",
@@ -2418,7 +3514,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02249fa90a2cc2f81376be33d2"
                 }
-              ]
+              ],
+              "director": "Saran"
             },
             {
               "type": "film",
@@ -2441,7 +3538,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02b7c6716933264b6be40ed2f1"
                 }
-              ]
+              ],
+              "director": "Kathir"
             },
             {
               "type": "film",
@@ -2463,7 +3561,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02b71b0e381c7d90e5182d1273"
                 }
-              ]
+              ],
+              "director": "Rajkumar Santoshi"
             },
             {
               "type": "film",
@@ -2497,7 +3596,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Arjun Sarja"
             },
             {
               "type": "film",
@@ -2552,7 +3652,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02f9b777fbfd47aebaede070be"
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -2590,7 +3691,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e029cd27ac45b45fcefce596d2f"
                 }
-              ]
+              ],
+              "director": "Jyothi Krishna"
             },
             {
               "type": "film",
@@ -2612,7 +3714,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02fa8e19bdfcf563350d6d7fd5"
                 }
-              ]
+              ],
+              "director": "Khalid Mohammed"
             },
             {
               "type": "film",
@@ -2666,7 +3769,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02060c9e78dae4006109209115"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -2704,7 +3808,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02d0b5ed1345b4b7a10833c912"
                 }
-              ]
+              ],
+              "director": "S. J. Suryah"
             },
             {
               "type": "film",
@@ -2748,7 +3853,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e022bd986d05e90bcb2143ebeda"
                 }
-              ]
+              ],
+              "director": "Bharathiraja"
             },
             {
               "type": "film",
@@ -2855,7 +3961,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e029326e66b332a34476808fc8a"
                 }
-              ]
+              ],
+              "director": "Ashutosh Gowariker"
             },
             {
               "type": "film",
@@ -2895,7 +4002,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02476952a677b4043a8f12e5ff"
                 }
-              ]
+              ],
+              "director": "Subhash Ghai"
             },
             {
               "type": "film",
@@ -2918,7 +4026,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e023482f45249cc1024463d1ff3"
                 }
-              ]
+              ],
+              "director": "S. J. Suryah"
             },
             {
               "type": "film",
@@ -2962,7 +4071,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e027a297636dc5d7ac53e55d024"
                 }
-              ]
+              ],
+              "director": "Ketan Mehta"
             },
             {
               "type": "film",
@@ -2985,7 +4095,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02e31b9fa47859c97829bd3f57"
                 }
-              ]
+              ],
+              "director": "Deepa Mehta"
             },
             {
               "type": "film",
@@ -3022,7 +4133,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e028ae41cb9930a18362d6b9332"
                 }
-              ]
+              ],
+              "director": "Obeli N. Krishna"
             },
             {
               "type": "film",
@@ -3060,7 +4172,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02cbca06667c12192e188c1bf3"
                 }
-              ]
+              ],
+              "director": "K. S. Ravikumar"
             },
             {
               "type": "film",
@@ -3083,7 +4196,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02a58a09b161c806587fe97b6e"
                 }
-              ]
+              ],
+              "director": "Rakeysh Omprakash Mehra"
             },
             {
               "type": "film",
@@ -3139,7 +4253,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02e3aa55e80ac80eb120076775"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -3156,7 +4271,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Jag Mundhra"
             },
             {
               "type": "film",
@@ -3249,7 +4365,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02f5c0f3084129f8b300a0d33f"
                 }
-              ]
+              ],
+              "director": "Bharathan"
             },
             {
               "type": "film",
@@ -3349,7 +4466,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02839f66b22f0727830b4579bc"
                 }
-              ]
+              ],
+              "director": "Ashutosh Gowariker"
             },
             {
               "type": "film",
@@ -3393,7 +4511,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02b93e005f062347339795d336"
                 }
-              ]
+              ],
+              "director": "Danny Boyle"
             },
             {
               "type": "film",
@@ -3415,7 +4534,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e025daa7c973a544addb9d004ae"
                 }
-              ]
+              ],
+              "director": "Kala Prabhu"
             },
             {
               "type": "film",
@@ -3437,7 +4557,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e025b7ba7da308af447f48b9943"
                 }
-              ]
+              ],
+              "director": "A. R. Murugadoss"
             },
             {
               "type": "film",
@@ -3460,7 +4581,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02abf91851997179d195afab5f"
                 }
-              ]
+              ],
+              "director": "Abbas Tyrewala"
             },
             {
               "type": "film",
@@ -3483,7 +4605,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02208bebf7980448d4db1a4295"
                 }
-              ]
+              ],
+              "director": "Subhash Ghai"
             },
             {
               "type": "film",
@@ -3505,7 +4628,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02f7c6e0a439f01c38bac5730c"
                 }
-              ]
+              ],
+              "director": "Rakeysh Omprakash Mehra"
             },
             {
               "type": "film",
@@ -3559,7 +4683,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02f8910d64a61c3e3dc970613c"
                 }
-              ]
+              ],
+              "director": "Gautham Vasudev Menon"
             },
             {
               "type": "film",
@@ -3615,7 +4740,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e024000b28e1e6d38fff476f095"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -3671,7 +4797,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0257483d0961a2187d91a78b4b"
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -3693,7 +4820,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e027d425c38153c063c3e133145"
                 }
-              ]
+              ],
+              "director": "S. J. Suryah"
             },
             {
               "type": "film",
@@ -3741,7 +4869,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e025edd666b6f7a32b7d4c6b667"
                 }
-              ]
+              ],
+              "director": "Abbas Tyrewala"
             },
             {
               "type": "film",
@@ -3779,7 +4908,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0264f3881daa775b178ee58979"
                 }
-              ]
+              ],
+              "director": "Anthony D'souza"
             },
             {
               "type": "film",
@@ -3802,7 +4932,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0254e544672baa16145d67612b"
                 }
-              ]
+              ],
+              "director": "Imtiaz Ali"
             },
             {
               "type": "film",
@@ -3841,7 +4972,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e020e4d47dbe9cd47ceab41d51d"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -3863,7 +4995,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e021efbf8b77e571388b3520f72"
                 }
-              ]
+              ],
+              "director": "Yash Chopra"
             },
             {
               "type": "film",
@@ -3901,7 +5034,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e022644e22dff4df89f4b1b6050"
                 }
-              ]
+              ],
+              "director": "Bharat Bala"
             },
             {
               "type": "film",
@@ -3940,7 +5074,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e020c556f210b927ca230f32241"
                 }
-              ]
+              ],
+              "director": "Anand L. Rai"
             },
             {
               "type": "film",
@@ -3994,7 +5129,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02d66f7156db935256d3aca605"
                 }
-              ]
+              ],
+              "director": "Soundarya Rajinikanth"
             },
             {
               "type": "film",
@@ -4048,7 +5184,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02f0b69a6260fc9bb13da0572e"
                 }
-              ]
+              ],
+              "director": "G. Vasanthabalan"
             },
             {
               "type": "film",
@@ -4104,7 +5241,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e029a66c64084a979a4a864c4b6"
                 }
-              ]
+              ],
+              "director": "K. S. Ravikumar"
             },
             {
               "type": "film",
@@ -4127,7 +5265,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e021f4e9ecaf6913e207810093f"
                 }
-              ]
+              ],
+              "director": "Imtiaz Ali"
             },
             {
               "type": "film",
@@ -4149,7 +5288,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02d45ff39e0bcc146157b72744"
                 }
-              ]
+              ],
+              "director": "Arif Ali"
             },
             {
               "type": "film",
@@ -4199,7 +5339,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -4255,7 +5396,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e027871ae506e494a7722b38962"
                 }
-              ]
+              ],
+              "director": "Shaad Ali"
             },
             {
               "type": "film",
@@ -4277,7 +5419,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02da50894e074ecd5ce61de0a1"
                 }
-              ]
+              ],
+              "director": "Imtiaz Ali"
             },
             {
               "type": "film",
@@ -4316,7 +5459,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e026326eece7c9997bfbafb84e8"
                 }
-              ]
+              ],
+              "director": "Vikram Kumar"
             },
             {
               "type": "film",
@@ -4355,7 +5499,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e025a5954c5f20fd7905f94b376"
                 }
-              ]
+              ],
+              "director": "Gautham Vasudev Menon"
             },
             {
               "type": "film",
@@ -4377,7 +5522,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e027656c9bbfef3806c4fe10ce8"
                 }
-              ]
+              ],
+              "director": "Ashutosh Gowariker"
             },
             {
               "type": "film",
@@ -4411,7 +5557,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02400e7e46ee2a5f23948717a4"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -4483,7 +5630,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02d09a6898fb65ac223aff178e"
                 }
-              ]
+              ],
+              "director": "James Erskine"
             },
             {
               "type": "film",
@@ -4554,7 +5702,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02bb1876ffdbc783c05ce8b4da"
                 }
-              ]
+              ],
+              "director": "Ravi Udyawar"
             },
             {
               "type": "film",
@@ -4594,7 +5743,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0266659c7d88e0c16f020e6180"
                 }
-              ]
+              ],
+              "director": "Atlee"
             },
             {
               "type": "film",
@@ -4650,7 +5800,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02428c24944b404ce46b3de124"
                 }
-              ]
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "film",
@@ -4722,7 +5873,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02da4852687c81dae4f702f551"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -4760,7 +5912,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0214bcf04b45fbbdb28539bd57"
                 }
-              ]
+              ],
+              "director": "A. R. Murugadoss"
             },
             {
               "type": "film",
@@ -4822,7 +5975,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0260f4d063c33bc8f7b959889f"
                 }
-              ]
+              ],
+              "director": "Rajiv Menon"
             },
             {
               "type": "film",
@@ -4878,7 +6032,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02dd925e4c74ea7c9cbc9e39fd"
                 }
-              ]
+              ],
+              "director": "Atlee"
             },
             {
               "type": "film",
@@ -4945,7 +6100,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Tabrez Noorani"
             },
             {
               "type": "film",
@@ -4967,7 +6123,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0221d088d5856bc841d4debc5b"
                 }
-              ]
+              ],
+              "director": "Anand Surapur"
             },
             {
               "type": "film",
@@ -4989,7 +6146,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02849bc242e4d637f1537d9079"
                 }
-              ]
+              ],
+              "director": "Mukesh Chhabra"
             },
             {
               "type": "film",
@@ -5045,7 +6203,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e027d1dbd0e5e25de521997ee0f"
                 }
-              ]
+              ],
+              "director": "Vishwesh Krishnamoorthy"
             },
             {
               "type": "film",
@@ -5171,7 +6330,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0233f7475be62b9f31fa66f1bc"
                 }
-              ]
+              ],
+              "director": "Aanand L. Rai"
             },
             {
               "type": "film",
@@ -5194,7 +6354,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0222f2a067de39e01e402f23e3"
                 }
-              ]
+              ],
+              "director": "Laxman Utekar"
             },
             {
               "type": "film",
@@ -5215,7 +6376,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Mostofa Sarwar Farooki"
             },
             {
               "type": "film",
@@ -5288,7 +6450,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0241186172405a7b55e418dcd2"
                 }
-              ]
+              ],
+              "director": "R. Ajay Gnanamuthu"
             },
             {
               "type": "film",
@@ -5378,7 +6541,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02e13be1851e38c858a1b4f866"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -5418,7 +6582,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02aebdbe55f067074d927914bb"
                 }
-              ]
+              ],
+              "director": "Gautham Vasudev Menon"
             },
             {
               "type": "film",
@@ -5441,7 +6606,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0242516e7849f0d653a9c867ce"
                 }
-              ]
+              ],
+              "director": "R. Parthiban"
             },
             {
               "type": "film",
@@ -5464,7 +6630,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0287e06cf09499b84be8ec414a"
                 }
-              ]
+              ],
+              "director": "Ahmed Khan"
             },
             {
               "type": "film",
@@ -5487,7 +6654,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e027ec4922e1cb098aaf91d585a"
                 }
-              ]
+              ],
+              "director": "Xavier Mathkutty"
             },
             {
               "type": "film",
@@ -5504,7 +6672,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Sajimon Prabhakar"
             },
             {
               "type": "film",
@@ -5586,7 +6755,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02e13be1851e38c858a1b4f866"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -5626,7 +6796,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02757b40a13ccd924f0bbf2934"
                 }
-              ]
+              ],
+              "director": "Mari Selvaraj"
             },
             {
               "type": "film",
@@ -5682,7 +6853,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02e342be972f7a6b0be33f0b9a"
                 }
-              ]
+              ],
+              "director": "Obeli N. Krishna"
             },
             {
               "type": "film",
@@ -5704,7 +6876,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02fc25d18a3d823669bce997ee"
                 }
-              ]
+              ],
+              "director": "Rajkumar Santoshi"
             },
             {
               "type": "film",
@@ -5727,7 +6900,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0238de9812739fa4f32452118f"
                 }
-              ]
+              ],
+              "director": "Raja Krishna Menon"
             },
             {
               "type": "film",
@@ -5761,7 +6935,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02434b23eb2185bbb7e6166f53"
                 }
-              ]
+              ],
+              "director": "R. Ravikumar"
             },
             {
               "type": "film",
@@ -5811,7 +6986,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e0237b465b717a8e01d7703529e"
                 }
-              ]
+              ],
+              "director": "Aishwarya Rajinikanth"
             },
             {
               "type": "film",
@@ -5957,7 +7133,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02358436c089134d5feacff08f"
                 }
-              ]
+              ],
+              "director": "Amit Sharma"
             },
             {
               "type": "film",
@@ -6041,7 +7218,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e023309166fe5fcf2e3e2c3f032"
                 }
-              ]
+              ],
+              "director": "Dhanush"
             },
             {
               "type": "film",
@@ -6064,7 +7242,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02fb2509cb3d3ae44931245773"
                 }
-              ]
+              ],
+              "director": "Imtiaz Ali"
             },
             {
               "type": "film",
@@ -6148,7 +7327,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e023f5deea73e3070347129f90b"
                 }
-              ]
+              ],
+              "director": "Kiruthiga Udhayanidhi"
             },
             {
               "type": "film",
@@ -6187,7 +7367,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02ddc88c366f6d8071acb99d16"
                 }
-              ]
+              ],
+              "director": "Laxman Utekar"
             },
             {
               "type": "film",
@@ -6241,7 +7422,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02a490dd0efe581bdcb284b13d"
                 }
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "film",
@@ -6297,7 +7479,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02ba52c35bca6b280c7a9233ce"
                 }
-              ]
+              ],
+              "director": "Aanand L. Rai"
             },
             {
               "type": "film",
@@ -6319,7 +7502,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02ba2bab42e71a3b89cb254b36"
                 }
-              ]
+              ],
+              "director": "Bhuvanesh Arjunan (Arjunan Jr.)"
             },
             {
               "type": "film",
@@ -6364,7 +7548,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02f6e17d1d319c70ccd6d05535"
                 }
-              ]
+              ],
+              "director": "G. Ashok"
             },
             {
               "type": "film",
@@ -6439,7 +7624,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02bbbaeefb0cae9570ca0f372f"
                 }
-              ]
+              ],
+              "director": "Kishor Pandurang Belekar"
             },
             {
               "type": "film",
@@ -6562,7 +7748,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02de83fa96db96c96c52408fab"
                 }
-              ]
+              ],
+              "director": "Buchi Babu Sana"
             },
             {
               "type": "film",
@@ -6584,7 +7771,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02a41ac4d9a76550c0190ad337"
                 }
-              ]
+              ],
+              "director": "Manoj N. S"
             },
             {
               "type": "film",
@@ -6610,7 +7798,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02320d8311f82163512e3a4850"
                 }
-              ]
+              ],
+              "director": "Imtiaz Ali"
             },
             {
               "type": "film",
@@ -6623,7 +7812,7 @@
                   "date": "14-08-2026",
                   "links": {
                     "spotify": "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna",
-                    "appleMusic": "https://music.apple.com/in/album/batwara-1947-original-motion-picture-soundtrack-ep/6800334041"
+                    "appleMusic": "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514"
                   },
                   "sources": [
                     "https://en.wikipedia.org/wiki/Batwara_1947",
@@ -6637,7 +7826,8 @@
                   ],
                   "art": "https://i.scdn.co/image/ab67616d00001e02650198524db1bdf8657cc39f"
                 }
-              ]
+              ],
+              "director": "Rajkumar Santoshi"
             },
             {
               "type": "film",
@@ -6723,7 +7913,8 @@
                     "youtube"
                   ]
                 }
-              ]
+              ],
+              "director": "Nitesh Tiwari"
             }
           ]
         },
@@ -6755,7 +7946,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02bc9aaf4bd6a66988ac9a07b2"
+              "art": "https://i.scdn.co/image/ab67616d00001e02bc9aaf4bd6a66988ac9a07b2",
+              "director": "Deepa Mehta"
             },
             {
               "type": "work",
@@ -6774,7 +7966,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02528fe17315330515d7fc962f"
+              "art": "https://i.scdn.co/image/ab67616d00001e02528fe17315330515d7fc962f",
+              "director": "Deepa Mehta"
             },
             {
               "type": "work",
@@ -6786,7 +7979,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "He Ping"
             },
             {
               "type": "work",
@@ -6804,7 +7998,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02e31b9fa47859c97829bd3f57"
+              "art": "https://i.scdn.co/image/ab67616d00001e02e31b9fa47859c97829bd3f57",
+              "director": "Deepa Mehta"
             },
             {
               "type": "work",
@@ -6816,7 +8011,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Shekhar Kapur"
             },
             {
               "type": "work",
@@ -6827,7 +8023,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Kaizad Gustad"
             },
             {
               "type": "work",
@@ -6844,7 +8041,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02c48109bc625b3ebbadc08035"
+              "art": "https://i.scdn.co/image/ab67616d00001e02c48109bc625b3ebbadc08035",
+              "director": "Peter Billingsley"
             },
             {
               "type": "work",
@@ -6859,7 +8057,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Danny Boyle"
             },
             {
               "type": "work",
@@ -6876,7 +8075,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02ffcc788e1360fc58dbd24987"
+              "art": "https://i.scdn.co/image/ab67616d00001e02ffcc788e1360fc58dbd24987",
+              "director": "Alex Kurtzman"
             },
             {
               "type": "work",
@@ -6894,7 +8094,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02ee71c10e28feeafb2333cb9c"
+              "art": "https://i.scdn.co/image/ab67616d00001e02ee71c10e28feeafb2333cb9c",
+              "director": "Craig Gillespie"
             },
             {
               "type": "work",
@@ -6911,7 +8112,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02dd4eb8b35bbe42ddae0e2f3b"
+              "art": "https://i.scdn.co/image/ab67616d00001e02dd4eb8b35bbe42ddae0e2f3b",
+              "director": "Lasse Hallström"
             },
             {
               "type": "work",
@@ -6923,7 +8125,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Jeff Zimbalist, Michael Zimbalist"
             },
             {
               "type": "work",
@@ -6938,7 +8141,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Gurinder Chadha"
             },
             {
               "type": "work",
@@ -6956,7 +8160,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e024191ec39c19ea1e2b4a6dd75"
+              "art": "https://i.scdn.co/image/ab67616d00001e024191ec39c19ea1e2b4a6dd75",
+              "director": "Majid Majidi"
             },
             {
               "type": "work",
@@ -6973,7 +8178,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e024ad5c31a53eeec10973767ea"
+              "art": "https://i.scdn.co/image/ab67616d00001e024ad5c31a53eeec10973767ea",
+              "director": "Gurinder Chadha"
             },
             {
               "type": "work",
@@ -7001,7 +8207,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02ae8c034dfefbc7f1ea1db72f"
+              "art": "https://i.scdn.co/image/ab67616d00001e02ae8c034dfefbc7f1ea1db72f",
+              "director": "A. R. Rahman"
             },
             {
               "type": "work",
@@ -7019,7 +8226,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02f3fa1419c952e9947275bcc4"
+              "art": "https://i.scdn.co/image/ab67616d00001e02f3fa1419c952e9947275bcc4",
+              "director": "Nayla Al Khaja"
             }
           ]
         },
@@ -7071,7 +8279,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Majid Majidi"
             }
           ]
         },
@@ -7134,7 +8343,24 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02fa718d9b5378a9afb3e60f32"
+              "art": "https://i.scdn.co/image/ab67616d00001e02fa718d9b5378a9afb3e60f32",
+              "artists": [
+                "Minmini",
+                "S.P. Balasubrahmanyam",
+                "Sujatha",
+                "CHITRA",
+                "Unni Menon",
+                "Hariharan"
+              ],
+              "tracks": [
+                "Chinna Chinna Asai",
+                "Rukkumani Rukkumani",
+                "Kaadhal Rojave",
+                "Pudhu Vellai Mazhai",
+                "Thamizha Thamizha",
+                "Chinna Chinna Asai - Bit"
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "work",
@@ -7151,7 +8377,23 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e022e4c783a0cdc98cfadac1cb3"
+              "art": "https://i.scdn.co/image/ab67616d00001e022e4c783a0cdc98cfadac1cb3",
+              "artists": [
+                "S.P. Balasubrahmanyam",
+                "Minmini",
+                "Sujatha",
+                "CHITRA",
+                "Mano"
+              ],
+              "tracks": [
+                "Chinna Chinna Aasha",
+                "Nagamani Nagamani",
+                "Na Cheli Rojave",
+                "Paruvam Vanaga",
+                "Chinna Chinna Aasha - Part 2",
+                "Vinaraa Vinaraa"
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "work",
@@ -7168,7 +8410,30 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e020a6413faed4599fdcbf15c37"
+              "art": "https://i.scdn.co/image/ab67616d00001e020a6413faed4599fdcbf15c37",
+              "artists": [
+                "K.S. Chithra",
+                "S.P. Balasubrahmanyam",
+                "Minmini",
+                "Hariharan",
+                "Baba Sehgal",
+                "Shweta Shetty"
+              ],
+              "tracks": [
+                "Chhoti Si Aasha (Version, 1)",
+                "Rukmani Rukmani",
+                "Roja (Version, 1)",
+                "Yeh Haseen Vadiyan Yeh Khula Aasman",
+                "Roja (Version, 2)",
+                "Chhoti Si Aasha (Version, 2)",
+                "Bharat Humko Jaan Se Pyara Hai",
+                "Chhoti Si Aasha (Instrumental)",
+                "Rukmani Rukmani (Instrumental)",
+                "Roja (Instrumental)",
+                "Yeh Haseen Vadiyan Yeh Khula Aasman (Instrumental)",
+                "Bharat Humko Jaan Se Pyara Hai (Instrumental)"
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "work",
@@ -7186,7 +8451,25 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e025271cf375a0db38800b51a0f"
+              "art": "https://i.scdn.co/image/ab67616d00001e025271cf375a0db38800b51a0f",
+              "artists": [
+                "S.P. Balasubrahmanyam",
+                "S. Janaki",
+                "Sujatha",
+                "Sure Peters",
+                "N.I.L",
+                "Min Mini",
+                "Shahul Hameed",
+                "Swarnalatha"
+              ],
+              "tracks": [
+                "Ottagtha Katikko",
+                "En Veettu Thottathil",
+                "Chikkubukku Chikkubukku Railea",
+                "Paarkadhe Paarkadhe",
+                "Usilambatti Pen Kutti Muthu"
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "work",
@@ -7203,7 +8486,25 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e025271cf375a0db38800b51a0f"
+              "art": "https://i.scdn.co/image/ab67616d00001e025271cf375a0db38800b51a0f",
+              "artists": [
+                "S.P. Balasubrahmanyam",
+                "S. Janaki",
+                "Sujatha",
+                "Sure Peters",
+                "N.I.L",
+                "Min Mini",
+                "Shahul Hameed",
+                "Swarnalatha"
+              ],
+              "tracks": [
+                "Ottagtha Katikko",
+                "En Veettu Thottathil",
+                "Chikkubukku Chikkubukku Railea",
+                "Paarkadhe Paarkadhe",
+                "Usilambatti Pen Kutti Muthu"
+              ],
+              "director": "S. Shankar"
             },
             {
               "type": "work",
@@ -7221,7 +8522,28 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e0258c056f6be57814757c9a48a"
+              "art": "https://i.scdn.co/image/ab67616d00001e0258c056f6be57814757c9a48a",
+              "artists": [
+                "G.V. Prakash Kumar",
+                "Shahul Hameed",
+                "Swarnalatha",
+                "Shobha Shanker",
+                "Jayachandran",
+                "K.S. Chithra",
+                "Sunandha",
+                "T K Kala",
+                "S.P. Balasubrahmanyam",
+                "Noell"
+              ],
+              "tracks": [
+                "Madrasa Suthi Paakka",
+                "Maargazhi Poovea",
+                "En Meal Vizhundha Mazhai",
+                "Aadi Paaru Mangaatha",
+                "Minnalea En Vazhvin",
+                "Paalakaattu Machaanukku"
+              ],
+              "director": "Balu"
             }
           ]
         },
@@ -7264,7 +8586,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e0222a71d3184283b2e20a4fc26"
+              "art": "https://i.scdn.co/image/ab67616d00001e0222a71d3184283b2e20a4fc26",
+              "director": "S. Shankar"
             },
             {
               "type": "work",
@@ -7281,7 +8604,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e020da4e11ee2d1e72c5b0732df"
+              "art": "https://i.scdn.co/image/ab67616d00001e020da4e11ee2d1e72c5b0732df",
+              "director": "Vidhu Vinod Chopra"
             },
             {
               "type": "work",
@@ -7299,7 +8623,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02384a5637cc0faa9607ba20d7"
+              "art": "https://i.scdn.co/image/ab67616d00001e02384a5637cc0faa9607ba20d7",
+              "director": "Vishwesh Krishnamoorthy"
             },
             {
               "type": "work",
@@ -7317,7 +8642,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02a7c0c8d0827265b89a03b25c"
+              "art": "https://i.scdn.co/image/ab67616d00001e02a7c0c8d0827265b89a03b25c",
+              "director": "Gautham Vasudev Menon"
             },
             {
               "type": "work",
@@ -7353,7 +8679,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02713d3176c09e07f77faed893"
+              "art": "https://i.scdn.co/image/ab67616d00001e02713d3176c09e07f77faed893",
+              "director": "Blessy"
             },
             {
               "type": "work",
@@ -7370,7 +8697,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e023f5deea73e3070347129f90b"
+              "art": "https://i.scdn.co/image/ab67616d00001e023f5deea73e3070347129f90b",
+              "director": "Kiruthiga Udhayanidhi"
             },
             {
               "type": "work",
@@ -7397,7 +8725,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02e9c04ef8c205ea75aacd01dc"
+              "art": "https://i.scdn.co/image/ab67616d00001e02e9c04ef8c205ea75aacd01dc",
+              "director": "Kishor Pandurang Belekar"
             }
           ]
         },
@@ -7438,7 +8767,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e0273d768bda86527d4ed614824"
+              "art": "https://i.scdn.co/image/ab67616d00001e0273d768bda86527d4ed614824",
+              "director": "Lijo Jose Pellissery"
             },
             {
               "type": "work",
@@ -7459,7 +8789,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Hansal Mehta"
             },
             {
               "type": "work",
@@ -7470,7 +8801,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Nitesh Tiwari"
             },
             {
               "type": "work",
@@ -7503,7 +8835,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e0284200736aa8f63f32fb27167"
+              "art": "https://i.scdn.co/image/ab67616d00001e0284200736aa8f63f32fb27167",
+              "director": "S.J. Suryah"
             },
             {
               "type": "work",
@@ -7569,7 +8902,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Mani Ratnam"
             },
             {
               "type": "work",
@@ -7583,7 +8917,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "BharatBala"
             }
           ]
         },
@@ -7673,7 +9008,8 @@
                 "youtubeMusic",
                 "appleMusic",
                 "youtube"
-              ]
+              ],
+              "director": "Vikas Khanna"
             },
             {
               "type": "work",
@@ -7784,7 +9120,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02b93e005f062347339795d336"
+              "art": "https://i.scdn.co/image/ab67616d00001e02b93e005f062347339795d336",
+              "director": "Danny Boyle"
             },
             {
               "type": "work",
@@ -7800,7 +9137,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02b93e005f062347339795d336"
+              "art": "https://i.scdn.co/image/ab67616d00001e02b93e005f062347339795d336",
+              "director": "Danny Boyle"
             },
             {
               "type": "work",
@@ -7816,7 +9154,8 @@
                 "appleMusic",
                 "youtube"
               ],
-              "art": "https://i.scdn.co/image/ab67616d00001e02b93e005f062347339795d336"
+              "art": "https://i.scdn.co/image/ab67616d00001e02b93e005f062347339795d336",
+              "director": "Danny Boyle"
             },
             {
               "type": "work",

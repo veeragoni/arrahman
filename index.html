@@ -751,6 +751,24 @@
     line-height: 1.4;
   }
 
+  /* Director and principal performers. */
+  .entry-credits {
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--ink-faint);
+    overflow-wrap: anywhere;
+  }
+
+  /* Songs and performers a search matched that are not otherwise shown. */
+  .entry-match {
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--ink-dim);
+    overflow-wrap: anywhere;
+  }
+
+  .entry-match[hidden] { display: none; }
+
   .entry-actions {
     display: flex;
     gap: 10px;
@@ -1255,6 +1273,39 @@
     outline-offset: 2px;
   }
 
+  /* ===== PULL TO SEARCH (installed app) ===== */
+  @media (display-mode: standalone) {
+    /* The pull belongs to the app, not to the browser's refresh gesture. */
+    html { overscroll-behavior-y: contain; }
+  }
+
+  .pull-hint {
+    position: fixed;
+    top: calc(8px + env(safe-area-inset-top));
+    left: 50%;
+    z-index: 200;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 36px;
+    padding: 0 16px 0 12px;
+    border-radius: 100px;
+    background: rgba(40, 42, 52, 0.92);
+    color: var(--ink-dim);
+    font-family: var(--body);
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    transform: translate(-50%, -48px);
+    pointer-events: none;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .pull-hint svg { width: 16px; height: 16px; }
+  .pull-hint.armed { background: var(--accent); color: var(--bg); }
+
   /* ===== PHONES =====
      The sticky bar is a single row: the search field and a filter button.
      Every filter lives in the sheet that button opens. */
@@ -1409,7 +1460,7 @@
         <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
           <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
         </svg>
-        <input type="search" class="search-input" id="search" placeholder="Search films, albums, singles…" aria-label="Search the discography" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+        <input type="search" class="search-input" id="search" placeholder="Search films, songs, singers, years…" aria-label="Search the discography" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
         <kbd class="search-kbd" id="search-kbd" aria-hidden="true">⌘K</kbd>
         <button class="search-clear" id="search-clear" type="button" aria-label="Clear search text" hidden>
           <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity="0.35"/><path d="M7 7l6 6M13 7l-6 6" stroke="#0f1014" stroke-width="1.8" stroke-linecap="round"/></svg>

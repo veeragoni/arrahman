@@ -28,6 +28,7 @@ A searchable web archive of A. R. Rahman's film scores, dubs, singles, albums, a
 │   ├── provider-links.json # generated/direct provider link cache
 │   ├── discovery-state.json # Spotify album ids already processed by discovery
 │   ├── wikipedia-discography.json # structured extract of the Wikipedia discography; generated
+│   ├── credits.json        # performers and track names per album link; generated
 │   └── discography.json    # generated site data; do not edit by hand
 ├── scripts/
 │   ├── build.py            # generates data/discography.json and dist HTML
@@ -296,7 +297,10 @@ git commit -m "Update discography data"
 
 ## Search
 
-- The search bar filters every entry in real time.
+- The search bar filters every entry in real time, and matches more than titles: language, year and release date, notes, the film's director, and every performer and song title on the linked album.
+- Several words narrow the search — each must match somewhere in the entry, in any order: `shreya tamil 2010`, `mani ratnam 2022`, `jai ho`.
+- When a search matches a song or a performer that is not printed on the card, the card shows it (for example `♪ Jai Jai Ram`).
+- Directors come from the Wikipedia extract. Performers and song titles are cached in `data/credits.json` by `discover_albums.py --backfill-credits`, which reads them from the Spotify album (or, for Apple-only links, the public iTunes lookup); an entry without a provider link has none.
 - Matches are highlighted.
 - The result navigator shows the active result as `current / total`.
 - Use the arrow buttons, `Enter`, or `Shift+Enter` to move through results.
@@ -310,6 +314,10 @@ git commit -m "Update discography data"
 Most visitors are on phones, so the phone layout is the primary one. Below 720px the sticky bar is a single row: the search field and one filter button. That button opens a bottom sheet with every filter — language, release year, and the list of sections with entry counts (tapping a section jumps to it). A badge on the button shows how many filters are active, and a result count with previous/next buttons appears under the search field while a search or filter is on. Wider screens keep the filters in the bar: Language and Year pull-down menus beside the search field, and section chips that wrap.
 
 The site is an installable PWA. `manifest.webmanifest` and the icons in `icons/` let a browser offer **Add to Home Screen** / **Install**, and `sw.js` makes the archive open offline. The service worker fetches the page, script, and `data/discography.json` from the network first (so the weekly data update shows up straight away) and falls back to its cached copy when offline or when the connection takes more than a few seconds; web fonts are served from cache. Album covers and the provider links themselves still need a connection.
+
+An installed app has no reload button, so it keeps itself current: every time it returns to the foreground (at most once every five minutes) it re-fetches `data/discography.json`, and if the file changed it reloads — unless a search or filter is active, in which case it waits for the next time the app is opened.
+
+In the installed app, pulling down at the top of the page shows a "Pull to search" hint and focuses the search field on release. This is deliberately off in a browser tab, where the same gesture is the browser's pull-to-refresh.
 
 `icons/icon.svg` is the source artwork. To regenerate the PNGs on macOS:
 

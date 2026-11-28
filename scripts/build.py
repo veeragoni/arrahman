@@ -32,6 +32,8 @@ SOURCE_DIR = DATA_DIR / "source"
 DATA_JSON = DATA_DIR / "discography.json"
 LINK_CACHE = DATA_DIR / "provider-links.json"
 ARTWORK_CACHE = DATA_DIR / "artwork.json"
+CREDITS_CACHE = DATA_DIR / "credits.json"
+WIKIPEDIA_SNAPSHOT = DATA_DIR / "wikipedia-discography.json"
 APP_JS = ROOT / "app.js"
 INDEX_HTML = ROOT / "index.html"
 DEFAULT_OUT = ROOT / "dist" / "arrahman-discography.html"
@@ -568,6 +570,64 @@ def apply_artwork(categories, path=ARTWORK_CACHE):
         )
         if art:
             target["art"] = art
+
+
+def apply_credits(categories, path=CREDITS_CACHE):
+    """Attach cached performers and track names to entries by their provider
+    links, so the site can be searched by singer or song title."""
+    if not path.exists():
+        return
+    cache = json.loads(path.read_text(encoding="utf-8"))
+    by_url = cache.get("byUrl", {}) if isinstance(cache, dict) else {}
+    for _subject, target in iter_link_targets(categories):
+        links = target.get("links", {})
+        credits = (
+            by_url.get((links.get("spotify") or "").split("?")[0])
+            or by_url.get(links.get("appleMusic", ""))
+        )
+        if not isinstance(credits, dict):
+            continue
+        for key in ("artists", "tracks"):
+            values = [value for value in credits.get(key, []) if isinstance(value, str) and value]
+            if values:
+                target[key] = values
+
+
+def apply_directors(categories, path=WIKIPEDIA_SNAPSHOT):
+    """Attach each film's director from the Wikipedia discography extract,
+    so the site can be searched by director."""
+    if not path.exists():
+        return
+    # Imported here: wikipedia_discography itself imports this module.
+    import wikipedia_discography as wikipedia
+
+    snapshot = json.loads(path.read_text(encoding="utf-8"))
+    films = [
+        entry
+        for section in snapshot.get("sections", [])
+        if section.get("kind") in {"film", "film-upcoming"}
+        for entry in section.get("entries", [])
+        if entry.get("director")
+    ]
+    if not films:
+        return
+    for category in categories:
+        if category.get("id") != "films":
+            continue
+        for subsection in category.get("subsections", []):
+            for item in subsection.get("items", []):
+                titles = [version.get("title", "") for version in item.get("versions", [])] or [item.get("title", "")]
+                year = item.get("year")
+                for entry in films:
+                    if year and entry.get("year") and abs(int(year) - int(entry["year"])) > 2:
+                        continue
+                    if any(
+                        wikipedia.titles_match(name, title)
+                        for name in wikipedia.entry_names(entry)
+                        for title in titles if title
+                    ):
+                        item["director"] = entry["director"]
+                        break
 
 
 def provider_search_query(provider, subject):
@@ -1120,6 +1180,8 @@ def build_discography(
             print(f"✓ Resolved {resolved} Spotify album links into {SOURCE_DIR}")
     apply_cached_links(categories, cache)
     apply_artwork(categories)
+    apply_credits(categories)
+    apply_directors(categories)
     if resolve_links:
         resolved = resolve_missing_links(
             categories,

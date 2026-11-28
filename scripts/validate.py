@@ -13,6 +13,7 @@ DATA_JSON = ROOT / "data" / "discography.json"
 SOURCE_DIR = ROOT / "data" / "source"
 LINK_CACHE = ROOT / "data" / "provider-links.json"
 WIKIPEDIA_SNAPSHOT = ROOT / "data" / "wikipedia-discography.json"
+CREDITS_CACHE = ROOT / "data" / "credits.json"
 INDEX_HTML = ROOT / "index.html"
 DIST_HTML = ROOT / "dist" / "arrahman-discography.html"
 WORKFLOW = ROOT / ".github" / "workflows" / "pages.yml"
@@ -130,6 +131,22 @@ def validate_wikipedia_snapshot() -> None:
             require(entry.get("title"), f"wikipedia section {section['id']} has an entry without a title")
 
 
+def validate_credits_cache() -> None:
+    if not CREDITS_CACHE.exists():
+        return
+    cache = json.loads(CREDITS_CACHE.read_text(encoding="utf-8"))
+    by_url = cache.get("byUrl")
+    require(isinstance(by_url, dict), "credits.json must contain a byUrl object")
+    for url, credits in by_url.items():
+        require(url.startswith("https://"), f"credits.json key must be a provider URL: {url}")
+        for key in ("artists", "tracks"):
+            values = credits.get(key)
+            require(
+                isinstance(values, list) and all(isinstance(value, str) for value in values),
+                f"credits.json {url} must list {key} as strings",
+            )
+
+
 def validate_pwa(html: str) -> None:
     """The site must stay installable: manifest, icons, and a service worker
     that precaches files which actually exist."""
@@ -235,6 +252,7 @@ def main() -> None:
     require(SOURCE_DIR.exists(), "missing data/source")
     validate_link_cache()
     validate_wikipedia_snapshot()
+    validate_credits_cache()
     source_files = sorted(SOURCE_DIR.glob("*.json"))
     require(source_files, "data/source must contain category JSON files")
     source_ids = set()
