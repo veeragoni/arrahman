@@ -298,7 +298,7 @@ git commit -m "Update discography data"
 - The result navigator shows the active result as `current / total`.
 - Use the arrow buttons, `Enter`, or `Shift+Enter` to move through results.
 - Category pills limit results to a section.
-- Press `/` to focus search and `Esc` to clear it.
+- Just start typing anywhere on the page to search; `Cmd+K` / `Ctrl+K` or `/` also focus the search box, and `Esc` clears it.
 
 ---
 

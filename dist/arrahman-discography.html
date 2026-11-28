@@ -2047,11 +2047,43 @@
   // Initial filter pass (no query)
   applyFilter();
 
-  // Keyboard shortcut: / to focus search
+  // Keyboard: Cmd/Ctrl+K or / focuses search, and so does simply typing.
+  function isEditable(el) {
+    if (!el) return false;
+    return el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName);
+  }
+
+  function focusSearch({ select = false } = {}) {
+    searchInput.focus();
+    if (select) {
+      searchInput.select();
+    } else {
+      const end = searchInput.value.length;
+      searchInput.setSelectionRange(end, end);
+    }
+  }
+
   document.addEventListener('keydown', (e) => {
-    if (e.key === '/' && document.activeElement !== searchInput) {
+    if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && e.key.toLowerCase() === 'k') {
       e.preventDefault();
-      searchInput.focus();
+      focusSearch({ select: true });
+      return;
+    }
+    if (e.key === '/' && !isEditable(document.activeElement)) {
+      e.preventDefault();
+      focusSearch();
+      return;
+    }
+    // Type-to-search: a printable key pressed outside any field moves focus
+    // to the search box before the character is inserted, so it lands there.
+    // Space is left alone (it scrolls the page and toggles sections).
+    if (
+      e.key.length === 1 && e.key !== ' '
+      && !e.metaKey && !e.ctrlKey && !e.altKey
+      && !e.isComposing
+      && !isEditable(document.activeElement)
+    ) {
+      focusSearch();
     }
     if (e.key === 'Enter' && document.activeElement === searchInput && !resultNav.hidden) {
       e.preventDefault();
