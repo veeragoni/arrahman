@@ -209,7 +209,9 @@ def label_in_name(label, name):
     """True when an album name contains the entry's title, with or without
     a trailing sequel marker ("Ramayana: Part 1" is found in "Ramayana
     (Original Motion Picture Soundtrack)")."""
-    normalized_label = normalize_search_text(label)
+    # An extras row is found by its film's title; the suffix is checked
+    # separately, by kind.
+    normalized_label = normalize_search_text(base_title(label))
     normalized_name = normalize_search_text(name)
     if not normalized_label:
         return False
@@ -217,6 +219,73 @@ def label_in_name(label, name):
         return True
     base = SEQUEL_SUFFIX_PATTERN.sub("", normalized_label)
     return base != normalized_label and len(base) >= 4 and base in normalized_name
+
+
+# A film's tile lists more than its soundtrack albums: a background score,
+# an instrumental album or a dialogues album gets a row of its own, marked
+# by a suffix on the row's title — "Padaiyappa (Background Score)".
+EXTRA_SUFFIXES = {
+    "score": "Background Score",
+    "instrumental": "Instrumental",
+    "dialogues": "Dialogues",
+}
+_EXTRA_TITLE_PATTERN = re.compile(
+    r"\s*[\(\[]\s*(background score|original score|score|bgm|instrumentals?|dialogues?)\s*[\)\]]\s*$",
+    re.IGNORECASE,
+)
+
+
+def version_kind(title):
+    """"score", "instrumental" or "dialogues" for an extras row, "" for a
+    soundtrack album row."""
+    match = _EXTRA_TITLE_PATTERN.search(str(title or ""))
+    if not match:
+        return ""
+    word = match.group(1).lower()
+    if word.startswith("instrumental"):
+        return "instrumental"
+    if word.startswith("dialogue"):
+        return "dialogues"
+    return "score"
+
+
+def base_title(title):
+    """A row's title without its extras suffix."""
+    return _EXTRA_TITLE_PATTERN.sub("", str(title or "")).strip()
+
+
+def extra_title(title, kind):
+    """The row title for a film's extras album of the given kind."""
+    return f"{base_title(title)} ({EXTRA_SUFFIXES[kind]})"
+
+
+def album_kind(name):
+    """What a provider calls an album, judged from its name alone: a score
+    ("Original Background Score", "BGM"), an instrumental album, a dialogues
+    album, or "" for a regular soundtrack."""
+    tokens = set(normalize_search_text(name).split())
+    if "dialogues" in tokens or "dialogue" in tokens:
+        return "dialogues"
+    # Labels in this catalogue release the background score as "<Film> OST"
+    # ("Kadhalikka Neramillai Ost", "Padaiyappa - OST"); the song albums are
+    # spelled out as "Original Motion Picture Soundtrack".
+    if "score" in tokens or "bgm" in tokens or "ost" in tokens:
+        return "score"
+    if "instrumental" in tokens or "instrumentals" in tokens:
+        return "instrumental"
+    return ""
+
+
+DERIVATIVE_TOKENS = {"cover", "covers", "karaoke", "tribute"}
+
+
+def kinds_agree(label, album_name):
+    """A score album belongs on a score row and a soundtrack on a soundtrack
+    row; linking one to the other is the mistake this guards against. Cover
+    versions, karaoke and tributes belong on neither."""
+    if set(normalize_search_text(album_name).split()) & DERIVATIVE_TOKENS:
+        return False
+    return version_kind(label) == album_kind(album_name)
 
 
 def title_token_match_score(label, haystack):
@@ -308,12 +377,15 @@ def spotify_album_track_text(album):
     )
 
 
-def spotify_album_score(subject, album):
+def spotify_album_score(subject, album, any_kind=False):
     url = spotify_album_url(album)
     if not provider_url_allowed("spotify", url, subject):
         return -1
 
     name = album.get("name", "") if isinstance(album, dict) else ""
+    # ``any_kind`` is for finding which film an extras album belongs to.
+    if not any_kind and not kinds_agree(subject.get("label", ""), name):
+        return -1
     artist_text = spotify_album_artist_text(album)
     haystack = " ".join([
         name,

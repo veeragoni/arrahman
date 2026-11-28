@@ -72,6 +72,14 @@ A **film** has one `versions` row per language. Links go on the language row, be
 }
 ```
 
+A film's **background score, instrumental album or dialogues album** is one more row in the same film, marked by a suffix on its title. It gets its own links, so nobody has to look for a film's score anywhere else:
+
+```json
+{ "language": "Tamil", "title": "Padaiyappa (Background Score)", "links": { "spotify": "https://open.spotify.com/album/..." } }
+```
+
+The suffixes are `(Background Score)`, `(Instrumental)` and `(Dialogues)`; the site shows them as a **BGM**, **Instrumental** or **Dialogues** badge. Never put a score on the soundtrack row or the reverse — the scripts refuse to match one to the other.
+
 Rules worth knowing:
 
 - Only `type` and `title` are required (films also need `year`, and each version needs `language` and `title`).

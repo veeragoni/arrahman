@@ -354,6 +354,14 @@ def main() -> None:
     require(".cats-inner {\n    display: flex;\n    flex-wrap: wrap;" in html, "category nav pills must wrap")
     require(".lang-tamil" in html and ".lang-telugu" in html and ".lang-hindi" in html, "language badges must have per-language colors")
     validate_suggestion_form()
+    # The page and the scripts must agree on what marks an extras row.
+    require("(background score|original score|score|bgm|instrumentals?|dialogues?)" in (ROOT / "app.js").read_text(encoding="utf-8")
+            and "(background score|original score|score|bgm|instrumentals?|dialogues?)" in (ROOT / "scripts" / "build.py").read_text(encoding="utf-8"),
+            "app.js and scripts/build.py must use the same extras-row title pattern")
+    require("film-instrumentals" not in {s["id"] for s in json.loads((SOURCE_DIR / "01-films.json").read_text(encoding="utf-8"))["subsections"]},
+            "film instrumentals belong on a row under their film, not in a section of their own")
+    require("bgm-score" not in {s["id"] for s in json.loads((SOURCE_DIR / "01-films.json").read_text(encoding="utf-8"))["subsections"]},
+            "background scores belong on a row under their film, not in a section of their own")
     for element_id in ("filter-open", "filter-sheet", "sheet-sections", "sheet-languages", "sheet-years"):
         require(f'id="{element_id}"' in html, f"index.html must include the phone filter sheet element #{element_id}")
     validate_pwa(html)

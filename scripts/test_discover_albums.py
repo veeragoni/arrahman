@@ -659,6 +659,66 @@ class CreditsTests(unittest.TestCase):
         self.assertEqual(discover_albums.itunes_album_credits(payload), {"artists": ["Singer B"], "tracks": ["Title"]})
 
 
+class ExtrasRowTests(unittest.TestCase):
+    """A film's background score, instrumental album and dialogues album
+    each live on a row of their own; matching must not cross them over."""
+
+    def film_row(self, label="Padaiyappa", language="Tamil"):
+        return {"label": label, "language": language, "year": 1999, "versionYear": 1999,
+                "categoryId": "films", "type": "filmVersion", "providers": ["spotify"]}
+
+    def album(self, name, album_id="x1"):
+        return spotify_album(
+            id=album_id, name=name, release_date="1999-04-10",
+            external_urls={"spotify": f"https://open.spotify.com/album/{album_id}"},
+            artists=[{"name": "A.R. Rahman"}], total_tracks=8,
+        )
+
+    def test_row_kind_comes_from_the_title_suffix(self) -> None:
+        kind = discover_albums.build.version_kind
+        self.assertEqual(kind("Padaiyappa (Background Score)"), "score")
+        self.assertEqual(kind("Roja (Instrumental)"), "instrumental")
+        self.assertEqual(kind("Peddi (Dialogues)"), "dialogues")
+        self.assertEqual(kind("Padaiyappa"), "")
+        self.assertEqual(kind("Ramayana (Introduction)"), "")
+        self.assertEqual(discover_albums.build.base_title("Padaiyappa (Background Score)"), "Padaiyappa")
+        self.assertEqual(discover_albums.build.extra_title("Peddi", "dialogues"), "Peddi (Dialogues)")
+
+    def test_album_kind_comes_from_its_name(self) -> None:
+        kind = discover_albums.build.album_kind
+        self.assertEqual(kind("Padaiyappa (Original Background Score)"), "score")
+        self.assertEqual(kind("Kadhalikka Neramillai Ost"), "score")
+        self.assertEqual(kind("Uyire Instrumental (Original Motion Picture Soundtrack)"), "instrumental")
+        self.assertEqual(kind("Peddi (Dialogues) [TELUGU]"), "dialogues")
+        self.assertEqual(kind("Padayppa (Original Motion Picture Soundtrack)"), "")
+
+    def test_score_album_is_not_matched_to_the_soundtrack_row(self) -> None:
+        score = self.album("Padaiyappa (Original Background Score)")
+        soundtrack = self.album("Padaiyappa (Original Motion Picture Soundtrack)", "x2")
+        row = self.film_row()
+        score_row = self.film_row("Padaiyappa (Background Score)")
+        self.assertEqual(discover_albums.build.spotify_album_score(row, score), -1)
+        self.assertGreaterEqual(discover_albums.build.spotify_album_score(row, soundtrack), 80)
+        self.assertGreaterEqual(discover_albums.build.spotify_album_score(score_row, score), 80)
+        self.assertEqual(discover_albums.build.spotify_album_score(score_row, soundtrack), -1)
+
+    def test_cover_versions_are_never_matched(self) -> None:
+        cover = {"wrapperType": "collection", "artistName": "A.R. Rahman",
+                 "collectionName": "Suthi Suthi Vandhiga (From \"Padaiyappa\") [Cover Version] - Single",
+                 "releaseDate": "1999-01-01T00:00:00Z",
+                 "collectionViewUrl": "https://music.apple.com/in/album/x/1"}
+        self.assertEqual(discover_albums.apple_candidate_score(self.film_row(), cover), -1)
+
+    def test_extras_album_is_filed_under_its_film(self) -> None:
+        score = self.album("Padaiyappa (Original Background Score)")
+        targets = [(self.film_row(), {}), (self.film_row("Narasimha", "Telugu"), {})]
+        self.assertIsNone(discover_albums.find_curated_match(score, targets))
+        subject, _ = discover_albums.find_curated_match(score, targets, film_of_extras=True)
+        self.assertEqual(subject["label"], "Padaiyappa")
+        self.assertTrue(discover_albums.is_companion_album(score))
+        self.assertFalse(discover_albums.is_companion_album(self.album("Padaiyappa (Original Motion Picture Soundtrack)")))
+
+
 class BackfillOrderTests(unittest.TestCase):
     def targets(self):
         return [

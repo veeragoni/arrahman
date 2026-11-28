@@ -158,6 +158,10 @@ def title_confirms(subject, title):
     """True when a provider page's title is recognisably this entry."""
     if not title or not build.label_in_name(subject.get("label", ""), title):
         return False
+    # A background score offered for the soundtrack row (or the reverse) is
+    # exactly the mix-up a reviewer should see.
+    if not build.kinds_agree(subject.get("label", ""), title):
+        return False
     expected = build.spotify_expected_language(subject)
     detected = build.detected_spotify_languages(title)
     return not (expected and detected and expected not in detected)

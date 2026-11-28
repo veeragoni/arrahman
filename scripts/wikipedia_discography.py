@@ -635,7 +635,8 @@ def title_variants(title):
     variants = []
     stripped = strip_qualifiers(title)
     for candidate in [title, stripped, strip_subtitle(stripped)]:
-        for part in [candidate] + re.split(r"\s*/\s*", candidate or ""):
+        # "A / B" and "Aadujeevitham-The Goat Life" both carry two names.
+        for part in [candidate] + re.split(r"\s*/\s*|(?<=\w{5})-(?=\w{3})", candidate or ""):
             part = (part or "").strip()
             if part and part not in variants:
                 variants.append(part)
@@ -952,7 +953,8 @@ def release_date_targets(sections, category, today=None):
     undated = []
     for item in subsections.get(FILMS_MAIN_SUBSECTION_ID, {}).get("items", []):
         for version in item.get("versions", []):
-            if not version.get("date"):
+            # A score or dialogues album has its own release day, not the film's.
+            if not version.get("date") and not build.version_kind(version.get("title", "")):
                 undated.append((version, version.get("title", ""), item.get("year")))
     for item in subsections.get(FORTHCOMING_SUBSECTION_ID, {}).get("items", []):
         if not item.get("date"):

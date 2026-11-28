@@ -325,9 +325,35 @@
     return Array.from(years).sort().reverse();
   }
 
+  // ---------- Extras rows ----------
+  // Besides its soundtrack albums a film's tile can list a background score,
+  // an instrumental album or a dialogues album. Such a row is marked by a
+  // suffix on its title: "Padaiyappa (Background Score)". Keep in step with
+  // version_kind() in scripts/build.py.
+  const EXTRA_TITLE_PATTERN = /\s*[\(\[]\s*(background score|original score|score|bgm|instrumentals?|dialogues?)\s*[\)\]]\s*$/i;
+  const EXTRA_KINDS = {
+    score: { label: 'BGM', name: 'Background score', search: 'background score' },
+    instrumental: { label: 'Instrumental', name: 'Instrumental album', search: 'instrumental' },
+    dialogues: { label: 'Dialogues', name: 'Dialogues album', search: 'dialogues' },
+  };
+
+  function versionKind(title) {
+    const match = EXTRA_TITLE_PATTERN.exec(title || '');
+    if (!match) return '';
+    const word = match[1].toLowerCase();
+    if (word.indexOf('instrumental') === 0) return 'instrumental';
+    if (word.indexOf('dialogue') === 0) return 'dialogues';
+    return 'score';
+  }
+
+  function baseTitle(title) {
+    return (title || '').replace(EXTRA_TITLE_PATTERN, '').trim();
+  }
+
   function filmProviderQuery(title, language) {
     const usefulLanguage = language && language !== 'Other' && language !== 'Version' ? language : '';
-    return [title, usefulLanguage].filter(Boolean).join(' ');
+    const kind = versionKind(title);
+    return [baseTitle(title), usefulLanguage, kind ? EXTRA_KINDS[kind].search : ''].filter(Boolean).join(' ');
   }
 
   // ---------- Credits (performers, songs, director) ----------
@@ -370,12 +396,30 @@
     return line + '<div class="entry-match" hidden></div>';
   }
 
+  // The badge that starts a film row: its language, or for an extras row
+  // what it is ("BGM"), with the language added only when it is ambiguous.
+  function renderVersionBadge(title, language, kindCounts) {
+    const kind = versionKind(title);
+    if (!kind) return `<span class="lang ${escapeHtml(langClass(language))}">${escapeHtml(language)}</span>`;
+    const info = EXTRA_KINDS[kind];
+    const text = kindCounts[kind] > 1 ? `${language} · ${info.label}` : info.label;
+    return `<span class="lang lang-extra" title="${escapeHtml(info.name + ' · ' + language)}">${escapeHtml(text)}</span>`;
+  }
+
   function renderFilmEntry(film, idx, subsectionProviders) {
     const versions = Array.isArray(film.versions) ? film.versions : legacyVersions(film);
     if (!versions.length) return '';
 
-    const primaryVersion = versions[0];
-    const primaryTitle = primaryVersion.title || '';
+    // The tile is named after the film, even when its first row is an extra.
+    const primaryVersion = versions.find(version => !versionKind(version.title)) || versions[0];
+    const primaryTitle = baseTitle(primaryVersion.title);
+    // How many languages each kind of extra comes in: a lone score needs no
+    // language on its badge, three instrumental albums do.
+    const kindCounts = {};
+    versions.forEach(version => {
+      const kind = versionKind(version.title);
+      if (kind) kindCounts[kind] = (kindCounts[kind] || 0) + 1;
+    });
     const languageKeys = versions.map(version => languageKey(version.language || 'Version'));
     const uniqueLanguageKeys = Array.from(new Set(languageKeys));
 
@@ -399,8 +443,8 @@
       const versionSearch = [versionLanguage, title, date, formatDisplayDate(date), creditText(version)].join(' ').toLowerCase();
       const versionYear = releaseYear(date, film.year || film.y);
       return `<div class="entry-version" data-language="${escapeHtml(languageKey(versionLanguage))}" data-year="${escapeHtml(versionYear)}" data-search="${escapeHtml(versionSearch)}">
-        <span class="lang ${escapeHtml(langClass(versionLanguage))}">${escapeHtml(versionLanguage)}</span>
-        <span class="version-title${title === primaryTitle ? ' same-title' : ''}">${highlight(title)}</span>
+        ${renderVersionBadge(title, versionLanguage, kindCounts)}
+        <span class="version-title${baseTitle(title) === primaryTitle ? ' same-title' : ''}">${highlight(title)}</span>
         <span class="version-actions">${renderProviderLinks(filmProviderQuery(title, version.language), version.links, version.providers || film.providers || subsectionProviders)}${renderSuggestEdit(title, version.language || '', version)}</span>
       </div>`;
     }).join('');

@@ -235,6 +235,12 @@ class VerificationTests(unittest.TestCase):
         self.assertFalse(confirms(self.TELUGU, "Gandhi Talks (Original Motion Picture Soundtrack) [Tamil]"))
         self.assertFalse(confirms(self.TELUGU, "Some Other Album"))
         self.assertFalse(confirms(self.TELUGU, ""))
+        # A score offered for the soundtrack row is not confirmed, and vice versa.
+        tamil = {"label": "Padaiyappa", "language": "Tamil", "categoryId": "films"}
+        score_row = {"label": "Padaiyappa (Background Score)", "language": "Tamil", "categoryId": "films"}
+        self.assertFalse(confirms(tamil, "Padaiyappa (Original Background Score)"))
+        self.assertTrue(confirms(score_row, "Padaiyappa (Original Background Score)"))
+        self.assertFalse(confirms(score_row, "Padaiyappa (Original Motion Picture Soundtrack)"))
         sequel = {"label": "Ramayana: Part 1", "language": "Hindi", "categoryId": "films"}
         self.assertTrue(confirms(sequel, "Namit Malhotra’s Ramayana [HINDI]"))
 

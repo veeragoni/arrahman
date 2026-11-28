@@ -175,6 +175,8 @@ class TitleMatchTests(unittest.TestCase):
         self.assertMatch("Nayak: The Real Hero", "Nayak")
         self.assertMatch("Varalaru", "Varalaru/ God Father")
         self.assertMatch("Gandhi", "Gandhi — Web Series")
+        self.assertMatch("Aadujeevitham", "Aadujeevitham-The Goat Life")
+        self.assertMatch("Shikara", "Shikara (Background Score)")
 
     def test_sequel_numbering_is_unified(self) -> None:
         self.assertMatch("Ponniyin Selvan: I", "Ponniyin Selvan Part 1")

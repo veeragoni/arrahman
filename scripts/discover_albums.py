@@ -126,7 +126,7 @@ OST_NOISE_TOKENS = {
 # Distinct companion albums of an existing film (spoken-word, etc.) that should
 # be attached as a new version under the matching film rather than skipped or
 # routed to New Releases.
-COMPANION_MARKERS = {"dialogues"}
+COMPANION_MARKERS = {"dialogues", "score"}
 
 
 # ---------------------------------------------------------------------------
@@ -171,6 +171,9 @@ def apple_candidate_score(subject, result):
     expected_language = build.spotify_expected_language(subject)
     detected_languages = detected_spotify_languages(haystack)
     if expected_language and detected_languages and expected_language not in detected_languages:
+        return -1
+
+    if not build.kinds_agree(subject.get("label", ""), result.get("collectionName", "")):
         return -1
 
     score = title_token_match_score(subject.get("label", ""), haystack)
@@ -253,6 +256,9 @@ def ytmusic_candidate_score(subject, album):
     expected_language = build.spotify_expected_language(subject)
     detected_languages = detected_spotify_languages(haystack)
     if expected_language and detected_languages and expected_language not in detected_languages:
+        return -1
+
+    if not build.kinds_agree(subject.get("label", ""), album.get("title", "")):
         return -1
 
     score = title_token_match_score(subject.get("label", ""), haystack)
@@ -350,10 +356,11 @@ def is_alternate_version_title(name):
 
 
 def is_companion_album(album):
-    """A distinct spoken-word/companion album (e.g. "<Film> (Dialogues)") that
-    belongs under an existing film rather than as a standalone release."""
-    tokens = set(normalize_search_text(album.get("name", "")).split())
-    return bool(tokens & COMPANION_MARKERS)
+    """A film's extras album — its background score or its dialogues — that
+    belongs on a row of its own under the film rather than as a standalone
+    release. (Instrumental releases are mostly remixes of single songs and
+    stay with the alternate versions.)"""
+    return build.album_kind(album.get("name", "")) in COMPANION_MARKERS
 
 
 def companion_version_title(name):
@@ -478,9 +485,12 @@ class SubsumptionChecker:
 PROMOTION_MINIMUM_SCORE = 80
 
 
-def find_curated_match(album, link_targets):
+def find_curated_match(album, link_targets, film_of_extras=False):
     """Best curated entry for a discovered album, scored like build.py's
-    Spotify album resolver (title tokens, language, soundtrack markers)."""
+    Spotify album resolver (title tokens, language, soundtrack markers).
+    A score album only matches a score row, and so on; with
+    ``film_of_extras`` the search is instead for the film's own soundtrack
+    row that an extras album should be filed under."""
     best = None
     best_score = -1
     for subject, target in link_targets:
@@ -488,7 +498,9 @@ def find_curated_match(album, link_targets):
             continue
         if "spotify" not in subject.get("providers", []):
             continue
-        score = build.spotify_album_score(subject, album)
+        if film_of_extras and build.version_kind(subject.get("label", "")):
+            continue
+        score = build.spotify_album_score(subject, album, any_kind=film_of_extras)
         if score > best_score:
             best = (subject, target)
             best_score = score
@@ -598,9 +610,10 @@ def promote_album_to_curated(spotify, album, links, link_targets, dry_run=False)
 
 
 def attach_companion_to_film(album, links, link_targets, dry_run=False):
-    """Attach a companion album (e.g. a Dialogues release) as a new version
-    under the matching film entry. Returns (attached, subject, reason)."""
-    match = find_curated_match(album, link_targets)
+    """Attach an extras album (a background score or a dialogues release)
+    as a row of its own under the matching film. Returns (attached, subject,
+    reason)."""
+    match = find_curated_match(album, link_targets, film_of_extras=True)
     if not match:
         return False, None, "no matching film"
     subject, _ = match
@@ -624,7 +637,7 @@ def attach_companion_to_film(album, links, link_targets, dry_run=False):
         return False, subject, "matched entry has no versions array"
 
     language = subject.get("language", "") or ""
-    title = companion_version_title(album.get("name", ""))
+    title = build.extra_title(subject.get("label", ""), build.album_kind(album.get("name", "")))
     spotify_url = (links or {}).get("spotify", "")
     for version in versions:
         same_link = spotify_url and (version.get("links") or {}).get("spotify", "").split("?")[0] == spotify_url

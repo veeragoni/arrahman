@@ -61,6 +61,18 @@
                 "spotify": "https://open.spotify.com/album/1qvrzUMYf0axJOJ8FZRDny",
                 "appleMusic": "https://music.apple.com/in/album/roja-marathi-original-motion-picture-soundtrack/586984135"
               }
+            },
+            {
+              "language": "Tamil",
+              "title": "Roja (Instrumental)"
+            },
+            {
+              "language": "Telugu",
+              "title": "Roja (Instrumental)"
+            },
+            {
+              "language": "Hindi",
+              "title": "Roja (Instrumental)"
             }
           ]
         },
@@ -258,6 +270,14 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/6a3DRD4GaWRXON1j1RbZyN"
               }
+            },
+            {
+              "language": "Tamil",
+              "title": "Gentleman (Instrumental)"
+            },
+            {
+              "language": "Telugu",
+              "title": "Gentleman (Instrumental)"
             }
           ]
         },
@@ -344,6 +364,10 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/0rYQmeDh8wD0ZmbZuSFVXA"
               }
+            },
+            {
+              "language": "Tamil",
+              "title": "May Madham (Instrumental)"
             }
           ]
         },
@@ -954,9 +978,8 @@
               "title": "Uyire",
               "date": "1998",
               "links": {
-                "spotify": "https://open.spotify.com/album/0k86Kvn1tWnPdBucZEfRhW",
-                "appleMusic": "https://music.apple.com/in/album/uyire-instrumental-original-motion-picture-soundtrack/1533352262",
-                "youtubeMusic": "https://music.youtube.com/browse/MPREb_k9XlXl1MViJ"
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_k9XlXl1MViJ",
+                "appleMusic": "https://music.apple.com/in/album/uyire-original-motion-picture-soundtrack/1491710683"
               }
             },
             {
@@ -975,6 +998,14 @@
                 "spotify": "https://open.spotify.com/album/54NUwj7U1MOhA1ZGbnhiMz",
                 "appleMusic": "https://music.apple.com/in/album/dil-se-original-motion-picture-soundtrack/1130322055",
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_DFHGzeiRf7Y"
+              }
+            },
+            {
+              "language": "Tamil",
+              "title": "Uyire (Instrumental)",
+              "links": {
+                "spotify": "https://open.spotify.com/album/0k86Kvn1tWnPdBucZEfRhW",
+                "appleMusic": "https://music.apple.com/in/album/uyire-instrumental-original-motion-picture-soundtrack/1533352262"
               }
             }
           ]
@@ -1059,8 +1090,7 @@
               "title": "Padaiyappa",
               "date": "10-04-1999",
               "links": {
-                "spotify": "https://open.spotify.com/album/6o4v88RU1YBb0mjjQPt83k",
-                "appleMusic": "https://music.apple.com/in/album/padaiyappa-original-background-score/1859987155"
+                "spotify": "https://open.spotify.com/album/3BUCp9GEhWyl9Jj9mfvSPJ"
               }
             },
             {
@@ -1070,6 +1100,14 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/52CI6SmtabQYXCE2pPfUc2",
                 "appleMusic": "https://music.apple.com/in/album/narasimha-original-motion-picture-soundtrack/1328764772"
+              }
+            },
+            {
+              "language": "Tamil",
+              "title": "Padaiyappa (Background Score)",
+              "links": {
+                "spotify": "https://open.spotify.com/album/6o4v88RU1YBb0mjjQPt83k",
+                "appleMusic": "https://music.apple.com/in/album/padaiyappa-original-background-score/1859987155"
               }
             }
           ]
@@ -2293,9 +2331,8 @@
               "title": "Enthiran",
               "date": "01-10-2010",
               "links": {
-                "spotify": "https://open.spotify.com/album/3bxnbterkUaeYkhTUEKBZP",
-                "appleMusic": "https://music.apple.com/in/album/enthiran-original-background-score/1444862137",
-                "youtubeMusic": "https://music.youtube.com/browse/MPREb_jGWD5pCLGTJ"
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_jGWD5pCLGTJ",
+                "appleMusic": "https://music.apple.com/in/album/enthiran-original-motion-picture-soundtrack/1108797266"
               }
             },
             {
@@ -2315,6 +2352,15 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/764vydK49ztRXxngqAqmdn",
                 "appleMusic": "https://music.apple.com/in/album/robot-original-motion-picture-soundtrack/1127720910"
+              }
+            },
+            {
+              "language": "Tamil",
+              "title": "Enthiran (Background Score)",
+              "date": "28-11-2018",
+              "links": {
+                "spotify": "https://open.spotify.com/album/3bxnbterkUaeYkhTUEKBZP",
+                "appleMusic": "https://music.apple.com/in/album/enthiran-original-background-score/1444862137"
               }
             }
           ]
@@ -2940,6 +2986,11 @@
                 "spotify": "https://open.spotify.com/album/3aQiBqxpDKJKGAlUSFFaHc",
                 "appleMusic": "https://music.apple.com/in/album/2-0-hindi-original-motion-picture-soundtrack-single/1702921223"
               }
+            },
+            {
+              "language": "Tamil",
+              "title": "2.0 (Background Score)",
+              "date": "29-06-2019"
             }
           ]
         },
@@ -3161,6 +3212,17 @@
         },
         {
           "type": "film",
+          "year": 2020,
+          "versions": [
+            {
+              "language": "Hindi",
+              "title": "Shikara (Background Score)",
+              "date": "07-02-2020"
+            }
+          ]
+        },
+        {
+          "type": "film",
           "year": 2021,
           "versions": [
             {
@@ -3190,6 +3252,16 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/35GdOmCjKeyiMcJVtpAwoG",
                 "appleMusic": "https://music.apple.com/in/album/99-songs-telugu-original-motion-picture-soundtrack/1560093285"
+              }
+            },
+            {
+              "language": "Hindi",
+              "title": "99 Songs (Background Score)",
+              "date": "23-12-2022",
+              "links": {
+                "spotify": "https://open.spotify.com/album/6dLjvsbsgfPIapd1CAiMLg",
+                "appleMusic": "https://music.apple.com/in/album/99-songs-original-background-score/1661083698",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_LCntrZdNyy6"
               }
             }
           ]
@@ -3396,6 +3468,10 @@
                 "appleMusic": "https://music.apple.com/in/album/ponniyin-selvan/1689558578",
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_aIbkuf9DJBm"
               }
+            },
+            {
+              "language": "Tamil",
+              "title": "Ponniyin Selvan Part 1 (Background Score)"
             }
           ]
         },
@@ -3409,8 +3485,8 @@
               "date": "15-09-2022",
               "links": {
                 "spotify": "https://open.spotify.com/album/5N3d00pvonn9vvse6TI42m",
-                "appleMusic": "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-score/1670414172",
-                "youtubeMusic": "https://music.youtube.com/browse/MPREb_VjduTPETZ7f"
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_VjduTPETZ7f",
+                "appleMusic": "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-motion-picture-soundtrack/1643146584"
               }
             },
             {
@@ -3421,6 +3497,16 @@
                 "spotify": "https://open.spotify.com/album/72dzyOkLrt83l7G3znCn97",
                 "appleMusic": "https://music.apple.com/in/album/the-life-of-muthu-original-motion-picture-soundtrack/1645357913",
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_k5UeFC2gUE3"
+              }
+            },
+            {
+              "language": "Tamil",
+              "title": "Vendhu Thanindhathu Kaadu (Background Score)",
+              "date": "12-02-2023",
+              "links": {
+                "spotify": "https://open.spotify.com/album/5N3d00pvonn9vvse6TI42m",
+                "appleMusic": "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-score/1670414172",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_SEW0qfFPfdB"
               }
             }
           ]
@@ -3493,7 +3579,8 @@
               "title": "Ponniyin Selvan Part 2",
               "date": "28-04-2023",
               "links": {
-                "youtubeMusic": "https://music.youtube.com/browse/MPREb_gyRARkDJogQ"
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_gyRARkDJogQ",
+                "spotify": "https://open.spotify.com/album/49suOMXRb3AJIseI97Qu1J"
               }
             },
             {
@@ -3644,6 +3731,10 @@
                 "appleMusic": "https://music.apple.com/in/album/ayalaan-telugu-original-motion-picture-soundtrack-ep/1727338901",
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_nX7hLYyiIEC"
               }
+            },
+            {
+              "language": "Tamil",
+              "title": "Ayalaan (Background Score)"
             }
           ]
         },
@@ -3721,6 +3812,16 @@
                 "spotify": "https://open.spotify.com/album/4xh8b46TsysD9SK9QtD29k",
                 "appleMusic": "https://music.apple.com/in/album/the-goat-life-aadujeevitham-original-motion-picture/1737015189",
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_jUF0pIWGm0j"
+              }
+            },
+            {
+              "language": "Malayalam",
+              "title": "Aadujeevitham-The Goat Life (Background Score)",
+              "date": "12-04-2024",
+              "links": {
+                "spotify": "https://open.spotify.com/album/1yoVKpOf3GJpd5TtnnJDcM",
+                "appleMusic": "https://music.apple.com/in/album/the-beloved/1741012990",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_WRwZqEWXYAp"
               }
             }
           ]
@@ -3877,9 +3978,9 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Kadhalikka Neramillai",
-              "date": "11-02-2025",
+              "language": "Tamil",
+              "title": "Kadhalikka Neramillai (Background Score)",
+              "date": "19-06-2025",
               "links": {
                 "spotify": "https://open.spotify.com/album/6bjgX7zQlQv9mmmtOJAMuM",
                 "appleMusic": "https://music.apple.com/in/album/kadhalikka-neramillai-ost-original-motion-picture-soundtrack/1828930313",
@@ -4070,6 +4171,15 @@
                 "spotify": "https://open.spotify.com/album/67pKrNVAVEnHdY6pRauBeD",
                 "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_n_jT9V-tUGhVm-0QcyyG8vu3tzyGx5boA",
                 "appleMusic": "https://music.apple.com/in/album/gandhi-talks-original-motion-picture-soundtrack-ep/1873240249"
+              }
+            },
+            {
+              "language": "Tamil",
+              "title": "Gandhi Talks (Background Score)",
+              "date": "30-01-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/5qgZc1IJvWcjZmq4WCVCSq",
+                "appleMusic": "https://music.apple.com/in/album/gandhi-talks-original-motion-picture-soundtrack/1873236253"
               }
             }
           ]
@@ -4490,181 +4600,8 @@
       ]
     },
     {
-      "id": "film-instrumentals",
-      "num": "6",
-      "title": "Film Instrumentals",
-      "type": "list",
-      "items": [
-        {
-          "type": "work",
-          "title": "Roja [Tamil, 1992]",
-          "year": 1992,
-          "links": {
-            "spotify": "https://open.spotify.com/album/1CfGCFiwkTcAVOJFOeDS6M",
-            "appleMusic": "https://music.apple.com/in/album/roja-original-motion-picture-soundtrack-ep/1842069592",
-            "youtubeMusic": "https://music.youtube.com/browse/MPREb_1X1w2p5pgW0"
-          },
-          "date": "03-03-1992"
-        },
-        {
-          "type": "work",
-          "title": "Roja [Telugu, 1992]",
-          "year": 1992,
-          "links": {
-            "spotify": "https://open.spotify.com/album/700R0gU93Jal21rivBK7EA",
-            "appleMusic": "https://music.apple.com/in/album/roja-original-motion-picture-soundtrack-ep/1837669635"
-          },
-          "date": "31-08-2014"
-        },
-        {
-          "type": "work",
-          "title": "Roja [Hindi, 1994]",
-          "year": 1994,
-          "links": {
-            "spotify": "https://open.spotify.com/album/2lORIs7BAIYVH7xxcXsUn7",
-            "appleMusic": "https://music.apple.com/in/album/roja-original-motion-picture-soundtrack/587000927"
-          },
-          "date": "12-03-1994"
-        },
-        {
-          "type": "work",
-          "title": "Gentleman [Tamil, 1993]",
-          "year": 1993,
-          "links": {
-            "spotify": "https://open.spotify.com/album/6aO84HI1Psa48OLXJMZLRM",
-            "appleMusic": "https://music.apple.com/in/album/gentleman-original-motion-picture-soundtrack/1578226992",
-            "youtubeMusic": "https://music.youtube.com/browse/MPREb_XIDgBEVDN9K"
-          },
-          "date": "13-07-1993"
-        },
-        {
-          "type": "work",
-          "title": "Gentleman [Telugu, 1993]",
-          "year": 1993,
-          "links": {
-            "spotify": "https://open.spotify.com/album/6aO84HI1Psa48OLXJMZLRM",
-            "appleMusic": "https://music.apple.com/in/album/gentleman-original-motion-picture-soundtrack/1578226992"
-          },
-          "date": "13-07-1993"
-        },
-        {
-          "type": "work",
-          "title": "May Madham [Tamil, 1994]",
-          "year": 1994,
-          "links": {
-            "spotify": "https://open.spotify.com/album/2cr3fCKkiDYE2lsZL2GoOc",
-            "appleMusic": "https://music.apple.com/in/album/may-madham-original-motion-picture-soundtrack/1577790601",
-            "youtubeMusic": "https://music.youtube.com/browse/MPREb_G1PyaYT6126"
-          },
-          "date": "09-09-1994"
-        }
-      ]
-    },
-    {
-      "id": "bgm-score",
-      "num": "7",
-      "title": "BGM Score / OST",
-      "type": "list",
-      "items": [
-        {
-          "type": "work",
-          "title": "Endhiran",
-          "year": 2018,
-          "date": "28-11-2018"
-        },
-        {
-          "type": "work",
-          "title": "2.0",
-          "year": 2019,
-          "date": "29-06-2019",
-          "links": {
-            "spotify": "https://open.spotify.com/album/6s7HfYhfVSlF4tRDhFpi21",
-            "appleMusic": "https://music.apple.com/in/album/2-0-telugu-original-motion-picture-soundtrack-single/1702916053"
-          }
-        },
-        {
-          "type": "work",
-          "title": "Shikara",
-          "year": 2020,
-          "date": "07-02-2020",
-          "links": {
-            "spotify": "https://open.spotify.com/album/09Un27eHPNYFc79MV3ZtV9",
-            "appleMusic": "https://music.apple.com/in/album/shikara/1529463575"
-          }
-        },
-        {
-          "type": "work",
-          "title": "99 Songs",
-          "year": 2022,
-          "date": "23-12-2022",
-          "links": {
-            "spotify": "https://open.spotify.com/album/6dLjvsbsgfPIapd1CAiMLg",
-            "appleMusic": "https://music.apple.com/in/album/99-songs-original-background-score/1661083698",
-            "youtubeMusic": "https://music.youtube.com/browse/MPREb_LCntrZdNyy6"
-          }
-        },
-        {
-          "type": "work",
-          "title": "Vendhu Thanindhathu Kaadu",
-          "year": 2023,
-          "date": "12-02-2023",
-          "links": {
-            "spotify": "https://open.spotify.com/album/5N3d00pvonn9vvse6TI42m",
-            "appleMusic": "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-score/1670414172",
-            "youtubeMusic": "https://music.youtube.com/browse/MPREb_SEW0qfFPfdB"
-          }
-        },
-        {
-          "type": "work",
-          "title": "Ponniyin Selvan",
-          "year": 2024,
-          "date": "06-01-2024",
-          "links": {
-            "spotify": "https://open.spotify.com/album/49suOMXRb3AJIseI97Qu1J",
-            "appleMusic": "https://music.apple.com/in/album/ponniyin-selvan/1689558578",
-            "youtubeMusic": "https://music.youtube.com/browse/MPREb_gyRARkDJogQ"
-          }
-        },
-        {
-          "type": "work",
-          "title": "The Goat Life",
-          "year": 2024,
-          "date": "12-04-2024",
-          "links": {
-            "spotify": "https://open.spotify.com/album/1yoVKpOf3GJpd5TtnnJDcM",
-            "appleMusic": "https://music.apple.com/in/album/the-beloved/1741012990",
-            "youtubeMusic": "https://music.youtube.com/browse/MPREb_WRwZqEWXYAp"
-          }
-        },
-        {
-          "type": "work",
-          "title": "Kadhalikka Neramillai",
-          "links": {
-            "spotify": "https://open.spotify.com/album/6bjgX7zQlQv9mmmtOJAMuM",
-            "appleMusic": "https://music.apple.com/in/album/kadhalikka-neramillai-ost-original-motion-picture-soundtrack/1828930313",
-            "youtubeMusic": "https://music.youtube.com/browse/MPREb_QzOZqR8HfHq"
-          },
-          "date": "19-06-2025"
-        },
-        {
-          "type": "work",
-          "title": "Aayalan (Score)",
-          "note": "Announced"
-        },
-        {
-          "type": "work",
-          "title": "Gandhi Talks Score",
-          "links": {
-            "spotify": "https://open.spotify.com/album/5qgZc1IJvWcjZmq4WCVCSq",
-            "appleMusic": "https://music.apple.com/in/album/gandhi-talks-original-motion-picture-soundtrack/1873236253"
-          },
-          "date": "30-01-2026"
-        }
-      ]
-    },
-    {
       "id": "forthcoming",
-      "num": "8",
+      "num": "6",
       "title": "Forthcoming — In Progress",
       "type": "list",
       "items": [
@@ -4763,7 +4700,7 @@
     },
     {
       "id": "announced",
-      "num": "9",
+      "num": "7",
       "title": "Announced Projects",
       "type": "list",
       "items": [
@@ -4824,7 +4761,7 @@
     },
     {
       "id": "no-updates",
-      "num": "10",
+      "num": "8",
       "title": "Projects — No Latest Updates",
       "type": "list",
       "items": [
