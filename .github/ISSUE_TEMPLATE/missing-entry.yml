@@ -1,0 +1,48 @@
+name: Report a missing or wrong entry
+description: A film, album, single, ad or other work that is missing from the archive, or details that are wrong.
+title: "Entry: "
+labels: ["entry-suggestion"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: Inji Vellam
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Film
+        - Album or single
+        - TV, web series or documentary
+        - Advertisement or ringtone
+        - Stage musical
+        - Video performance
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year or release date
+      placeholder: "2027, or 29-01-2027"
+  - type: input
+    id: languages
+    attributes:
+      label: Language(s)
+      placeholder: Tamil, Telugu
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be added or corrected?
+      description: Include any Spotify, Apple Music or YouTube links you have.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link that confirms this (an article, the label's page, Wikipedia).

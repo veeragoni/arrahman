@@ -1,0 +1,55 @@
+name: Add or fix a link
+description: Give us the Spotify, Apple Music or YouTube link for an entry. No coding needed.
+title: "Link: "
+labels: ["link-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Paste whatever links you have and leave the rest empty.
+        For films, please link the **album**, not a single song.
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The title exactly as it appears on the site.
+      placeholder: Gandhi Talks
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: For films with several language versions. Leave empty otherwise.
+      placeholder: Telugu
+  - type: input
+    id: section
+    attributes:
+      label: Section
+      description: Where the entry is listed on the site, if you know.
+      placeholder: Film Compositions / Films
+  - type: input
+    id: spotify
+    attributes:
+      label: Spotify link
+      placeholder: https://open.spotify.com/album/...
+  - type: input
+    id: apple-music
+    attributes:
+      label: Apple Music link
+      placeholder: https://music.apple.com/in/album/...
+  - type: input
+    id: youtube-music
+    attributes:
+      label: YouTube Music link
+      placeholder: https://music.youtube.com/playlist?list=...
+  - type: input
+    id: youtube
+    attributes:
+      label: YouTube link
+      placeholder: https://www.youtube.com/watch?v=...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Source or notes
+      description: A link that backs this up, a correction, or anything else we should know.

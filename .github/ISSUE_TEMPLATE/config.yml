@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Edit the data yourself
+    url: https://github.com/veeragoni/arrahman#contributing
+    about: Comfortable with JSON? The README shows which file to edit and how to check it.

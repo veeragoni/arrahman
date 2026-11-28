@@ -515,6 +515,23 @@
     }).join('');
   }
 
+  // ---------- Crowdsourcing ----------
+  // Each gap links to a GitHub issue form with the entry already filled in,
+  // so adding a link takes a paste and a click, not a JSON edit.
+  const REPO_URL = 'https://github.com/veeragoni/arrahman';
+
+  function suggestLinkUrl(item) {
+    const label = item.label || '';
+    const params = new URLSearchParams({
+      template: 'add-link.yml',
+      title: `Link: ${label}${item.language ? ` (${item.language})` : ''}`,
+      entry: label,
+      language: item.language || '',
+      section: [item.category, item.subsection].filter(Boolean).join(' / '),
+    });
+    return `${REPO_URL}/issues/new?${params.toString()}`;
+  }
+
   function renderQualityItem(item, kind) {
     const label = item.label || 'Untitled';
     const language = item.language ? ` · ${item.language}` : '';
@@ -531,6 +548,7 @@
       </div>
       <div class="entry-note">${escapeHtml(context)}</div>
       ${missing}
+      <a class="suggest-link" href="${escapeHtml(suggestLinkUrl(item))}" target="_blank" rel="noopener">${kind === 'links' ? 'Suggest a link' : 'Suggest a source'}</a>
     </div>`;
   }
 
@@ -556,8 +574,9 @@
         <h2 class="section-title">Missing Links / Sources</h2>
         <div class="section-count">${missingLinks.length + missingSources.length} gaps</div>
       </div>
-      <p style="color:var(--ink-dim);font-size:14px;max-width:70ch;margin-bottom:32px;line-height:1.6;font-style:italic;">
-        Direct album and release links can be added in the source JSON files. Generated search links remain available in the main archive while these gaps are filled.
+      <p class="contribute-callout">
+        Know one of these? Tap <strong>Suggest a link</strong> on an entry, paste the Spotify, Apple Music or YouTube link, and submit — no coding needed, just a free GitHub account.
+        Comfortable with JSON? <a href="${REPO_URL}#contributing" target="_blank" rel="noopener">Edit the data directly</a>.
       </p>
       ${renderQualitySubsection('missing-links', 'Missing album / release direct links', missingLinks, 'links')}
       ${renderQualitySubsection('missing-sources', 'Missing source citations', missingSources, 'sources')}
