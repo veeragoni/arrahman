@@ -1,0 +1,52 @@
+{
+  "id": "fans",
+  "num": "11",
+  "title": "Fan Sites & Community",
+  "blurb": "Websites, channels and collections kept by fans — rare tracks, background scores, news and archives. None of these are official; they are listed so they are easy to find.",
+  "providers": [
+    "web"
+  ],
+  "subsections": [
+    {
+      "id": "fan-sites",
+      "num": "11.1",
+      "title": "Sites & Channels",
+      "type": "list",
+      "items": [
+        {
+          "type": "work",
+          "title": "Senthil kumar — YouTube channel",
+          "note": "Background scores, instrumentals, karaoke, acapellas and rare A. R. Rahman music",
+          "links": {
+            "web": "https://www.youtube.com/@Senthilkumar/playlists"
+          },
+          "sources": [
+            "https://www.youtube.com/@Senthilkumar/playlists"
+          ]
+        },
+        {
+          "type": "work",
+          "title": "ARR Collectors",
+          "note": "Fan collectors' site",
+          "links": {
+            "web": "https://arrcollectors.com/"
+          },
+          "sources": [
+            "https://arrcollectors.com/"
+          ]
+        },
+        {
+          "type": "work",
+          "title": "Rahmaniac.com",
+          "note": "News, interviews, concerts and release updates",
+          "links": {
+            "web": "https://rahmaniac.com/"
+          },
+          "sources": [
+            "https://rahmaniac.com/"
+          ]
+        }
+      ]
+    }
+  ]
+}

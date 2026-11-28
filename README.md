@@ -35,6 +35,7 @@ The rest of this section is for editing the data yourself.
 | `04-noncreative.json` | Labels, foundations, music supervision, books, guest appearances |
 | `05-videos.json` | Video song performances |
 | `06-new-releases.json` | Releases the weekly bot found on Spotify, waiting to be filed into the files above |
+| `07-fans.json` | Fan sites, channels and collections (a `web` link and a one-line note each) |
 
 Each file is one section of the site, split into subsections that each hold a list of `items`.
 

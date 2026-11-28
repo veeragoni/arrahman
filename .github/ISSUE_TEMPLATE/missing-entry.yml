@@ -21,6 +21,7 @@ body:
         - Advertisement or ringtone
         - Stage musical
         - Video performance
+        - Fan site, channel or collection
         - Something else
     validations:
       required: true

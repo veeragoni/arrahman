@@ -486,7 +486,7 @@
         <div class="entry-top">
           <div class="entry-title">${highlight(title)}${noteHtml}</div>
           <div class="entry-year">${meta}</div>
-          ${renderSuggestEdit(title, '', item)}
+          ${suggestable(item.providers || subsectionProviders) ? renderSuggestEdit(title, '', item) : ''}
         </div>
         ${renderCredits(director, credits)}
         <div class="entry-actions">
@@ -612,6 +612,13 @@
 
   // A small pencil on every album tile (every language row of a film):
   // opens the suggestion form with that album already identified.
+  // The suggest sheet only handles the music providers, so an entry that
+  // shows none of them (a fan site with just a web link) gets no pencil.
+  function suggestable(providerIds) {
+    const ids = providerIds || providerOrder;
+    return SUGGEST_PROVIDERS.some(provider => ids.indexOf(provider.key) !== -1);
+  }
+
   // Albums the suggest sheet can be opened for; tiles point at them by index.
   const suggestStore = [];
   function registerSuggestion(item) {
@@ -820,7 +827,8 @@
     sections.forEach(section => {
       const sectionTotal = countSectionEntries(section);
       categoryCounts.set(section.id, sectionTotal);
-      total += sectionTotal;
+      // Fan sites are pointers to other people's collections, not works.
+      if (section.id !== 'fans') total += sectionTotal;
       (section.subsections || []).forEach(subsection => {
         subsectionCounts.set(subsection.id, subsection.items ? subsection.items.length : 0);
       });
