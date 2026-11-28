@@ -163,6 +163,8 @@ The automation scripts, all with `--dry-run` and `--help`:
 
 Deployment is [`pages.yml`](.github/workflows/pages.yml): on every push to `main` it builds, validates and publishes to GitHub Pages. The two Spotify values are repository secrets; without them the build still publishes, just without resolving new Spotify links.
 
+**GitHub Pages must be set to deploy from GitHub Actions** (repository Settings → Pages → Source: *GitHub Actions*). If it is set to *Deploy from a branch*, GitHub publishes the raw repository — which has no `dist/` — over the top of the real build, and the site shows "The archive could not load … HTTP 404". With the Actions source, a deployment replaces the site in one step: if a build, validation or deploy fails, the previous version stays live.
+
 Notes:
 
 - `dist/` is gitignored. A fresh clone needs `python3 scripts/build.py` once before the page will load locally.

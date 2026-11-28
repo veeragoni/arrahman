@@ -42,6 +42,27 @@ jobs:
         with:
           path: .
 
+      # A deployment replaces the site in one step, so if anything above
+      # fails the previous version simply stays live.
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      # Fail loudly if the published site cannot load its own data.
+      - name: Check the live site
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for path in "" "app.js" "dist/discography.json"; do
+            ok=""
+            for attempt in 1 2 3 4 5 6; do
+              code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "${SITE_URL}${path}?check=${GITHUB_RUN_ID}-${attempt}")
+              if [ "$code" = "200" ]; then ok=1; break; fi
+              sleep 10
+            done
+            if [ -z "$ok" ]; then
+              echo "::error::${SITE_URL}${path} returned HTTP ${code} after deployment"
+              exit 1
+            fi
+            echo "${SITE_URL}${path} -> 200"
+          done
