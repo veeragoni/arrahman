@@ -158,17 +158,23 @@ def validate_suggestion_form() -> None:
     app_js = (ROOT / "app.js").read_text(encoding="utf-8")
     require("template: 'add-link.yml'" in app_js, "app.js must open the add-link.yml issue form")
     prefilled = ("entry", "language", "section")
-    # Never pre-fill a field the visitor is meant to change: GitHub submits
-    # the pre-filled value instead of the edit, so the correction is lost.
     editable = ("release-date", "spotify", "apple-music", "youtube-music", "youtube")
     start = app_js.index("function suggestLinkUrl")
     builder = app_js[start:app_js.index("\n  }\n", start)]
     for field_id in prefilled + editable:
         require(re.search(rf"^\s+id: {field_id}$", form, re.MULTILINE), f"add-link.yml must keep the field id {field_id}")
+        require(f"'{field_id}'" in app_js or f" {field_id}:" in app_js, f"app.js must know the form field {field_id}")
     for field_id in prefilled:
         require(re.search(rf"\b{field_id}:", builder), f"app.js must pre-fill the {field_id} field")
-    for field_id in editable:
-        require(not re.search(rf"['\s]{field_id}'?:", builder), f"app.js must not pre-fill the editable {field_id} field")
+    # The form is only ever sent what the visitor typed in the site's
+    # suggest sheet. Sending an album's existing links would invite edits
+    # on GitHub's form, and GitHub submits a pre-filled value instead of an
+    # edit typed over it — the correction is silently lost.
+    require("item.links" not in builder and "item.date" not in builder,
+            "app.js must not pre-fill the issue form with an album's existing links or date")
+    html = INDEX_HTML.read_text(encoding="utf-8")
+    for element_id in ("suggest-sheet", "suggest-fields", "suggest-paste", "suggest-date", "suggest-go"):
+        require(f'id="{element_id}"' in html, f"index.html must include the suggest sheet element #{element_id}")
     for label in ("Entry", "Language", "Section", "Release date", "Spotify link", "Apple Music link",
                   "YouTube Music link", "YouTube link", "Source or notes"):
         require(f"label: {label}\n" in form, f"add-link.yml must keep the field label {label!r}")

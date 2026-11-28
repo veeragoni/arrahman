@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping! The first three fields say which album this is — leave them as they are.
-        Then fill in **only what you want to add or change**. Anything you leave empty stays as it is on the site, and a link you enter replaces the current one.
+        Thanks for helping! If you came here from the site, everything you entered is already filled in below — just press **Create** / **Submit new issue**.
+        Otherwise: the first three fields say which album this is; then fill in **only what you want to add or change**. Anything left empty stays as it is on the site, and a link you enter replaces the current one.
         One album per suggestion. For films, please link the **album**, not a single song.
         A new link that checks out is published automatically; corrections are reviewed first.
   - type: input

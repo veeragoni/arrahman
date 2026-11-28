@@ -85,11 +85,12 @@
     if (!empty) return;
     const title = empty.querySelector('.empty-title');
     const detail = title ? title.nextElementSibling : null;
-    if (title) title.textContent = 'Discography data could not load.';
+    if (title) title.textContent = 'The archive could not load.';
     if (detail) {
+      const reason = error && error.message ? ` (${error.message})` : '';
       detail.textContent = window.location.protocol === 'file:'
         ? 'Serve this folder with python3 -m http.server 8000, then open http://localhost:8000.'
-        : 'Refresh the page or check that dist/discography.json is published.';
+        : `Check your connection and reload the page.${reason}`;
     }
     empty.classList.add('show');
   }
@@ -390,7 +391,7 @@
       return `<div class="entry-version" data-language="${escapeHtml(languageKey(versionLanguage))}" data-year="${escapeHtml(versionYear)}" data-search="${escapeHtml(versionSearch)}">
         <span class="lang ${escapeHtml(langClass(versionLanguage))}">${escapeHtml(versionLanguage)}</span>
         <span class="version-title${title === primaryTitle ? ' same-title' : ''}">${highlight(title)}</span>
-        <span class="version-actions">${renderProviderLinks(filmProviderQuery(title, version.language), version.links, version.providers || film.providers || subsectionProviders)}${renderSuggestEdit(title, version.language || '')}</span>
+        <span class="version-actions">${renderProviderLinks(filmProviderQuery(title, version.language), version.links, version.providers || film.providers || subsectionProviders)}${renderSuggestEdit(title, version.language || '', version)}</span>
       </div>`;
     }).join('');
 
@@ -431,7 +432,7 @@
         <div class="entry-top">
           <div class="entry-title">${highlight(title)}${noteHtml}</div>
           <div class="entry-year">${meta}</div>
-          ${renderSuggestEdit(title, '')}
+          ${renderSuggestEdit(title, '', item)}
         </div>
         ${renderCredits(director, credits)}
         <div class="entry-actions">
@@ -523,20 +524,29 @@
   // so adding a link takes a paste and a click, not a JSON edit.
   const REPO_URL = 'https://github.com/veeragoni/arrahman';
 
-  function suggestLinkUrl(item) {
+  // The four link fields of the suggestion form: form field id, key in the
+  // source data, display name, and the hosts whose links belong there.
+  const SUGGEST_PROVIDERS = [
+    { field: 'spotify', key: 'spotify', name: 'Spotify', hosts: ['open.spotify.com'] },
+    { field: 'apple-music', key: 'appleMusic', name: 'Apple Music', hosts: ['music.apple.com'] },
+    { field: 'youtube-music', key: 'youtubeMusic', name: 'YouTube Music', hosts: ['music.youtube.com'] },
+    { field: 'youtube', key: 'youtube', name: 'YouTube', hosts: ['www.youtube.com', 'youtube.com', 'm.youtube.com', 'youtu.be'] },
+  ];
+
+  // The GitHub issue form for one album. Keys are the field ids of
+  // .github/ISSUE_TEMPLATE/add-link.yml. ``changes`` holds only what the
+  // visitor entered in the suggest sheet on this site. The album's existing
+  // links are never sent: GitHub submits a pre-filled value instead of an
+  // edit typed over it, so a correction made on GitHub's form is lost.
+  function suggestLinkUrl(item, changes) {
     const label = item.label || '';
-    // Keys are the field ids of .github/ISSUE_TEMPLATE/add-link.yml. Only
-    // the fields that identify the album are filled in. The link and date
-    // fields are deliberately left empty: GitHub submitted the pre-filled
-    // value instead of what the visitor typed whenever a pre-filled field
-    // was changed, so a correction silently arrived as "no change".
-    const params = new URLSearchParams({
+    const params = new URLSearchParams(Object.assign({
       template: 'add-link.yml',
       title: `Suggestion: ${label}${item.language ? ` (${item.language})` : ''}`,
       entry: label,
       language: item.language || '',
       section: [item.category, item.subsection].filter(Boolean).join(' / '),
-    });
+    }, changes || {}));
     // Leave empty fields out so the form shows its placeholders.
     Array.from(params.keys()).forEach(key => { if (!params.get(key)) params.delete(key); });
     return `${REPO_URL}/issues/new?${params.toString()}`;
@@ -548,15 +558,25 @@
 
   // A small pencil on every album tile (every language row of a film):
   // opens the suggestion form with that album already identified.
-  function renderSuggestEdit(label, language) {
-    const url = suggestLinkUrl({
+  // Albums the suggest sheet can be opened for; tiles point at them by index.
+  const suggestStore = [];
+  function registerSuggestion(item) {
+    suggestStore.push(item);
+    return suggestStore.length - 1;
+  }
+
+  function renderSuggestEdit(label, language, target) {
+    const item = {
       label,
       language,
       category: renderContext.category,
       subsection: renderContext.subsection,
-    });
+      date: target.date || '',
+      links: target.links || {},
+    };
     const name = label + (language ? ` (${language})` : '');
-    return `<a class="entry-edit" href="${escapeHtml(url)}" target="_blank" rel="noopener" aria-label="Suggest a link or fix for ${escapeHtml(name)}" title="Suggest a link or fix">${EDIT_ICON}</a>`;
+    // The link still works without the sheet (it opens the bare form).
+    return `<a class="entry-edit" data-suggest="${registerSuggestion(item)}" href="${escapeHtml(suggestLinkUrl(item))}" target="_blank" rel="noopener" aria-label="Suggest a link or fix for ${escapeHtml(name)}" title="Suggest a link or fix">${EDIT_ICON}</a>`;
   }
 
   function renderQualityItem(item, kind) {
@@ -575,7 +595,7 @@
       </div>
       <div class="entry-note">${escapeHtml(context)}</div>
       ${missing}
-      <a class="suggest-link" href="${escapeHtml(suggestLinkUrl(item))}" target="_blank" rel="noopener">${kind === 'links' ? 'Suggest a link' : 'Suggest a source'}</a>
+      <a class="suggest-link" data-suggest="${registerSuggestion(item)}" href="${escapeHtml(suggestLinkUrl(item))}" target="_blank" rel="noopener">${kind === 'links' ? 'Suggest a link' : 'Suggest a source'}</a>
     </div>`;
   }
 
@@ -1142,6 +1162,122 @@
   });
   sheetYears.addEventListener('change', () => setYear(sheetYears.value));
 
+  // ---------- Suggest sheet ----------
+  // The pencil on a tile opens this sheet: the album's current links, a
+  // field per provider and a Paste button. Editing happens here, on our own
+  // page; GitHub then only receives finished values and a tap on Submit.
+  const suggestSheet = document.getElementById('suggest-sheet');
+  const suggestFields = document.getElementById('suggest-fields');
+  const suggestDate = document.getElementById('suggest-date');
+  const suggestGo = document.getElementById('suggest-go');
+  const suggestHint = document.getElementById('suggest-hint');
+  let suggestItem = null;
+
+  suggestFields.innerHTML = SUGGEST_PROVIDERS.map(provider => `
+    <div class="suggest-field">
+      <label class="suggest-name" for="suggest-${provider.field}">${provider.name}</label>
+      <div class="suggest-current" data-current="${provider.field}"></div>
+      <input class="suggest-input" id="suggest-${provider.field}" data-field="${provider.field}" type="url" inputmode="url"
+        autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Paste a ${provider.name} link">
+    </div>`).join('');
+
+  function providerForUrl(url) {
+    let host = '';
+    try { host = new URL(url).hostname.toLowerCase(); } catch (error) { return null; }
+    return SUGGEST_PROVIDERS.find(provider => provider.hosts.indexOf(host) !== -1) || null;
+  }
+
+  function suggestChanges() {
+    const changes = {};
+    suggestFields.querySelectorAll('.suggest-input').forEach(input => {
+      const value = input.value.trim();
+      if (value) changes[input.getAttribute('data-field')] = value;
+    });
+    const date = suggestDate.value.trim();
+    if (date && suggestItem && date !== (suggestItem.date || '')) changes['release-date'] = date;
+    return changes;
+  }
+
+  function syncSuggestGo() {
+    const changes = suggestChanges();
+    const ready = Object.keys(changes).length > 0;
+    suggestGo.href = suggestItem ? suggestLinkUrl(suggestItem, changes) : '#';
+    suggestGo.classList.toggle('disabled', !ready);
+    suggestGo.setAttribute('aria-disabled', ready ? 'false' : 'true');
+  }
+
+  function openSuggest(item) {
+    suggestItem = item;
+    document.getElementById('suggest-album').textContent =
+      item.label + (item.language ? ` · ${item.language}` : '');
+    SUGGEST_PROVIDERS.forEach(provider => {
+      const current = (item.links || {})[provider.key] || '';
+      const box = suggestFields.querySelector(`[data-current="${provider.field}"]`);
+      box.innerHTML = current
+        ? `Now: <a href="${escapeHtml(current)}" target="_blank" rel="noopener">${escapeHtml(current.replace(/^https?:\/\//, ''))}</a>`
+        : 'No link yet';
+      const input = document.getElementById(`suggest-${provider.field}`);
+      input.value = '';
+      input.placeholder = current ? `Paste a ${provider.name} link to replace it` : `Paste a ${provider.name} link`;
+    });
+    suggestDate.value = item.date || '';
+    suggestHint.textContent = '';
+    syncSuggestGo();
+    if (typeof suggestSheet.showModal === 'function') suggestSheet.showModal();
+    else suggestSheet.setAttribute('open', '');
+  }
+
+  // Read the clipboard and put the link in the field of the provider it
+  // belongs to. Browsers ask the visitor to allow this the first time.
+  document.getElementById('suggest-paste').addEventListener('click', async () => {
+    let text = '';
+    try {
+      text = await navigator.clipboard.readText();
+    } catch (error) {
+      suggestHint.textContent = 'Could not read the clipboard here. Tap a field and paste into it instead.';
+      return;
+    }
+    const url = (text.match(/https?:\/\/\S+/) || [''])[0];
+    const provider = url && providerForUrl(url);
+    if (!provider) {
+      suggestHint.textContent = url
+        ? 'That link is not from Spotify, Apple Music or YouTube.'
+        : 'There is no link on the clipboard. Copy the album link first.';
+      return;
+    }
+    const input = document.getElementById(`suggest-${provider.field}`);
+    input.value = url;
+    input.classList.add('filled');
+    setTimeout(() => input.classList.remove('filled'), 900);
+    suggestHint.textContent = `Added as the ${provider.name} link.`;
+    syncSuggestGo();
+  });
+
+  suggestSheet.addEventListener('input', () => {
+    suggestHint.textContent = '';
+    syncSuggestGo();
+  });
+  suggestGo.addEventListener('click', (e) => {
+    if (suggestGo.classList.contains('disabled')) {
+      e.preventDefault();
+      suggestHint.textContent = 'Add at least one link, or change the date.';
+      return;
+    }
+    // The link opens GitHub in a new tab; close the sheet behind it.
+    setTimeout(() => suggestSheet.close(), 0);
+  });
+  document.getElementById('suggest-cancel').addEventListener('click', () => suggestSheet.close());
+  suggestSheet.addEventListener('click', (e) => { if (e.target === suggestSheet) suggestSheet.close(); });
+
+  main.addEventListener('click', (e) => {
+    const trigger = e.target.closest('[data-suggest]');
+    if (!trigger || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const item = suggestStore[trigger.getAttribute('data-suggest')];
+    if (!item) return;
+    e.preventDefault();
+    openSuggest(item);
+  });
+
   // Drag the grabber down to dismiss.
   const sheetHandle = document.getElementById('sheet-handle');
   let dragStartY = null;
@@ -1291,10 +1427,43 @@
     });
   }
 
+  // ---------- Self-repair ----------
+  // The page, the script and the data are fetched separately, and the
+  // service worker may answer one of them from its cache while another
+  // comes fresh from the network (a slow connection, or a deploy landing
+  // mid-load). A newer script on an older page then fails to start. When
+  // start-up fails, throw the cached copies away and reload once, so
+  // everything is fetched together; only if that fails too is the error
+  // shown.
+  const REPAIR_FLAG = 'arr-repair-attempted';
+
+  async function repairAndReload() {
+    let attempted = true;
+    try {
+      attempted = sessionStorage.getItem(REPAIR_FLAG) === '1';
+      sessionStorage.setItem(REPAIR_FLAG, '1');
+    } catch (error) {
+      // No session storage: cannot guard against a reload loop, so don't.
+    }
+    if (attempted || !/^https?:$/.test(location.protocol) || navigator.onLine === false) return false;
+    try {
+      if (window.caches) {
+        const keys = await caches.keys();
+        await Promise.all(keys.filter(key => key.indexOf('arr-shell') === 0).map(key => caches.delete(key)));
+      }
+    } catch (error) {
+      // Reload regardless; the network copy is what we are after.
+    }
+    window.location.reload();
+    return true;
+  }
+
   async function start() {
     try {
       mount(await loadDiscography());
+      try { sessionStorage.removeItem(REPAIR_FLAG); } catch (error) { /* nothing to clear */ }
     } catch (error) {
+      if (await repairAndReload()) return;
       showDataError(error);
     }
   }

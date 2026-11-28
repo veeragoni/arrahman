@@ -1350,6 +1350,106 @@
 
   .sheet-primary:active { background: var(--accent-bright); }
 
+  /* ----- Suggest sheet ----- */
+  .suggest-head { padding-top: 10px; }
+
+  .suggest-album {
+    margin: 0 4px 14px;
+    font-family: var(--display);
+    font-size: 20px;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+
+  .suggest-paste {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 48px;
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    background: rgba(212, 165, 116, 0.14);
+    color: var(--accent-bright);
+    font-family: var(--body);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .suggest-paste svg { width: 20px; height: 20px; }
+  .suggest-paste:active { background: rgba(212, 165, 116, 0.24); }
+
+  .suggest-hint {
+    min-height: 20px;
+    margin: 8px 4px 10px;
+    color: var(--ink-dim);
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .suggest-field { margin-bottom: 16px; }
+
+  .suggest-name {
+    display: block;
+    margin: 0 4px 4px;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .suggest-current {
+    margin: 0 4px 6px;
+    color: var(--ink-faint);
+    font-size: 12px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .suggest-current a { color: var(--ink-dim); }
+
+  /* 16px text keeps iOS from zooming the page when a field is focused. */
+  .suggest-input {
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background: rgba(236, 234, 215, 0.08);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s ease, background 0.4s ease;
+  }
+
+  .suggest-input::placeholder { color: var(--ink-faint); }
+  .suggest-input:focus { border-color: var(--accent); }
+  .suggest-input.filled { background: rgba(212, 165, 116, 0.3); }
+
+  .suggest-go {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+  }
+
+  .suggest-go.disabled { opacity: 0.45; }
+
+  .suggest-foot-note {
+    margin: 8px 0 0;
+    color: var(--ink-faint);
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .suggest-paste:focus-visible,
+  .suggest-go:focus-visible {
+    outline: 2px solid var(--accent-bright);
+    outline-offset: 2px;
+  }
+
   .sheet-chip:focus-visible,
   .sheet-row:focus-visible,
   .sheet-text-btn:focus-visible,
@@ -1654,6 +1754,32 @@
   </div>
   <footer class="sheet-foot">
     <button class="sheet-primary" id="sheet-show" type="button">Show all entries</button>
+  </footer>
+</dialog>
+
+<!-- ===== SUGGEST SHEET ===== -->
+<dialog class="sheet" id="suggest-sheet" aria-labelledby="suggest-title">
+  <header class="sheet-head suggest-head">
+    <button class="sheet-text-btn" id="suggest-cancel" type="button">Cancel</button>
+    <h2 class="sheet-title" id="suggest-title">Suggest a fix</h2>
+    <span></span>
+  </header>
+  <div class="sheet-body" tabindex="-1" autofocus>
+    <p class="suggest-album" id="suggest-album"></p>
+    <button class="suggest-paste" id="suggest-paste" type="button">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="10" height="13" rx="2"/><path d="M8 4V3h4v1"/></svg>
+      Paste link from clipboard
+    </button>
+    <p class="suggest-hint" id="suggest-hint" role="status" aria-live="polite"></p>
+    <div id="suggest-fields"><!-- populated by JS --></div>
+    <div class="suggest-field">
+      <label class="suggest-name" for="suggest-date">Release date</label>
+      <input class="suggest-input" id="suggest-date" type="text" inputmode="numeric" autocomplete="off" placeholder="DD-MM-YYYY">
+    </div>
+  </div>
+  <footer class="sheet-foot">
+    <a class="sheet-primary suggest-go disabled" id="suggest-go" href="#" target="_blank" rel="noopener" aria-disabled="true">Continue on GitHub</a>
+    <p class="suggest-foot-note">Opens a form with your changes filled in. Just press Submit there.</p>
   </footer>
 </dialog>
 
