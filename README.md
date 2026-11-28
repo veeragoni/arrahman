@@ -334,7 +334,10 @@ Sync the film list from Wikipedia. The [A. R. Rahman discography](https://en.wik
 2. **Reconciliation** against `data/source/01-films.json`:
    - a film waiting under Forthcoming, Announced, or No Latest Updates that Wikipedia now lists as released moves to **Films**, keeping any links, date, note, and sources it had;
    - a released film with no curated entry is added to **Films**, with one version per language from the soundtrack matrix;
-   - an unreleased film with no curated entry is added to **Forthcoming**.
+   - an unreleased film with no curated entry is added to **Forthcoming**;
+   - a Films or Forthcoming entry without a release date gets one from the film's own Wikipedia article (the latest full date in the infobox, i.e. the general release rather than a festival premiere). Existing dates are never changed.
+
+The site orders every list by release date, newest first, so an entry without a date sinks to the bottom of its year; that is why the date lookup matters. New films are also inserted into the source file at their year rather than appended.
 
 Titles are matched loosely (transliteration, spacing, subtitles, `Part 1` / `: I` numbering), so `Pudhiya Mugam` is recognised as the curated `Puthiya Mugam`. Released films older than last year that still match nothing are printed for manual review instead of being added, because for old titles a spelling the matcher missed is far likelier than a missing film; pass `--min-year` to widen that.
 

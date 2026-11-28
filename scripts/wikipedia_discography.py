@@ -14,7 +14,9 @@ them. This script closes that gap in two steps:
    - a film waiting under Forthcoming / Announced / No Updates that Wikipedia
      now lists as released moves to Films, keeping any links it had;
    - a released film with no curated entry is added to Films;
-   - an unreleased film with no curated entry is added to Forthcoming.
+   - an unreleased film with no curated entry is added to Forthcoming;
+   - films without a release date get one from their own Wikipedia article,
+     which is what the site sorts by.
    Films is the subsection the provider backfills in discover_albums.py
    search, and they take the newest link-less entries first.
 
@@ -479,6 +481,74 @@ def fetch_article(page=WIKIPEDIA_PAGE, timeout=30):
     return parsed.get("text", ""), parsed.get("revid")
 
 
+FILM_DATE_TEMPLATE = re.compile(r"\{\{\s*(?:film|start)[ _]date\s*\|([^{}]*)\}\}", re.IGNORECASE)
+RELEASED_FIELD = re.compile(r"^\s*\|\s*(?:released|release_date)\s*=(.*(?:\n(?!\s*[|}]).*)*)", re.IGNORECASE | re.MULTILINE)
+
+
+def parse_film_release_date(wikitext):
+    """General release date ("dd-mm-yyyy") from a film article's infobox.
+
+    ``{{Film date|2026|10|27|Academy Museum|2026|11|05|India|df=y}}`` lists a
+    premiere before the general release, so the latest complete date wins.
+    Returns "" when the infobox has no full date."""
+    field = RELEASED_FIELD.search(wikitext or "")
+    if not field:
+        return ""
+    dates = []
+    for template in FILM_DATE_TEMPLATE.finditer(field.group(1)):
+        numbers = []
+        for part in template.group(1).split("|"):
+            part = part.strip()
+            if part.isdigit():
+                numbers.append(int(part))
+                if len(numbers) == 3:
+                    try:
+                        dates.append(date(*numbers))
+                    except ValueError:
+                        pass
+                    numbers = []
+            else:
+                numbers = []
+    return max(dates).strftime("%d-%m-%Y") if dates else ""
+
+
+def fetch_release_dates(pages, timeout=30):
+    """{page: "dd-mm-yyyy"} for the film articles that state a release date.
+    ``pages`` are article names or plain titles; redirects are followed."""
+    results = {}
+    pages = list(dict.fromkeys(page for page in pages if page))
+    for start in range(0, len(pages), 50):
+        batch = pages[start:start + 50]
+        params = urllib.parse.urlencode({
+            "action": "query",
+            "prop": "revisions",
+            "rvprop": "content",
+            "rvslots": "main",
+            "rvsection": 0,
+            "redirects": 1,
+            "format": "json",
+            "formatversion": 2,
+            "titles": "|".join(batch),
+        })
+        request = urllib.request.Request(f"{WIKIPEDIA_API}?{params}", headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            query = json.loads(response.read().decode("utf-8")).get("query", {})
+        resolved = {page: page for page in batch}
+        for step in ("normalized", "redirects"):
+            mapping = {item["from"]: item["to"] for item in query.get(step, [])}
+            resolved = {page: mapping.get(target, target) for page, target in resolved.items()}
+        dates = {}
+        for page in query.get("pages", []):
+            revisions = page.get("revisions") or []
+            if revisions:
+                content = ((revisions[0].get("slots") or {}).get("main") or {}).get("content", "")
+                dates[page.get("title", "")] = parse_film_release_date(content)
+        for page, target in resolved.items():
+            if dates.get(target):
+                results[page] = dates[target]
+    return results
+
+
 def load_snapshot(path=SNAPSHOT_PATH):
     if not path.exists():
         return {}
@@ -750,15 +820,14 @@ def forthcoming_item(entry):
 def graduated_film_item(entry, pending_item, sections=()):
     """A Films entry for a film that was waiting in a pending subsection.
     Whatever the pending entry already carried (a pre-release single's
-    links, its date, its citations, a hand-written note) moves onto the
-    film's first language version."""
+    links, its citations, a hand-written note) moves onto the film's first
+    language version. Its date does not: that is the single's date, and the
+    film's own release date is filled in by backfill_release_dates."""
     note = " · ".join(part for part in (pending_item.get("note", ""), GRADUATED_NOTE) if part)
     item = film_item(entry, sections, note=note)
     first = item["versions"][0]
     if pending_item.get("links"):
         first["links"] = dict(pending_item["links"])
-    if pending_item.get("date"):
-        first["date"] = pending_item["date"]
     for source in pending_item.get("sources", []):
         if source not in first["sources"]:
             first["sources"].append(source)
@@ -846,11 +915,11 @@ def apply_plan(plan, sections, source_dir=SOURCE_DIR, dry_run=False):
             file=sys.stderr,
         )
         pending["items"] = [other for other in pending["items"] if other is not item]
-        films_main["items"].append(graduated_film_item(entry, item, sections))
+        insert_film(films_main["items"], graduated_film_item(entry, item, sections))
         changed += 1
     for entry in plan["films"]:
         print(f"  + [{FILMS_MAIN_SUBSECTION_ID}] {entry['title']} ({entry['year']})", file=sys.stderr)
-        films_main["items"].append(film_item(entry, sections))
+        insert_film(films_main["items"], film_item(entry, sections))
         changed += 1
     for entry in plan["forthcoming"]:
         year = entry.get("year") or entry.get("yearText") or "?"
@@ -863,8 +932,90 @@ def apply_plan(plan, sections, source_dir=SOURCE_DIR, dry_run=False):
     return changed
 
 
+def insert_film(items, item):
+    """Insert a film where its year belongs. The Films list is kept in
+    chronological order in the source file; the site re-sorts by exact
+    release date when rendering."""
+    year = int(item.get("year") or 0)
+    index = len(items)
+    while index > 0 and int(items[index - 1].get("year") or 0) > year:
+        index -= 1
+    items.insert(index, item)
+
+
+def release_date_targets(sections, category, today=None):
+    """[(target, page, entry, linked)] for curated films that have no release
+    date but do have a Wikipedia row to look one up from. ``target`` is the
+    source dict that receives the date: a Films version or a Forthcoming
+    item."""
+    subsections = {s.get("id"): s for s in category.get("subsections", [])}
+    undated = []
+    for item in subsections.get(FILMS_MAIN_SUBSECTION_ID, {}).get("items", []):
+        for version in item.get("versions", []):
+            if not version.get("date"):
+                undated.append((version, version.get("title", ""), item.get("year")))
+    for item in subsections.get(FORTHCOMING_SUBSECTION_ID, {}).get("items", []):
+        if not item.get("date"):
+            undated.append((item, item.get("title", ""), None))
+
+    targets = []
+    for target, title, year in undated:
+        for section in sections:
+            if section.get("kind") not in {"film", "film-upcoming"}:
+                continue
+            entry = next(
+                (
+                    entry for entry in section.get("entries", [])
+                    if not (year and entry.get("year") and abs(int(year) - int(entry["year"])) > 2)
+                    and any(titles_match(name, title) for name in entry_names(entry))
+                ),
+                None,
+            )
+            if entry:
+                linked = bool(entry.get("article"))
+                targets.append((target, entry.get("article") or entry["title"], entry, linked))
+                break
+    return targets
+
+
+def release_date_plausible(release_date, entry, linked):
+    """Guard against a same-named article: the date must agree with the year
+    in the discography table. A row without an article link is looked up by
+    its bare title, so it must state a year and match it exactly."""
+    year = int(release_date[-4:])
+    if not entry.get("year"):
+        return linked
+    return abs(year - int(entry["year"])) <= (1 if linked else 0)
+
+
+def backfill_release_dates(sections, source_dir=SOURCE_DIR, dry_run=False, fetch=fetch_release_dates):
+    """Fill missing release dates on Films and Forthcoming entries from the
+    film's own Wikipedia article, so the site can order them by release day
+    instead of dropping them to the bottom of their year. Existing dates are
+    never changed. Returns the number of dates set."""
+    path, category = build.find_source_category(source_dir, FILMS_CATEGORY_ID)
+    if not path or not category:
+        return 0
+    targets = release_date_targets(sections, category)
+    if not targets:
+        return 0
+    dates = fetch([page for _, page, _, _ in targets])
+    written = 0
+    for target, page, entry, linked in targets:
+        release_date = dates.get(page, "")
+        if not release_date or not release_date_plausible(release_date, entry, linked):
+            continue
+        print(f"  release date {release_date}: {target.get('title', '')}", file=sys.stderr)
+        target["date"] = release_date
+        written += 1
+    if written and not dry_run:
+        path.write_text(json.dumps(category, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Wikipedia sync: set {written} of {len(targets)} missing release dates.", file=sys.stderr)
+    return written
+
+
 def sync(html, revid, dry_run=False, extract_only=False, min_year=None, today=None,
-         snapshot_path=SNAPSHOT_PATH, source_dir=SOURCE_DIR):
+         snapshot_path=SNAPSHOT_PATH, source_dir=SOURCE_DIR, fetch_dates=True):
     """Extract, snapshot and reconcile. Returns the number of source entries
     added or moved."""
     sections = extract_discography(html)
@@ -903,6 +1054,11 @@ def sync(html, revid, dry_run=False, extract_only=False, min_year=None, today=No
             file=sys.stderr,
         )
     changed = apply_plan(plan, sections, source_dir=source_dir, dry_run=dry_run)
+    if fetch_dates and not dry_run:
+        try:
+            changed += backfill_release_dates(sections, source_dir=source_dir)
+        except OSError as exc:
+            print(f"  WARNING: release date lookup failed: {exc}", file=sys.stderr)
     print(
         f"Wikipedia sync: {'would change' if dry_run else 'changed'} {changed} source entries "
         f"({len(plan['graduations'])} released from pending, {len(plan['films'])} new films, "
@@ -927,7 +1083,8 @@ def main():
         html, revid = args.html_file.read_text(encoding="utf-8"), None
     else:
         html, revid = fetch_article()
-    sync(html, revid, dry_run=args.dry_run, extract_only=args.extract_only, min_year=args.min_year)
+    sync(html, revid, dry_run=args.dry_run, extract_only=args.extract_only, min_year=args.min_year,
+         fetch_dates=not args.html_file)
     return 0
 
 

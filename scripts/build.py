@@ -73,6 +73,9 @@ COMMON_TITLE_TOKENS = {
     "and", "feat", "film", "from", "movie", "music", "original", "picture",
     "score", "single", "song", "songs", "soundtrack", "the", "version", "with",
     "hindi", "kannada", "malayalam", "marathi", "tamil", "telugu",
+    # Sequel markers: Wikipedia titles a film "Ramayana: Part 1" while its
+    # albums are just "Ramayana (Original Motion Picture Soundtrack)".
+    "part", "chapter",
 }
 SPOTIFY_LANGUAGE_ALIASES = {
     "tamil": {"tamil", "tamizh", "thamizh", "thamizha"},
@@ -189,6 +192,23 @@ def title_tokens(label):
         for token in normalize_search_text(label).split()
         if len(token) >= 3 and token not in COMMON_TITLE_TOKENS
     ]
+
+
+SEQUEL_SUFFIX_PATTERN = re.compile(r"\s+(?:part|chapter)\s+(?:\d+|one|two|three|i{1,3})$")
+
+
+def label_in_name(label, name):
+    """True when an album name contains the entry's title, with or without
+    a trailing sequel marker ("Ramayana: Part 1" is found in "Ramayana
+    (Original Motion Picture Soundtrack)")."""
+    normalized_label = normalize_search_text(label)
+    normalized_name = normalize_search_text(name)
+    if not normalized_label:
+        return False
+    if normalized_label in normalized_name:
+        return True
+    base = SEQUEL_SUFFIX_PATTERN.sub("", normalized_label)
+    return base != normalized_label and len(base) >= 4 and base in normalized_name
 
 
 def title_token_match_score(label, haystack):
@@ -308,7 +328,7 @@ def spotify_album_score(subject, album):
     normalized_name = normalize_search_text(name)
     normalized_haystack = normalize_search_text(haystack)
     normalized_label = normalize_search_text(subject.get("label", ""))
-    if normalized_label and normalized_label in normalized_name:
+    if label_in_name(subject.get("label", ""), name):
         score += 50
     if "rahman" in normalized_haystack:
         score += 30

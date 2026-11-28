@@ -3286,6 +3286,21 @@
         },
         {
           "type": "film",
+          "year": 2021,
+          "note": "Listed as released on Wikipedia",
+          "versions": [
+            {
+              "language": "Other",
+              "title": "No Land's Man",
+              "sources": [
+                "https://en.wikipedia.org/wiki/No_Land%27s_Man"
+              ],
+              "date": "09-10-2021"
+            }
+          ]
+        },
+        {
+          "type": "film",
           "year": 2022,
           "versions": [
             {
@@ -4170,20 +4185,6 @@
         },
         {
           "type": "film",
-          "year": 2021,
-          "note": "Listed as released on Wikipedia",
-          "versions": [
-            {
-              "language": "Other",
-              "title": "No Land's Man",
-              "sources": [
-                "https://en.wikipedia.org/wiki/No_Land%27s_Man"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "film",
           "year": 2026,
           "note": "Listed as released on Wikipedia",
           "versions": [
@@ -4198,21 +4199,63 @@
                 "spotify": "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna",
                 "appleMusic": "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514"
               },
-              "date": "22-07-2026"
+              "date": "14-08-2026"
             }
           ]
         },
         {
           "type": "film",
           "year": 2026,
-          "note": "Nitesh Tiwari + Hans Zimmer · 2026 · Listed as released on Wikipedia",
+          "note": "Nitesh Tiwari + Hans Zimmer",
           "versions": [
             {
               "language": "Hindi",
               "title": "Ramayana: Part 1",
-              "sources": [
-                "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
-              ]
+              "date": "05-11-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/5IlDk38rZZ5AOuomqtaxAJ",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_rV5VAlzAHFb",
+                "appleMusic": "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-hindi/6825357149"
+              }
+            },
+            {
+              "language": "Tamil",
+              "title": "Ramayana: Part 1",
+              "date": "05-11-2026",
+              "links": {
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_WtZmBdWHFnl",
+                "appleMusic": "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-tamil/6825356118"
+              }
+            },
+            {
+              "language": "Telugu",
+              "title": "Ramayana: Part 1",
+              "date": "05-11-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/2RsRAWf3Ow8EicOEODHrGF",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_knHwu1ZGSMN",
+                "appleMusic": "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-telugu/6825356567"
+              }
+            },
+            {
+              "language": "Kannada",
+              "title": "Ramayana: Part 1",
+              "date": "05-11-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/27vH6KCcCPlZSUUxhn45rt",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_mJcY492WdW6",
+                "appleMusic": "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-kannada-ep/6825355061"
+              }
+            },
+            {
+              "language": "Malayalam",
+              "title": "Ramayana: Part 1",
+              "date": "05-11-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/0aFwi1dpMh4laxFODR26S8",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_ygdeanYGOPd",
+                "appleMusic": "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-malayalam/6825354771"
+              }
             }
           ]
         }
@@ -4694,7 +4737,8 @@
           "sources": [
             "https://en.wikipedia.org/wiki/Inji_Vellam"
           ],
-          "year": 2027
+          "year": 2027,
+          "date": "29-01-2027"
         },
         {
           "type": "work",

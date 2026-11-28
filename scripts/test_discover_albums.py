@@ -598,6 +598,32 @@ class GraduateForthcomingTests(unittest.TestCase):
         self.assertEqual([label for label, _ in labels], ["Peddi"])
 
 
+class SequelTitleMatchTests(unittest.TestCase):
+    def subject(self, language):
+        return {"label": "Ramayana: Part 1", "language": language, "year": 2026, "versionYear": 2026,
+                "categoryId": "films", "type": "filmVersion"}
+
+    def test_album_without_the_sequel_marker_is_accepted(self) -> None:
+        telugu = {"title": "“Namit Malhotra’s Ramayana” (Telugu)", "subtitle": "EP • A.R. Rahman • 2026",
+                  "url": "https://music.youtube.com/browse/MPREb_te"}
+        tamil = {"title": "“Namit Malhotra’s Ramayana” (Tamil)", "subtitle": "EP • A.R. Rahman • 2026",
+                 "url": "https://music.youtube.com/browse/MPREb_ta"}
+        self.assertEqual(discover_albums.pick_ytmusic_link(self.subject("Telugu"), [tamil, telugu]), telugu["url"])
+        apple = {"wrapperType": "collection", "artistName": "A.R. Rahman & Rakendu Mouli",
+                 "collectionName": "Ramayana (Original Motion Picture Soundtrack) - Telugu",
+                 "releaseDate": "2026-10-21T07:00:00Z",
+                 "collectionViewUrl": "https://music.apple.com/in/album/ramayana-telugu/1?uo=4"}
+        self.assertEqual(
+            discover_albums.pick_apple_term_search_link(self.subject("Telugu"), [apple]),
+            "https://music.apple.com/in/album/ramayana-telugu/1",
+        )
+
+    def test_sequel_marker_is_only_dropped_at_the_end(self) -> None:
+        self.assertTrue(discover_albums.build.label_in_name("Ramayana: Part 1", "Namit Malhotra's Ramayana [HINDI]"))
+        self.assertFalse(discover_albums.build.label_in_name("Part 1", "Some Album Part 2"))
+        self.assertFalse(discover_albums.build.label_in_name("Gandhi Talks", "Gandhi"))
+
+
 class BackfillOrderTests(unittest.TestCase):
     def targets(self):
         return [

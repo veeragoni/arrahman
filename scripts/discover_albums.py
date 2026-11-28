@@ -176,8 +176,7 @@ def apple_candidate_score(subject, result):
     if score < 0:
         return -1
 
-    normalized_label = normalize_search_text(subject.get("label", ""))
-    if normalized_label and normalized_label in normalize_search_text(result.get("collectionName", "")):
+    if build.label_in_name(subject.get("label", ""), result.get("collectionName", "")):
         score += 40
     if any(term in normalized_haystack for term in ("soundtrack", "motion picture", "original score", "ost")):
         score += 15
@@ -259,8 +258,7 @@ def ytmusic_candidate_score(subject, album):
     if score < 0:
         return -1
 
-    normalized_label = normalize_search_text(subject.get("label", ""))
-    if normalized_label and normalized_label in normalize_search_text(album.get("title", "")):
+    if build.label_in_name(subject.get("label", ""), album.get("title", "")):
         score += 40
     if any(term in normalized_haystack for term in ("soundtrack", "motion picture", "original score", "ost")):
         score += 15

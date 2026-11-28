@@ -275,7 +275,6 @@ class ApplyTests(unittest.TestCase):
             "title": "Batwara 1947",
             "sources": ["https://en.wikipedia.org/wiki/Batwara_1947", "https://example.com/batwara"],
             "links": links,
-            "date": "22-07-2026",
         }])
         self.assertEqual(ramayana["versions"][0]["title"], "Ramayana: Part 1")
         self.assertEqual(ramayana["note"], "Nitesh Tiwari · Listed as released on Wikipedia")
@@ -314,6 +313,72 @@ class ApplyTests(unittest.TestCase):
         self.assertEqual(item["note"], "Dir. Nayla Al Khaja · Arabic · Auto-added from Wikipedia discography")
 
 
+class ReleaseDateTests(unittest.TestCase):
+    def test_latest_complete_date_is_the_general_release(self) -> None:
+        parse = wiki.parse_film_release_date
+        self.assertEqual(parse("| released = {{Film date|df=y|2026|08|14}}\n| runtime = 145"), "14-08-2026")
+        self.assertEqual(
+            parse("| released = {{Film date|2026|10|27|[[Academy Museum]]|2026|11|05|India|df=yes}}\n"),
+            "05-11-2026",
+        )
+        self.assertEqual(parse("| released = {{film date|df=y|2021|10|09|BIFF}}"), "09-10-2021")
+
+    def test_missing_or_partial_dates_yield_nothing(self) -> None:
+        parse = wiki.parse_film_release_date
+        self.assertEqual(parse("| released = {{Film date|2027}}\n| runtime ="), "")
+        self.assertEqual(parse("| released = \n| runtime = {{Film date|2026|1|2}}"), "")
+        self.assertEqual(parse("no infobox here"), "")
+
+    def backfill(self, category, dates):
+        sections = wiki.extract_discography(ARTICLE_HTML)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "01-films.json"
+            path.write_text(json.dumps(category), encoding="utf-8")
+            requested = []
+
+            def fetch(pages):
+                requested.extend(pages)
+                return dates
+
+            written = wiki.backfill_release_dates(sections, source_dir=Path(tmp), fetch=fetch)
+            return written, requested, json.loads(path.read_text(encoding="utf-8"))
+
+    def test_fills_only_missing_dates(self) -> None:
+        peddi = film("Peddi", 2026, "Telugu")
+        peddi["versions"][0]["date"] = "04-06-2026"
+        category = films_category(
+            main=[peddi, film("Batwara 1947", 2026, "Hindi"), film("Ramayana: Part 1", 2026, "Hindi")],
+            forthcoming=[{"type": "work", "title": "Inji Vellam"}, {"type": "work", "title": "Unknown Project"}],
+        )
+        written, requested, saved = self.backfill(category, {
+            "Batwara_1947": "14-08-2026", "Ramayana: Part 1": "05-11-2026", "Inji_Vellam": "29-01-2027",
+        })
+        self.assertEqual(written, 3)
+        self.assertEqual(requested, ["Batwara_1947", "Ramayana: Part 1", "Inji_Vellam"])
+        main, forthcoming, _ = (subsection["items"] for subsection in saved["subsections"])
+        self.assertEqual([item["versions"][0]["date"] for item in main], ["04-06-2026", "14-08-2026", "05-11-2026"])
+        self.assertEqual(forthcoming[0]["date"], "29-01-2027")
+        self.assertNotIn("date", forthcoming[1])
+
+    def test_rejects_a_date_from_a_same_named_article(self) -> None:
+        category = films_category(
+            main=[film("Batwara 1947", 2026, "Hindi"), film("Ramayana: Part 1", 2026, "Hindi")],
+            forthcoming=[{"type": "work", "title": "Genie"}],
+        )
+        written, _, _ = self.backfill(category, {
+            "Batwara_1947": "01-01-2020",      # linked article, but years disagree
+            "Ramayana: Part 1": "05-11-2025",  # unlinked row must match its year exactly
+            "Genie": "01-01-1999",             # unlinked row with no year at all
+        })
+        self.assertEqual(written, 0)
+
+    def test_new_film_is_inserted_in_year_order(self) -> None:
+        items = [film("A", 2020), film("B", 2021), film("C", 2026)]
+        wiki.insert_film(items, film("No Land's Man", 2021))
+        wiki.insert_film(items, film("Newest", 2026))
+        self.assertEqual([item["versions"][0]["title"] for item in items], ["A", "B", "No Land's Man", "C", "Newest"])
+
+
 class SnapshotTests(unittest.TestCase):
     def test_revision_only_advances_when_data_changes(self) -> None:
         sections = wiki.extract_discography(ARTICLE_HTML)
@@ -327,7 +392,7 @@ class SnapshotTests(unittest.TestCase):
 
     def test_sync_refuses_an_article_without_film_tables(self) -> None:
         with self.assertRaises(RuntimeError):
-            wiki.sync("<h2>Original scores</h2><p>nothing here</p>", 1, dry_run=True)
+            wiki.sync("<h2>Original scores</h2><p>nothing here</p>", 1, dry_run=True, fetch_dates=False)
 
 
 if __name__ == "__main__":
