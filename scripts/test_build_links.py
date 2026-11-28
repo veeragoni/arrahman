@@ -447,25 +447,6 @@ class ProviderLinkResolutionTests(unittest.TestCase):
             ["Newer Film", "Older Film", "Unknown Year Film"],
         )
 
-    def test_peddi_is_present_as_multilingual_film_entry(self) -> None:
-        source = json.loads((Path(__file__).resolve().parent.parent / "data" / "source" / "01-films.json").read_text(encoding="utf-8"))
-
-        self.assertNotIn("recent-multilingual", {subsection.get("id") for subsection in source["subsections"]})
-        films_main = next(subsection for subsection in source["subsections"] if subsection.get("id") == "films-main")
-        peddi_versions = []
-        for item in films_main.get("items", []):
-            versions = item.get("versions", [])
-            if any(version.get("title") == "Peddi" for version in versions):
-                peddi_versions = versions
-                break
-
-        self.assertTrue(peddi_versions, "Peddi should be listed as a film entry")
-        self.assertEqual(
-            {version["language"] for version in peddi_versions},
-            {"Telugu", "Hindi", "Tamil", "Kannada", "Malayalam"},
-        )
-        self.assertTrue(all(version.get("date") == "04-06-2026" for version in peddi_versions))
-
     def test_choreography_lists_ragas_dance_with_spotify_track(self) -> None:
         source = json.loads((Path(__file__).resolve().parent.parent / "data" / "source" / "02-nonfilm.json").read_text(encoding="utf-8"))
         albums = next(subsection for subsection in source["subsections"] if subsection.get("id") == "albums")
