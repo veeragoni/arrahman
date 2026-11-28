@@ -148,6 +148,24 @@ def validate_credits_cache() -> None:
             )
 
 
+def validate_suggestion_form() -> None:
+    """The site's suggest buttons pre-fill the issue form by field id, and
+    scripts/apply_link_issue.py reads the answers back by field label. Both
+    break silently if the form is renamed, so check they still line up."""
+    form_path = ROOT / ".github" / "ISSUE_TEMPLATE" / "add-link.yml"
+    require(form_path.exists(), "missing .github/ISSUE_TEMPLATE/add-link.yml")
+    form = form_path.read_text(encoding="utf-8")
+    app_js = (ROOT / "app.js").read_text(encoding="utf-8")
+    require("template: 'add-link.yml'" in app_js, "app.js must open the add-link.yml issue form")
+    for field_id in ("entry", "language", "section", "release-date", "spotify", "apple-music", "youtube-music", "youtube"):
+        require(re.search(rf"^\s+id: {field_id}$", form, re.MULTILINE), f"add-link.yml must keep the field id {field_id}")
+        require(re.search(rf"['\s]{field_id}'?:", app_js), f"app.js must pre-fill the {field_id} field")
+    for label in ("Entry", "Language", "Section", "Release date", "Spotify link", "Apple Music link",
+                  "YouTube Music link", "YouTube link", "Source or notes"):
+        require(f"label: {label}\n" in form, f"add-link.yml must keep the field label {label!r}")
+    require((ROOT / ".github" / "workflows" / "apply-suggestion.yml").exists(), "missing apply-suggestion workflow")
+
+
 def validate_pwa(html: str) -> None:
     """The site must stay installable: manifest, icons, and a service worker
     that precaches files which actually exist."""
@@ -320,6 +338,7 @@ def main() -> None:
     require("overflow-x: auto" not in html, "category nav must not use horizontal scrolling")
     require(".cats-inner {\n    display: flex;\n    flex-wrap: wrap;" in html, "category nav pills must wrap")
     require(".lang-tamil" in html and ".lang-telugu" in html and ".lang-hindi" in html, "language badges must have per-language colors")
+    validate_suggestion_form()
     for element_id in ("filter-open", "filter-sheet", "sheet-sections", "sheet-languages", "sheet-years"):
         require(f'id="{element_id}"' in html, f"index.html must include the phone filter sheet element #{element_id}")
     validate_pwa(html)

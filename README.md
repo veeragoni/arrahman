@@ -10,7 +10,15 @@ A searchable archive of A. R. Rahman's work: film scores and their dubs, albums,
 
 ## Contributing
 
-**No coding? Suggest a link.** On the site, open the **Missing Links / Sources** section and tap **Suggest a link** on any entry. It opens a short form with the entry already filled in: paste the link and submit. To report a missing or wrong entry, use [**Report a missing or wrong entry**](https://github.com/veeragoni/arrahman/issues/new/choose). Both need only a free GitHub account.
+**No coding? Use the pencil.** Every album on the site has a small pencil icon (each language row of a film has its own). It opens a short form already filled in with that album's current links and release date. Add or correct whatever you know — a Spotify, Apple Music, YouTube Music or YouTube link, the date, or several at once — and submit. All it needs is a free GitHub account.
+
+What happens next is automatic:
+
+- A **new link that checks out** (the provider's page title matches the entry and its language) is merged and published within a few minutes, and the issue is closed with a thank-you.
+- A **correction** to an existing link, a release date, or a link that could not be confirmed is turned into a pull request for a maintainer to approve.
+- If something is wrong with the suggestion, the bot replies on the issue explaining what; editing the issue retries it.
+
+The **Missing Links / Sources** section on the site lists every entry still lacking a link, each with a **Suggest a link** button. For something that is not on the site at all, use [**Report a missing or wrong entry**](https://github.com/veeragoni/arrahman/issues/new/choose).
 
 The rest of this section is for editing the data yourself.
 
@@ -149,6 +157,7 @@ The automation scripts, all with `--dry-run` and `--help`:
 |---|---|
 | `scripts/wikipedia_discography.py` | Extract the Wikipedia discography and reconcile the film list. No credentials. |
 | `scripts/discover_albums.py` | Spotify discovery and the link, date, cover and credit backfills. Needs `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`; Apple Music and YouTube Music need none. |
+| `scripts/apply_link_issue.py` | Apply a "Suggest a link or fix" issue to `data/source`; run by [`apply-suggestion.yml`](.github/workflows/apply-suggestion.yml). No credentials. |
 | `scripts/build.py --resolve-spotify-albums` | Resolve missing film Spotify album links during a build. Needs the same Spotify credentials. |
 
 Deployment is [`pages.yml`](.github/workflows/pages.yml): on every push to `main` it builds, validates and publishes to GitHub Pages. The two Spotify values are repository secrets; without them the build still publishes, just without resolving new Spotify links.

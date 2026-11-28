@@ -1,0 +1,130 @@
+name: Apply suggestion
+
+# Someone fills in the "Suggest a link or fix" issue form (the site's suggest
+# buttons open it pre-filled for one entry). It can carry any mix of provider
+# links and a release date. This workflow writes them into data/source and
+# then either:
+#   - commits to main and publishes, when every change is a new link that
+#     was confirmed against the provider's own page title; or
+#   - opens a pull request for review, for anything else: a link that could
+#     not be confirmed, a replacement for an existing link, or a date.
+#
+# The issue body is untrusted. It reaches the job only as an environment
+# variable written to a file and parsed by scripts/apply_link_issue.py; it
+# is never interpolated into a shell command.
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: apply-suggestion
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: >-
+      github.event.issue.state == 'open' &&
+      (startsWith(github.event.issue.title, 'Suggestion:') ||
+       startsWith(github.event.issue.title, 'Link:') ||
+       contains(github.event.issue.labels.*.name, 'link-suggestion'))
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      BRANCH: suggestion/issue-${{ github.event.issue.number }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Read the suggestion
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: printf '%s' "$ISSUE_BODY" > "$RUNNER_TEMP/issue.md"
+
+      - name: Apply links to the source data
+        id: apply
+        run: |
+          set +e
+          python3 scripts/apply_link_issue.py \
+            --body-file "$RUNNER_TEMP/issue.md" \
+            --summary-file "$RUNNER_TEMP/summary.md" \
+            --result-file "$RUNNER_TEMP/result.json"
+          status=$?
+          set -e
+          if [ "$status" -ne 0 ] && [ "$status" -ne 2 ]; then exit "$status"; fi
+          applied=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['applied'])" "$RUNNER_TEMP/result.json")
+          verified=$(python3 -c "import json,sys; print(str(json.load(open(sys.argv[1]))['verified']).lower())" "$RUNNER_TEMP/result.json")
+          echo "applied=$applied" >> "$GITHUB_OUTPUT"
+          echo "verified=$verified" >> "$GITHUB_OUTPUT"
+
+      - name: Explain why nothing was added
+        if: steps.apply.outputs.applied == '0'
+        run: |
+          {
+            cat "$RUNNER_TEMP/summary.md"
+            printf '\nEdit this issue to correct it and it will be tried again.\n'
+          } > "$RUNNER_TEMP/comment.md"
+          gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+
+      - name: Build and validate
+        if: steps.apply.outputs.applied != '0'
+        run: |
+          python3 scripts/build.py
+          python3 scripts/validate.py
+
+      - name: Commit
+        if: steps.apply.outputs.applied != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source
+          git commit -m "data: apply suggestion #${ISSUE_NUMBER}"
+
+      # Confirmed links go straight out.
+      - name: Publish confirmed links
+        if: steps.apply.outputs.applied != '0' && steps.apply.outputs.verified == 'true'
+        run: |
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # A push made with the workflow token does not start other
+          # workflows, so start the Pages deployment explicitly.
+          gh workflow run pages.yml --ref main
+          {
+            cat "$RUNNER_TEMP/summary.md"
+            printf '\nThank you! This is merged and will be on the site in a few minutes.\n'
+          } > "$RUNNER_TEMP/comment.md"
+          gh issue close "$ISSUE_NUMBER" --reason completed --comment "$(cat "$RUNNER_TEMP/comment.md")"
+
+      # Anything unconfirmed waits for a maintainer.
+      - name: Open a pull request for review
+        if: steps.apply.outputs.applied != '0' && steps.apply.outputs.verified != 'true'
+        run: |
+          git push --force origin "HEAD:refs/heads/${BRANCH}"
+          {
+            cat "$RUNNER_TEMP/summary.md"
+            printf '\nCloses #%s\n' "$ISSUE_NUMBER"
+          } > "$RUNNER_TEMP/pr.md"
+          review="A maintainer will review the pull request before it goes live."
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            # Needs the repository setting "Allow GitHub Actions to create
+            # and approve pull requests"; without it, point at the branch.
+            if ! gh pr create --base main --head "$BRANCH" \
+                --title "Apply suggestion #${ISSUE_NUMBER}" \
+                --body-file "$RUNNER_TEMP/pr.md"; then
+              review="The change is on the branch \`${BRANCH}\` for a maintainer to review: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1"
+            fi
+          fi
+          {
+            cat "$RUNNER_TEMP/summary.md"
+            printf '\nThank you! Corrections and links that could not be confirmed automatically are not published straight away. %s\n' "$review"
+          } > "$RUNNER_TEMP/comment.md"
+          gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/comment.md"

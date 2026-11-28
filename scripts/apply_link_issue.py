@@ -1,0 +1,352 @@
+#!/usr/bin/env python3
+"""Apply a "Suggest a link or fix" issue to the source data.
+
+The site's suggest buttons open a GitHub issue form for one entry, where
+someone can paste any mix of provider links and a release date. This script
+reads the body of such an issue, finds the entry it names, checks each
+value against the same rules validate.py enforces, and writes the changes
+into data/source. A workflow then publishes them or opens a pull request.
+
+A change is *verified* only when it fills an empty link and the provider
+itself says the page is this work: its public title contains the entry's
+title and names no other language than the entry's. A suggestion whose
+changes are all verified is safe to publish without review. Everything else
+— a link that could not be confirmed, a replacement for an existing link,
+any release date — is still applied, but flagged so the workflow opens a
+pull request for a maintainer instead.
+
+Safeguards:
+- the issue body is untrusted text and is only ever parsed, never executed;
+- a URL must be a direct link on the right provider (an album for films);
+- a provider the entry's section does not use is skipped;
+- an entry that cannot be identified unambiguously is not touched.
+
+Usage:
+    python3 scripts/apply_link_issue.py --body-file issue.md
+    python3 scripts/apply_link_issue.py --body-file issue.md --dry-run --summary-file out.md
+
+Exit status: 0 when at least one link was written, 2 when nothing was
+applied (the summary says why), 1 on a usage error.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import build
+import discover_albums
+from build import slugify
+
+# Form field label -> provider key in the source JSON.
+PROVIDER_FIELDS = {
+    "spotify link": "spotify",
+    "apple music link": "appleMusic",
+    "youtube music link": "youtubeMusic",
+    "youtube link": "youtube",
+}
+PROVIDER_NAMES = {
+    "spotify": "Spotify",
+    "appleMusic": "Apple Music",
+    "youtubeMusic": "YouTube Music",
+    "youtube": "YouTube",
+}
+EMPTY_ANSWERS = {"", "_no response_", "no response", "none", "n/a", "-"}
+# Share/tracking parameters that are not part of the address.
+TRACKING_PARAMS = {"si", "feature", "pp", "uo", "app", "ls", "utm_source", "utm_medium", "utm_campaign"}
+URL_PATTERN = re.compile(r"https?://[^\s<>\"')\]]+")
+MAX_FIELD_LENGTH = 300
+
+
+def parse_issue_form(body):
+    """{lower-cased field label: answer} from an issue-form body, which
+    GitHub renders as "### Label" headings followed by the answer."""
+    fields = {}
+    label = None
+    lines = []
+    for raw in (body or "").replace("\r\n", "\n").split("\n"):
+        heading = re.match(r"^###\s+(.*\S)\s*$", raw)
+        if heading:
+            if label is not None:
+                fields[label] = "\n".join(lines).strip()
+            label = heading.group(1).strip().lower()
+            lines = []
+        elif label is not None:
+            lines.append(raw)
+    if label is not None:
+        fields[label] = "\n".join(lines).strip()
+    return {
+        key: ("" if value.strip().lower() in EMPTY_ANSWERS else value.strip())
+        for key, value in fields.items()
+    }
+
+
+def clean_url(text):
+    """The first URL in an answer, without tracking parameters."""
+    match = URL_PATTERN.search(text or "")
+    if not match:
+        return ""
+    parts = urllib.parse.urlsplit(match.group(0).rstrip(".,;"))
+    if parts.scheme != "https":
+        parts = parts._replace(scheme="https")
+    query = [
+        (key, value)
+        for key, value in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+        if key.lower() not in TRACKING_PARAMS
+    ]
+    host = parts.netloc.lower()
+    if host == "open.spotify.com":
+        # "/intl-xx/album/..." is the same album; no parameter is meaningful.
+        path = re.sub(r"^/intl-[a-z-]+/", "/", parts.path)
+        return urllib.parse.urlunsplit(("https", host, path, "", ""))
+    if host == "music.apple.com":
+        # Keep ?i=<track id> out too: entries link albums.
+        return urllib.parse.urlunsplit(("https", host, parts.path, "", ""))
+    return urllib.parse.urlunsplit(("https", host, parts.path, urllib.parse.urlencode(query), ""))
+
+
+def fetch_json(url, timeout=15):
+    request = urllib.request.Request(url, headers={"User-Agent": "arrahman-discography-suggestions/1.0"})
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def provider_title(provider, url, fetch=fetch_json):
+    """The public title of a provider page, or "" when it cannot be read.
+    Uses only unauthenticated endpoints: oEmbed for Spotify and YouTube,
+    the iTunes lookup for Apple Music."""
+    try:
+        if provider == "spotify":
+            payload = fetch("https://open.spotify.com/oembed?" + urllib.parse.urlencode({"url": url}))
+            return payload.get("title", "")
+        if provider == "appleMusic":
+            match = re.search(r"music\.apple\.com/(\w\w)/album/[^/]+/(?:id)?(\d+)", url)
+            if not match:
+                return ""
+            payload = fetch("https://itunes.apple.com/lookup?" + urllib.parse.urlencode({
+                "id": match.group(2), "entity": "album", "country": match.group(1).upper(),
+            }))
+            results = payload.get("results", [])
+            return results[0].get("collectionName", "") if results else ""
+        if provider in {"youtube", "youtubeMusic"}:
+            # oEmbed is served for www.youtube.com watch and playlist pages.
+            target = url.replace("//music.youtube.com/", "//www.youtube.com/")
+            if "/browse/" in target:
+                return ""
+            payload = fetch("https://www.youtube.com/oembed?" + urllib.parse.urlencode({"url": target, "format": "json"}))
+            return payload.get("title", "")
+    except (urllib.error.URLError, OSError, ValueError, KeyError, IndexError):
+        return ""
+    return ""
+
+
+def title_confirms(subject, title):
+    """True when a provider page's title is recognisably this entry."""
+    if not title or not build.label_in_name(subject.get("label", ""), title):
+        return False
+    expected = build.spotify_expected_language(subject)
+    detected = build.detected_spotify_languages(title)
+    return not (expected and detected and expected not in detected)
+
+
+def parse_release_date(text):
+    """"DD-MM-YYYY" from an answer in that form or as YYYY-MM-DD; "" when it
+    is not a real calendar date."""
+    from datetime import date
+
+    match = re.search(r"\b(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})\b", text or "")
+    if match:
+        day, month, year = (int(part) for part in match.groups())
+    else:
+        match = re.search(r"\b(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})\b", text or "")
+        if not match:
+            return ""
+        year, month, day = (int(part) for part in match.groups())
+    try:
+        return date(year, month, day).strftime("%d-%m-%Y")
+    except ValueError:
+        return ""
+
+
+def write_field(source_dir, subject, key, value, link=False):
+    """Set a link or a top-level field on the source entry a subject points
+    at, replacing whatever was there."""
+    path, category, target = discover_albums.locate_source_target(source_dir, subject)
+    if not path or target is None:
+        return False
+    if link:
+        target.setdefault("links", {})[key] = value
+    else:
+        target[key] = value
+    path.write_text(json.dumps(category, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return True
+
+
+def find_targets(entry, language="", section=""):
+    """Source entries the suggestion could mean: same title, and the same
+    language and section when the issue gives them."""
+    wanted = slugify(entry)
+    wanted_language = slugify(language)
+    wanted_section = slugify(section)
+    matches = []
+    for subject, target in build.iter_link_targets(build.load_source_categories()):
+        if not wanted or slugify(subject.get("label", "")) != wanted:
+            continue
+        if wanted_language and slugify(subject.get("language", "")) != wanted_language:
+            continue
+        matches.append((subject, target))
+    if len(matches) > 1 and wanted_section:
+        # The site sends "Category / Subsection"; a subsection title may
+        # itself contain a slash, so compare the whole thing, then fall back
+        # to the category alone.
+        def filed_under(subject, with_subsection):
+            parts = [subject.get("category", "")] + ([subject.get("subsection", "")] if with_subsection else [])
+            return slugify(" ".join(parts))
+
+        exact = [pair for pair in matches if filed_under(pair[0], True) == wanted_section]
+        by_category = [pair for pair in matches if wanted_section.startswith(filed_under(pair[0], False))]
+        matches = exact or by_category or matches
+    return matches
+
+
+def describe(subject):
+    language = f" ({subject['language']})" if subject.get("language") else ""
+    return f"{subject.get('label', '')}{language} — {subject.get('category', '')} / {subject.get('subsection', '')}"
+
+
+def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None):
+    """Apply one parsed suggestion. Returns (applied, notes): the changes
+    written as [(field, value, verified)] — field is a provider key or
+    "date" — and human-readable lines explaining everything that was and
+    was not done. ``title_of`` looks up a provider page's title; without it
+    nothing counts as verified."""
+    source_dir = source_dir or build.SOURCE_DIR
+    notes = []
+    entry = fields.get("entry", "")[:MAX_FIELD_LENGTH]
+    if not entry:
+        return [], ["The form has no **Entry** title, so there is nothing to match."]
+
+    suggested = {}
+    for field, provider in PROVIDER_FIELDS.items():
+        answer = fields.get(field, "")
+        if not answer:
+            continue
+        url = clean_url(answer)
+        if not url:
+            notes.append(f"- {PROVIDER_NAMES[provider]}: no link found in the answer.")
+            continue
+        suggested[provider] = url
+    date_answer = fields.get("release date", "")
+    new_date = parse_release_date(date_answer)
+    if date_answer and not new_date:
+        notes.append(f"- Release date: `{date_answer[:40]}` is not a date in DD-MM-YYYY form.")
+    if not suggested and not new_date:
+        return [], notes + ["No links or release date were given."]
+
+    targets = find_targets(entry, fields.get("language", ""), fields.get("section", ""))
+    if not targets:
+        return [], notes + [
+            f"No entry titled **{entry}** was found"
+            + (f" in language **{fields['language']}**" if fields.get("language") else "")
+            + ". Check the title matches the site exactly."
+        ]
+    if len(targets) > 1:
+        listing = "\n".join(f"  - {describe(subject)}" for subject, _ in targets[:10])
+        return [], notes + [
+            f"**{entry}** matches {len(targets)} entries, so it is not clear which one is meant:\n{listing}\n"
+            "Add the language or section to the issue and it will be retried."
+        ]
+
+    subject, target = targets[0]
+    notes.insert(0, f"Entry: **{describe(subject)}**")
+    applied = []
+    for provider, url in suggested.items():
+        name = PROVIDER_NAMES[provider]
+        existing = (target.get("links") or {}).get(provider, "")
+        if provider not in subject.get("providers", []):
+            notes.append(f"- {name}: this section does not show {name} links; skipped.")
+        elif not build.provider_url_allowed(provider, url, subject):
+            rule = " Films need an album link, not a song." if subject.get("categoryId") == "films" else ""
+            notes.append(f"- {name}: `{url}` is not a direct {name} link this entry accepts.{rule}")
+        elif existing.split("?")[0] == url.split("?")[0]:
+            notes.append(f"- {name}: already linked to this address.")
+        elif dry_run or write_field(source_dir, subject, provider, url, link=True):
+            title = title_of(provider, url) if title_of else ""
+            # Only a new link can go out unreviewed; a replacement never does.
+            verified = not existing and title_confirms(subject, title)
+            applied.append((provider, url, verified))
+            page = f"the page is titled \"{title}\"" if title else "the page title could not be read"
+            if existing:
+                notes.append(f"- {name}: **replaces** `{existing}` with `{url}` — needs review; {page}.")
+            elif verified:
+                notes.append(f"- {name}: added `{url}` — confirmed, {page}.")
+            else:
+                notes.append(f"- {name}: added `{url}` — **needs review**, {page}.")
+        else:
+            notes.append(f"- {name}: could not be written to the source file.")
+
+    if new_date:
+        existing = target.get("date", "")
+        if existing == new_date:
+            notes.append(f"- Release date: already {new_date}.")
+        elif dry_run or write_field(source_dir, subject, "date", new_date):
+            applied.append(("date", new_date, False))
+            change = f"**changes** {existing} to {new_date}" if existing else f"set to {new_date}"
+            notes.append(f"- Release date: {change} — needs review.")
+        else:
+            notes.append("- Release date: could not be written to the source file.")
+    return applied, notes
+
+
+def render_summary(applied, notes, fields):
+    lines = []
+    lines.append(
+        f"Applied {len(applied)} change{'s' if len(applied) != 1 else ''} from this suggestion."
+        if applied else "Nothing could be applied automatically."
+    )
+    lines.append("")
+    lines.extend(notes)
+    remark = fields.get("source or notes", "")
+    if remark:
+        quoted = "\n".join(f"> {line}" for line in remark[:1500].split("\n"))
+        lines.extend(["", "Submitter's source or notes (not applied automatically):", "", quoted])
+    return "\n".join(lines) + "\n"
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--body-file", type=Path, required=True, help="File holding the issue body")
+    parser.add_argument("--summary-file", type=Path, help="Write a Markdown summary of the outcome here")
+    parser.add_argument("--result-file", type=Path,
+                        help="Write {applied, verified} as JSON here, for the workflow to branch on")
+    parser.add_argument("--no-verify", action="store_true", help="Skip looking up page titles (nothing is verified)")
+    parser.add_argument("--dry-run", action="store_true", help="Report what would change without writing files")
+    args = parser.parse_args()
+
+    fields = parse_issue_form(args.body_file.read_text(encoding="utf-8"))
+    applied, notes = apply_suggestion(
+        fields, dry_run=args.dry_run, title_of=None if args.no_verify else provider_title,
+    )
+    summary = render_summary(applied, notes, fields)
+    if args.summary_file:
+        args.summary_file.write_text(summary, encoding="utf-8")
+    if args.result_file:
+        args.result_file.write_text(json.dumps({
+            "applied": len(applied),
+            # Safe to publish unreviewed only when every change is confirmed.
+            "verified": bool(applied) and all(verified for _, _, verified in applied),
+        }), encoding="utf-8")
+    print(summary)
+    return 0 if applied else 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

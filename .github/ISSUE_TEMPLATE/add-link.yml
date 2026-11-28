@@ -1,13 +1,14 @@
-name: Add or fix a link
-description: Give us the Spotify, Apple Music or YouTube link for an entry. No coding needed.
-title: "Link: "
+name: Suggest a link or fix
+description: Add or correct the Spotify, Apple Music or YouTube links, or the release date, of one entry. No coding needed.
+title: "Suggestion: "
 labels: ["link-suggestion"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping! Paste whatever links you have and leave the rest empty.
-        For films, please link the **album**, not a single song.
+        Thanks for helping! Fill in only what you want to add or correct and leave the rest empty.
+        One entry per suggestion. For films, please link the **album**, not a single song.
+        A new link that checks out is published automatically; corrections are reviewed first.
   - type: input
     id: entry
     attributes:
@@ -20,7 +21,7 @@ body:
     id: language
     attributes:
       label: Language
-      description: For films with several language versions. Leave empty otherwise.
+      description: Needed for films that have several language versions. Leave empty otherwise.
       placeholder: Telugu
   - type: input
     id: section
@@ -28,6 +29,12 @@ body:
       label: Section
       description: Where the entry is listed on the site, if you know.
       placeholder: Film Compositions / Films
+  - type: input
+    id: release-date
+    attributes:
+      label: Release date
+      description: Only if it is missing or wrong on the site.
+      placeholder: DD-MM-YYYY
   - type: input
     id: spotify
     attributes:
