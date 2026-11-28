@@ -3839,7 +3839,10 @@
             {
               "language": "Tamil",
               "title": "Kadhalikka Neramillai",
-              "date": "07-01-2025"
+              "date": "07-01-2025",
+              "links": {
+                "appleMusic": "https://music.apple.com/in/album/kadhalikka-neramillai-original-motion-picture-soundtrack/1789107196"
+              }
             },
             {
               "language": "Telugu",
