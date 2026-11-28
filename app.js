@@ -300,7 +300,7 @@
       const versionYear = releaseYear(date, film.year || film.y);
       return `<div class="entry-version" data-language="${escapeHtml(languageKey(versionLanguage))}" data-year="${escapeHtml(versionYear)}" data-search="${escapeHtml(versionSearch)}">
         <span class="lang ${escapeHtml(langClass(versionLanguage))}">${escapeHtml(versionLanguage)}</span>
-        <span class="version-title">${highlight(title)}</span>
+        <span class="version-title${title === primaryTitle ? ' same-title' : ''}">${highlight(title)}</span>
         <span class="version-actions">${renderProviderLinks(filmProviderQuery(title, version.language), version.links, version.providers || film.providers || subsectionProviders)}</span>
       </div>`;
     }).join('');
@@ -495,14 +495,39 @@
   catsContainer.innerHTML = cats.map((c, i) =>
     `<button class="cat-pill ${i === 0 ? 'active' : ''}" type="button" data-cat="${c.id}" aria-pressed="${i === 0 ? 'true' : 'false'}">${escapeHtml(c.label)}</button>`
   ).join('');
-  const languages = [{ id: 'all', label: 'All Languages' }].concat(collectLanguages(sections));
-  languageContainer.innerHTML = languages.map((language, i) =>
-    `<button class="lang-pill ${i === 0 ? 'active' : ''}" type="button" data-language="${escapeHtml(language.id)}" aria-pressed="${i === 0 ? 'true' : 'false'}">${escapeHtml(language.label)}</button>`
+  const languages = [{ id: 'all', label: 'Language' }].concat(collectLanguages(sections));
+  // Language is a pull-down menu (a native select), like the year filter.
+  languageContainer.innerHTML = languages.map(language =>
+    `<option value="${escapeHtml(language.id)}">${escapeHtml(language.label)}</option>`
   ).join('');
   const yearSelect = document.getElementById('years');
   const years = ['all'].concat(collectYears(sections));
   yearSelect.innerHTML = years.map(year =>
-    `<option value="${escapeHtml(year)}">${year === 'all' ? 'All Years' : escapeHtml(year)}</option>`
+    `<option value="${escapeHtml(year)}">${year === 'all' ? 'Year' : escapeHtml(year)}</option>`
+  ).join('');
+
+  // ---------- Filter sheet (phones) ----------
+  const sheet = document.getElementById('filter-sheet');
+  const sheetSections = document.getElementById('sheet-sections');
+  const sheetLanguages = document.getElementById('sheet-languages');
+  const sheetYears = document.getElementById('sheet-years');
+  const CHECK_ICON = '<svg class="sheet-check" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 9.5 3.5 3.5 7.5-8"/></svg>';
+  sheetSections.innerHTML = cats.map((c, i) => {
+    // "All" counts the archive itself, not the Missing Links report that
+    // lists the same entries a second time.
+    const count = c.id === 'all'
+      ? main.querySelectorAll('.section:not(#section-data-quality) .entry').length
+      : main.querySelectorAll(`#section-${c.id} .entry`).length;
+    return `<button class="sheet-row ${i === 0 ? 'active' : ''}" type="button" data-cat="${escapeHtml(c.id)}" aria-pressed="${i === 0 ? 'true' : 'false'}">
+      <span>${c.id === 'all' ? 'All sections' : escapeHtml(c.label)}</span>
+      <span class="sheet-row-count">${count}</span>${CHECK_ICON}
+    </button>`;
+  }).join('');
+  sheetLanguages.innerHTML = languages.map((language, i) =>
+    `<button class="sheet-chip ${i === 0 ? 'active' : ''}" type="button" data-language="${escapeHtml(language.id)}" aria-pressed="${i === 0 ? 'true' : 'false'}">${language.id === 'all' ? 'All' : escapeHtml(language.label)}</button>`
+  ).join('');
+  sheetYears.innerHTML = years.map(year =>
+    `<option value="${escapeHtml(year)}">${year === 'all' ? 'Any year' : escapeHtml(year)}</option>`
   ).join('');
 
   // ---------- Collapsible sections ----------
@@ -550,13 +575,20 @@
       pill.classList.toggle('active', isActive);
       pill.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
+    sheetSections.querySelectorAll('.sheet-row').forEach(row => {
+      const isActive = row.getAttribute('data-cat') === categoryId;
+      row.classList.toggle('active', isActive);
+      row.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    });
   }
 
   function setActiveLanguageButton(languageId) {
-    document.querySelectorAll('.lang-pill').forEach(pill => {
-      const isActive = pill.getAttribute('data-language') === languageId;
-      pill.classList.toggle('active', isActive);
-      pill.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    languageContainer.value = languageId;
+    languageContainer.classList.toggle('active', languageId !== 'all');
+    sheetLanguages.querySelectorAll('.sheet-chip').forEach(chip => {
+      const isActive = chip.getAttribute('data-language') === languageId;
+      chip.classList.toggle('active', isActive);
+      chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
   }
 
@@ -734,7 +766,10 @@
     });
 
     countEl.textContent = visibleCount;
+    document.getElementById('match-label').textContent = visibleCount === 1 ? 'entry' : 'entries';
     clearBtn.hidden = (!query && activeCat === 'all' && activeLang === 'all' && activeYear === 'all');
+    syncSearchField();
+    syncFilterButton(visibleCount);
     visibleResults = allEntries.filter(el => {
       if (el.classList.contains('hidden')) return false;
       const section = el.closest('.section');
@@ -802,30 +837,59 @@
     });
   }
 
-  // Debounce search
-  let searchTimer = null;
-  searchInput.addEventListener('input', () => {
-    if (searchTimer) clearTimeout(searchTimer);
-    searchTimer = setTimeout(() => applyFilter({ scrollToFirst: true }), 100);
-  });
+  // The clear-text button inside the field shows only while there is text.
+  const searchField = document.getElementById('search-field');
+  const searchClear = document.getElementById('search-clear');
+  const searchKbd = document.getElementById('search-kbd');
+  if (searchKbd && !/Mac|iPhone|iPad/.test(navigator.platform || '')) searchKbd.textContent = 'Ctrl K';
 
-  clearBtn.addEventListener('click', () => {
+  function syncSearchField() {
+    const hasValue = searchInput.value.length > 0;
+    searchClear.hidden = !hasValue;
+    searchField.classList.toggle('has-value', hasValue);
+  }
+
+  searchClear.addEventListener('click', () => {
     searchInput.value = '';
-    activeCat = 'all';
-    activeLang = 'all';
-    activeYear = 'all';
-    setActiveCategoryButton(activeCat);
-    setActiveLanguageButton(activeLang);
-    yearSelect.value = 'all';
-    yearSelect.classList.remove('active');
     applyFilter();
     searchInput.focus();
   });
 
-  catsContainer.addEventListener('click', (e) => {
-    const btn = e.target.closest('.cat-pill');
-    if (!btn) return;
-    const cat = btn.getAttribute('data-cat');
+  // Debounce search
+  let searchTimer = null;
+  searchInput.addEventListener('input', () => {
+    syncSearchField();
+    if (searchTimer) clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => applyFilter({ scrollToFirst: true }), 100);
+  });
+
+  function resetFilters() {
+    searchInput.value = '';
+    activeCat = 'all';
+    activeLang = 'all';
+    setActiveCategoryButton(activeCat);
+    setActiveLanguageButton(activeLang);
+    setYear('all', { apply: false });
+    applyFilter();
+  }
+
+  function setYear(year, { apply = true } = {}) {
+    activeYear = year || 'all';
+    yearSelect.value = activeYear;
+    sheetYears.value = activeYear;
+    yearSelect.classList.toggle('active', activeYear !== 'all');
+    if (apply) applyFilter({ scrollToFirst: !sheet.open });
+  }
+
+  function setLanguage(language) {
+    activeLang = language || 'all';
+    setActiveLanguageButton(activeLang);
+    applyFilter({ scrollToFirst: !sheet.open });
+  }
+
+  clearBtn.addEventListener('click', resetFilters);
+
+  function selectCategory(cat) {
     activeCat = cat;
     setActiveCategoryButton(activeCat);
     applyFilter();
@@ -841,21 +905,86 @@
     } else {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
+  }
+
+  catsContainer.addEventListener('click', (e) => {
+    const btn = e.target.closest('.cat-pill');
+    if (btn) selectCategory(btn.getAttribute('data-cat'));
   });
 
-  languageContainer.addEventListener('click', (e) => {
-    const btn = e.target.closest('.lang-pill');
-    if (!btn) return;
-    activeLang = btn.getAttribute('data-language');
-    setActiveLanguageButton(activeLang);
-    applyFilter({ scrollToFirst: true });
-  });
+  languageContainer.addEventListener('change', () => setLanguage(languageContainer.value));
+  yearSelect.addEventListener('change', () => setYear(yearSelect.value));
 
-  yearSelect.addEventListener('change', () => {
-    activeYear = yearSelect.value || 'all';
-    yearSelect.classList.toggle('active', activeYear !== 'all');
-    applyFilter({ scrollToFirst: true });
+  // ---------- Filter sheet behaviour ----------
+  const filterOpen = document.getElementById('filter-open');
+  const filterBadge = document.getElementById('filter-badge');
+  const sheetShow = document.getElementById('sheet-show');
+  const sheetReset = document.getElementById('sheet-reset');
+
+  function syncFilterButton(visibleCount) {
+    const active = [activeCat, activeLang, activeYear].filter(value => value !== 'all').length;
+    filterBadge.hidden = active === 0;
+    filterBadge.textContent = active;
+    filterOpen.classList.toggle('active', active > 0);
+    filterOpen.setAttribute('aria-label', active ? `Filters, ${active} active` : 'Filters');
+    sheetShow.textContent = `Show ${visibleCount} ${visibleCount === 1 ? 'entry' : 'entries'}`;
+    sheetReset.disabled = active === 0 && !searchInput.value;
+  }
+
+  function closeSheet({ showResults = false } = {}) {
+    if (!sheet.open) return;
+    sheet.close();
+    // Language and year narrow the list in place; land on the first match.
+    if (showResults && activeCat === 'all' && (activeLang !== 'all' || activeYear !== 'all')) {
+      applyFilter({ scrollToFirst: true });
+    }
+  }
+
+  filterOpen.addEventListener('click', () => {
+    if (typeof sheet.showModal === 'function') sheet.showModal();
+    else sheet.setAttribute('open', '');
   });
+  document.getElementById('sheet-done').addEventListener('click', () => closeSheet({ showResults: true }));
+  sheetShow.addEventListener('click', () => closeSheet({ showResults: true }));
+  sheetReset.addEventListener('click', resetFilters);
+  // A tap on the dimmed backdrop lands on the dialog element itself.
+  sheet.addEventListener('click', (e) => { if (e.target === sheet) closeSheet(); });
+
+  sheetSections.addEventListener('click', (e) => {
+    const row = e.target.closest('.sheet-row');
+    if (!row) return;
+    sheet.close();
+    selectCategory(row.getAttribute('data-cat'));
+  });
+  sheetLanguages.addEventListener('click', (e) => {
+    const chip = e.target.closest('.sheet-chip');
+    if (chip) setLanguage(chip.getAttribute('data-language'));
+  });
+  sheetYears.addEventListener('change', () => setYear(sheetYears.value));
+
+  // Drag the grabber down to dismiss.
+  const sheetHandle = document.getElementById('sheet-handle');
+  let dragStartY = null;
+  sheetHandle.addEventListener('pointerdown', (e) => {
+    if (e.target.closest('button')) return;
+    dragStartY = e.clientY;
+    sheetHandle.setPointerCapture(e.pointerId);
+    sheet.style.transition = 'none';
+  });
+  sheetHandle.addEventListener('pointermove', (e) => {
+    if (dragStartY === null) return;
+    sheet.style.transform = `translateY(${Math.max(0, e.clientY - dragStartY)}px)`;
+  });
+  function endSheetDrag(e) {
+    if (dragStartY === null) return;
+    const distance = e.clientY - dragStartY;
+    dragStartY = null;
+    sheet.style.transition = '';
+    sheet.style.transform = '';
+    if (distance > 90) closeSheet();
+  }
+  sheetHandle.addEventListener('pointerup', endSheetDrag);
+  sheetHandle.addEventListener('pointercancel', endSheetDrag);
 
   resultPrev.addEventListener('click', () => navigateResults(-1));
   resultNext.addEventListener('click', () => navigateResults(1));
@@ -910,6 +1039,14 @@
       applyFilter();
     }
   });
+  }
+
+  // Installable + offline: see sw.js. Skipped for file:// and the
+  // single-file dist page, which have no service worker beside them.
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
   }
 
   async function start() {

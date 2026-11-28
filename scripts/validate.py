@@ -130,6 +130,34 @@ def validate_wikipedia_snapshot() -> None:
             require(entry.get("title"), f"wikipedia section {section['id']} has an entry without a title")
 
 
+def validate_pwa(html: str) -> None:
+    """The site must stay installable: manifest, icons, and a service worker
+    that precaches files which actually exist."""
+    require('<link rel="manifest" href="./manifest.webmanifest" />' in html, "index.html must link the web app manifest")
+    require('rel="apple-touch-icon"' in html, "index.html must declare an apple-touch-icon")
+    manifest_path = ROOT / "manifest.webmanifest"
+    require(manifest_path.exists(), "missing manifest.webmanifest")
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    for key in ("name", "short_name", "start_url", "display", "icons"):
+        require(manifest.get(key), f"manifest.webmanifest must set {key}")
+    sizes = set()
+    for icon in manifest["icons"]:
+        require((ROOT / icon["src"]).exists(), f"manifest icon {icon['src']} is missing")
+        sizes.add(icon.get("sizes"))
+    require({"192x192", "512x512"} <= sizes, "manifest.webmanifest needs 192x192 and 512x512 icons")
+    require(any("maskable" in icon.get("purpose", "") for icon in manifest["icons"]), "manifest.webmanifest needs a maskable icon")
+
+    worker_path = ROOT / "sw.js"
+    require(worker_path.exists(), "missing sw.js")
+    worker = worker_path.read_text(encoding="utf-8")
+    require("register('./sw.js')" in (ROOT / "app.js").read_text(encoding="utf-8"), "app.js must register sw.js")
+    precache = re.search(r"const PRECACHE = \[(.*?)\];", worker, re.DOTALL)
+    require(precache is not None, "sw.js must declare a PRECACHE list")
+    for url in re.findall(r"'([^']+)'", precache.group(1)):
+        target = ROOT / ("index.html" if url == "./" else url)
+        require(target.exists(), f"sw.js precaches {url}, which does not exist")
+
+
 def find_provider_link(categories: list[dict], title: str, provider: str) -> str:
     for category in categories:
         for subsection in category.get("subsections", []):
@@ -273,6 +301,9 @@ def main() -> None:
     require("overflow-x: auto" not in html, "category nav must not use horizontal scrolling")
     require(".cats-inner {\n    display: flex;\n    flex-wrap: wrap;" in html, "category nav pills must wrap")
     require(".lang-tamil" in html and ".lang-telugu" in html and ".lang-hindi" in html, "language badges must have per-language colors")
+    for element_id in ("filter-open", "filter-sheet", "sheet-sections", "sheet-languages", "sheet-years"):
+        require(f'id="{element_id}"' in html, f"index.html must include the phone filter sheet element #{element_id}")
+    validate_pwa(html)
     for element_id in ("result-prev", "result-next", "result-position"):
         require(f'id="{element_id}"' in html, f"index.html must include search result navigation element #{element_id}")
 

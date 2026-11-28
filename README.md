@@ -14,6 +14,9 @@ A searchable web archive of A. R. Rahman's film scores, dubs, singles, albums, a
 .
 ├── index.html              # main static page
 ├── app.js                  # rendering, search, filtering, result navigation
+├── manifest.webmanifest    # web app manifest (installable PWA)
+├── sw.js                   # service worker: offline support
+├── icons/                  # app icons (icon.svg is the source for the PNGs)
 ├── data/
 │   ├── source/             # edit these category chunks
 │   │   ├── 01-films.json
@@ -299,6 +302,25 @@ git commit -m "Update discography data"
 - Use the arrow buttons, `Enter`, or `Shift+Enter` to move through results.
 - Category pills limit results to a section.
 - Just start typing anywhere on the page to search; `Cmd+K` / `Ctrl+K` or `/` also focus the search box, and `Esc` clears it.
+
+---
+
+## Phones And Installing
+
+Most visitors are on phones, so the phone layout is the primary one. Below 720px the sticky bar is a single row: the search field and one filter button. That button opens a bottom sheet with every filter — language, release year, and the list of sections with entry counts (tapping a section jumps to it). A badge on the button shows how many filters are active, and a result count with previous/next buttons appears under the search field while a search or filter is on. Wider screens keep the filters in the bar: Language and Year pull-down menus beside the search field, and section chips that wrap.
+
+The site is an installable PWA. `manifest.webmanifest` and the icons in `icons/` let a browser offer **Add to Home Screen** / **Install**, and `sw.js` makes the archive open offline. The service worker fetches the page, script, and `data/discography.json` from the network first (so the weekly data update shows up straight away) and falls back to its cached copy when offline or when the connection takes more than a few seconds; web fonts are served from cache. Album covers and the provider links themselves still need a connection.
+
+`icons/icon.svg` is the source artwork. To regenerate the PNGs on macOS:
+
+```bash
+qlmanage -t -s 1024 -o /tmp icons/icon.svg
+sips -z 512 512 /tmp/icon.svg.png --out icons/icon-512.png
+sips -z 192 192 /tmp/icon.svg.png --out icons/icon-192.png
+sips -z 180 180 /tmp/icon.svg.png --out icons/apple-touch-icon.png
+```
+
+If you add a file the page needs offline, list it in `PRECACHE` in `sw.js` and bump `VERSION` there; `scripts/validate.py` checks that every precached file exists.
 
 ---
 

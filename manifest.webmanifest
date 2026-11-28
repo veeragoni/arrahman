@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "A. R. Rahman — A Complete Discography",
+  "short_name": "AR Rahman",
+  "description": "A searchable discography of A. R. Rahman: films, albums, singles, advertisements and more, with links to Spotify, Apple Music and YouTube.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1014",
+  "theme_color": "#0f1014",
+  "categories": ["music", "entertainment", "reference"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
