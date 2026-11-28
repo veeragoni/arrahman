@@ -27,16 +27,22 @@ from pathlib import Path
 from typing import Optional
 
 ROOT = Path(__file__).resolve().parent.parent
+# Layout: data/source is the only hand-edited data; data/cache holds lookups
+# fetched by scripts; data/state is bot bookkeeping; dist/ is build output
+# and is not committed.
 DATA_DIR = ROOT / "data"
 SOURCE_DIR = DATA_DIR / "source"
-DATA_JSON = DATA_DIR / "discography.json"
-LINK_CACHE = DATA_DIR / "provider-links.json"
-ARTWORK_CACHE = DATA_DIR / "artwork.json"
-CREDITS_CACHE = DATA_DIR / "credits.json"
-WIKIPEDIA_SNAPSHOT = DATA_DIR / "wikipedia-discography.json"
+CACHE_DIR = DATA_DIR / "cache"
+STATE_DIR = DATA_DIR / "state"
+DIST_DIR = ROOT / "dist"
+DATA_JSON = DIST_DIR / "discography.json"
+LINK_CACHE = CACHE_DIR / "provider-links.json"
+ARTWORK_CACHE = CACHE_DIR / "artwork.json"
+CREDITS_CACHE = CACHE_DIR / "credits.json"
+WIKIPEDIA_SNAPSHOT = CACHE_DIR / "wikipedia-discography.json"
 APP_JS = ROOT / "app.js"
 INDEX_HTML = ROOT / "index.html"
-DEFAULT_OUT = ROOT / "dist" / "arrahman-discography.html"
+DEFAULT_OUT = DIST_DIR / "arrahman-discography.html"
 PROVIDERS = ["spotify", "youtubeMusic", "appleMusic", "youtube", "web"]
 DEFAULT_PROVIDERS = ["spotify", "youtubeMusic", "appleMusic", "youtube"]
 GOOGLE_CSE_ENDPOINT = "https://www.googleapis.com/customsearch/v1"
@@ -1268,7 +1274,7 @@ def main():
 
     # Find the script-tag block in index.html and replace it.
     # Use string operations (not regex) so we don't have to worry about backslash escaping.
-    start_marker = "<!-- app logic; loads data/discography.json -->"
+    start_marker = "<!-- app logic; loads dist/discography.json -->"
     end_marker = '<script src="./app.js"></script>'
     start = html.find(start_marker)
     end = html.find(end_marker)

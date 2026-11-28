@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  const DATA_PATH = './data/discography.json';
+  const DATA_PATH = './dist/discography.json';
   const scriptEl = document.currentScript;
 
   function normalizeDiscography(data) {
@@ -89,7 +89,7 @@
     if (detail) {
       detail.textContent = window.location.protocol === 'file:'
         ? 'Serve this folder with python3 -m http.server 8000, then open http://localhost:8000.'
-        : 'Refresh the page or check that data/discography.json is published.';
+        : 'Refresh the page or check that dist/discography.json is published.';
     }
     empty.classList.add('show');
   }
@@ -820,8 +820,14 @@
     const query = searchInput.value.trim().toLowerCase();
     const previousQuery = currentQuery;
     currentQuery = query;
-    // Every word must match somewhere in the entry: "shreya tamil 2010".
-    const terms = searchTerms(query);
+    // An exact phrase wins when anything contains it ("jai ho" finds the
+    // song, not every entry with "jai" and "ho" somewhere). Otherwise every
+    // word must match somewhere in the entry: "shreya tamil 2010".
+    let terms = searchTerms(query);
+    if (terms.length > 1 && allEntries.some(el => (el.getAttribute('data-search') || '').indexOf(query) !== -1)) {
+      terms = [query];
+    }
+    activeTerms = terms;
     let visibleCount = 0;
 
     // First pass: entries
@@ -903,6 +909,9 @@
   }
 
   // Highlight: walk through visible entries' relevant text nodes and wrap matches in <mark>
+  // The terms the current search is matching on (one phrase, or its words).
+  let activeTerms = [];
+
   function searchTerms(query) {
     return (query || '').toLowerCase().split(/\s+/).filter(Boolean);
   }
@@ -928,9 +937,9 @@
     });
   }
 
-  function reHighlight(query) {
+  function reHighlight() {
     removeHighlights();
-    const terms = searchTerms(query);
+    const terms = activeTerms.slice();
     showCreditMatches(terms);
     if (!terms.length) return;
     const escaped = terms

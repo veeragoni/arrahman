@@ -9,7 +9,7 @@ them. This script closes that gap in two steps:
 
 1. Extraction. The rendered article is fetched through the MediaWiki API and
    every wikitable is flattened (rowspan/colspan expanded) into records that
-   are written to data/wikipedia-discography.json.
+   are written to data/cache/wikipedia-discography.json.
 2. Reconciliation against data/source/01-films.json:
    - a film waiting under Forthcoming / Announced / No Updates that Wikipedia
      now lists as released moves to Films, keeping any links it had;
@@ -48,7 +48,7 @@ import build
 from build import SOURCE_DIR, normalize_search_text, slugify
 
 ROOT = Path(__file__).resolve().parent.parent
-SNAPSHOT_PATH = ROOT / "data" / "wikipedia-discography.json"
+SNAPSHOT_PATH = build.WIKIPEDIA_SNAPSHOT
 WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php"
 WIKIPEDIA_PAGE = "A._R._Rahman_discography"
 WIKIPEDIA_PAGE_URL = f"https://en.wikipedia.org/wiki/{WIKIPEDIA_PAGE}"
@@ -1072,7 +1072,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dry-run", action="store_true", help="Report what would change without writing files")
     parser.add_argument("--extract-only", action="store_true",
-                        help="Only refresh data/wikipedia-discography.json; do not touch data/source")
+                        help="Only refresh data/cache/wikipedia-discography.json; do not touch data/source")
     parser.add_argument("--min-year", type=int, default=None,
                         help="Oldest release year to auto-add to Films (default: last year)")
     parser.add_argument("--html-file", type=Path, default=None,

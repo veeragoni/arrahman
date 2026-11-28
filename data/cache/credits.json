@@ -1,5 +1,634 @@
 {
  "byUrl": {
+  "https://music.apple.com/in/album/1947-earth-original-motion-picture-soundtrack/1120993682": {
+   "artists": [
+    "Sukhwinder Singh",
+    "Hariharan",
+    "Srinivas",
+    "Sujata Trivedi",
+    "Sujata Mohan",
+    "Anuradha Shriram",
+    "Shrinivas",
+    "Sadhana Sargam"
+   ],
+   "tracks": [
+    "Ruth Aa Gayee Re",
+    "Dheemi Dheemi",
+    "Yeh Jo Zindagi Hai",
+    "Theme Music",
+    "Raat Ki Daldal Hai",
+    "Ishwar Allah",
+    "Yeh Jo Zindagi Hai (Reprise)",
+    "Piano Theme",
+    "Banno Rani"
+   ]
+  },
+  "https://music.apple.com/in/album/2-0-hindi-original-motion-picture-soundtrack-single/1702921223": {
+   "artists": [
+    "Kailash Kher",
+    "Armaan Malik",
+    "Shashaa Tirupati",
+    "Blaaze",
+    "Nakash Aziz",
+    "A.R. Ameen",
+    "Suzanne D'Mello"
+   ],
+   "tracks": [
+    "Mechanical Sundariye",
+    "Rakshassi",
+    "Nanhi Si Jaan"
+   ]
+  },
+  "https://music.apple.com/in/album/2-0-tamil-original-motion-picture-soundtrack-single/1702921733": {
+   "artists": [
+    "Sid Sriram",
+    "Shashaa Tirupati",
+    "Blaaze",
+    "Arjun Chandy",
+    "Bamba Bakya",
+    "A.R. Ameen",
+    "Suzanne D'Mello"
+   ],
+   "tracks": [
+    "Endhira Logathu Sundariye",
+    "Raajali",
+    "Pullinangal"
+   ]
+  },
+  "https://music.apple.com/in/album/2-0-telugu-original-motion-picture-soundtrack-single/1702916053": {
+   "artists": [
+    "Sid Sriram",
+    "Shashaa Tirupati",
+    "Blaaze",
+    "Arjun Chandy",
+    "Nivas",
+    "M.M. Keeravani",
+    "A.R. Ameen",
+    "Suzanne D'Mello"
+   ],
+   "tracks": [
+    "Yanthara Lokapu Sundarive",
+    "Randali",
+    "Bulliguvaa"
+   ]
+  },
+  "https://music.apple.com/in/album/24-tamil-original-motion-picture-soundtrack/1842073965": {
+   "artists": [
+    "Madhan Karky",
+    "Vairamuthu",
+    "Arijit Singh",
+    "Chinmayi Sripada",
+    "Sid Sriram",
+    "Sanah Moidutty",
+    "Jonita Gandhi",
+    "Haricharan",
+    "Shashaa Tirupati",
+    "Shakthisree Gopalan",
+    "Srinivasa Krishnan",
+    "Hriday Gattani",
+    "Benny Dayal",
+    "Shashwat Singh",
+    "Abhay Jodhpurkar",
+    "Arjun Chandy"
+   ],
+   "tracks": [
+    "Naan Un",
+    "Mei Nigara",
+    "Punnagaye",
+    "Aararoo",
+    "My Twin Brother",
+    "Kaalam Yen Kadhali",
+    "24 Carat"
+   ]
+  },
+  "https://music.apple.com/in/album/24-telugu-original-motion-picture-soundtrack/1842068548": {
+   "artists": [
+    "Hriday Gattani",
+    "Chinmayi Sripada",
+    "Sid Sriram",
+    "Sanah Moidutty",
+    "Jonita Gandhi",
+    "Haricharan",
+    "Shashaa Tirupati",
+    "Nithya Menen",
+    "Srinivasa Krishnan",
+    "Benny Dayal",
+    "Sathyaprakash",
+    "Nivas",
+    "Deepak",
+    "Arjun Chandy"
+   ],
+   "tracks": [
+    "Prema Swaramulalo",
+    "Manasuke",
+    "Deivam Raasina Kavitha",
+    "Laalijo",
+    "My Twin Brother",
+    "Kaalam Na Preyasile",
+    "24 Carat"
+   ]
+  },
+  "https://music.apple.com/in/album/50-50-original-motion-picture-soundtrack/1735489762": {
+   "artists": [
+    "K.S. Chithra",
+    "S.P. Balasubrahmanyam",
+    "Swarnalatha",
+    "Usha Uthup",
+    "Unni Krishnan",
+    "Deena Chandra Dass",
+    "Unni Menon",
+    "Sujatha",
+    "Shreedhar",
+    "Srinivas Murthy"
+   ],
+   "tracks": [
+    "Daud",
+    "Ee Prayam Needera",
+    "Kasirepi",
+    "Oh Meghama",
+    "Parugu Parugu",
+    "Shabba Shabba",
+    "Sye Sye Antu",
+    "The Thump Of Daud"
+   ]
+  },
+  "https://music.apple.com/in/album/99-songs-original-background-score/1661083698": {
+   "artists": [
+    "Hiral Viradia",
+    "Linda Lind",
+    "Suzanne Dmello",
+    "Dilshaad",
+    "Shabbir Shaikh",
+    "Jonita Gandhi",
+    "Lady Kash",
+    "Ella Fitzgerald",
+    "Louis Armstrong",
+    "Madhura Talluri"
+   ],
+   "tracks": [
+    "Music Is Not For You Jay (Background Score)",
+    "Over (Background Score)",
+    "Intervention (Background Score)",
+    "Come To Shillong (Background Score)",
+    "Polo's Family (Background Score)",
+    "You Are A Mystery, Jay (Background Score)",
+    "Thank You Polo (Background Score)",
+    "The Guitar Shop (Background Score)",
+    "Can You Write 100 Songs? (Background Score)",
+    "Jay Starts Writing Songs (Background Score)",
+    "Sheila Vibes (Background Score)",
+    "Red Mascara (Background Score)",
+    "Little Jay (Background Score)",
+    "Little Jay's Discovery (Background Score)",
+    "Drugs (Background Score)",
+    "Something Happened (Background Score)",
+    "Sheila's Calling You (Background Score)",
+    "Anger & Talent (Background Score)",
+    "I Betrayed My Father (Background Score)",
+    "Jay'S Father (Background Score)",
+    "Interrogation (Background Score)",
+    "Threads Are Like Harp Strings (Background Score)",
+    "Escape (Background Score)",
+    "Father Is No More (Background Score)",
+    "Concubine's Wisdom (Background Score)",
+    "Mother (Background Score)",
+    "Sofie's Back (Background Score)",
+    "Oracle (Background Score)"
+   ]
+  },
+  "https://music.apple.com/in/album/99-songs-tamil-original-motion-picture-soundtrack/1560166704": {
+   "artists": [
+    "Shashaa Tirupati",
+    "Poorvi Koutish",
+    "Sarthak Kalyani",
+    "Vijay Yesudas",
+    "Benny Dayal",
+    "Sreekanth Hariharan",
+    "Nikhita Gandhi",
+    "Abhay Jodhpurkar",
+    "Haricharan",
+    "Swagat Rathod",
+    "Srinisha Jayaseelan",
+    "thoughtsfornow",
+    "Sid Sriram",
+    "Jonita Gandhi",
+    "Sharanya Srinivas",
+    "Sireesha",
+    "Shreya Ghoshal",
+    "Bela Shende"
+   ],
+   "tracks": [
+    "Oor Aayiram Vaanavil",
+    "Naalai Naalai",
+    "Sofia",
+    "Poyisonna Posikiduven",
+    "Jwalamukhi",
+    "Punnagai Maayai",
+    "Nee Illa Naanum",
+    "Vaa Vengaiye",
+    "Jwalamukhi (Reprise)",
+    "The Oracle",
+    "Seemanthapoo",
+    "Aagaaya Neelangalil",
+    "Sai Shirdi Sai",
+    "The Voice Without Words"
+   ]
+  },
+  "https://music.apple.com/in/album/99-songs-telugu-original-motion-picture-soundtrack/1560093285": {
+   "artists": [
+    "Sarthak Kalyani",
+    "Poorvi Koutish",
+    "Shashaa Tirupati",
+    "Sid Sriram",
+    "Vijay Yesudas",
+    "Benny Dayal",
+    "Nikhita Gandhi",
+    "Nakul Abhyankar",
+    "Swagat Rathod",
+    "thoughtsfornow",
+    "Shweta Mohan",
+    "Sharanya Srinivas",
+    "Srieesha Bhagavatula",
+    "Shreya Ghoshal",
+    "Bela Shende"
+   ],
+   "tracks": [
+    "O Maanavaa",
+    "Navi Naveename",
+    "Sofia",
+    "Jola Jola",
+    "Jwalamukhi",
+    "Choosa Maaye Ilaa",
+    "Nee Choope Naaku",
+    "Chal Hat Be",
+    "Jwalamukhi (Reprise)",
+    "The Oracle",
+    "Poova Mallee Pooseva",
+    "Aakaasha Thaaralatho",
+    "Sai Shirdi Sai",
+    "The Voice Without Words"
+   ]
+  },
+  "https://music.apple.com/in/album/a-r-rahman-telugu-classics/6789198948": {
+   "artists": [
+    "Anantha Sriram",
+    "Chinmayi Sripada",
+    "Karthik",
+    "Vijay Prakash",
+    "Sid Sriram",
+    "Chandra Bose",
+    "Haricharan",
+    "Shreya Ghoshal",
+    "Abhay Jodhpurkar",
+    "Suzanne Dmello",
+    "Blaaze",
+    "P. Unnikrishnan",
+    "Issrath Quadhri",
+    "Ramajogayya Sastry",
+    "Hriday Gattani",
+    "Javed Ali",
+    "Suchitra",
+    "Mili Nair",
+    "Shakthisree Gopalan",
+    "Devan Ekambaram",
+    "Sanah Moidutty",
+    "Jonita Gandhi",
+    "Sunitha Upadrashta",
+    "Harini",
+    "Naresh Iyer",
+    "Swetha Mohan",
+    "Benny Dayal",
+    "Kalyani Menon",
+    "Neeti Mohan",
+    "Mano",
+    "Dr. Narayan"
+   ],
+   "tracks": [
+    "Ee Hridayam",
+    "Yedemaina Sakhi",
+    "Nuvvunte Naa Jathagaa",
+    "Prema Swaramulalo )",
+    "Maham Maye",
+    "Gunzukunna",
+    "Manasaa",
+    "Poolane Kunukeyamantaa",
+    "Usure Poyene",
+    "Allei Allei",
+    "Aye Amayika",
+    "Vintunnavaa",
+    "Manasuke )",
+    "Inka Koncham Saeppu",
+    "Patchani Thota",
+    "Amma Thale",
+    "Kundanapu Bomma",
+    "Monaa Monaa )",
+    "Randi Babu Randi"
+   ]
+  },
+  "https://music.apple.com/in/album/aaya-re-toofan-shubh-gudi-padwa-marathi-new-year-celebration/1882330912": {
+   "artists": [
+    "Vaishali Samant"
+   ],
+   "tracks": [
+    "Aaya Re Toofan (Shubh Gudi Padwa - Marathi New Year Celebration)"
+   ]
+  },
+  "https://music.apple.com/in/album/aayitha-ezhutu-original-motion-picture-soundtrack/212249956": {
+   "artists": [
+    "Karthik",
+    "Sunitha Sarathy",
+    "Lucky Ali",
+    "Shankar Mahadevan",
+    "Madhushree",
+    "Blaaze",
+    "Shahin Badar",
+    "Adnan Sami",
+    "Sujatha",
+    "Shalini Singh"
+   ],
+   "tracks": [
+    "Hey Goodbye Nanba",
+    "Jana Gana Mana",
+    "Sandai Kozhi",
+    "Dol Dol",
+    "Nenjam Ellam",
+    "Yakkai Thiri"
+   ]
+  },
+  "https://music.apple.com/in/album/abdi-abdi-from-genie-original-motion-picture-soundtrack/1844583624": {
+   "artists": [
+    "Mayssa Karaa",
+    "Deepthi Suresh",
+    "Freek"
+   ],
+   "tracks": [
+    "Abdi Abdi [Original Motion Picture Soundtrack]"
+   ]
+  },
+  "https://music.apple.com/in/album/achcham-yenbadhu-madamaiyada-original-motion-picture/1687694456": {
+   "artists": [
+    "Aditya Rao",
+    "Aaryan Dinesh Kanagaratnam",
+    "Sri Rascol",
+    "Jonita Gandhi",
+    "Sathya Prakash",
+    "Shashaa Tirupati",
+    "Vijay Yesudas",
+    "Sid Sriram",
+    "Aparna Narayanan"
+   ],
+   "tracks": [
+    "Showkali",
+    "Idhu Naal",
+    "Rasaali",
+    "Avalum Naanum",
+    "Thalli Pogathey"
+   ]
+  },
+  "https://music.apple.com/in/album/ada-original-motion-picture-soundtrack/1131050877": {
+   "artists": [
+    "Sonu Nigam",
+    "Alka Yagnik",
+    "Rashid Ali",
+    "Sunidhi Chauhan",
+    "K.S. Chithra",
+    "Sukhwinder Singh",
+    "Naresh Iyer",
+    "Udit Narayan",
+    "Parul Mishra",
+    "P. Jayachandran"
+   ],
+   "tracks": [
+    "Ishq Ada (Male Version)",
+    "Hawa Sun Hawa",
+    "Gum Sum",
+    "Gulfisha",
+    "Meherbaan",
+    "Tu Mera Hai",
+    "Hai Dard",
+    "Ishq Ada (Female Version)",
+    "Milo Wahan Wahan",
+    "Meherbaan (Instrumental)"
+   ]
+  },
+  "https://music.apple.com/in/album/adirindhi-original-motion-picture-soundtrack-ep/1297220775": {
+   "artists": [
+    "Sid Sriram",
+    "Shweta Mohan",
+    "Shreya Ghoshal",
+    "G.V. Prakash Kumar",
+    "Naresh Iyer",
+    "Sharanya Srinivas",
+    "Vishwaprasadh",
+    "Kailash Kher",
+    "Sathya Prakash",
+    "Deepak",
+    "Pooja AV"
+   ],
+   "tracks": [
+    "Maayo",
+    "Neeveyley Neeveyley",
+    "Villu Villu",
+    "Paalinchara Pilloda"
+   ]
+  },
+  "https://music.apple.com/in/album/agr-hindi-original-motion-picture-soundtrack-ep/1724165927": {
+   "artists": [
+    "MC Heam",
+    "Vikram Edke",
+    "Yasser Desai",
+    "Shuba",
+    "Nivas",
+    "Deepthi Suresh",
+    "Sarath Santhosh",
+    "Aravind Srinivas",
+    "A.R. Ameen",
+    "Chinmayi Sripada",
+    "Mohit Chauhan",
+    "Suryansh"
+   ],
+   "tracks": [
+    "Tu Hai Vanraaj",
+    "Rowdy",
+    "Nazrein Jhuka",
+    "Kya Yaad Tumhein",
+    "Jo Bhi Kare Hum Aisa Kare"
+   ]
+  },
+  "https://music.apple.com/in/album/agr-original-motion-picture-soundtrack-ep/1704837378": {
+   "artists": [
+    "Sarath Santhosh",
+    "Yogisekar",
+    "A.R. Ameen",
+    "Shakthisree Gopalan",
+    "Shuba",
+    "Nivas",
+    "Anurag Kulkarni",
+    "Deepthi Suresh",
+    "Sreekanth Hariharan"
+   ],
+   "tracks": [
+    "Rekkegaraga",
+    "Guruthunda",
+    "Raa Mari",
+    "Nuvu Simhame",
+    "Raavanaasura"
+   ]
+  },
+  "https://music.apple.com/in/album/ahimsa-original-motion-picture-soundtrack-ep/1829922691": {
+   "artists": [],
+   "tracks": []
+  },
+  "https://music.apple.com/in/album/al-maddath-maula-from-mangal-pandey-the-rising/1844431558": {
+   "artists": [],
+   "tracks": [
+    "Al Maddath Maula ) [feat. Kailash Kher, Murtaza Khan & Qadir]"
+   ]
+  },
+  "https://music.apple.com/in/album/al-risalah-original-motion-picture-soundtrack/1456413152": {
+   "artists": [
+    "Mohammed Salamat",
+    "Various Artists",
+    "Traditional"
+   ],
+   "tracks": [
+    "Marhaba Mustapha",
+    "Ya Rasoole Khudha",
+    "Kaun Hai Aap",
+    "Habib Ullah",
+    "Kah Rahi Hai Meri Sans",
+    "Nabiyun Ke Nabi",
+    "Story of Islam & Teachings of Prophet As It Appears In 'Al Risalah'"
+   ]
+  },
+  "https://music.apple.com/in/album/alli-arjuna-original-motion-picture-soundtrack-ep/1838903820": {
+   "artists": [
+    "Vairamuthu",
+    "K.S. Chithra",
+    "S.P. Balasubrahmanyam",
+    "Swarnalatha",
+    "Arivumathi",
+    "Shankar Mahadevan",
+    "Sadhana Sargam",
+    "Karthik",
+    "Vasundhara Das",
+    "Srinivas",
+    "S. Janaki"
+   ],
+   "tracks": [
+    "Roja Solladi",
+    "Sollaayo Sola Killi",
+    "Oonay oonay",
+    "Osaka Muraya",
+    "Endhan Nenjil Paahima"
+   ]
+  },
+  "https://music.apple.com/in/album/allipoola-vennela-telangana-jagruthi-bathukamma-song/1687600854": {
+   "artists": [
+    "Rakshita Suresh",
+    "Uthara Unnikrishnan",
+    "Haripriya"
+   ],
+   "tracks": [
+    "Allipoola Vennela (Telangana Jagruthi Bathukamma Song)"
+   ]
+  },
+  "https://music.apple.com/in/album/amar-singh-chamkila-original-motion-picture-soundtrack-ep/1738489671": {
+   "artists": [
+    "Irshad Kamil",
+    "Mohit Chauhan",
+    "Yashika Sikka",
+    "Alka Yagnik",
+    "Richa Sharma",
+    "Pooja Tiwari",
+    "Romy",
+    "Suryansh",
+    "Inderpreet Singh",
+    "Kailash Kher",
+    "Arijit Singh",
+    "Jonita Gandhi"
+   ],
+   "tracks": [
+    "Ishq Mitaye",
+    "Naram Kaalja",
+    "Tu Kya Jaane",
+    "Baaja",
+    "Bol Mohabbat",
+    "Vida Karo"
+   ]
+  },
+  "https://music.apple.com/in/album/ambikapathy-original-motion-picture-soundtrack/662043388": {
+   "artists": [
+    "Pooja",
+    "Naresh Iyer",
+    "Shweta Mohan",
+    "Javed Ali",
+    "KMMC Sufi Ensemble",
+    "Madhushree",
+    "Vaishali",
+    "Chinmayi Sripada",
+    "Sharanya Srinivas",
+    "Aanchal Sethi",
+    "Karthik",
+    "Mili Nair",
+    "Mohd. Rafi",
+    "Hariharan",
+    "Haricharan"
+   ],
+   "tracks": [
+    "Ambikapathy",
+    "Kalaarasiga",
+    "Oliyaaga Vandhaai",
+    "Kanaave Kanaave",
+    "Parakka Seivaai",
+    "Solvadhai Seidhu Mudippom",
+    "Paarkaadhey Oru Madhiri",
+    "The Land of Shiva",
+    "Unnaal Unnaal"
+   ]
+  },
+  "https://music.apple.com/in/album/anbae-idhu-nejam-lofi-single/1883276468": {
+   "artists": [
+    "Sadhana Sargam",
+    "Vairamuthu"
+   ],
+   "tracks": [
+    "Anbae Idhu Nejam (Lofi)"
+   ]
+  },
+  "https://music.apple.com/in/album/anbe-aaruyire-original-motion-picture-soundtrack/1874980297": {
+   "artists": [
+    "Vaali",
+    "Shankar Mahadevan",
+    "Blaaze",
+    "Pop Shalini",
+    "Vasundhara Das",
+    "Madhushree",
+    "Naresh Iyer",
+    "Hariharan",
+    "K.S. Chithra",
+    "S.P. Balasubrahmanyam",
+    "Shreya Ghoshal",
+    "Sadhana Sargam"
+   ],
+   "tracks": [
+    "Maramkothiye",
+    "Mayilrage",
+    "Varugiraai",
+    "Anbe Aaruyire",
+    "Thazhuvudu",
+    "Thigu Thigu"
+   ]
+  },
+  "https://music.apple.com/in/album/asha-forever-single/6808538539": {
+   "artists": [
+    "Asha Bhosle",
+    "Zanai Bhosle"
+   ],
+   "tracks": [
+    "Asha Forever"
+   ]
+  },
   "https://music.apple.com/in/album/ashokan-original-motion-picture-soundtrack/1577922658": {
    "artists": [
     "S.P. Balasubrahmanyam",
@@ -9,6 +638,333 @@
     "Kulu Kulu Endru",
     "Om Kari",
     "Nilavuku Pakkam"
+   ]
+  },
+  "https://music.apple.com/in/album/atrangi-re-original-motion-picture-soundtrack/1598907456": {
+   "artists": [
+    "Irshad Kamil",
+    "Shreya Ghoshal",
+    "Arijit Singh",
+    "Daler Mehndi",
+    "Haricharan",
+    "Dhanush",
+    "Hiral Viradia",
+    "Shashaa Tirupati",
+    "Rashid Ali"
+   ],
+   "tracks": [
+    "Garda",
+    "Chaka Chak",
+    "Tere Rang",
+    "Little Little",
+    "Tumhein Mohabbat Hai",
+    "Rait Zara Si",
+    "Toofan Si Kudi"
+   ]
+  },
+  "https://music.apple.com/in/album/avengers-endgame-original-motion-picture-soundtrack/1460618908": {
+   "artists": [
+    "Alan Silvestri"
+   ],
+   "tracks": [
+    "Totally Fine",
+    "Arrival",
+    "No Trust",
+    "Where Are They?",
+    "Becoming Whole Again",
+    "I Figured It Out",
+    "Perfectly Not Confusing",
+    "You Shouldn't Be Here",
+    "The How Works",
+    "Snap Out of It",
+    "So Many Stairs",
+    "One Shot",
+    "Watch Each Other's Six",
+    "I Can't Risk This",
+    "He Gave It Away",
+    "The Tool of a Thief",
+    "The Measure of a Hero",
+    "Destiny Fulfilled",
+    "In Plain Sight",
+    "How Do I Look?",
+    "Whatever It Takes",
+    "Not Good",
+    "Gotta Get Out",
+    "I Was Made for This",
+    "Tres Amigos",
+    "Tunnel Scape",
+    "Worth It",
+    "Portals",
+    "Get This Thing Started",
+    "The One",
+    "You Did Good",
+    "The Real Hero",
+    "Five Seconds",
+    "Go Ahead",
+    "Main on End"
+   ]
+  },
+  "https://music.apple.com/in/album/ayalaan-telugu-original-motion-picture-soundtrack-ep/1727338901": {
+   "artists": [
+    "Sanjith Hegde",
+    "Sarath Santhosh",
+    "Anurag Kulkarni",
+    "Nakul Abhyankar",
+    "Shashaa Tirupati",
+    "A.R. Ameen"
+   ],
+   "tracks": [
+    "Vera Level Chinna",
+    "Ayalaa Ayalaa",
+    "Suro Suro",
+    "Chinna Chinnaga",
+    "Maanja"
+   ]
+  },
+  "https://music.apple.com/in/album/azagiya-tamilmagan-original-motion-picture-soundtrack/561074823": {
+   "artists": [
+    "Benny Dayal",
+    "Ujjayinee",
+    "Aslam",
+    "Ember rap",
+    "Naresh Iyer",
+    "Madhumitha",
+    "Sriram Parthasarathy",
+    "Saindhavi",
+    "Archith",
+    "Dharshana"
+   ],
+   "tracks": [
+    "Ella Pugazhum",
+    "Ponmagal Vandaal",
+    "Nee Marilyn Monroe",
+    "Valayapatti",
+    "Kelamal Kaiyile",
+    "Maduraikku Pogathadee"
+   ]
+  },
+  "https://music.apple.com/in/album/baab-original-soundtrack/6780555795": {
+   "artists": [],
+   "tracks": [
+    "Creature Strings",
+    "Jinn",
+    "Lucid Dream",
+    "Mother",
+    "Nizma's Sister",
+    "Snake Oil",
+    "Street Scars",
+    "Tetnus",
+    "Unnail Me",
+    "Until We Meet Again Baab"
+   ]
+  },
+  "https://music.apple.com/in/album/baba-original-motion-picture-soundtrack/946193323": {
+   "artists": [
+    "Karthik",
+    "S.P. Balasubrahmanyam",
+    "Reena Bharadhwaj",
+    "Shankar Mahadevan",
+    "Sujatha",
+    "P. Jayachandran"
+   ],
+   "tracks": [
+    "Baba Kichchu",
+    "Dippu Dippu",
+    "Maya Maya",
+    "Rajayame",
+    "Shakthi Kodu"
+   ]
+  },
+  "https://music.apple.com/in/album/beethoven-moonlight-sonata-i-adagio-sostenuto-arr-a/1603660422": {
+   "artists": [
+    "Firdaus Orchestra",
+    "Yasmina Sabbah",
+    "Kseniia Baknina",
+    "Tamara Tomanovic",
+    "Vesislava Todorova",
+    "Olena Ponpon",
+    "Lidia Stankulova"
+   ],
+   "tracks": [
+    "Beethoven: Moonlight Sonata: I. Adagio Sostenuto (Arr. A. R. Rahman)"
+   ]
+  },
+  "https://music.apple.com/in/album/between-heaven-and-earth/193893646": {
+   "artists": [
+    "Matt Dunkley",
+    "Czech Film Orchestra and Chorus",
+    "Sadhana Sargam"
+   ],
+   "tracks": [
+    "The Golden Era",
+    "Warriors In Peace (Hindi Version)",
+    "Lord An's Empire",
+    "Water",
+    "Horses",
+    "Mountains",
+    "Dacoit Duel",
+    "Lai Chi",
+    "Buddha's Remains",
+    "Blue Light",
+    "The Monk and the Miracle",
+    "Desert Storm",
+    "Escape",
+    "Warriors of Heaven and Earth",
+    "Warriors In Peace (English Version)"
+   ]
+  },
+  "https://music.apple.com/in/album/beyond-the-clouds-original-motion-picture-soundtrack/1367133614": {
+   "artists": [
+    "Nikhita Gandhi",
+    "Dilshaad Shabbir Shaikh",
+    "MC Heam"
+   ],
+   "tracks": [
+    "Ala Re Ala",
+    "Ey Chhote Motor Chala",
+    "Beyond the Clouds (Instrumental)",
+    "Son of Mumbai (Instrumental)",
+    "The Game of Life (Instrumental)",
+    "Twist of Destiny (Instrumental)",
+    "The Gift (Instrumental)",
+    "The Family Comes Home (Instrumental)",
+    "Second Thoughts (Instrumental)",
+    "Akshi (Instrumental)",
+    "Hospital (Instrumental)",
+    "Full Moon (Instrumental)",
+    "Reunited (Instrumental)",
+    "The Family Leaves (Instrumental)",
+    "Holi (Instrumental)"
+   ]
+  },
+  "https://music.apple.com/in/album/bhagwe-ki-shaan-aaya-re-toofaan-single/1882330750": {
+   "artists": [
+    "Vaishali Samant"
+   ],
+   "tracks": [
+    "Bhagwe Ki Shaan (Aaya Re Toofaan)"
+   ]
+  },
+  "https://music.apple.com/in/album/bheegi-bheegi-single/1869221424": {
+   "artists": [
+    "A.R. Ameen",
+    "Jasleen Royal"
+   ],
+   "tracks": [
+    "Bheegi Bheegi"
+   ]
+  },
+  "https://music.apple.com/in/album/bigil-original-motion-picture-soundtrack/1480710136": {
+   "artists": [
+    "Madhura Dhara Talluri",
+    "Shashaa Tirupati",
+    "Vijay",
+    "Sreekanth Hariharan",
+    "Chinmayi Sripada",
+    "Sireesha",
+    "Akshara",
+    "Vithusayni"
+   ],
+   "tracks": [
+    "Singappenney",
+    "Verithanam",
+    "Unakaga",
+    "Maathare",
+    "Bigil Bigil Bigiluma"
+   ]
+  },
+  "https://music.apple.com/in/album/blinded-by-the-light-original-motion-picture-soundtrack/1471237203": {
+   "artists": [
+    "Bruce Springsteen",
+    "Blinded By The Light cast",
+    "Pet Shop Boys",
+    "a-ha",
+    "Amer Chadha-Patel",
+    "Heera"
+   ],
+   "tracks": [
+    "Ode to Javed / Javed's Poem",
+    "It's a Sin",
+    "The Sun Always Shines On T.V.",
+    "\"The Boss of Us All\"",
+    "Dancing In the Dark",
+    "\"You Should Be Listening to Our Music\"",
+    "\"I Never Knew Music Could Be Like That\"",
+    "The River (Live at Madison Square Garden, New York City, NY, September 1979)",
+    "\"Number One Paki Film\"",
+    "Badlands",
+    "Cover Me",
+    "Thunder Road (Live at the Roxy Theatre, W. Hollywood, CA, October 1975)",
+    "Get Out of My Way Fascist (Pigs)",
+    "\"Do It For Me\"",
+    "Prove It All Night",
+    "Hungry Heart",
+    "\"You, Me... And Bruce\"",
+    "Because the Night",
+    "Maar Chadapa",
+    "The Promised Land ((Live Acoustic) [Live on The National Mall, Washington D.C. - November 11, 2014])",
+    "Blinded by the Light",
+    "Born to Run",
+    "I'll Stand by You",
+    "For You My Love (O Bandeya)"
+   ]
+  },
+  "https://music.apple.com/in/album/blue-original-motion-picture-soundtrack/1130971659": {
+   "artists": [
+    "Shreya Ghoshal",
+    "Sonu Nigam",
+    "Kylie Minogue",
+    "Sukhwinder Singh",
+    "Mayur Puri",
+    "Vijay Prakash",
+    "Rashid Ali",
+    "Blaaze",
+    "Raqeeb Aalam",
+    "Sonu Kakkar",
+    "Jaspeert Singh",
+    "Neha Kakkar",
+    "Dilshad",
+    "Udit Narayan",
+    "Madhushree"
+   ],
+   "tracks": [
+    "Chiggy Wiggy",
+    "Aaj Dil Gustakh Hai",
+    "Fiqrana",
+    "Bhoola Tujhe",
+    "Blue Theme",
+    "Rehnuma",
+    "Yaar Mila Tha"
+   ]
+  },
+  "https://music.apple.com/in/album/blue-original-motion-picture-soundtrack/1166526677": {
+   "artists": [
+    "Shreya Ghoshal",
+    "Vijay Prakash",
+    "Naresh Iyer",
+    "Kartik",
+    "Suzzane",
+    "Sukhwinder Singh",
+    "Rashid Ali",
+    "Yemayyindo",
+    "Kavitha Baliga",
+    "Blaaze",
+    "Raqeeb Aalam",
+    "Raihanah",
+    "Sonu Kakkar",
+    "Udit Narayan",
+    "Madhushree",
+    "Shi Millhouse",
+    "Raven Millhouse"
+   ],
+   "tracks": [
+    "Chiggy Wiggy",
+    "Gundey Lo",
+    "Chintela",
+    "Yemayyindo",
+    "Blue Theme",
+    "Priyathama",
+    "Priyudu Kalisinadaiya"
    ]
   },
   "https://music.apple.com/in/album/bobbili-paparayudu-original-motion-picture-soundtrack-ep/1781393442": {
@@ -79,6 +1035,192 @@
     "Bombay Theme"
    ]
   },
+  "https://music.apple.com/in/album/bose-the-forgotten-hero-original-motion-picture/131276848": {
+   "artists": [
+    "Sonu Nigam",
+    "Vijay Prakash",
+    "Nachiketa Chakraborty",
+    "Anuradha Sriram",
+    "RAFI",
+    "Rakeeb",
+    "Shaukar Ali",
+    "Sapna Mukherjee",
+    "Satyanarayan Mishra",
+    "4NRhythm"
+   ],
+   "tracks": [
+    "Aazadi",
+    "Kadam Kadam",
+    "Ekla Chalo",
+    "Hum Dilli Dilli Jayange",
+    "Desh Ki Mitti",
+    "Zikr",
+    "Ghoomparani",
+    "Durga Pooja",
+    "Netaji Theme, Pt. 1",
+    "Afghanistan Theme, Pt. 1",
+    "Theme Germany",
+    "Emilie Theme, Pt. 1",
+    "Afghanistan Theme, Pt. 2",
+    "War Themes",
+    "Emilie Theme, Pt. 2",
+    "Kadam Kadam Barhaye Ja",
+    "U Boat Theme Underwater Battle",
+    "Netaji Theme, Pt. 2",
+    "Jana Gana Mana"
+   ]
+  },
+  "https://music.apple.com/in/album/boys-original-motion-picture-soundtrack/928328171": {
+   "artists": [
+    "Karthik",
+    "Plasi",
+    "Vasundhara Das",
+    "K.S. Chithra",
+    "Sivaraman",
+    "DIMMI",
+    "Tippu",
+    "Kunal Ganjawala",
+    "Sunitha",
+    "Lucky Ali",
+    "Udit Narayan",
+    "Sadhana Sargam"
+   ],
+   "tracks": [
+    "Ale Ale",
+    "Girl Friend",
+    "Maro Maro",
+    "Sarigama",
+    "Dating",
+    "Boom Boom"
+   ]
+  },
+  "https://music.apple.com/in/album/boys-orignal-motion-picture-soundtrack/946183021": {
+   "artists": [
+    "Vaalee",
+    "Karthik",
+    "Vasundara Das",
+    "Blaaze",
+    "Pa Vijay",
+    "Kabilan",
+    "Adnan Sami",
+    "Sadhana Sargam",
+    "Tippu",
+    "DIMMI",
+    "Kunal",
+    "Geroge",
+    "Anupama",
+    "Sunitha",
+    "ChitraSivaraman",
+    "Lucky Ali",
+    "Clinton",
+    "Shankar Mahadevan"
+   ],
+   "tracks": [
+    "Boom Boom",
+    "Dating",
+    "Girl Friend",
+    "Maro Maro",
+    "Ale Ale",
+    "Secret Of Success",
+    "Ayyappo"
+   ]
+  },
+  "https://music.apple.com/in/album/chekka-chivantha-vaanam-original-motion-picture-soundtrack/1437604278": {
+   "artists": [
+    "Shakthisree Gopalan",
+    "Sunitha Sarathy",
+    "Arjun Chandy",
+    "Sathya Prakash",
+    "Lady Kash",
+    "Mayssa Karaa",
+    "thoughtsfornow",
+    "Anuradha Sriram",
+    "Shweta Mohan",
+    "Aparna Narayanan",
+    "Karthik"
+   ],
+   "tracks": [
+    "Bhoomi Bhoomi",
+    "Mazhai Kuruvi",
+    "Sevandhu Pochu Nenju",
+    "Kalla Kalavaani",
+    "Hayati",
+    "Madura Marikozhundhae",
+    "Praaptham"
+   ]
+  },
+  "https://music.apple.com/in/album/cheliyaa-original-motion-picture-soundtrack/1215599055": {
+   "artists": [
+    "Abhay Jodhpurkar",
+    "Chinmayi Sripada",
+    "Arjun Chandy",
+    "Haricharan",
+    "Jonita Gandhi",
+    "Shashaa Tirupati",
+    "A. R. Raihanah",
+    "Tipu",
+    "Nikhita Gandhi",
+    "Hriday Gattani",
+    "Tanvi Shah",
+    "Tejinder Singh"
+   ],
+   "tracks": [
+    "Allei Allei",
+    "Hamsaro",
+    "Maimarupaa",
+    "Morethukochindhi",
+    "Tango Kalalo",
+    "Jugni"
+   ]
+  },
+  "https://music.apple.com/in/album/chhaava-original-motion-picture-soundtrack/1796179955": {
+   "artists": [
+    "Irshad Kamil",
+    "Kshitij Patwardhan",
+    "Nakul Abhyankar",
+    "Arijit Singh",
+    "Vaishali Samant",
+    "Hiral Viradia",
+    "Jonita Gandhi",
+    "Seeta Qasemie",
+    "MC Heam",
+    "Mahsa Ahmadi",
+    "Nooshin Ghayoor"
+   ],
+   "tracks": [
+    "Jaane Tu",
+    "Aaya Re Toofan",
+    "Zinda Rahey",
+    "Teri Chaahat",
+    "The Roar",
+    "Rudra",
+    "The Crown"
+   ]
+  },
+  "https://music.apple.com/in/album/chhaava-telugu-original-motion-picture-soundtrack/1804908746": {
+   "artists": [
+    "Nakul Abhyankar",
+    "Nitesh Aher",
+    "Anurag Kulkarni",
+    "Vaishali Samant",
+    "Hiral Viradia",
+    "Sarath Santhosh",
+    "Sireesha Bhagavatula",
+    "MC Heam",
+    "Kshitij Patwardhan",
+    "Mahsa Ahmadi",
+    "Nooshin Ghayoor"
+   ],
+   "tracks": [
+    "Praanamlo",
+    "Jai Shambho",
+    "O Veeruda",
+    "Jeevinchaali",
+    "The Roar",
+    "Rudra",
+    "The Crown"
+   ]
+  },
   "https://music.apple.com/in/album/chor-chor-original-motion-picture-soundtrack/1338697578": {
    "artists": [
     "Udit Narayan",
@@ -102,6 +1244,200 @@
     "Hum Bhi Tum Bhi"
    ]
   },
+  "https://music.apple.com/in/album/cobra-kannada-original-motion-picture-soundtrack/1643168547": {
+   "artists": [
+    "Lavita Lobo",
+    "Suryansh",
+    "thoughtsfornow",
+    "Shreya Ghoshal",
+    "Nakul Abhyankar",
+    "Abhijith Rao",
+    "Sarthak Kalyani",
+    "Mira Sengupta",
+    "Keerthana Vaidyanathan"
+   ],
+   "tracks": [
+    "Adheeraa",
+    "Dumbi Dumbi",
+    "Usiradagide",
+    "Tharangini",
+    "O Marisimhave"
+   ]
+  },
+  "https://music.apple.com/in/album/cobra-malayalam-original-motion-picture-soundtrack/1643173469": {
+   "artists": [
+    "Sreekanth Hariharan",
+    "Luksimi Sivaneswaralingam",
+    "thoughtsfornow",
+    "Shreya Ghoshal",
+    "Sarthak Kalyani",
+    "Mira Sengupta",
+    "Parvathy Jayadevan"
+   ],
+   "tracks": [
+    "Hey Dheera",
+    "Thumbi Thullal",
+    "Chiriyazhakumaay",
+    "Tharangini",
+    "Kanne Kanivazhame"
+   ]
+  },
+  "https://music.apple.com/in/album/cobra-telugu-original-motion-picture-soundtrack/1643166541": {
+   "artists": [
+    "Nakul Abhyankar",
+    "Sarthak Kalyani",
+    "Haripriya",
+    "Shreya Ghoshal",
+    "Mira Sengupta",
+    "Sireesha Bhagavatula"
+   ],
+   "tracks": [
+    "Adheeraa",
+    "Choope Oohallo",
+    "Kanusaigatho",
+    "Tharangini",
+    "Yalo Yedu Sundara"
+   ]
+  },
+  "https://music.apple.com/in/album/colours-original-motion-picture-soundtrack-single/1753417048": {
+   "artists": [
+    "Suresh Peters",
+    "Gireesh Puthenchery",
+    "Vidhu Prathap",
+    "Ranjini Jose",
+    "Afsal",
+    "Jyotsna",
+    "Gayatri Asokan",
+    "Sangeetha Sreekanth"
+   ],
+   "tracks": [
+    "Kumbari Komban",
+    "Oo Kanmani",
+    "Konchi Konchi"
+   ]
+  },
+  "https://music.apple.com/in/album/couples-retreat-original-motion-picture-soundtrack/714526034": {
+   "artists": [],
+   "tracks": [
+    "Sajna",
+    "Kurukuru Kan (Afro Nisha)",
+    "Jason & Cynthia Suite",
+    "Nana",
+    "Tour of the Villas",
+    "Meeting Marcel",
+    "Itinerary",
+    "Undress",
+    "Sharks",
+    "Luau Bu John O'Brien",
+    "Salvadore",
+    "Intervention",
+    "The Waterfall",
+    "Jason & Cynthia Piano Theme",
+    "Animal Spirits"
+   ]
+  },
+  "https://music.apple.com/in/album/daud-original-motion-picture-soundtrack/1553465316": {
+   "artists": [
+    "Asha Bhosle",
+    "K. J. Yesudas",
+    "Remo Fernandes",
+    "Usha Uthup",
+    "S.P. Balasubrahmanyam",
+    "Ranu Mukherjee",
+    "Sonu Nigam",
+    "Neeraj Vora",
+    "Kavita Krishnamurthy",
+    "Vinod Rathod",
+    "Deena Chandra Dass"
+   ],
+   "tracks": [
+    "Daud",
+    "Daud (Bhangra)",
+    "O Bhavre",
+    "O Bhavre (Remix)",
+    "O! Sai Yaiye",
+    "Shabba Shabba",
+    "The Thump Of Daud (Instrumental)",
+    "Yeh Jaan",
+    "Zehreela Pyar"
+   ]
+  },
+  "https://music.apple.com/in/album/deewaana-deewaana-e-sitar-version-single/6783645750": {
+   "artists": [
+    "Mehtab Ali Niazi"
+   ],
+   "tracks": [
+    "Deewaana Deewaana (E-Sitar Version)"
+   ]
+  },
+  "https://music.apple.com/in/album/delhi-6-original-motion-picture-soundtrack/1131692049": {
+   "artists": [
+    "Rekha Bhardwaj",
+    "Amitabh Bachchan",
+    "Javed Ali",
+    "Kailash Kher",
+    "Mohit Chauhan",
+    "Blaaze",
+    "Benny Dayal",
+    "Viviane",
+    "Tanvi",
+    "Claire",
+    "Karthik",
+    "Naresh",
+    "Srinivas",
+    "Bonnie Chakraborty",
+    "Ash King",
+    "Ustad Bade Ghulam Ali Khan",
+    "Shreya Ghoshal",
+    "Kishori Gowariker",
+    "Shraddha Pandit",
+    "Sujata Majumdar"
+   ],
+   "tracks": [
+    "Noor",
+    "Arziyan",
+    "Masakali",
+    "Dilli-6",
+    "Rehna Tu",
+    "Hey Kaala Bandar",
+    "Dil Gira Dafatan",
+    "Genda Phool",
+    "Bhor Bhaye",
+    "Aarti (Tumre Bhavan Mein)"
+   ]
+  },
+  "https://music.apple.com/in/album/des-mere-des-lofi-mix-single/6796354528": {
+   "artists": [
+    "Abhimanyu-Pragya",
+    "Sukhwinder Singh"
+   ],
+   "tracks": [
+    "Des Mere Des (Lofi Mix)"
+   ]
+  },
+  "https://music.apple.com/in/album/desam-original-motion-picture-soundtrack/1202580794": {
+   "artists": [
+    "Madhu Sri",
+    "S.P. Balasubrahmanyam",
+    "K. J. Yesudas",
+    "K.S. Chithra",
+    "Srinivas",
+    "Sadana Sargam",
+    "Hariharan",
+    "T L Maharajan"
+   ],
+   "tracks": [
+    "Deenana Munnana",
+    "Thai Sonna Thaladu",
+    "Utthan Desathin Kural",
+    "Mazhi Mega Vannaa",
+    "Keteena",
+    "Utthan Desathin Kural (Shehnai)",
+    "Mazhi Mega Vannaa (Flute)",
+    "Kaveriya Kaveriya",
+    "Unnai Kelai Nee Yaaru"
+   ]
+  },
   "https://music.apple.com/in/album/dharam-yoddha-original-motion-picture-soundtrack-single/1686902871": {
    "artists": [
     "S.P. Balasubrahmanyam",
@@ -110,6 +1446,126 @@
    "tracks": [
     "Main Delhi Ka Shehzada",
     "Mujhko Yeh Lagta Hai"
+   ]
+  },
+  "https://music.apple.com/in/album/dil-bechara-original-motion-picture-soundtrack/1522841826": {
+   "artists": [
+    "Hriday Gattani",
+    "Mohit Chauhan",
+    "Shreya Ghoshal",
+    "Arijit Singh",
+    "Shashaa Tirupati",
+    "Jonita Gandhi",
+    "Sunidhi Chauhan",
+    "Sanaa Moussa",
+    "Raja Kumari",
+    "Aditya Narayan",
+    "Poorvi Koutish"
+   ],
+   "tracks": [
+    "Dil Bechara",
+    "Taare Ginn",
+    "Khulke Jeene Ka",
+    "Main Tumhara",
+    "Maskhari",
+    "Afreeda",
+    "Mera Naam Kizie",
+    "Friendzone",
+    "The Horizon of Saudade"
+   ]
+  },
+  "https://music.apple.com/in/album/dil-hi-dil-mein-original-motion-picture-soundtrack/302379625": {
+   "artists": [
+    "Udit Narayan",
+    "Srinivas",
+    "Abhijeet",
+    "Kavita Krishnamurthy",
+    "Swarnalatha",
+    "Remo Fernandes",
+    "Devan Ekambaram",
+    "Hariharan"
+   ],
+   "tracks": [
+    "Ae Nazneen Suno Na",
+    "Chand Aaya Hai",
+    "Dola Dola",
+    "Oh Mariya",
+    "Roja Roja",
+    "Sawar Gayee"
+   ]
+  },
+  "https://music.apple.com/in/album/dil-ne-jise-apna-kahaa-original-motion-picture-soundtrack/1139358768": {
+   "artists": [
+    "Alka Yagnik",
+    "Kamaal Khan",
+    "Udit Narayan",
+    "Jayesh",
+    "Sujata Trivedi",
+    "Sonu Nigam",
+    "Sadhana Sargam",
+    "KK",
+    "Alisha Chinai",
+    "Madhushree",
+    "Pamela Jain",
+    "Gayatri",
+    "Karthik",
+    "Raquib",
+    "Himesh Reshammiya"
+   ],
+   "tracks": [
+    "Dil Ne Jise Apna Kahaa",
+    "Bindiya Chamakne Lagi",
+    "Yeh Dil To Mila Hai",
+    "Jane Bahara",
+    "Go Balle Balle",
+    "Zindagi Hai Dua",
+    "Meri Nas Nas Mein Tum Ho",
+    "Dil Ne Jise Apna Kahaa ( Instrumental)"
+   ]
+  },
+  "https://music.apple.com/in/album/dil-se-original-motion-picture-soundtrack/1130322055": {
+   "artists": [
+    "Sukhwinder Singh",
+    "Sapna Awasthi",
+    "Lata Mangeshkar",
+    "M. G. Sreekumar",
+    "Anuradha",
+    "Anupama",
+    "Udit Narayan",
+    "Mahalaxmi",
+    "Sonu Nigam",
+    "Kavita Krishnamurthy"
+   ],
+   "tracks": [
+    "Chaiyya Chaiyya",
+    "Jiya Jale",
+    "Dil Se Re",
+    "Ae Ajnabi",
+    "Thayya Thayya",
+    "Satarangi Re"
+   ]
+  },
+  "https://music.apple.com/in/album/doli-saja-ke-rakhna-original-motion-picture-soundtrack/1140468297": {
+   "artists": [
+    "Srinivas",
+    "Sadhana Sargam",
+    "Babul Supriyo",
+    "Anuradha Paudwal",
+    "M. G Shreekumar",
+    "Sukhwinder Singh",
+    "Ranu Mukhrjee",
+    "Kavita Krishnamurthy",
+    "Sonu Nigam"
+   ],
+   "tracks": [
+    "Taram Pum Taram Pum",
+    "Kissa Hum Likhenge",
+    "Chal Kehva Re Kheva",
+    "Jhula Bahon Ka",
+    "Bol Sajni Mori Sajni",
+    "Jhula Bahon Ka (Female Version)",
+    "Taram Pum Taram Pum (Instrumental)",
+    "Bol Sajni Mori Sajni (Instrumental)"
    ]
   },
   "https://music.apple.com/in/album/donga-donga-original-motion-picture-soundtrack/586991613": {
@@ -183,6 +1639,198 @@
     "Anjali Anjali (Sad Song)"
    ]
   },
+  "https://music.apple.com/in/album/ecstasy-ep/1889304138": {
+   "artists": [
+    "Sami Yusuf"
+   ],
+   "tracks": [
+    "Ecstasy"
+   ]
+  },
+  "https://music.apple.com/in/album/ekk-deewana-tha-original-motion-picture-soundtrack/492685698": {
+   "artists": [
+    "Shreya Ghoshal",
+    "Timmy",
+    "Naresh Iyer",
+    "Arya",
+    "Jaspreet Singh",
+    "Alphonse",
+    "Leon D'souza",
+    "Suzanne D'Mello",
+    "Clinton Cerejo",
+    "Kalyani Menon",
+    "Madhushree",
+    "Rashid Ali",
+    "Javed Ali",
+    "Prabhakar",
+    "Megha",
+    "Sanjeev T"
+   ],
+   "tracks": [
+    "Kya Hai Mohabbat",
+    "Dost Hai (Girl I Loved You)",
+    "Aromale (My Beloved)",
+    "Hosanna",
+    "Phoolon Jaisi",
+    "Sharminda Hoon",
+    "Sunlo Zara",
+    "Zohra-Jabeen",
+    "Broken Promises",
+    "Moments In Kerala",
+    "Jessie's Land",
+    "Jessie's Driving Me Crazy"
+   ]
+  },
+  "https://music.apple.com/in/album/elevate-ep/1588475395": {
+   "artists": [
+    "K. Rahman"
+   ],
+   "tracks": [
+    "Hold Me Down",
+    "Connect",
+    "E Don Tia",
+    "Want You"
+   ]
+  },
+  "https://music.apple.com/in/album/enakku-20-unakku-18-original-motion-picture-soundtrack/1874972578": {
+   "artists": [
+    "Pa. Vijay",
+    "George Peter",
+    "Chandralekha Annupamaa",
+    "Chinmayi Sripada",
+    "Srinivas",
+    "Chithra sivaraman",
+    "Mathangi",
+    "Shreya Ghoshal",
+    "Karjo Bhattacharya",
+    "Blaaze",
+    "Kunal Ganjawala",
+    "Aparna",
+    "S.P. Charan",
+    "Unni Menon",
+    "Gopika Poornima"
+   ],
+   "tracks": [
+    "Asathura Asathura",
+    "Azhaginna Azhagi",
+    "Kama Kama",
+    "Oru Namban",
+    "Santhipoma",
+    "Yedo Yedo"
+   ]
+  },
+  "https://music.apple.com/in/album/enna-solla-pogirai-electronic-mix-single/1869826639": {
+   "artists": [
+    "Shankar Mahadevan",
+    "Vairamuthu"
+   ],
+   "tracks": [
+    "Enna Solla Pogirai (Electronic Mix)"
+   ]
+  },
+  "https://music.apple.com/in/album/enthiran-original-background-score/1444862137": {
+   "artists": [],
+   "tracks": [
+    "Vasigaran's Lab",
+    "Enthiran",
+    "Chitti's Influence",
+    "Chitti to the Rescue",
+    "Lack of Empathy",
+    "Andro-Humanoid Test Failed",
+    "Chitti Goes Wild",
+    "Chitti Betrays Vasi",
+    "Red Chip Installation",
+    "Power Hungry Robots",
+    "BaII Formation Mode",
+    "The Giant Emerges",
+    "Helicopter Attacked",
+    "Chitti Bids Farewell"
+   ]
+  },
+  "https://music.apple.com/in/album/fiza-original-motion-picture-soundtrack/1550865778": {
+   "artists": [
+    "Prashant Samaddar",
+    "Alka Yagnik",
+    "Sonu Nigam",
+    "Udit Narayan",
+    "Asha Bhosle",
+    "Sunidhi Chauhan",
+    "Karsan Sargathiya",
+    "Zubeen Garg",
+    "Jaspinder Narula",
+    "Kadar Ghulam Mustafa",
+    "Srinivas",
+    "Murtujha Gulam Mustafa"
+   ],
+   "tracks": [
+    "Aaja Mahiya",
+    "Ankh Milaoongi",
+    "Gaya Gaya Dil",
+    "Mehboob Mere",
+    "Mere Watan: Amaan's Fury",
+    "Na Leke Jao",
+    "Piya Haji Ali",
+    "Tu Fiza Hai",
+    "Aaja Mahiya (Remix)",
+    "Ankh Milaoongi (Remix)",
+    "Gaya Gaya Dil (Remix)",
+    "Mehboob Mere (Remix)",
+    "Mere Watan: Amaan's Fury (Remix)",
+    "Na Leke Jao (Remix)",
+    "Piya Haji Ali (Remix)",
+    "Tu Fiza Hai (Remix)"
+   ]
+  },
+  "https://music.apple.com/in/album/future-talk-kuchi-kuchi-rakkamma-single/6766454939": {
+   "artists": [
+    "Reena Gilbert",
+    "Ujaan Mukherjee",
+    "Soham Naik"
+   ],
+   "tracks": [
+    "Future Talk (Kuchi Kuchi Rakkamma)"
+   ]
+  },
+  "https://music.apple.com/in/album/gandhi-talks-original-motion-picture-soundtrack-ep/1873240249": {
+   "artists": [
+    "Sameer Samant",
+    "Abhay Jodhpurkar",
+    "Rahul Deshpande",
+    "Bela Shende",
+    "Anandi Joshi",
+    "Khatija Rahman",
+    "Avadhoot Gupte"
+   ],
+   "tracks": [
+    "Soneri Kirane",
+    "Hi Jawani Kacchi",
+    "Jara Jara Man Khulavte",
+    "Angai",
+    "Gandhi Rap"
+   ]
+  },
+  "https://music.apple.com/in/album/gandhi-talks-original-motion-picture-soundtrack/1873236253": {
+   "artists": [
+    "Sameer Samant",
+    "Arijit Singh",
+    "Shreya Ghoshal",
+    "Kumaar",
+    "Hinanaaz Bali",
+    "Faiz Mustafa",
+    "Nirmika Singh",
+    "Sarthak Kalyani",
+    "Khatija Rahman",
+    "Vishwadeep Zeest",
+    "Kavikaar"
+   ],
+   "tracks": [
+    "Sunhari Kirne",
+    "Inqalabi Ziddi",
+    "Zara Zara",
+    "Nindiya Pari",
+    "Gandhi Rap"
+   ]
+  },
   "https://music.apple.com/in/album/gangmaster-original-motion-picture-soundtrack/586962058": {
    "artists": [
     "Mano",
@@ -240,6 +1888,181 @@
     "Kontegadni Kattuko"
    ]
   },
+  "https://music.apple.com/in/album/ghajini-original-motion-picture-soundtrack/1133344512": {
+   "artists": [
+    "Shreya Ghoshal",
+    "Javed Ali",
+    "Sonu Nigam",
+    "Suzanne",
+    "Benny Dayal",
+    "Karthik"
+   ],
+   "tracks": [
+    "Guzarish",
+    "Aye Bachchu",
+    "Kaise Mujhe",
+    "Behka",
+    "Latoo",
+    "Kaise Mujhe (Instrumental)"
+   ]
+  },
+  "https://music.apple.com/in/album/god-father-original-motion-picture-soundtrack/1485758824": {
+   "artists": [
+    "Abhay Jodhpurkar",
+    "Chinmai",
+    "Shweta Mohan",
+    "Mariya Roshini Vincent",
+    "Sonu Kakkar",
+    "Apoorva",
+    "Naresh Iyer",
+    "Vijaya Prakash",
+    "Nivas",
+    "Megha"
+   ],
+   "tracks": [
+    "Aalapane Mellane",
+    "Deepavali",
+    "Laali Laali Amma",
+    "Nannade Shruthi",
+    "Neene Ee Kanna",
+    "Sanchari",
+    "Sarigama Sangamave"
+   ]
+  },
+  "https://music.apple.com/in/album/godfather-original-motion-picture-soundtrack/951407295": {
+   "artists": [
+    "Mahathi",
+    "Naresh Iyer",
+    "Suresh Peters",
+    "Blazee",
+    "Saindhavi",
+    "Tanvi",
+    "Aslam",
+    "Shalini",
+    "Sowmiya",
+    "S.P. Balasubrahmanyam",
+    "Sadhana Sargam",
+    "Reena Bhardwaj",
+    "Lenon James",
+    "Peermohamad",
+    "Ranjith",
+    "Kalpana",
+    "Sonu Kakar"
+   ],
+   "tracks": [
+    "Ilamai (Remix)",
+    "Innisai (Remix)",
+    "Innisai",
+    "Innisai (Duet)",
+    "Kaama Kairai",
+    "Kaatril",
+    "Theeyil Vizhuntha",
+    "Thotha Puram"
+   ]
+  },
+  "https://music.apple.com/in/album/guru-original-motion-picture-soundtrack-tamil-version/275805963": {
+   "artists": [
+    "Chinmayi Sripada",
+    "K.S. Chithra",
+    "Shreya Ghoshal",
+    "Uday Majumdar",
+    "Murtuza Khan",
+    "Qadir Khan",
+    "S.P. Balasubrahmanyam",
+    "Maryem Tollar",
+    "Keerthi Sagathia",
+    "Srinivas",
+    "Sujatha",
+    "Mohammed Aslam",
+    "Karthik",
+    "Madhushree",
+    "Madras Chorale Group"
+   ],
+   "tracks": [
+    "Nannare (Tamil Version)",
+    "Aaruyire",
+    "Jodi Jodi (Tamil Version)",
+    "Mayya Mayya (Tamil Version)",
+    "Ae Maanpuru Mangaiyae",
+    "Paisa Paisa (Tamil Version)",
+    "Ore Kana"
+   ]
+  },
+  "https://music.apple.com/in/album/gurukanth-original-motion-picture-soundtrack/1023341740": {
+   "artists": [
+    "Chinmayi Sripada",
+    "K.S. Chithra",
+    "Shreya Ghoshal",
+    "Uday Majumdar",
+    "S.P. Balasubrahmanyam",
+    "Maryem Tollar",
+    "Karthik",
+    "Madhusri",
+    "Hariharan",
+    "Sujatha"
+   ],
+   "tracks": [
+    "Merisindi Megham",
+    "Nuvvu Lekha",
+    "Jodio Chesey",
+    "Mayya Mayya",
+    "Adeyy Aata",
+    "Ee Hayi Lo",
+    "Innalla"
+   ]
+  },
+  "https://music.apple.com/in/album/heropanti-2-original-motion-picture-soundtrack/1622149022": {
+   "artists": [
+    "Hiral Viradia",
+    "Pooja Tiwari",
+    "Javed Ali",
+    "Tiger Shroff",
+    "Nisa Shetty",
+    "Swagath Rathod",
+    "Faiz Mustafa",
+    "Thoughtsfornow"
+   ],
+   "tracks": [
+    "Dafa Kar",
+    "Jalwanuma",
+    "Miss Hairan",
+    "Rehnuma",
+    "Mauka Parast"
+   ]
+  },
+  "https://music.apple.com/in/album/highway-original-motion-picture-soundtrack/1116181230": {
+   "artists": [
+    "Jonita Gandhi",
+    "Sultana",
+    "Jyoti Nooran",
+    "Kash",
+    "Krissy",
+    "Suvi Suresh",
+    "Zeb",
+    "Alia Bhatt",
+    "Sunidhi Chauhan",
+    "Shweta Pandit"
+   ],
+   "tracks": [
+    "Patakha Guddi",
+    "Maahi Ve",
+    "Kahaan Hoon Main",
+    "Wanna Mash Up?",
+    "Sooha Saaha",
+    "Patakha Guddi (Male Version)",
+    "Implosive Silence",
+    "Tu Kuja",
+    "Heera"
+   ]
+  },
+  "https://music.apple.com/in/album/himel-on-fire-single/1653849777": {
+   "artists": [
+    "Atikur Rahman Himel"
+   ],
+   "tracks": [
+    "Himel on Fire"
+   ]
+  },
   "https://music.apple.com/in/album/hindustani-jhankar-original-motion-picture-soundtrack/1544265990": {
    "artists": [
     "S.P. Balasubrahmanyam",
@@ -257,6 +2080,12 @@
     "Maya Machindra (Jhankar)",
     "Pyare Panchi Baahon Mein (Jhankar)",
     "Telephone (Jhankar)"
+   ]
+  },
+  "https://music.apple.com/in/album/hum-haar-nahi-maanenge-single/1817149012": {
+   "artists": [],
+   "tracks": [
+    "Hum Haar Nahi Maanenge"
    ]
   },
   "https://music.apple.com/in/album/humse-hai-muqabala-jhankar-original-motion-picture/1541084551": {
@@ -285,6 +2114,51 @@
     "Sagar Se Milne (Jhankar)",
     "Sun Ri Sakhi (Jhankar)",
     "Urvashi Urvashi (Jhankar)"
+   ]
+  },
+  "https://music.apple.com/in/album/i-manoharudu-original-motion-picture-soundtrack/953411595": {
+   "artists": [
+    "Vijay Prakash",
+    "Neeti Mohan",
+    "Sid Sriram",
+    "Isshrathquadhre",
+    "Haricharan",
+    "Nikhita Gandhi",
+    "Shreya Ghoshal",
+    "Natalie Di Luccio"
+   ],
+   "tracks": [
+    "Pareshanayya",
+    "Nuvvunte Naa Jathagaa",
+    "Ladiyo",
+    "Poolane Kunukeyamantaa",
+    "Ayila Ayila",
+    "Nuvvunte Naa Jathagaa (Reprise)",
+    "Pareshanayya (Remix)"
+   ]
+  },
+  "https://music.apple.com/in/album/iddaru-original-motion-picture-soundtrack/1175812192": {
+   "artists": [
+    "Mano",
+    "Hariharan",
+    "Asha Bhosle",
+    "Sandhya",
+    "P. Unnikrishnan",
+    "Bombay Jayashri",
+    "S.P. Balasubrahmanyam",
+    "Dominique",
+    "Harine",
+    "Rajagopal"
+   ],
+   "tracks": [
+    "Kallagganthalu Kattadhoi",
+    "Vennelaa",
+    "Odalu Mannanta",
+    "Poonagave",
+    "Aadhukonadam Vratha Mai",
+    "Sasivadane",
+    "Unnanu Neeku Thodugaa",
+    "Hello Mister Edurpakshi"
    ]
   },
   "https://music.apple.com/in/album/indian-original-soundtrack/1720723847": {
@@ -338,6 +2212,256 @@
     "Earuvaka"
    ]
   },
+  "https://music.apple.com/in/album/iravin-nizhal-original-motion-picture-soundtrack-ep/1706137125": {
+   "artists": [
+    "Khatija Rahman",
+    "Deepthi Suresh",
+    "Soundarya",
+    "Veena Murali",
+    "S. Sowmya",
+    "Haricharan Seshadri",
+    "Bamba Bakya",
+    "Niranjana Ramanan",
+    "Keerthana Vaidyanathan",
+    "Sarthak Kalyani",
+    "Hiral Viradia",
+    "Shreya Ghoshal"
+   ],
+   "tracks": [
+    "Shadow of Night",
+    "Kaayam",
+    "Bejara",
+    "Paapam Seyathiru",
+    "Kannethire",
+    "Mayava Thooyava"
+   ]
+  },
+  "https://music.apple.com/in/album/iruvar-original-soundtrack/1720714567": {
+   "artists": [],
+   "tracks": []
+  },
+  "https://music.apple.com/in/album/jaane-tu-ya-jaane-na-original-motion-picture-soundtrack/1121136760": {
+   "artists": [
+    "Benny Dayal",
+    "Satish Chakravarthy",
+    "Bhargavi",
+    "Rashid Ali",
+    "Naresh Iyer",
+    "Aslam",
+    "Blaaze",
+    "Tanvi",
+    "Runa",
+    "Sayonara",
+    "Darshana KT",
+    "Svetha",
+    "Anupama",
+    "Vasundhara Das",
+    "Sukhwinder Singh",
+    "Krishna Chetan"
+   ],
+   "tracks": [
+    "Kabhi Kabhi Aditi",
+    "Pappu Can't Dance",
+    "Jaane Tu Mera Kya Hai (Reprise)",
+    "Nazrein Milaana Nazrein Churaana",
+    "Tu Bole... Main Boloon",
+    "Kahin To",
+    "Jaane Tu Meri Kya Hai",
+    "Pappu Can't Dance (Remix)"
+   ]
+  },
+  "https://music.apple.com/in/album/jab-tak-hai-jaan-original-soundtrack/673998947": {
+   "artists": [
+    "Shreya Ghoshal",
+    "Shah Rukh Khan",
+    "Rabbi",
+    "Raghav Mathur",
+    "Shilpa Rao",
+    "Harshdeep Kaur",
+    "Neeti Mohan",
+    "Javed Ali",
+    "Shakthisree Gopalan",
+    "Mohit Chauhan"
+   ],
+   "tracks": [
+    "Jab Tak Hai Jaan- Poem",
+    "Challa",
+    "Ishq Shava",
+    "Heer",
+    "Jiya Re",
+    "Jab Tak Hai Jaan",
+    "Saans Reprise",
+    "Ishq Dance",
+    "Saans"
+   ]
+  },
+  "https://music.apple.com/in/album/jai-ho-you-are-my-destiny-feat-nicole-scherzinger-single/1445277968": {
+   "artists": [
+    "The Pussycat Dolls"
+   ],
+   "tracks": [
+    "Jai Ho! (You Are My Destiny) [feat. Nicole Scherzinger]"
+   ]
+  },
+  "https://music.apple.com/in/album/jan-gan-man/455937911": {
+   "artists": [
+    "D.K. Pattamal"
+   ],
+   "tracks": [
+    "Jana Gana Mana (Collective Vocal Version)"
+   ]
+  },
+  "https://music.apple.com/in/album/jeans-original-motion-picture-soundtrack/1358318198": {
+   "artists": [
+    "Hariharan",
+    "Sonu Nigam",
+    "Kavita Krishnamurthy",
+    "Sadhana Sargam",
+    "Udit Narayan",
+    "Kavita Paudwal",
+    "Sangeeta",
+    "Anuradha Sriram"
+   ],
+   "tracks": [
+    "Ajooba",
+    "Columbaus",
+    "Hai Rabba",
+    "Kehne Ko Dadi",
+    "Kehta Hai Mera Dil",
+    "Tauba Tauba"
+   ]
+  },
+  "https://music.apple.com/in/album/jeans-original-motion-picture-soundtrack/686344080": {
+   "artists": [
+    "Hariharan",
+    "Anuradha",
+    "Pallavi",
+    "Nithya Sree",
+    "UnniKrishnan",
+    "Sujatha",
+    "Sonu Nigam",
+    "Harini"
+   ],
+   "tracks": [
+    "Anbae Anbae",
+    "Columbus Columbus",
+    "Enakke Enakkaa",
+    "Kannuodu Kaanbadhalam",
+    "Poovukkul",
+    "Varayo En Thozhi"
+   ]
+  },
+  "https://music.apple.com/in/album/jhootha-hi-sahi-original-motion-picture-soundtrack/1340747942": {
+   "artists": [
+    "Rashid Ali",
+    "Shreya Ghoshal",
+    "Chinmayi Sripada",
+    "Javed Ali",
+    "Sonu Nigam",
+    "Karthik",
+    "Vijay Yesudas"
+   ],
+   "tracks": [
+    "Cry Cry",
+    "Maiyya Yashodha, Pt. 1",
+    "Hello Hello",
+    "Do Nishaniyan, Pt. 1",
+    "Pam Pa Ra",
+    "I've Been Waiting",
+    "Maiyya Yashodha, Pt. 2",
+    "Do Nishaniyan, Pt. 2",
+    "Call Me Dil"
+   ]
+  },
+  "https://music.apple.com/in/album/jiya-jale-remix-single/6771803148": {
+   "artists": [
+    "Lata Mangeshkar",
+    "M. G. Sreekumar"
+   ],
+   "tracks": [
+    "Jiya Jale (Remix)"
+   ]
+  },
+  "https://music.apple.com/in/album/jodhaa-akbar-tamil-original-motion-picture-soundtrack/1545573043": {
+   "artists": [
+    "Sadhana Sargam",
+    "K.S. Chithra",
+    "Karthik",
+    "Srinivas"
+   ],
+   "tracks": [
+    "Azeem O Shaan",
+    "Manmohana",
+    "Khwaja Endan Khwaja",
+    "Idayam Idam Mariyathe",
+    "Muzumathi",
+    "Muzumathi (Instrumental)",
+    "Khwaja Endan Khwaja (Instrumental)"
+   ]
+  },
+  "https://music.apple.com/in/album/jodhaa-akbar-telugu-original-motion-picture-soundtrack/1545576466": {
+   "artists": [
+    "Sadhana Sargam",
+    "Madhushree",
+    "Karthik",
+    "Srinivas"
+   ],
+   "tracks": [
+    "Azeem O Shaan",
+    "Manmohana",
+    "Khwaja Ma Khwaja",
+    "Thiya Thiyani",
+    "Aamani Ruthuve",
+    "Aamani Ruthuve (Instrumental)",
+    "Khwaja Ma Khwaja (Instrumental)"
+   ]
+  },
+  "https://music.apple.com/in/album/jodi-original-motion-picture-soundtrack/686349847": {
+   "artists": [
+    "Sujatha",
+    "Srinivas",
+    "Siva Sithambaram",
+    "Swarnalatha",
+    "Unni Menon",
+    "S. Janaki",
+    "Hariharan",
+    "S.P. Balasubrahmanyam",
+    "Mahalakshmi",
+    "Timmy"
+   ],
+   "tracks": [
+    "Anjathey Jeeva",
+    "Kaadhal Kaditham",
+    "Mel Nattu Isai",
+    "Oru Poiyavathu",
+    "Oru Poiyavathu (Male Version)",
+    "Velli Malare",
+    "Ram Bum Bum"
+   ]
+  },
+  "https://music.apple.com/in/album/kaadhal-virus-original-motion-picture-soundtrack/302388200": {
+   "artists": [
+    "Vasundhara Das",
+    "P. Unnikrishnan",
+    "Harini",
+    "Srinivas",
+    "Karthik",
+    "S.P. Balasubrahmanyam",
+    "Swarnalatha",
+    "Tippu",
+    "STR",
+    "Clinton",
+    "Mano"
+   ],
+   "tracks": [
+    "Ye Ye Enna Aachu",
+    "Sonnallum",
+    "Vaan Nila",
+    "Yenthen Vanin",
+    "Baila More",
+    "O Kadhale"
+   ]
+  },
   "https://music.apple.com/in/album/kaadhalan-original-motion-picture-soundtrack/1842069461": {
    "artists": [
     "Suresh Peters",
@@ -367,6 +2491,315 @@
     "Mukkala Mukkabla (Tamil)"
    ]
   },
+  "https://music.apple.com/in/album/kaathavaraayan-original-motion-picture-soundtrack-ep/1765069760": {
+   "artists": [
+    "Pavan Bhat",
+    "Aravind Srinivas",
+    "Shridhar Ramesh",
+    "Ajay Krishna",
+    "Aparna Narayanan",
+    "Vrusha Balu",
+    "Narayanan Ravishankar",
+    "K.J Iyenar"
+   ],
+   "tracks": [
+    "Asamaana Asurano",
+    "Nee Miramirane",
+    "Ohh Raaya",
+    "Raayan Rumble",
+    "Odabeda Odabeda"
+   ]
+  },
+  "https://music.apple.com/in/album/kaatre-en-vaasal-vandhaai-from-rhythm-afro-mix-single/1694885765": {
+   "artists": [
+    "Unnikrishnan",
+    "Kavita Krishnamurthy",
+    "Vairamuthu"
+   ],
+   "tracks": [
+    "Kaatre En Vaasal Vandhaai [Afro Mix]"
+   ]
+  },
+  "https://music.apple.com/in/album/kaaviyathalaivan-original-motion-picture-soundtrack/908588166": {
+   "artists": [
+    "Haricharan",
+    "Dr Narayan",
+    "Shashaa Tirupati",
+    "Shweta Mohan",
+    "Srinivas",
+    "Mukesh",
+    "Vani Jayaram",
+    "Bela Shende"
+   ],
+   "tracks": [
+    "Vaanga Makka Vaanga",
+    "Aye Mr. Minor!",
+    "Sandi Kuthirai",
+    "Yaarumilla",
+    "Sollividu Sollividu",
+    "Thiruppugazh",
+    "Alli Arjuna"
+   ]
+  },
+  "https://music.apple.com/in/album/kabhi-na-kabhi-original-motion-picture-soundtrack/1668744438": {
+   "artists": [],
+   "tracks": []
+  },
+  "https://music.apple.com/in/album/kadal-original-motion-picture-soundtrack/585713899": {
+   "artists": [
+    "Vijay Yesudas",
+    "Sid Sriram",
+    "Abhay Jodhpurkar",
+    "Harini",
+    "Shakthisree Gopalan",
+    "Haricharan",
+    "Aaryan Dinesh Kanagaratnam",
+    "Chinmayi Sripada",
+    "Tanvi Shah"
+   ],
+   "tracks": [
+    "Chithirai Nela",
+    "Adiye",
+    "Moongil Thottam",
+    "Elay Keechan",
+    "Nenjukkule",
+    "Anbin Vaasale",
+    "Magudi Magudi"
+   ]
+  },
+  "https://music.apple.com/in/album/kadali-original-motion-picture-soundtrack/589552535": {
+   "artists": [
+    "Vijay Yesudas",
+    "Sid Sriram",
+    "Abhay Jodhpurkar",
+    "Shakthisree Gopalan",
+    "Haricharan",
+    "Aaryan Dinesh Kanagaratnam",
+    "Chinmayi Sripada",
+    "Tanvi Shah"
+   ],
+   "tracks": [
+    "Chitti Zaabili",
+    "Yadike",
+    "Patchani Thota",
+    "Elay Jelle",
+    "Gunzukunnaa",
+    "Mamathe Neevule",
+    "Magidi Magidi"
+   ]
+  },
+  "https://music.apple.com/in/album/kadhal-sadugudu-from-alaipayuthey-single-trap-mix-single/1687939744": {
+   "artists": [
+    "S.P. Charan",
+    "Vairamuthu"
+   ],
+   "tracks": [
+    "Kadhal Sadugudu [Trap Mix]"
+   ]
+  },
+  "https://music.apple.com/in/album/kadhalar-dhinam-original-motion-picture-soundtrack/1874972200": {
+   "artists": [
+    "Vaali",
+    "Unni Menon",
+    "Sreekumar",
+    "S.P. Balasubrahmanyam",
+    "Swarnalatha",
+    "Kavita Krishnamurthy",
+    "Srinivasan",
+    "Ganga",
+    "Kanchana",
+    "Devan Ekambaram",
+    "P. Unnikrishnan"
+   ],
+   "tracks": [
+    "Enna Vilai",
+    "Kadalenum",
+    "Dhandiya",
+    "Nenichapadi",
+    "Oh Maria",
+    "Roja Roja"
+   ]
+  },
+  "https://music.apple.com/in/album/kadhalikka-neramillai-original-motion-picture-soundtrack/1796810437": {
+   "artists": [
+    "Adithya RK",
+    "Dhee",
+    "Alexandra Joy",
+    "Punya Selva",
+    "A.R. Ameen",
+    "Suba",
+    "Sireesha Bhagavatula"
+   ],
+   "tracks": [
+    "Oye Mayavi",
+    "Lavender Veylalo",
+    "Let’S Breakup Ra",
+    "Muevelo",
+    "Baby Chiki Chiki"
+   ]
+  },
+  "https://music.apple.com/in/album/kadhalikka-neramillai-original-motion-picture-soundtrack/1812439297": {
+   "artists": [
+    "A.R. Ameen",
+    "Adithya RK",
+    "Pooja Venkat",
+    "Alexandra Joy",
+    "Priya Jerson",
+    "Suba",
+    "Deepthi Suresh"
+   ],
+   "tracks": [
+    "Mizhikkulire",
+    "Lavender Varname",
+    "Let's Break Up",
+    "Muevelo",
+    "Baby Chiki Chiki"
+   ]
+  },
+  "https://music.apple.com/in/album/kadhalikka-neramillai-original-motion-picture-soundtrack/1813338418": {
+   "artists": [
+    "A.R. Ameen",
+    "Adithya RK",
+    "Pavithra Chari",
+    "Alexandra Joy",
+    "Punya Selva",
+    "Suba",
+    "Sireesha Bhagavatula"
+   ],
+   "tracks": [
+    "Yeh Jo Thodi Thodi",
+    "Lavender Din Hue",
+    "Let's Break Up Yaar",
+    "Muevelo",
+    "Baby Chiki Chiki"
+   ]
+  },
+  "https://music.apple.com/in/album/kadhalikka-neramillai-ost-original-motion-picture-soundtrack/1828930313": {
+   "artists": [],
+   "tracks": [
+    "Wedding Bells",
+    "Walk The Line",
+    "New Beginnings",
+    "Cheeky Love",
+    "Time Stands Still",
+    "Shores Apart",
+    "Super Hero",
+    "Agree To Disagree",
+    "Waltz With Me",
+    "Torn Apart",
+    "Moonlight Conversation",
+    "Kadalikka Neramillai Suite"
+   ]
+  },
+  "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514": {
+   "artists": [
+    "Javed Akhtar",
+    "Anuradha Paudwal",
+    "Shaan"
+   ],
+   "tracks": [
+    "Kahaan Chale Gaye Ho Ram"
+   ]
+  },
+  "https://music.apple.com/in/album/kandukondain-kandukondain-original-motion-picture-soundtrack/1717348187": {
+   "artists": [
+    "Vairamuthu",
+    "K.S. Chithra",
+    "Hariharan",
+    "Bharathiar",
+    "Sadhana Sargam",
+    "K. J. Yesudas",
+    "Shankar Mahadevan",
+    "Clinton",
+    "Devan Ekambaram",
+    "Dominique",
+    "Srinivas",
+    "Sreenivos"
+   ],
+   "tracks": [
+    "Chuttum Vizhi",
+    "Konjum Mainaakkale",
+    "Kannamoochchi (Duet Version)",
+    "Kandukondain Kandukondian",
+    "Enna Solla Pogirai",
+    "Smiyai",
+    "Kannamoochchi Yaenada (Female Vocals)",
+    "Yengae Yennuthu Kavithai",
+    "Yengae Yenathu Kavithai"
+   ]
+  },
+  "https://music.apple.com/in/album/kangalal-kaidhu-sei-original-motion-picture-soundtrack-ep/1706179612": {
+   "artists": [
+    "Hariharan",
+    "Karthik",
+    "Chitra Iyer",
+    "Kadhir",
+    "Murtuza Khan",
+    "Mathangi Jagdish",
+    "A.R. Reihana",
+    "Blaaze",
+    "Unni Menon",
+    "Chinmayi Sripada",
+    "Johnson",
+    "Harini",
+    "Mukesh"
+   ],
+   "tracks": [
+    "Azhagiya Cinderalla",
+    "Anaarkali",
+    "Aahaa Thamizhamma",
+    "En Uyir Thozhiye",
+    "Thee Kuruvi"
+   ]
+  },
+  "https://music.apple.com/in/album/kannathil-muthamittal-original-motion-picture-soundtrack/1734633227": {
+   "artists": [
+    "Vairamuthu",
+    "Chinmayi Sripada",
+    "P. Jayachandran",
+    "Minmini",
+    "Rafique",
+    "Noel James",
+    "Annupamaa",
+    "Swarnalatha",
+    "Hariharan",
+    "Tippu",
+    "Sujatha Mohan",
+    "Karthik",
+    "M. S. Viswanathan",
+    "Balram",
+    "Febi",
+    "Manicka Vinayagam"
+   ],
+   "tracks": [
+    "Oru Dheivam Thantha Poove - Female",
+    "Oru Dheivam Thantha Poove - Male",
+    "Sattena Nenaindhadhu Nenjam",
+    "Signore Signore",
+    "Sundari",
+    "Vellai Pookkal",
+    "Vidai Kodu"
+   ]
+  },
+  "https://music.apple.com/in/album/karna-ep/603997815": {
+   "artists": [
+    "Mano",
+    "S.P. Balasubrahmanyam",
+    "S. Janaki",
+    "Sindhu",
+    "Swarnalatha",
+    "Vidyasagar",
+    "Arjun"
+   ],
+   "tracks": [
+    "Kannile Kannile",
+    "Aye Shebha",
+    "Malare",
+    "Aala Maram",
+    "Putham Puthu",
+    "Hello Chellamma"
+   ]
+  },
   "https://music.apple.com/in/album/karuthamma-original-motion-picture-soundtrack/1577790847": {
    "artists": [
     "Unni Menon",
@@ -387,6 +2820,24 @@
     "Aararo Ariraro",
     "Kaadu Pottal Kaadu",
     "Poralea Ponnu Thai-Sad"
+   ]
+  },
+  "https://music.apple.com/in/album/kay-sera-sera-remix-single/6771803423": {
+   "artists": [
+    "Shankar Mahadevan",
+    "Kavita Krishnamurthy"
+   ],
+   "tracks": [
+    "Kay Sera Sera (Remix)"
+   ]
+  },
+  "https://music.apple.com/in/album/kehna-hi-kya-instrumental-single/6808570429": {
+   "artists": [
+    "Hannah V",
+    "Vedam"
+   ],
+   "tracks": [
+    "Kehna Hi Kya (Instrumental)"
    ]
   },
   "https://music.apple.com/in/album/khel-khiladi-ka-original-motion-picture-soundtrack/1116397571": {
@@ -410,6 +2861,50 @@
     "Babu Lo Chal Gaya"
    ]
   },
+  "https://music.apple.com/in/album/khoj-single/1743718518": {
+   "artists": [
+    "Anisur Rahman Rana"
+   ],
+   "tracks": [
+    "Khoj"
+   ]
+  },
+  "https://music.apple.com/in/album/kisna-original-motion-picture-soundtrack/1536603138": {
+   "artists": [
+    "Alka Yagnik",
+    "Ismail Darbar",
+    "Ayesha Darbar",
+    "S. Shailaja",
+    "Sukhwinder Singh",
+    "Kailash Kher",
+    "Udit Narayan",
+    "Rashid Khan",
+    "Vijay Prakash",
+    "Rakesh Pandit",
+    "Hariharan",
+    "Madhushree",
+    "Sunitha Sarathy",
+    "Mohd.Salamat"
+   ],
+   "tracks": [
+    "Chilman Uthegi Nahin",
+    "Hum Mile Na Mile",
+    "Kahe Ujadi Mori Neend",
+    "Kisna Theme (Chorus)",
+    "Kisna Theme 1 (Instrumental)",
+    "Kisna Theme 2 (Instrumental)",
+    "Kisna Theme (Flute) [Instrumental]",
+    "Mantras (Chants 1)",
+    "Mantras (Chants 2)",
+    "My Wish Comes True",
+    "Phir Main Kaahe Mandir Jaun",
+    "Tore Bin Mohe Chain Nahi",
+    "Tu Aisi Dhun Main Ga",
+    "Tu Itni Pagli Kyun Hai",
+    "Woh Kisna Hai",
+    "Wohi Din Aa Gaya"
+   ]
+  },
   "https://music.apple.com/in/album/kizhakku-cheemayile-original-motion-picture-soundtrack/1773048228": {
    "artists": [
     "Sujatha Mohan",
@@ -431,6 +2926,275 @@
     "Yeadhukku Pondaatti (Original Motion Picture Soundtrack)"
    ]
   },
+  "https://music.apple.com/in/album/kochadaiiyaan-original-motion-picture-soundtrack/1842072928": {
+   "artists": [
+    "Javed Ali",
+    "Raihanna",
+    "Arijit Singh",
+    "Jonita Gandhi",
+    "Shashaa Tirupati",
+    "Shreya Ghoshal",
+    "Karthik",
+    "Raghav Mathur"
+   ],
+   "tracks": [
+    "Aye Jawaan",
+    "Dil Chaspiya",
+    "Bol De",
+    "Vaada Vaada (Female)",
+    "Mera Gham",
+    "Thandav",
+    "Vaada Vaada (Male)",
+    "Rana's Dream",
+    "Aaya Khwaab Ka Mausam"
+   ]
+  },
+  "https://music.apple.com/in/album/kochadaiiyaan-original-motion-picture-soundtrack/828908301": {
+   "artists": [
+    "S.P. Balasubrahmanyam",
+    "Haricharan",
+    "Sadhana Sargam",
+    "Rajinikanth",
+    "V. Uma Shankar",
+    "Latha Rajinikanth",
+    "Srinivas",
+    "Chinmayi Sripada",
+    "Kochadaiiyaan Ensemble",
+    "London Sessions Orchestra",
+    "A. R. Raihanah"
+   ],
+   "tracks": [
+    "Engae Pogudho Vaanam",
+    "Medhuvaagathaan",
+    "Maattram Ondrudhaan Maaraadhadhu",
+    "Manapennin Sathiyam",
+    "Idhayam",
+    "Engal Kochadaiiyaan",
+    "Manamaganin Sathiyam",
+    "Rana's Dream",
+    "Karma Veeran"
+   ]
+  },
+  "https://music.apple.com/in/album/komaram-puli-original-motion-picture-soundtrack/381095159": {
+   "artists": [
+    "Vijay Prakash",
+    "Tanvi Shah",
+    "Naresh Iyer",
+    "Swetha Mohan",
+    "Javed Ali",
+    "Suchitra",
+    "Mili Nair",
+    "Shreya Ghoshal",
+    "Lady Kash N Krissy",
+    "K.S. Chithra",
+    "Madhushree",
+    "Harini"
+   ],
+   "tracks": [
+    "Power Star",
+    "Amma Thale",
+    "Maaralente",
+    "Maham Maye",
+    "Dochey",
+    "Namakame"
+   ]
+  },
+  "https://music.apple.com/in/album/lagaan-original-motion-picture-soundtrack/305751077": {
+   "artists": [
+    "Udit Narayan",
+    "Alka Yagnik",
+    "Sukhwinder Singh",
+    "Srinivas",
+    "Sehar",
+    "Shaan",
+    "Shankar Mahadevan",
+    "Asha Bhosle",
+    "Vaishali Samant",
+    "Vasundhara Das",
+    "Lata Mangeshkar",
+    "Anuradha Sriram"
+   ],
+   "tracks": [
+    "Ghanan Ghanan",
+    "Mitwa",
+    "Radha Kaise Na Jale",
+    "O Rey Chhori",
+    "Chale Chalo",
+    "Waltz for a Romance (In a Major)",
+    "O Paalanhaare",
+    "Lagaan..... Once Upon a Time In India"
+   ]
+  },
+  "https://music.apple.com/in/album/lakeer-original-motion-picture-soundtrack/1139322602": {
+   "artists": [
+    "Kunal Ganjawala",
+    "Daler Mehndi",
+    "Shaan",
+    "Kavita Krishnamurthy",
+    "Hariharan",
+    "Udit Narayan",
+    "Madhushree",
+    "Sonu Nigam",
+    "Asha Bhosle",
+    "Viva"
+   ],
+   "tracks": [
+    "Nachley",
+    "Paighaam",
+    "Shehzade",
+    "Sadiyaan",
+    "Offho Jalta Hai",
+    "Rozana"
+   ]
+  },
+  "https://music.apple.com/in/album/lal-salaam-hindi-original-motion-picture-soundtrack/1733676114": {
+   "artists": [
+    "Deepthi Suresh",
+    "Raqueeb Alam",
+    "MC Heam",
+    "Shankar Mahadevan",
+    "A.R. Reihana",
+    "Santhosh Hariharan",
+    "Nakul Abhyankar",
+    "Navneet Virk",
+    "Vijay Yesudas",
+    "Shahul Hameed",
+    "Bamba Bakya",
+    "Akshaya Shivkumar",
+    "Mashook Rahman",
+    "Sarath Santhosh"
+   ],
+   "tracks": [
+    "Ja Se Jalsa",
+    "Hey Pari",
+    "Allah Mere Sunn",
+    "Aage Badhta Ja",
+    "Jalali"
+   ]
+  },
+  "https://music.apple.com/in/album/lal-salaam-telugu-original-motion-picture-soundtrack-ep/1729599385": {
+   "artists": [
+    "Deepthi Suresh",
+    "Shankar Mahadevan",
+    "A. R. Raihanah",
+    "Bharath K Rajesh",
+    "Nakul Abhyankar",
+    "Vijay Yesudas",
+    "Bamba Bakya",
+    "Shahul Hameed",
+    "Akshaya Shivkumar",
+    "Sarath Santhosh"
+   ],
+   "tracks": [
+    "Theru Jaathara",
+    "Ae Bulley",
+    "Allah Nee Valle",
+    "Balupe Anacha",
+    "Jalali"
+   ]
+  },
+  "https://music.apple.com/in/album/le-musk-original-soundtrack/1762627690": {
+   "artists": [],
+   "tracks": [
+    "The Broken Past (feat. Sanaa Moussa & Linda Lind)",
+    "Pavlo’s Introduction",
+    "Glisse La Vie (feat. Mayssa Karaa)",
+    "Memories",
+    "T-Cobra, Lacrimosa",
+    "Many Truths or One? (feat. Hiral Viradia)",
+    "Juliet’s Epiphany",
+    "Guilt",
+    "Lullaby for Rosanne",
+    "Blood on your hands (feat. Simona Gilbert)",
+    "Redemption",
+    "What’s on a Man’s Mind (feat. Nora Arnezeder)"
+   ]
+  },
+  "https://music.apple.com/in/album/lekar-hum-deewana-dil-original-motion-picture-soundtrack/1842075080": {
+   "artists": [
+    "Amitabh Bhattacharya",
+    "Nakash Aziz",
+    "Hriday Gattani",
+    "Raghav Mathur",
+    "Tanvi Shah",
+    "Jonita Gandhi",
+    "Shiraz Uppal",
+    "Shweta Pandit"
+   ],
+   "tracks": [
+    "Tu Shining",
+    "Mawwali Qawwali",
+    "Maaloom",
+    "Alaahda",
+    "Beqasoor",
+    "Khalifa"
+   ]
+  },
+  "https://music.apple.com/in/album/light-upon-light-feat-sami-yusuf-single/1487391864": {
+   "artists": [
+    "Sami Yusuf"
+   ],
+   "tracks": [
+    "Light Upon Light (feat. Sami Yusuf)"
+   ]
+  },
+  "https://music.apple.com/in/album/lingaa-hindi-original-motion-picture-soundtrack-ep/1842072449": {
+   "artists": [
+    "S.P. Balasubrahmanyam",
+    "Jaspreet Jasz",
+    "Aditi Paul",
+    "Srinivas",
+    "Javed Ali",
+    "Mano",
+    "Neeti Mohan",
+    "Haricharan"
+   ],
+   "tracks": [
+    "Ranga Ranga",
+    "Chalke Re",
+    "India Re",
+    "Mona Gasolina",
+    "Din Dooba Hai"
+   ]
+  },
+  "https://music.apple.com/in/album/lingaa-tamil-original-motion-picture-soundtrack/1842073019": {
+   "artists": [
+    "Vairamuthu",
+    "Mano",
+    "Neeti Mohan",
+    "Tanvi Shah",
+    "Madhan Karky",
+    "Srinivas",
+    "Aditi Paul",
+    "S.P. Balasubrahmanyam",
+    "Aaryan Dinesh Kanagaratnam",
+    "Haricharan"
+   ],
+   "tracks": [
+    "Mona Gasolina",
+    "Indiane Vaa",
+    "En Mannavaa",
+    "Oh Nanba",
+    "Unmai Orunaal Vellum"
+   ]
+  },
+  "https://music.apple.com/in/album/lingaa-telugu-original-motion-picture-soundtrack/1842074444": {
+   "artists": [
+    "Haricharan",
+    "Srinivas",
+    "Adhithi",
+    "S.P. Balasubrahmanyam",
+    "Neeti Mohan",
+    "Mano"
+   ],
+   "tracks": [
+    "Vo Manmadhaa",
+    "Vo Rabba Rabba",
+    "Sathyam Shivamu",
+    "Indiany Raa",
+    "Monaa Monaa"
+   ]
+  },
   "https://music.apple.com/in/album/love-birds-original-motion-picture-soundtrack/1577789393": {
    "artists": [
     "Aslam Mustafa",
@@ -448,6 +3212,131 @@
     "Naalai Ulagam"
    ]
   },
+  "https://music.apple.com/in/album/luka-chuppi-synthwave-single/1895946408": {
+   "artists": [
+    "VDJ Fly",
+    "Lata Mangeshkar"
+   ],
+   "tracks": [
+    "Luka Chuppi (Synthwave)"
+   ]
+  },
+  "https://music.apple.com/in/album/maamannan-original-motion-picture-soundtrack/1690586410": {
+   "artists": [
+    "Deepthi Suresh",
+    "Kalpana Raghavendar",
+    "Rakshita Suresh",
+    "Aparna Harikumar",
+    "Vijay Yesudas",
+    "Shakthisree Gopalan",
+    "Sireesha Bhagavatula",
+    "Pavithra Chari",
+    "Arivu",
+    "A.R. Ameen",
+    "Vadivelu"
+   ],
+   "tracks": [
+    "Kodi Parakura Kaalam",
+    "Nenjame Nenjame",
+    "Utchanthala",
+    "Manna Maamanna",
+    "Veerane",
+    "Raasa Kannu",
+    "Jigu Jigu Rail"
+   ]
+  },
+  "https://music.apple.com/in/album/maha-muduru-original-motion-picture-soundtrack-ep/1781392995": {
+   "artists": [
+    "Mano",
+    "Saketh",
+    "Kalpana",
+    "Roshini",
+    "Krishnamurthy",
+    "Krishna",
+    "Tippu",
+    "Saindhavi",
+    "Benny Dayal"
+   ],
+   "tracks": [
+    "Madanapally Povaddammo",
+    "Padara Padara Bhai",
+    "Poobalavanti",
+    "Pagale Deepala",
+    "Adagande",
+    "Saturday Night"
+   ]
+  },
+  "https://music.apple.com/in/album/maidaan-original-motion-picture-soundtrack/1751289424": {
+   "artists": [
+    "Snekan",
+    "R. Shridhar",
+    "Narayanan Ravishankar",
+    "Amina Muhammed Rafiq",
+    "Nakul Abhyankar",
+    "Allahrakka Ameen",
+    "Khatija Rahman"
+   ],
+   "tracks": [
+    "Uyir Kaadhal",
+    "Team India Vellum",
+    "Unarvai Udaikka Mattome",
+    "Ulagam Oru Naal"
+   ]
+  },
+  "https://music.apple.com/in/album/main-vaapas-aaunga-original-motion-picture-soundtrack/6778782199": {
+   "artists": [
+    "Irshad Kamil",
+    "Armaan Khan",
+    "Diljit Dosanjh",
+    "Vedang Raina",
+    "Nilanjana Ghosh",
+    "Mohit Chauhan",
+    "Nargis",
+    "Pooja Tiwari",
+    "Adithya RK",
+    "Sameer Khan",
+    "Faheem Abdullah",
+    "Shilpa Rao",
+    "Antara Nandy",
+    "Heer",
+    "Deepali Sahay",
+    "Vipin Aneja",
+    "Romy"
+   ],
+   "tracks": [
+    "Kya Kamaal Hai",
+    "Maskara",
+    "Ishq Mastana",
+    "Vo Nahin",
+    "Dheere Dheere",
+    "Tere Paas Main - Female Version",
+    "⁠Tere Paas Main - Male Version",
+    "Dariya"
+   ]
+  },
+  "https://music.apple.com/in/album/main-vaapas-aaunga-teaser-theme-single/1886701896": {
+   "artists": [
+    "Diljit Dosanjh",
+    "Irshad Kamil",
+    "Imtiaz Ali"
+   ],
+   "tracks": [
+    "Main Vaapas Aaunga Teaser Theme"
+   ]
+  },
+  "https://music.apple.com/in/album/malayankunju-original-motion-picture-soundtrack-single/6789017108": {
+   "artists": [
+    "Vinayak Sasikumar",
+    "Vijay Yesudas",
+    "Swetha Mohan",
+    "K.S. Chithra"
+   ],
+   "tracks": [
+    "Cholappenne",
+    "Mannum Niranje",
+    "Ponni Makale"
+   ]
+  },
   "https://music.apple.com/in/album/manitha-manitha-original-motion-picture-soundtrack/586992309": {
    "artists": [
     "Mano",
@@ -463,6 +3352,50 @@
     "Enn Naal",
     "Kili Errandu",
     "Nee Etti Etti"
+   ]
+  },
+  "https://music.apple.com/in/album/mariyaan-original-motion-picture-soundtrack/1002867634": {
+   "artists": [
+    "Vijay Prakash",
+    "Sunitha Upadrashta",
+    "Shashaa Tirupati",
+    "Haricharan",
+    "Sathya Prakash",
+    "Nakash Aziz",
+    "Shakthisree Gopalan",
+    "Blaaze",
+    "Syed Subhan"
+   ],
+   "tracks": [
+    "Manasaa Padhaa",
+    "Inka Koncham Saeppu",
+    "Ninna Thanuvundhi",
+    "Sonapareeya",
+    "Emaiyyaavu Rajaa",
+    "I Love Africa",
+    "Kumme Soolam"
+   ]
+  },
+  "https://music.apple.com/in/album/maryan-original-motion-picture-soundtrack/646629781": {
+   "artists": [
+    "Vijay Prakash",
+    "Shweta Mohan",
+    "Chinmayi Sripada",
+    "Javed Ali",
+    "Haricharan",
+    "Nakash Aziz",
+    "Shakthisree Gopalan",
+    "Blaaze",
+    "Yuvan Shankar Raja"
+   ],
+   "tracks": [
+    "Nenjae Yezhu",
+    "Innum Konjam Naeram",
+    "Naetru Aval Irundhal",
+    "Sonapareeya",
+    "Yenga Pona Raasa",
+    "I Love My Africa",
+    "Kadal Raasa Naan"
    ]
   },
   "https://music.apple.com/in/album/may-madham-original-motion-picture-soundtrack/1577790601": {
@@ -487,6 +3420,153 @@
     "Paalakaattu Machaanukku"
    ]
   },
+  "https://music.apple.com/in/album/meenaxi-original-motion-picture-soundtrack/302391705": {
+   "artists": [
+    "Reena Bhardwaj",
+    "Sukhwinder Singh",
+    "Sonu Nigam",
+    "Asha Bhosle",
+    "Alka Yagnik",
+    "Murtuza Khan",
+    "Qadir Khan"
+   ],
+   "tracks": [
+    "Yeh Rishta",
+    "Chinnamma",
+    "Do Kadam",
+    "Dhuan Dhuan",
+    "Rang Hai",
+    "Noor-Un-Ala-Noor",
+    "Cyclist's Ryhthm",
+    "Potter's Village"
+   ]
+  },
+  "https://music.apple.com/in/album/meri-pukaar-suno-single/1572815247": {
+   "artists": [
+    "Gulzar",
+    "Alka Yagnik",
+    "Shreya Ghoshal",
+    "K.S. Chithra",
+    "Sadhana Sargam",
+    "Shashaa Tirupati",
+    "Armaan Malik",
+    "Asees Kaur"
+   ],
+   "tracks": [
+    "Meri Pukaar Suno"
+   ]
+  },
+  "https://music.apple.com/in/album/mersal-original-motion-picture-soundtrack/1273602653": {
+   "artists": [
+    "Sid Sriram",
+    "Shweta Mohan",
+    "G.V. Prakash Kumar",
+    "Naresh Iyer",
+    "Sharanya Srinivas",
+    "Vishwaprasadh",
+    "Shreya Ghoshal",
+    "Kailash Kher",
+    "Sathya Prakash",
+    "Deepak",
+    "Pooja AV"
+   ],
+   "tracks": [
+    "Maacho",
+    "Mersal Arasan",
+    "Neethanae",
+    "Aalaporaan Thamizhan"
+   ]
+  },
+  "https://music.apple.com/in/album/merupu-kalalu-original-motion-picture-soundtrack/1175817935": {
+   "artists": [
+    "Sujatha",
+    "Malayia Vasudevan",
+    "K.S. Chithra",
+    "P. Unnikrishnan",
+    "Shreeni",
+    "Anuradha Sriram",
+    "S.P. Balasubrahmanyam",
+    "Subha",
+    "Mano Swarnalatha",
+    "Hariharan",
+    "Sadhana Sargam"
+   ],
+   "tracks": [
+    "Oh Vaana Padithe",
+    "Machili Patnam Mamidi",
+    "Aparanji Madanudi",
+    "Tallo Tamara",
+    "Straw Berry Kanne",
+    "Vennelave Vennelave"
+   ]
+  },
+  "https://music.apple.com/in/album/midnight-confessions-male-version-single/1816635940": {
+   "artists": [
+    "Mostafijur Rahman"
+   ],
+   "tracks": [
+    "Midnight Confessions (Male Version)"
+   ]
+  },
+  "https://music.apple.com/in/album/mili-original-motion-picture-soundtrack/1653398675": {
+   "artists": [
+    "Vishal Mishra",
+    "Shashaa Tirupati",
+    "Abhilasha Sinha",
+    "Khatija Rahman"
+   ],
+   "tracks": [
+    "Tum Bhi Raahi",
+    "Sun Aye Mili",
+    "Main Toh Main Hoon",
+    "Jeena Hoga",
+    "Tum Bhi Raahi (Reprise)"
+   ]
+  },
+  "https://music.apple.com/in/album/million-dollar-arm-original-motion-picture-soundtrack/1442836898": {
+   "artists": [
+    "Vairamuthu",
+    "KT Tunstall"
+   ],
+   "tracks": [
+    "Makhna",
+    "Million Dollar Dream (feat. Iggy Azalea)",
+    "Unborn Children (feat. Unni Krishnan & Chitra)",
+    "We Could Be Kings",
+    "Taa Taa Tai",
+    "Keep the Hustle (feat. Wale)",
+    "Nimma Nimma",
+    "Bobbleheads",
+    "Never Give Up",
+    "Lucknow",
+    "Farewell",
+    "Desi Thoughts",
+    "First Tryout",
+    "Calling Scouts Again",
+    "Welcome to India",
+    "The Final Pitch"
+   ]
+  },
+  "https://music.apple.com/in/album/mimi-original-motion-picture-soundtrack/1576395277": {
+   "artists": [
+    "Shreya Ghoshal",
+    "Rakshita Suresh",
+    "Shashaa Tirupati",
+    "Shilpa Rao",
+    "Kailash Kher",
+    "Julia Gartha",
+    "Khatija Rahman"
+   ],
+   "tracks": [
+    "Param Sundari",
+    "Rihaayi De",
+    "Yaane Yaane",
+    "Hututu",
+    "Phuljhadiyon",
+    "Choti Si Chiraiya",
+    "Rock A Bye Baby"
+   ]
+  },
   "https://music.apple.com/in/album/minsara-kanavu-original-motion-picture-soundtrack/1705056444": {
    "artists": [
     "M. Vasudevan",
@@ -508,6 +3588,79 @@
     "Thanga Thamari Magale",
     "Strawberry Kanne Vinveli Penne",
     "Vennilave Vennilave Vinnai"
+   ]
+  },
+  "https://music.apple.com/in/album/mohenjo-daro-original-motion-picture-soundtrack/1159724438": {
+   "artists": [
+    "Sanah Moidutty",
+    "Arijit Singh",
+    "Bela Shende",
+    "Shashwat Singh",
+    "Shashaa Tirupati"
+   ],
+   "tracks": [
+    "Mohenjo Mohenjo",
+    "Sindhu Ma",
+    "Sarsariya",
+    "Tu Hai",
+    "Whispers of the Mind",
+    "Whispers of the Heart",
+    "The Shimmer of Sindhu",
+    "Lakh Lakh Thora"
+   ]
+  },
+  "https://music.apple.com/in/album/mom-original-motion-picture-soundtrack/1252985363": {
+   "artists": [
+    "Shashaa Tirupati",
+    "Rianjali",
+    "Sukhwinder Singh",
+    "Blaaze",
+    "Jonita Gandhi",
+    "Raja Kumari",
+    "Suzanne D'Mello",
+    "Darshana KT",
+    "Sudeep Jaipurwale"
+   ],
+   "tracks": [
+    "O Sona Tere Liye",
+    "Kooke Kawn",
+    "Raakh Baakhi",
+    "Freaking Life",
+    "Chal Kahin Door",
+    "Muafi Mushkil",
+    "Be Nazaara"
+   ]
+  },
+  "https://music.apple.com/in/album/monalisa-original-motion-picture-soundtrack/1577945512": {
+   "artists": [
+    "Prabhakar",
+    "UnniKrishnan",
+    "Swarnalatha",
+    "Anuradha Sriram",
+    "Mano",
+    "Krishnaraja"
+   ],
+   "tracks": [
+    "Endhan Uyiril",
+    "Ajantha Oviyam",
+    "Endhan Uyiril (Acoustic )",
+    "Ninaithalle Inikkum",
+    "Eera Thaamaraikku",
+    "Veesum Thendral"
+   ]
+  },
+  "https://music.apple.com/in/album/moonwalk-original-motion-picture-soundtrack-ep/1868441975": {
+   "artists": [
+    "Double J The Rapper",
+    "Arivu"
+   ],
+   "tracks": [
+    "Macarena",
+    "Tinga",
+    "Mayile",
+    "Yethu",
+    "Jiger",
+    "Storm - The Moonwalk Theme"
    ]
   },
   "https://music.apple.com/in/album/mr-romeo-original-motion-picture-soundtrack/1540560378": {
@@ -534,6 +3687,34 @@
     "Romeo Teri Kismat"
    ]
   },
+  "https://music.apple.com/in/album/mudhalvan-original-motion-picture-soundtrack/1874971228": {
+   "artists": [
+    "Vairamuthu",
+    "Shankar Mahadevan",
+    "S.P. Balasubrahmanyam",
+    "Harini",
+    "Hariharan",
+    "Mahalakshmi Iyer",
+    "S. Janaki",
+    "Vasundhara Das",
+    "Pravin Mani",
+    "Swarnalatha",
+    "Srinivas",
+    "Kavita Krishnamurthy"
+   ],
+   "tracks": [
+    "Azhagana Rakshasiyea",
+    "Kurukku Siruthvalea",
+    "Mudhalvanae",
+    "Shakalakka Baby",
+    "Ulunthu Vithaikaiyilae",
+    "Uppu Karuvaadu"
+   ]
+  },
+  "https://music.apple.com/in/album/muharram-tajiya-jharni-marsiya-dhun-muharram-dhun-single/1700412701": {
+   "artists": [],
+   "tracks": []
+  },
   "https://music.apple.com/in/album/muthu-maharaja-original-motion-picture-soundtrack/1344830825": {
    "artists": [
     "S.P. Balasubrahmanyam",
@@ -551,6 +3732,22 @@
     "Koi Samjha De",
     "Rangeela Rangeela",
     "Chhod Chala Nirmohi"
+   ]
+  },
+  "https://music.apple.com/in/album/muthu-original-motion-picture-soundtrack-ep/1881535158": {
+   "artists": [
+    "Daniel Kumar",
+    "Poojya Mohan",
+    "Harish",
+    "Venugopal",
+    "Chandru Obaiah"
+   ],
+   "tracks": [
+    "Gondaladalli",
+    "Maina Muddu Maina",
+    "Murudide",
+    "Obbane Obbane Nayakaru",
+    "Thillana Thillana"
    ]
   },
   "https://music.apple.com/in/album/muthu-original-motion-picture-soundtrack/1577942841": {
@@ -575,6 +3772,211 @@
     "Thilana"
    ]
   },
+  "https://music.apple.com/in/album/nahin-saamne-tu-instrumental-single/1883974613": {
+   "artists": [],
+   "tracks": [
+    "Nahin Saamne Tu (Instrumental)"
+   ]
+  },
+  "https://music.apple.com/in/album/narasimha-original-motion-picture-soundtrack/1328764772": {
+   "artists": [
+    "Rajinikanth",
+    "Ramya Krishnan",
+    "S.P. Balasubrahmanyam",
+    "Sriram",
+    "Soundarya",
+    "Sitara",
+    "Nazar",
+    "Harini",
+    "Mano",
+    "Febi Mani",
+    "P. B. Sreenivas",
+    "Nithyasree Mahadevan"
+   ],
+   "tracks": [
+    "Narasimha",
+    "Chuttu Chutti",
+    "Kikku Yekkele",
+    "Meriseti Puvvaa",
+    "Yekku Tholi Mettu",
+    "Narasimha, Pt. 1 (Dialogues)",
+    "Narasimha, Pt. 2 (Dialogues)",
+    "Aadathantee (Dialogues)",
+    "Adhika Asa Pade (Dialogues)",
+    "Babai Jeevithamlo, Pt. 1 (Dialogues)",
+    "Babai Jeevithamlo, Pt. 2 (Dialogues)",
+    "Naa Dhaari Raha Dhaari (Dialogues)",
+    "Naa Janma Verodhi (Dialogues)",
+    "Ugra Narasimha (Dialogues)",
+    "Preminchetapadu (Dialogues)",
+    "Sattam Ventane (Dialogues)",
+    "Shrungaara Veera (Dialogues)"
+   ]
+  },
+  "https://music.apple.com/in/album/navaratna-malika-dasara-pada/1508286507": {
+   "artists": [
+    "Purandara Dasara Bhakta Bandugalu"
+   ],
+   "tracks": [
+    "Dasara Shloka",
+    "Sri Gananatha",
+    "Kereya Niranu",
+    "Jaya Janaki",
+    "Adidano Ranga",
+    "Kallu Sakkare Koliro",
+    "Odi Barayya",
+    "Pogadirelo Ranga",
+    "Sakala Grha",
+    "Na Ninna Dhyanadoliralu",
+    "Krishnamurthy",
+    "Bandanene Ranga",
+    "Indina Dinave",
+    "Bhagyada Lakshmi Baramma"
+   ]
+  },
+  "https://music.apple.com/in/album/nawab-original-motion-picture-soundtrack/1437605210": {
+   "artists": [
+    "Shakthisree Gopalan",
+    "Nakul Abhyankar",
+    "Sunitha Sarathy",
+    "Sathya Prakash",
+    "Lady Kash",
+    "Mayssa Karaa",
+    "thoughtsfornow",
+    "Anuradha Sriram",
+    "Pooja AV",
+    "Aparna Narayanan",
+    "Sid Sriram"
+   ],
+   "tracks": [
+    "Bhaga Bhaga",
+    "Neeli Kanumallo",
+    "Segalu Chimmuthondhi",
+    "Nannu Nammanee",
+    "Hayati",
+    "Manasaa Nannu Vadhili",
+    "Praaptham"
+   ]
+  },
+  "https://music.apple.com/in/album/nayak-original-motion-picture-soundtrack/1138977853": {
+   "artists": [
+    "Kavita Subrahmanyam",
+    "Udit Narayan",
+    "Vasundhara Das",
+    "Shiraz Uppal",
+    "Pravin Mani",
+    "Shankar Mahadevan",
+    "Alka Yagnik",
+    "Sunidhi Chauhan",
+    "Hans Raj Hans",
+    "Abhijeet",
+    "Sanjeevani",
+    "Hariharan"
+   ],
+   "tracks": [
+    "Chalo Chale Mitwa",
+    "Shakalaka Baby",
+    "Ruki Sukhi Roti",
+    "Saiyyan",
+    "Chidiya Tu Hoti To",
+    "Tu Achcha Lagta Hai",
+    "Chalo chale Purva"
+   ]
+  },
+  "https://music.apple.com/in/album/nayakudu-original-motion-picture-soundtrack/1697345036": {
+   "artists": [
+    "Deepthi Suresh",
+    "Kalpana Raghavendar",
+    "Rakshita Suresh",
+    "Aparna Harikumar",
+    "Vijay Yesudas",
+    "Khatija Rahman",
+    "Sireesha Bhagavatula",
+    "Pavithra Chari",
+    "Arivu",
+    "A.R. Ameen",
+    "Kailash Kher"
+   ],
+   "tracks": [
+    "Thoda Chariche Samayam",
+    "Pranama Pranama",
+    "Chakkani Paalu",
+    "Raja Maharaja",
+    "Veeruda",
+    "Kanna Kanna",
+    "Chuku Chuku Rail"
+   ]
+  },
+  "https://music.apple.com/in/album/nee-manasu-naaku-telusu-original-motion-picture-soundtrack/928892057": {
+   "artists": [
+    "Anupama",
+    "Chinmayi Sripada",
+    "Aparna",
+    "Kunal",
+    "Karthik",
+    "Gopika Poornima",
+    "Mano",
+    "P. Unnikrishnan",
+    "Sri Parthasarathi",
+    "Chitra Sivaraman",
+    "Matangi",
+    "Surjo Bhattacharya",
+    "Sreya",
+    "Unni Menon"
+   ],
+   "tracks": [
+    "Kama Kama",
+    "Yedo Yedo",
+    "Snehithude Unte",
+    "Masthura Masthura",
+    "Askava",
+    "Kalusukundama"
+   ]
+  },
+  "https://music.apple.com/in/album/nenjukkule-instrumental-cover-single/1886720119": {
+   "artists": [
+    "RAM"
+   ],
+   "tracks": [
+    "Nenjukkule (Instrumental)"
+   ]
+  },
+  "https://music.apple.com/in/album/netru-illatha-maatram-rendition-single/1895378208": {
+   "artists": [],
+   "tracks": [
+    "Netru Illatha Maatram (Rendition)"
+   ]
+  },
+  "https://music.apple.com/in/album/new-original-motion-picture-soundtrack/686953915": {
+   "artists": [
+    "Aparna",
+    "Anupama",
+    "Chimayi",
+    "P. Unnikrishnan",
+    "Sadanan Sargam",
+    "Manickavinayagam",
+    "Nithya Sree",
+    "Karthik",
+    "Blasee",
+    "Vijay Prakash",
+    "Sunitha",
+    "S.P. Balasubrahmanyam",
+    "Sujatha",
+    "Kunal",
+    "Sadana",
+    "Hariharan",
+    "Harini"
+   ],
+   "tracks": [
+    "If You Wanna",
+    "Kalayil Dinavum",
+    "Markandeya",
+    "New New",
+    "Sakkara Inikkira",
+    "Spaider Man",
+    "Thottal Poomalarum"
+   ]
+  },
   "https://music.apple.com/in/album/nippu-ravva-original-motion-picture-soundtrack/1836855149": {
    "artists": [
     "S.P. Balasubrahmanyam",
@@ -588,6 +3990,184 @@
     "Timentha",
     "Randi Kadali Randi",
     "Raavayya"
+   ]
+  },
+  "https://music.apple.com/in/album/nisa-risa-re-imagined-single/1876146882": {
+   "artists": [
+    "Chandralekha Annupamaa",
+    "M S Balasubramaniam"
+   ],
+   "tracks": [
+    "Nisa Risa (Re Imagined)",
+    "Nisa Risa (Instrumental)"
+   ]
+  },
+  "https://music.apple.com/in/album/nuvvu-nenu-prema-original-motion-picture-soundtrack/930722933": {
+   "artists": [
+    "Shreya Ghoshal",
+    "Naresh Iyer",
+    "S.P. Charan",
+    "Sayonara",
+    "Kerolisa",
+    "Aslam",
+    "Shankar Mahadevan",
+    "Sunitha Sarathy",
+    "Shrigali Shiva Chdambaram",
+    "Gomathi",
+    "Tanvi"
+   ],
+   "tracks": [
+    "New York Nagarama",
+    "Maja Maja",
+    "Ededo Prem Edo",
+    "Bangaranni Bangaranni",
+    "Preminche Premava",
+    "Ammadini Choosthe",
+    "Guvvalu Cheyava"
+   ]
+  },
+  "https://music.apple.com/in/album/o-kadhal-kanmani-original-motion-picture-soundtrack/980176945": {
+   "artists": [
+    "Shashaa Tirupati",
+    "Darshana KT",
+    "Karthik",
+    "Jonita Gandhi",
+    "Aaryan Dinesh Kanagaratnam",
+    "Sathya Prakash",
+    "Nikhita Gandhi",
+    "K.S. Chithra",
+    "A.R. Ameen"
+   ],
+   "tracks": [
+    "Kaara Aattakkaara",
+    "Aye Sinamika",
+    "Parandhu Sella Vaa",
+    "Mental Manadhil",
+    "Naane Varugiraen",
+    "Theera Ulaa",
+    "Mental Manadhil (Female)",
+    "Malargal Kaettaen",
+    "Maula Wa Sallim"
+   ]
+  },
+  "https://music.apple.com/in/album/ok-bangaram-original-motion-picture-soundtrack/980179177": {
+   "artists": [
+    "Darshana KT",
+    "Shashaa Tirupati",
+    "Karthik",
+    "Aaryan Dinesh Kanagaratnam",
+    "K. Krishna Chaitanya",
+    "Jonita Gandhi",
+    "Sathya Prakash",
+    "Maria Roe Vincent",
+    "K.S. Chithra",
+    "Dr Narayan",
+    "A.R. Ameen"
+   ],
+   "tracks": [
+    "Raara Aatagaada",
+    "Aye Amaayika",
+    "Maayedho Cheyyava",
+    "Mental Madhilo",
+    "Yedho Adaganaa",
+    "Neetho Alaa",
+    "Mental Madhilo (Female Version)",
+    "Manase Theeyaga",
+    "Maula Wa Sallim"
+   ]
+  },
+  "https://music.apple.com/in/album/ok-jaanu-original-motion-picture-soundtrack/1189133229": {
+   "artists": [
+    "Shashaa Tirupati",
+    "Srinidhi Venkatesh",
+    "Arijit Singh",
+    "Arjun Chandy",
+    "Neeti Mohan",
+    "Savithri R Prithvi",
+    "Kaly",
+    "Hard Kaur",
+    "ADK",
+    "Ashima Mahajan",
+    "Paroma Das Gupta",
+    "Jonita Gandhi",
+    "Nakash Aziz",
+    "A.R. Ameen",
+    "Badshah",
+    "Tanishk Bagchi",
+    "Jubin Nautiyal"
+   ],
+   "tracks": [
+    "Ok Jaanu Title Track",
+    "Enna Sona",
+    "Jee Lein",
+    "Kaara Fankaara",
+    "Saajan Aayo Re",
+    "Maula Wa Sallim",
+    "Sunn Bhavara",
+    "The Humma Song"
+   ]
+  },
+  "https://music.apple.com/in/album/ottam-original-motion-picture-soundtrack/1737066335": {
+   "artists": [
+    "S.P. Balasubrahmanyam",
+    "Swarnalatha",
+    "Asha Bhosle",
+    "Mano",
+    "Remo Fernandes",
+    "Deena Chandra Dass",
+    "Chithra",
+    "Neeraj Vora",
+    "Sujatha",
+    "K. J. Yesudas",
+    "Unnikrishnan",
+    "K.S. Chithra"
+   ],
+   "tracks": [
+    "Ottamdhan",
+    "Sooriyanaai",
+    "Shabha Shabha",
+    "Poonthendral",
+    "En Kadhal Neruppe",
+    "O Vandheile",
+    "The Thump of Daud - Theme Music"
+   ]
+  },
+  "https://music.apple.com/in/album/padaiyappa-original-background-score/1859987155": {
+   "artists": [],
+   "tracks": [
+    "Theme",
+    "Love Letter",
+    "Nilambari Intro",
+    "Father Son Drama",
+    "Padaiyappa Intro",
+    "Vasundhra Intro",
+    "Title Bgm",
+    "Minsara Kanna Theme",
+    "Nilamabari Warns Vasundhra",
+    "Saving Nilamabari from the Bull",
+    "Nilambari's Love",
+    "Man of Beauty",
+    "Nilamabari Challenge Padayppa",
+    "Losing Property",
+    "Family Under Pain",
+    "Intermission",
+    "Nilambari's Disguise",
+    "Padaiyappa's Love Success",
+    "Nilambari Thandavam",
+    "Padaiyappa Re-Entry",
+    "Birthday Party",
+    "Nilambari Returns",
+    "Father's Words to His Daughter",
+    "Padaiyappa Vs Nilambari",
+    "Better Dont Come in My Way",
+    "Final Fight",
+    "Nilambari Defeated",
+    "Padaiyappa Warns His Paternal Uncle",
+    "En Peru Padaiyappa",
+    "Kikku Yerudhey",
+    "Minsara Kanna",
+    "Suthi Suthi Vandhiga",
+    "Vetri Kodi Kattu"
    ]
   },
   "https://music.apple.com/in/album/palnati-pourusham/591595365": {
@@ -613,6 +4193,80 @@
     "O'silku Papa"
    ]
   },
+  "https://music.apple.com/in/album/parasuram-original-motion-picture-soundtrack-ep/1705947263": {
+   "artists": [
+    "Sujatha Mohan",
+    "Hariharan",
+    "Karthik",
+    "Sadhana Sargam",
+    "Swarnalatha",
+    "Arjun",
+    "Sri Ram Parthasarathy",
+    "Unnikrishnan",
+    "Shurjo Bhattacharya",
+    "Nithyasree Mahadevan",
+    "Mathangi Jagdish"
+   ],
+   "tracks": [
+    "Dolna Dolna",
+    "Kaadhal Vettukkili",
+    "Chittukkuruvi",
+    "Muppadhu Nimidam",
+    "Jack And Jill"
+   ]
+  },
+  "https://music.apple.com/in/album/paravasam-original-motion-picture-soundtrack/928322937": {
+   "artists": [
+    "S.P. Balasubrahmanyam",
+    "Sadhana Sargam",
+    "Rehana",
+    "Ganga",
+    "Poornima",
+    "Harini",
+    "Karthik",
+    "Kalyani Menon",
+    "Sujatha",
+    "Sriram Narayana",
+    "Shankar Mahadevan",
+    "Nityasree"
+   ],
+   "tracks": [
+    "Paravasam Paravasam",
+    "Cheliya Kushalama",
+    "Nadiri Dinna",
+    "Aksharalu Rendaina",
+    "Atisaya Parinayam",
+    "Manmadha Masam"
+   ]
+  },
+  "https://music.apple.com/in/album/partition-1947-original-motion-picture-soundtrack-single/1255379205": {
+   "artists": [
+    "Hans Raj Hans",
+    "Shreya Ghoshal",
+    "Hariharan"
+   ],
+   "tracks": [
+    "Do Dilon Ke",
+    "Duma Dum Mast Kalander",
+    "Jindwa"
+   ]
+  },
+  "https://music.apple.com/in/album/pathu-thala-original-motion-picture-soundtrack/1677929706": {
+   "artists": [
+    "Yogisekar",
+    "A.R. Ameen",
+    "Shakthisree Gopalan",
+    "Sid Sriram",
+    "Shuba",
+    "Nivas"
+   ],
+   "tracks": [
+    "Namma Satham",
+    "Ninaivirukka",
+    "Nee Singam Dhan",
+    "Raawadi"
+   ]
+  },
   "https://music.apple.com/in/album/pavithra-original-motion-picture-soundtrack/1577985795": {
    "artists": [
     "K.S. Chithra",
@@ -628,6 +4282,174 @@
     "Mottu Vittadha",
     "Azhagu Nilave",
     "Uyirum Neeyeh"
+   ]
+  },
+  "https://music.apple.com/in/album/peddi-dialogues-original-motion-picture-soundtrack/6801460459": {
+   "artists": [
+    "Ram Charan",
+    "Divyenndu",
+    "Seenu",
+    "Shiv Rajkumar",
+    "Jagapathi Babu",
+    "Janhvi Kapoor",
+    "Boman Irani"
+   ],
+   "tracks": [
+    "Cricket Over Wrestling Legacy",
+    "A Game Of Political Sympathy",
+    "Many Sports…1 Favourite Player - \"Peddi\"",
+    "Six Balls….Six Sixers..One Legend",
+    "Peddi's Justice",
+    "21 Vs Peddi",
+    "Your Game Is Your Identity",
+    "Train Stop Demand",
+    "The Last Red Flag",
+    "Peddi - Cricketer To Wrestler"
+   ]
+  },
+  "https://music.apple.com/in/album/peddi-original-motion-picture-soundtrack-hindi/6774108126": {
+   "artists": [
+    "Raqueeb Alam",
+    "Mohit Chauhan",
+    "Nakash Aziz",
+    "Heer",
+    "Nitesh Aher"
+   ],
+   "tracks": [
+    "Chikiri Chikiri",
+    "Rai Rai Raa Raa",
+    "Hellallallo",
+    "Massa Massa"
+   ]
+  },
+  "https://music.apple.com/in/album/peddi-original-motion-picture-soundtrack-kannada-ep/6774106617": {
+   "artists": [
+    "Varadaraj Chikkaballapura",
+    "Sanjith Hegde",
+    "Haricharan",
+    "Rakshita Suresh",
+    "Sarath Santosh"
+   ],
+   "tracks": [
+    "Chikiri Chikiri",
+    "Hoy Hoy Veeraa",
+    "Hellallallo",
+    "Massa Massa"
+   ]
+  },
+  "https://music.apple.com/in/album/peddi-original-motion-picture-soundtrack-malayalam-ep/6774105649": {
+   "artists": [
+    "Siju Thuravoor",
+    "Benny Dayal",
+    "Jithin Raj",
+    "Amritha Suresh",
+    "Bharat K Rajesh"
+   ],
+   "tracks": [
+    "Chikiri Chikiri",
+    "Vaa Vaa Veeraa",
+    "Hellallallo",
+    "Massa Massa"
+   ]
+  },
+  "https://music.apple.com/in/album/peddi-original-motion-picture-soundtrack-tamil-ep/6774104985": {
+   "artists": [
+    "Vivek",
+    "A.R. Ameen",
+    "Yugendran Vasudevan",
+    "Andrea Jeremiah",
+    "Rakshita Suresh",
+    "Kavinger Snekan",
+    "Adithya RK"
+   ],
+   "tracks": [
+    "Chikiri Chikiri",
+    "Rai Rai Raa Raa",
+    "Hellallallo",
+    "Massa Massa"
+   ]
+  },
+  "https://music.apple.com/in/album/peddi-original-motion-picture-soundtrack-telugu/6774104079": {
+   "artists": [
+    "Anantha Sriram",
+    "Mohit Chauhan",
+    "Balaji",
+    "Rakshita Suresh",
+    "Vishal Mishra"
+   ],
+   "tracks": [
+    "Chikiri Chikiri",
+    "Rai Rai Raa Raa",
+    "Hellallallo",
+    "Massa Massa"
+   ]
+  },
+  "https://music.apple.com/in/album/pippa-original-motion-picture-soundtrack-ep/1715815549": {
+   "artists": [
+    "MC Heam",
+    "Krystal",
+    "Arijit Singh",
+    "Pooja Tiwari",
+    "Nisa Shetty",
+    "Rakshita Suresh",
+    "Jubin Nautiyal",
+    "Shilpa Rao",
+    "Rahul Dutta",
+    "Tirtha Bhattacharjee",
+    "Pijush Das",
+    "Shrayee Paul",
+    "Shalini Mukherjee",
+    "Dilasa Chowdhury",
+    "Vishal Mishra",
+    "Suzanne D'Mello"
+   ],
+   "tracks": [
+    "Rampage",
+    "Main Parwaana",
+    "Jazbaat",
+    "Karar Oi Louho Kapat",
+    "Mohabbatein Shukriya"
+   ]
+  },
+  "https://music.apple.com/in/album/ponni-nadhi-lofi-mix-single/6797981730": {
+   "artists": [
+    "Abhimanyu-Pragya",
+    "Sukhwinder Singh"
+   ],
+   "tracks": [
+    "Ponni Nadhi (Lofi Mix)"
+   ]
+  },
+  "https://music.apple.com/in/album/ponniyin-selvan/1689558578": {
+   "artists": [],
+   "tracks": []
+  },
+  "https://music.apple.com/in/album/pradhi-nayagan-original-motion-picture-soundtrack/933792995": {
+   "artists": [
+    "Haricharan",
+    "Dr Narayan",
+    "Parvathy",
+    "Bela Shende",
+    "Srinivas",
+    "Vishnu. Raj",
+    "Vani Jayaram",
+    "K.S. Chithra"
+   ],
+   "tracks": [
+    "Vaa Changaadhi Vaa Vaa",
+    "Aye Kochu Kalla",
+    "Mandi Kuthira",
+    "Aarumilla",
+    "Cholluga Nee",
+    "Kaamasharakshigal",
+    "Naadaga Gaanangal"
+   ]
+  },
+  "https://music.apple.com/in/album/pray-for-me-brother-single/1444055097": {
+   "artists": [],
+   "tracks": [
+    "Pray for Me Brother (feat. Blaaze)",
+    "Pray for Me Brother (Instrumental)"
    ]
   },
   "https://music.apple.com/in/album/prema-desam-original-motion-picture-soundtrack/1387112726": {
@@ -650,6 +4472,27 @@
     "Hello Doctor"
    ]
   },
+  "https://music.apple.com/in/album/premaalayam-original-motion-picture-soundtrack/1094209224": {
+   "artists": [
+    "Haricharan",
+    "Shashaa Tirupati",
+    "Dr Narayan",
+    "Bela Shende",
+    "Srinivas",
+    "Hemachandra",
+    "Vani Jayaram",
+    "Maalavika Sundar"
+   ],
+   "tracks": [
+    "Randi Babu Randi",
+    "Hey Hey Mister",
+    "Aye Kanya Gurram",
+    "Chalunaya",
+    "Vandhanam",
+    "Devagananvitha",
+    "Arjunuda"
+   ]
+  },
   "https://music.apple.com/in/album/premikudu-original-motion-picture-soundtrack/1383226770": {
    "artists": [
     "Suresh Peters",
@@ -668,6 +4511,30 @@
     "Andamanani Premarani",
     "O Cheliya",
     "Mukabala Mukabala"
+   ]
+  },
+  "https://music.apple.com/in/album/premikula-roju-original-motion-picture-soundtrack/1329146895": {
+   "artists": [
+    "Sivaganesh",
+    "A. M. Ratnam",
+    "Unni Menon",
+    "M. G. Sreekumar",
+    "Kavita Krishnamurthy",
+    "Yogindran",
+    "Devan Ekambaram",
+    "Febi Mani",
+    "Swarnalatha",
+    "S.P Balasubramnyam",
+    "P. Unnikrishnan",
+    "Srinivas"
+   ],
+   "tracks": [
+    "Dhandiya",
+    "Oh Mariyaa",
+    "Prema Ane",
+    "Roja Roja",
+    "Vaalu Kanuladaanaa",
+    "Manasu Padi"
    ]
   },
   "https://music.apple.com/in/album/priyanka-jhankar-original-motion-picture-soundtrack/1544266316": {
@@ -696,6 +4563,58 @@
     "Yeh Jaati Paati Kaisi (Jhankar)"
    ]
   },
+  "https://music.apple.com/in/album/ps-1-telugu-original-motion-picture-soundtrack-ep/1736019705": {
+   "artists": [
+    "Anantha Sriram",
+    "Antara Nandy",
+    "Mano",
+    "Anurag Kulkarni",
+    "Sarath Santhosh",
+    "A. R. Reihana",
+    "Bamba Bakya",
+    "Shreya Ghoshal",
+    "Shankar Mahadevan",
+    "Mahesh Vinayakram",
+    "Sireesha Bhagavatula"
+   ],
+   "tracks": [
+    "Alanai Neekai - Telugu",
+    "Chola Chola [Telugu)]",
+    "Devaralan Aatta - Telugu",
+    "Ponge Nadhi [Telugu]",
+    "Raachasa Maavaya - Telugu",
+    "Sye - Telugu"
+   ]
+  },
+  "https://music.apple.com/in/album/ps-2-telugu-original-motion-picture-soundtrack/1734625326": {
+   "artists": [
+    "Sireesha Bhagavatula",
+    "Anantha Sriram",
+    "Shakthisree Gopalan",
+    "Haripriya",
+    "Deepthi Suresh",
+    "Haricharan",
+    "Khatija Rahman",
+    "Sathyaprakash",
+    "Dr. Narayanan",
+    "Sreekanth Hariharan",
+    "Nivas",
+    "Aravind Srinivas",
+    "Shenbagaraj G",
+    "TS Aiyappan",
+    "Shankar Mahadevan",
+    "Chinmayi Sriprada"
+   ],
+   "tracks": [
+    "Aaganandhe [Telugu]",
+    "Alupae Ledhe",
+    "Minnanchula Vennelaa",
+    "Minnanchula Vennelaa (Reprise)",
+    "Prarthanalu Vinumaa",
+    "Shivoham",
+    "Veera Raja Veera"
+   ]
+  },
   "https://music.apple.com/in/album/pudhiya-mugam-original-motion-picture-soundtrack/586976492": {
    "artists": [
     "Sujatha",
@@ -714,6 +4633,340 @@
     "Ithuthan Vaazhkai Embada",
     "Kannukku Mai Azhagu (Female)",
     "July Matham"
+   ]
+  },
+  "https://music.apple.com/in/album/pukar-original-motion-picture-soundtrack/1126858997": {
+   "artists": [
+    "Kavita Krishnamurthy",
+    "Udit Narayan",
+    "Shankar Mahadevan",
+    "Swarnalatha",
+    "Hema Sardesai",
+    "Sujatha",
+    "Sonu Nigam",
+    "Anuradha Paudwal",
+    "Lata Mangeshkar",
+    "Kids"
+   ],
+   "tracks": [
+    "Kay Sera Sera",
+    "Sunta Hai Mera Khuda",
+    "Humrahi Jabho Mastana",
+    "Hai Jaana Hai Jaana",
+    "Kismat Se Tum Hum KO Mile",
+    "Ek Tu Hi Bharosa"
+   ]
+  },
+  "https://music.apple.com/in/album/raanjhanaa-original-motion-picture-soundtrack/656015920": {
+   "artists": [
+    "Jaswinder Singh",
+    "Shiraz Uppal",
+    "Shreya Ghoshal",
+    "Sukhwinder Singh",
+    "KMMC Sufi Ensemble",
+    "Madhushree",
+    "Chinmayi Sripada",
+    "Vaishali",
+    "Aanchal Sethi",
+    "Rashid Ali",
+    "Neeti Mohan",
+    "Rabbi",
+    "Javed Ali",
+    "Kirti Sagathia",
+    "Pooja AV"
+   ],
+   "tracks": [
+    "Raanjhanaa",
+    "Banarasiya",
+    "Piya Milenge",
+    "Ay Sakhi",
+    "Nazar Laaye",
+    "Tu Mun Shudi",
+    "Aise Na Dekho",
+    "The Land of Shiva",
+    "Tum Tak"
+   ]
+  },
+  "https://music.apple.com/in/album/raavan-original-motion-picture-soundtrack/1129369150": {
+   "artists": [
+    "Vijay Prakash",
+    "Mustafa Kutoane",
+    "Karthik",
+    "Sukhwinder Singh",
+    "Am'nico",
+    "Rekha Bhardwaj",
+    "Javed Ali",
+    "Reena Bhardwaj",
+    "Ila Arun",
+    "Sapna Awasthi",
+    "Kunal Ganjawala"
+   ],
+   "tracks": [
+    "Beera Beera",
+    "Behene De",
+    "Thok De Killi",
+    "Ranjha Ranjha",
+    "Khilli Re",
+    "Kata Kata"
+   ]
+  },
+  "https://music.apple.com/in/album/raavanan-original-motion-picture-soundtrack/400323683": {
+   "artists": [
+    "Benny Dayal",
+    "Vijay Prakash",
+    "Mustafa Kutoane",
+    "Keerthi Sagathia",
+    "Karthik",
+    "Shankar Mahadevan",
+    "Anuradha Sriram",
+    "Shreya Ghoshal",
+    "Bhagyaraj",
+    "Tanvi Shah",
+    "A. R. Raihanah",
+    "Jali Fily Cissokho",
+    "Bruno Coon",
+    "Seenu",
+    "Chinnaponnu",
+    "Sangeetha",
+    "The Chennai Strings Orchestra"
+   ],
+   "tracks": [
+    "Veera",
+    "Usure Pogudhey",
+    "Kodu Poatta",
+    "Kaattu Sirukki",
+    "Kalvare",
+    "Kedakkari",
+    "Naan Varuvene",
+    "Lament of the Leaves",
+    "Restless Mystic",
+    "Yaaro Evalo",
+    "Kalingathu Bharani"
+   ]
+  },
+  "https://music.apple.com/in/album/raayan-original-motion-picture-soundtrack-ep/1755895074": {
+   "artists": [
+    "Dhanush",
+    "Shweta Mohan",
+    "Gana Kadhar",
+    "Santhosh Narayanan",
+    "Arivu",
+    "ADK",
+    "Ganavya Doraiswamy"
+   ],
+   "tracks": [
+    "Adangaatha Asuran",
+    "Water Packet",
+    "Raayan Rumble",
+    "Odatha da Odatha da",
+    "Oh Raaya"
+   ]
+  },
+  "https://music.apple.com/in/album/raayan-original-motion-picture-soundtrack/1758383599": {
+   "artists": [
+    "Rakendu Mouli",
+    "Hemachandra",
+    "Sarath Santosh",
+    "Chandrabose",
+    "Vijay Prakash",
+    "Haripriya",
+    "Ramajogayya Sastry",
+    "Arivu",
+    "Ganavya Doraiswamy",
+    "Kalpradah"
+   ],
+   "tracks": [
+    "Thala Vanchi Eragade",
+    "Peechu Mithaay",
+    "Raayan Rumble",
+    "Urakara Urakara",
+    "Oh Raaya"
+   ]
+  },
+  "https://music.apple.com/in/album/rakshakudu-original-motion-picture-soundtrack/1383240689": {
+   "artists": [
+    "Swarna Latha",
+    "S.P. Balasubrahmanyam",
+    "P. Unnikrishnan",
+    "Udit Narayan",
+    "Harini",
+    "Hariharan",
+    "Sujatha",
+    "Sangeetha",
+    "K. J. Yesudas",
+    "Sadhana Sargam",
+    "Anupama",
+    "Rangan",
+    "Kavitha Paudwal",
+    "Sukhvindera Singh"
+   ],
+   "tracks": [
+    "Soniya Soniya",
+    "Chandruni Takinadi",
+    "Premaena Gaymayam Mana",
+    "Nene Nine",
+    "Mercury Poolu",
+    "Kalva Kane Kavala",
+    "Bombay Madras Delhi",
+    "Lucky Lucky"
+   ]
+  },
+  "https://music.apple.com/in/album/rama-theme-from-ramayana-original-motion-picture-soundtrack/1889942914": {
+   "artists": [],
+   "tracks": []
+  },
+  "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-hindi/6825357149": {
+   "artists": [
+    "Kumar Vishwas",
+    "Hans Zimmer",
+    "Shreya Ghoshal",
+    "Arijit Singh",
+    "Vishal Dadlani",
+    "A.R. Ameen",
+    "Vaishali Samant",
+    "Rakshita Suresh",
+    "Antra Nandy"
+   ],
+   "tracks": [
+    "Jai Jai Ram",
+    "Ravana Tandav",
+    "Sita's Aspiration",
+    "Jai Jai Ram (Orchestral)",
+    "Rama Theme"
+   ]
+  },
+  "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-kannada-ep/6825355061": {
+   "artists": [
+    "Rakshita Suresh",
+    "Hans Zimmer",
+    "Raghav Kaushik",
+    "Varadaraj Chikkaballapura",
+    "Ravi Basrur",
+    "Karthik Saragur",
+    "A.R. Ameen",
+    "Vaishali Samant",
+    "Antra Nandy",
+    "Kumar Vishwas"
+   ],
+   "tracks": [
+    "Jai Jai Rama",
+    "Ravana Tandava",
+    "Sita's Aspiration",
+    "Jai Jai Ram (Orchestral)",
+    "Rama Theme"
+   ]
+  },
+  "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-malayalam/6825354771": {
+   "artists": [
+    "Vinayak Sasikumar",
+    "Hans Zimmer",
+    "Haricharan",
+    "Amritha Rajan",
+    "Yadu Krishnan K",
+    "A.R. Ameen",
+    "Vaishali Samant",
+    "Rakshita Suresh",
+    "Antra Nandy",
+    "Kumar Vishwas"
+   ],
+   "tracks": [
+    "Jai Jai Rama",
+    "Ravana Tandavam",
+    "Sita's Aspiration",
+    "Jai Jai Ram (Orchestral)",
+    "Rama Theme"
+   ]
+  },
+  "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-tamil/6825356118": {
+   "artists": [
+    "Hans Zimmer",
+    "Chinmayi Sripada",
+    "Haricharan",
+    "Karthik Netha",
+    "G.V. Prakash Kumar",
+    "Anirudh Ravichander",
+    "Ilango Krishnan",
+    "A.R. Ameen",
+    "Vaishali Samant",
+    "Rakshita Suresh",
+    "Antra Nandy",
+    "Kumar Vishwas"
+   ],
+   "tracks": [
+    "Jai Jai Rama",
+    "Ravana Tandavam",
+    "Sita's Aspiration",
+    "Jai Jai Ram (Orchestral)",
+    "Rama Theme"
+   ]
+  },
+  "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-telugu/6825356567": {
+   "artists": [
+    "Rakendu Mouli",
+    "Hans Zimmer",
+    "Deepali Sahay",
+    "Raghav Kaushik",
+    "Devi Sri Prasad",
+    "A.R. Ameen",
+    "Vaishali Samant",
+    "Rakshita Suresh",
+    "Antra Nandy",
+    "Kumar Vishwas"
+   ],
+   "tracks": [
+    "Jai Jai Rama",
+    "Ravana Tandavam",
+    "Sita's Aspiration",
+    "Jai Jai Ram (Orchestral)",
+    "Rama Theme"
+   ]
+  },
+  "https://music.apple.com/in/album/ramayana-the-introduction-theme-single/1824259377": {
+   "artists": [],
+   "tracks": []
+  },
+  "https://music.apple.com/in/album/ramayana-the-introduction-theme-single/6796798789": {
+   "artists": [
+    "Hans Zimmer",
+    "Kumar Vishwas"
+   ],
+   "tracks": [
+    "Ramayana (The Introduction Theme)"
+   ]
+  },
+  "https://music.apple.com/in/album/ramayana-trailer-theme-from-ramayana-single/6797398143": {
+   "artists": [
+    "Hans Zimmer"
+   ],
+   "tracks": [
+    "Ramayana Trailer Theme"
+   ]
+  },
+  "https://music.apple.com/in/album/rang-de-basanti-original-motion-picture-soundtrack/316981871": {
+   "artists": [
+    "Naresh Iyer",
+    "Mohammed Aslam",
+    "Harshdeep Kaur",
+    "Daler Mehndi",
+    "K.S. Chithra",
+    "Madhushree",
+    "Nacim",
+    "Mohit Chauhan",
+    "Blaaze",
+    "Lata Mangeshkar",
+    "Aamir Khan"
+   ],
+   "tracks": [
+    "Ik Onkar",
+    "Rang De Basanti",
+    "Masti Ki Paathshala",
+    "Tu Bin Bataye",
+    "Khalbali",
+    "Khoon Chala",
+    "Paathshala - Be a Rebel",
+    "Luka Chuppi",
+    "Lalkaar",
+    "Roobaroo"
    ]
   },
   "https://music.apple.com/in/album/rangeela-original-motion-picture-soundtrack/1550793661": {
@@ -757,6 +5010,137 @@
     "Yepudokapudu Kalanthu",
     "Hai Rama",
     "Yaayire"
+   ]
+  },
+  "https://music.apple.com/in/album/raunaq/921556820": {
+   "artists": [
+    "Kapil Sibal"
+   ],
+   "tracks": [
+    "Laadli (feat. Lata Mangeshkar)",
+    "Sach Kahoon (feat. Chitra)",
+    "Geet Gaaon (feat. Jonita Gandhi)",
+    "Kismat Se (feat. Shreya Ghoshal)",
+    "Aabhi Jaa (feat. Jonita Gandhi)",
+    "Kho Jaayein Hum (feat. Shweta Pandit & Jyoti)",
+    "Khatta Meetha (feat. Mohit Chauhan)"
+   ]
+  },
+  "https://music.apple.com/in/album/rhythm-original-motion-picture-soundtrack/1391653853": {
+   "artists": [
+    "Unni Menon",
+    "P. Unnikrishnan",
+    "Kavita Krishnamurthy",
+    "Shankar Mahadevan",
+    "Sadhana Sargam",
+    "Vasundhara Das",
+    "Udit Narayan"
+   ],
+   "tracks": [
+    "Kadhile Nadhiche (Water)",
+    "Gaale Naa Vaakitikoche (Wind)",
+    "Ichate Nenichate",
+    "Prema Idhi Nijamena (Sky)",
+    "Ayyo Paadu Chichu (Fire)"
+   ]
+  },
+  "https://music.apple.com/in/album/robot-original-motion-picture-soundtrack/1127720910": {
+   "artists": [
+    "Rags",
+    "Suzanne",
+    "Kash n' Krissy",
+    "Mohit Chauhan",
+    "Shreya Ghoshal",
+    "Pradeep Vijay",
+    "Pravin Mani",
+    "Hariharan",
+    "Sadhana Sargam",
+    "Benny Dayal",
+    "Javed Ali",
+    "Chinmayi Sripada",
+    "Clinton Cerejo",
+    "Yogi B",
+    "Madhushree",
+    "Srinivas D.",
+    "Khatija Rahman"
+   ],
+   "tracks": [
+    "Naina Miley",
+    "Pagal Anukan",
+    "Chitti Dance Showcase",
+    "Arima Arima",
+    "Kilimanjaro",
+    "Boom Boom Robo Da",
+    "O Naye Insaan"
+   ]
+  },
+  "https://music.apple.com/in/album/robot-original-motion-picture-soundtrack/1241865481": {
+   "artists": [
+    "Yogi B",
+    "S.P. Balasubrahmanyam",
+    "Srinivas D.",
+    "Khatija Rahman",
+    "Vijay Prakash",
+    "Shreya Ghoshal",
+    "Suzanne",
+    "Kash n' Krissy",
+    "Pradeep Vijay",
+    "Pravin Mani",
+    "Hariharan",
+    "Sadhana Sargam",
+    "Benny Dayal",
+    "Naresh Iyer",
+    "Javed Ali",
+    "Chinmayi Sripada",
+    "Kirthi Sagathia",
+    "Swetha Mohan",
+    "Tanvi Shah"
+   ],
+   "tracks": [
+    "O Maramanishi",
+    "Neelo Valapu",
+    "Inumulo O Hrudayam",
+    "Chitti Dance Showcase",
+    "Harima Harima",
+    "Kilimanjaro Bhala",
+    "Boom Boom Robo Ra"
+   ]
+  },
+  "https://music.apple.com/in/album/rockstar-original-motion-picture-soundtrack/1123241840": {
+   "artists": [
+    "Mohit Chauhan",
+    "Harshdeep Kaur",
+    "Javed Ali",
+    "Karthik",
+    "Alma Ferovic",
+    "Kavita Subrahmanyam",
+    "Suzanne D'Mello",
+    "Ranbir Kapoor"
+   ],
+   "tracks": [
+    "Phir Se Ud Chala",
+    "Jo Bhi Main",
+    "Katiya Karun",
+    "Kun Faya Kun",
+    "Sheher Mein",
+    "Haawa Haawa",
+    "Aur Ho",
+    "Tango For Taj",
+    "Tum Ko",
+    "The Dichotomy of Fame",
+    "Nadaan Parinde",
+    "Tum Ho",
+    "Saadda Haq",
+    "Meeting Place"
+   ]
+  },
+  "https://music.apple.com/in/album/rogi-mai-kehna-hi-kya-single/1878089750": {
+   "artists": [
+    "SarpDansh",
+    "K.S. Chithra"
+   ],
+   "tracks": [
+    "Rogi Mai (Kehna Hi Kya)"
    ]
   },
   "https://music.apple.com/in/album/roja-malayalam-original-motion-picture-soundtrack/586988586": {
@@ -855,6 +5239,443 @@
     "Bharat Humko Jaan Se Pyara Hai (Instrumental)"
    ]
   },
+  "https://music.apple.com/in/album/saahasam-swaasaga-saagipo-original-motion-picture-soundtrack/1123522256": {
+   "artists": [
+    "ADK",
+    "Aditya Rao",
+    "Sri Rascol",
+    "Haricharan",
+    "Chinmayi Sripada",
+    "Sathya Prakash",
+    "Shashaa Tirupati",
+    "Vijay Prakash",
+    "Sid Sriram"
+   ],
+   "tracks": [
+    "Shokilla",
+    "Kannula Munde",
+    "Chakori",
+    "Taanu Nenu",
+    "Vellipomaake"
+   ]
+  },
+  "https://music.apple.com/in/album/saathiya-original-motion-picture-soundtrack/673594500": {
+   "artists": [
+    "Sadhana Sargam",
+    "KK",
+    "Kunal Ganjawala",
+    "Shaan",
+    "Sonu Nigam",
+    "Mahalaxmi",
+    "Richa Sharma",
+    "Shoma",
+    "Vaishali",
+    "Adnan Sami",
+    "Murtuza",
+    "Qadir",
+    "Pravin Mani",
+    "Madhushree",
+    "Srinivas",
+    "Asha Bhosle",
+    "Karthik"
+   ],
+   "tracks": [
+    "Saathiya",
+    "Chhalka Chhalka Re",
+    "Aye Udi Udi Udi",
+    "Chupke Se",
+    "O Humdum Suniyo Re",
+    "Mera Yaar Mila De",
+    "Naina Milaike",
+    "Mangalayam",
+    "Chori Pe Chori"
+   ]
+  },
+  "https://music.apple.com/in/album/sachin-a-billion-dreams-original-motion-picture/1237594374": {
+   "artists": [
+    "Sukhwinder Singh",
+    "A.R. Ameen",
+    "Anjali Gaikwad"
+   ],
+   "tracks": [
+    "Hind Mere Jind",
+    "Sachin Sachin (feat. Kaly)",
+    "Mard Maratha"
+   ]
+  },
+  "https://music.apple.com/in/album/sakhi-original-motion-picture-soundtrack/1329149974": {
+   "artists": [
+    "Naveen",
+    "S.P. Charan",
+    "S.P. Balasubrahmanyam",
+    "Srinivas",
+    "Kalyani Menon",
+    "Harini",
+    "Kalpana",
+    "Swarnalatha",
+    "Hariharan",
+    "Clinton",
+    "S. Janaki",
+    "Shankar Mahadevan",
+    "Sujatha",
+    "Vaishali",
+    "Subha",
+    "Richa Sharma"
+   ],
+   "tracks": [
+    "Kailove Chedugudu",
+    "Snehithudaa",
+    "Alaipongeraa",
+    "Kalai Poyenu",
+    "Pachchadanamey",
+    "Septembar Maasam",
+    "Yede Yedeydey"
+   ]
+  },
+  "https://music.apple.com/in/album/sakkarakatti-original-motion-picture-soundtrack/303019255": {
+   "artists": [
+    "Benny Dayal",
+    "Chinmayi Sripada",
+    "Blaaze",
+    "Javed Ali",
+    "Viviane Chaix",
+    "Madhushree",
+    "Henry",
+    "Indai Haza",
+    "Krish",
+    "Naresh Iyer",
+    "Reena Bhardwaj"
+   ],
+   "tracks": [
+    "Taxi Taxi",
+    "Marudaani",
+    "I Miss You Da",
+    "Chinnamma",
+    "Elay",
+    "Naan Epoudhu"
+   ]
+  },
+  "https://music.apple.com/in/album/sangamam-original-soundtrack/1720720094": {
+   "artists": [],
+   "tracks": [
+    "Title Credits-Sangamam",
+    "Intro Scene Of Avudapillai",
+    "Sowkiyama Version 2",
+    "Sooriyan Vandhu (Humming)",
+    "Sooriyan Vandhu (Veena)",
+    "Admiring Abhirami",
+    "Cues Of Varahanadhikarai",
+    "Ni Enna Kadandhu Pogayilae (Flute)",
+    "Couple In The Temple",
+    "Rural Folk + Thavil",
+    "Rural Folk BGM",
+    "Sowkiyama Musical"
+   ]
+  },
+  "https://music.apple.com/in/album/sanju-original-motion-picture-soundtrack/1405546157": {
+   "artists": [
+    "Sonu Nigam",
+    "Sunidhi Chauhan",
+    "Sukhwinder Singh",
+    "Shreya Ghoshal",
+    "Shashwat Singh",
+    "Poorvi Koutish",
+    "Papon",
+    "Ranbir Kapoor",
+    "Supriya Pathak",
+    "Nakash Aziz",
+    "Nikhita Gandhi"
+   ],
+   "tracks": [
+    "Main Badhiya Tu Bhi Badhiya",
+    "Kar Har Maidaan Fateh",
+    "Ruby Ruby",
+    "Baba Bolta Hain Bas Ho Gaya",
+    "Bhopu Baj Raha Hain",
+    "Mujhe Chaand Pe Le Chalo"
+   ]
+  },
+  "https://music.apple.com/in/album/sapnay-original-motion-picture-soundtrack/1849247529": {
+   "artists": [
+    "Hema Sardesai",
+    "Malaysia Vasudevan",
+    "Anuradha Sriram",
+    "S.P. Balasubrahmanyam",
+    "Shubaa",
+    "Shankar Mahadevan",
+    "Chithra K S",
+    "Srinivas",
+    "Kavita Paudwal",
+    "K. K",
+    "Hariharan",
+    "Sadhana Sargam",
+    "Abhijeet"
+   ],
+   "tracks": [
+    "Awaara Bhanwre Jo Haule",
+    "Hema Sardesai",
+    "Door Na Jaa Mujhse",
+    "Ek Bagiya Mein Rehti Hai Ek Maina",
+    "Strawberry Aankhein",
+    "Chanda Re Chanda Re Kabhi",
+    "Teri Meri Baat Ho Kaise"
+   ]
+  },
+  "https://music.apple.com/in/album/sarkar-tamil-original-motion-picture-soundtrack/1437977149": {
+   "artists": [
+    "Bamba Bakya",
+    "Vipin Aneja",
+    "Aparna Narayanan",
+    "Srinidhi Venkatesh",
+    "Mohit Chauhan",
+    "Sid Sriram",
+    "Jonita Gandhi",
+    "Nakul Abhyankar",
+    "Blaaze"
+   ],
+   "tracks": [
+    "Simtaangaran",
+    "Oru Viral Puratchi",
+    "Top Tucker",
+    "OMG Ponnu",
+    "CEO in the House"
+   ]
+  },
+  "https://music.apple.com/in/album/sarkar-telugu-original-motion-picture-soundtrack/1441099419": {
+   "artists": [
+    "Sid Sriram",
+    "Bamba Bakya",
+    "Vipin Aneja",
+    "Aparna Narayanan",
+    "Srinidhi Venkatesh",
+    "Mohit Chauhan",
+    "Jonita Gandhi",
+    "Nakul Abhyankar",
+    "Blaaze"
+   ],
+   "tracks": [
+    "Rapta Maara",
+    "Vulikithe Vudhyamam",
+    "Top Tucker (Telugu)",
+    "OMG Pilla",
+    "CEO in the House (Telugu)"
+   ]
+  },
+  "https://music.apple.com/in/album/sarvam-thaala-mayam-tamil-original-motion-picture-soundtrack/1710357133": {
+   "artists": [
+    "Arjun Chandy",
+    "Haricharan",
+    "Chinmayi Sripada",
+    "G.V. Prakash Kumar",
+    "Sathyaprakash D",
+    "Sriram Parthasarathy",
+    "Bamba Bakya",
+    "Anthony Daasan",
+    "Bombay Jayashri"
+   ],
+   "tracks": [
+    "Sarvam Thaala Mayam",
+    "Maya Maya",
+    "Peter Beat Yethu",
+    "Varalaama",
+    "Dingu Dongu",
+    "MaakElara Vichaaramu"
+   ]
+  },
+  "https://music.apple.com/in/album/sarvam-thaala-mayam-telugu-original-motion-picture/1710357703": {
+   "artists": [
+    "Arjun Chandy",
+    "Haricharan",
+    "Shashaa Tirupati",
+    "G.V. Prakash Kumar",
+    "Sathyaprakash D",
+    "Sriram Parthasarathy",
+    "Bamba Bakya",
+    "Anthony Daasan",
+    "Bombay Jayashri"
+   ],
+   "tracks": [
+    "Sarvam Thaala Mayam",
+    "Maya Maya",
+    "Peter Beat Yesuko",
+    "Dhari Jera Dheevinchu",
+    "Dingu Dongu",
+    "MaakElara Vichaaramu"
+   ]
+  },
+  "https://music.apple.com/in/album/set-me-free-single/1845719942": {
+   "artists": [
+    "Fadi Eneni",
+    "Keerthana Vijay"
+   ],
+   "tracks": [
+    "Set Me Free"
+   ]
+  },
+  "https://music.apple.com/in/album/shikara/1529463575": {
+   "artists": [
+    "Papon",
+    "Shradha Mishra",
+    "Shreya Ghoshal",
+    "Munir Ahmad Mir",
+    "Mika Singh",
+    "Kaushiki Chakraborty",
+    "Aadil Khan",
+    "Abhay Rustum Sopori"
+   ],
+   "tracks": [
+    "Mar Jaayein Hum",
+    "Ghar Bhara Sa Lage",
+    "Shukrana Gul Khile",
+    "Chattar Pattar",
+    "Teri Arzoo Mein",
+    "Ae Wadi Shehzadi",
+    "Umr Guzri",
+    "Dilbar Lagyo"
+   ]
+  },
+  "https://music.apple.com/in/album/shyama-sundara-kera-kedaara-bhoomi-single/1883050156": {
+   "artists": [
+    "Kalyani Menon",
+    "Sujatha",
+    "P. Bhaskaran"
+   ],
+   "tracks": [
+    "Shyama Sundara Kera Kedaara Bhoomi"
+   ]
+  },
+  "https://music.apple.com/in/album/sivaji-original-motion-picture-soundtrack/1619047417": {
+   "artists": [
+    "Blaaze",
+    "S.P. Balasubrahmanyam",
+    "A. R. Reihana",
+    "Benny",
+    "Tanvi",
+    "Ravi 'Rags' Khote",
+    "Suresh Peters",
+    "Hariharan",
+    "Madhushree",
+    "Sayonara",
+    "CHINMAYI",
+    "Udit Narayan",
+    "Naresh Iyer",
+    "Raqueeb Alam"
+   ],
+   "tracks": [
+    "Balleikka",
+    "Style",
+    "Vaaji Vaaji",
+    "Athiradee",
+    "Sahana",
+    "The Boss",
+    "Sahana Saral Thoo"
+   ]
+  },
+  "https://music.apple.com/in/album/sivaji-the-boss-original-motion-picture-soundtrack/349925105": {
+   "artists": [
+    "Udit Narayan",
+    "Chinmayi Sripada",
+    "Javed Ali",
+    "Raihanah",
+    "Ravi 'Rags' Khote",
+    "Tanvi",
+    "Suresh Peters",
+    "Hariharan",
+    "Madhushree",
+    "Sayonara",
+    "Blaaze",
+    "Naresh",
+    "Raqueeb Aalam"
+   ],
+   "tracks": [
+    "Suraj Hai Chanda Hai",
+    "Style",
+    "Wahji Wahji",
+    "Aandhi Ki Tarah",
+    "Suhana Sama",
+    "The Boss",
+    "Suhana Sama (Version 2)"
+   ]
+  },
+  "https://music.apple.com/in/album/sivaji-the-boss-original-motion-picture-soundtrack/6778657166": {
+   "artists": [
+    "Chorus",
+    "Blaaze",
+    "Spbalasubramaniam",
+    "Raihanah",
+    "Benny",
+    "Rags",
+    "Tanvi",
+    "Suresh Peters",
+    "Hariharan",
+    "Madhusree",
+    "Sayanora",
+    "Udit Narayan",
+    "CHINMAYI",
+    "Naresh Iyer",
+    "Raqueeb Alam",
+    "Vijay Yesudas",
+    "Gomathi Sree"
+   ],
+   "tracks": [
+    "Balleilakka",
+    "Style",
+    "Vaaji Vaaji",
+    "Adharanee",
+    "Sahana",
+    "The Boss",
+    "Sahara"
+   ]
+  },
+  "https://music.apple.com/in/album/slumdog-millionaire-original-motion-picture-soundtrack/1358474686": {
+   "artists": [
+    "Tanvi Shah",
+    "Madhumita",
+    "Suzanne",
+    "Alka Yagnik",
+    "Ila Arun",
+    "Sukhwinder Singh",
+    "Mahalakshmi Iyer",
+    "Vijay Prakash",
+    "M.I.A.",
+    "Madhumitha",
+    "Asad Sitar",
+    "Rashid Ali",
+    "Sanjay Joseph",
+    "Palakkad Sriram",
+    "Blaaze"
+   ],
+   "tracks": [
+    "Ringa Ringa",
+    "Jai Ho",
+    "O…Saya",
+    "Riots",
+    "Mausam & Escape",
+    "Liquid Dance",
+    "Latika's Theme",
+    "Millionaire",
+    "Gangsta Blues",
+    "Dreams On Fire"
+   ]
+  },
+  "https://music.apple.com/in/album/star-original-motion-picture-soundtrack/1409775035": {
+   "artists": [
+    "S.P. Balasubrahmanyam",
+    "Karthik",
+    "Chitra Sivaraman",
+    "Sujatha",
+    "Sadhana Sargam",
+    "Unni Menon",
+    "Shankar Mahadevan"
+   ],
+   "tracks": [
+    "Nenthukitten",
+    "Rasiga En Rasiga",
+    "Manasukkul Oru Puyal",
+    "Machcha Machchiniyae",
+    "Thom Karuvil Irunthom"
+   ]
+  },
   "https://music.apple.com/in/album/super-police-ep/586966189": {
    "artists": [
     "S.P. Balasubrahmanyam",
@@ -893,6 +5714,440 @@
     "Muthamma Muthamma"
    ]
   },
+  "https://music.apple.com/in/album/swades-original-motion-picture-soundtrack/1120951279": {
+   "artists": [
+    "Udit Narayan",
+    "Alka Yagnik",
+    "Master Vignesh",
+    "Pooja",
+    "Hariharan",
+    "Kailash Kher",
+    "Sadhana Sargam",
+    "Madhushree",
+    "Vijay Prakash",
+    "Ashutosh Gowariker"
+   ],
+   "tracks": [
+    "Yeh Tara Woh Tara",
+    "Saanwariya Saanwariya",
+    "Yun Hi Chala Chal",
+    "Aahista Aahista",
+    "Yeh Jo Des Hai Tera (Shehnai)",
+    "Pal Pal Hai Bhaari",
+    "Dekho Na",
+    "Yeh Jo Des Hai Tera",
+    "Pal Pal Hai Bhaari (Flute)"
+   ]
+  },
+  "https://music.apple.com/in/album/taal-original-motion-picture-soundtrack/1536519242": {
+   "artists": [
+    "Sukhwinder Singh",
+    "Alka Yagnik",
+    "Richa Sharma",
+    "Anuradha Sriram",
+    "Sujatha",
+    "Sonu Nigam",
+    "Kavita Krishnamurthy",
+    "Asha Bhosle",
+    "Aditya Narayan",
+    "Madhu Vaishali",
+    "Shoma",
+    "Hariharan",
+    "Udit Narayan"
+   ],
+   "tracks": [
+    "Beat Of Passion",
+    "Ishq Bina",
+    "Ishq Bina Ishq Bina",
+    "Kahin Aag Lage Lag Jaaye",
+    "Kariye Na",
+    "Kya Dekh Rahe Ho Tum",
+    "Nahin Saamne Tu",
+    "Ni Main Samajh Gayi",
+    "Raga Dance",
+    "Ramta Jogi",
+    "Taal Se Taal",
+    "Taal Se Taal (Western Version)"
+   ]
+  },
+  "https://music.apple.com/in/album/tabassum-from-batwara-1947-single/6798680358": {
+   "artists": [
+    "Javed Akhtar",
+    "Sonu Nigam",
+    "Heer"
+   ],
+   "tracks": [
+    "Tabassum"
+   ]
+  },
+  "https://music.apple.com/in/album/taj-mahal-original-motion-picture-soundtrack/686306802": {
+   "artists": [
+    "Febi",
+    "Ganga",
+    "Arunthathi",
+    "Manoj",
+    "Kirshna Raj",
+    "Sree kumar",
+    "K.S. Chithra",
+    "P. Unnikrishnan",
+    "Swarnalatha",
+    "T.K.Kala",
+    "Srinivas",
+    "Sujatha",
+    "Sree Ram",
+    "Kalpana"
+   ],
+   "tracks": [
+    "Adi Manjakilanka",
+    "Eetchi Elumichi",
+    "Eetchi Elumichi (Reprise)",
+    "Karisal Tarisal",
+    "Kilakke Nanthavanam",
+    "Kulliruthu Kulliruthu",
+    "Senkathay",
+    "Sotta Sotta",
+    "Tirupatchi Aruvallu"
+   ]
+  },
+  "https://music.apple.com/in/album/tamasha-original-motion-picture-soundtrack/1071074537": {
+   "artists": [
+    "Arijit Singh",
+    "Shashwat Singh",
+    "Mohit Chauhan",
+    "Mika Singh",
+    "Alka Yagnik",
+    "Sukhwinder Singh",
+    "Haricharan",
+    "Haripriya",
+    "Lucky Ali",
+    "Pravin Mani",
+    "Alma Ferovic",
+    "Arjun Chandy"
+   ],
+   "tracks": [
+    "Matargashti",
+    "Heer Toh Badi Sad Hai",
+    "Agar Tum Saath Ho",
+    "Wat Wat Wat",
+    "Chali Kahani",
+    "Safarnama",
+    "Parade De La Bastille",
+    "Wat Wat (Vengeance Mix)",
+    "Tu Koi Aur Hai"
+   ]
+  },
+  "https://music.apple.com/in/album/tehzeeb-original-motion-picture-soundtrack/1139211568": {
+   "artists": [
+    "Sujata Bhattacharya",
+    "Shaan",
+    "Asha Bhosle",
+    "Sukhwinder Singh",
+    "Anupama",
+    "Mathangi",
+    "Vijaya"
+   ],
+   "tracks": [
+    "Khoyee Khoyee Aankhein",
+    "Meherbaan Meherbaan",
+    "Na Shiqwa Hota",
+    "Sabaq Aisa",
+    "Mujhpe Toofan Uthaye",
+    "I Wanna Be Free",
+    "Na Shiqwa Hota (Reprise)"
+   ]
+  },
+  "https://music.apple.com/in/album/tenali-raman-original-motion-picture-soundtrack/848910971": {
+   "artists": [
+    "D. Imman",
+    "Shreya Ghoshal",
+    "Krishnaraj",
+    "Andrea Jeremiah",
+    "Harihara Sudhan",
+    "Mukesh"
+   ],
+   "tracks": [
+    "Aanazhagu",
+    "Aey Vaayaadi",
+    "Udal Vaangalayo Udal",
+    "Nenje Nenje",
+    "Rampapa Rampapa",
+    "Aanazhagu (Karaoke Version)",
+    "Udal Vaangalayo Udal (Karaoke Version)",
+    "Nenje Nenje (Karaoke Version)"
+   ]
+  },
+  "https://music.apple.com/in/album/tere-ishk-mein-original-motion-picture-soundtrack-tamil/1857920882": {
+   "artists": [
+    "Mashook Rahman",
+    "Adithya RK",
+    "Khatija Rahman",
+    "Pa Vijay",
+    "A.R. Ameen",
+    "Jonita Gandhi",
+    "Soubhagya Mohapatra",
+    "Snehan",
+    "Haricharan",
+    "Palakad Sriram",
+    "Vivek",
+    "Shankar Mahadevan",
+    "Dhanush",
+    "Amina Rafiq"
+   ],
+   "tracks": [
+    "O Kadhale",
+    "Avalidam Sol",
+    "Uyiraare Uyiraare",
+    "Kannae Kanmaniye",
+    "Yaavum Neeye",
+    "Jigar Thandhaale",
+    "Maayakkaari",
+    "Chinnaware",
+    "Jigar Thanda (Female)"
+   ]
+  },
+  "https://music.apple.com/in/album/tere-ishk-mein-original-motion-picture-soundtrack-telugu/1857920137": {
+   "artists": [
+    "Samrat",
+    "Nitesh Aher",
+    "Kalpradha Rajitha",
+    "Sanjana Kalmanje",
+    "Suryansh",
+    "Sarthak Kalyani",
+    "Khatija Rahman",
+    "Anurag Kulkarni",
+    "Sarath Santosh",
+    "Shankar Mahadevan",
+    "Dhanush",
+    "Adithya RK",
+    "Pa Vijay",
+    "Guru Priya",
+    "Amina Rafiq"
+   ],
+   "tracks": [
+    "Prema Maayalo",
+    "Vinagalava",
+    "Naa Pranam",
+    "Preme Ninu",
+    "Chere Premaga",
+    "Jigar Thanda",
+    "Deen Thassadiya",
+    "Chinnaware",
+    "Jigar Thanda (Female)"
+   ]
+  },
+  "https://music.apple.com/in/album/tere-ishk-mein-original-motion-picture-soundtrack/1852500176": {
+   "artists": [
+    "Irshad Kamil",
+    "Shilpa Rao",
+    "Arijit Singh",
+    "Nitesh Aher",
+    "Jonita Gandhi",
+    "Faheem Abdullah",
+    "Darshan Raval",
+    "Sukhwinder Singh",
+    "Shankar Mahadevan",
+    "Dhanush"
+   ],
+   "tracks": [
+    "Tere Ishk Mein",
+    "Usey Kehna",
+    "Aawaara Angaara",
+    "Deewaana Deewaana",
+    "Tere Zikr Mein",
+    "Jigar Thanda",
+    "Ladki Jaisi",
+    "Chinnaware",
+    "Jigar Thanda (Female)"
+   ]
+  },
+  "https://music.apple.com/in/album/thakshak-original-motion-picture-soundtrack/1282436842": {
+   "artists": [
+    "Hema Sardesai",
+    "Asha Bhosle",
+    "Surjo Bhattacharya",
+    "Roop Kumar Rathod",
+    "Sujata Trivedi",
+    "Sukhwinder Singh",
+    "Alisha Chinai",
+    "Shankar Mahadevan"
+   ],
+   "tracks": [
+    "Toofan Ki Raat",
+    "Dheem Ta Dare",
+    "Rang De",
+    "Mujhe Rang De",
+    "Khamosh Raat",
+    "Jaan Meri",
+    "Boondon Se Baaten",
+    "Dolna",
+    "Jumbalika"
+   ]
+  },
+  "https://music.apple.com/in/album/the-fakir-of-venice/1779340115": {
+   "artists": [],
+   "tracks": [
+    "Alone Master",
+    "Anatomy of Soul Master",
+    "Ascend Master",
+    "Call from the Brother of Sleep Master",
+    "Club Master",
+    "Dining Dilemma Master V2",
+    "Journey Master",
+    "Rendezvous Master",
+    "Return Master",
+    "The Chase Master"
+   ]
+  },
+  "https://music.apple.com/in/album/the-flying-lotus/1442877186": {
+   "artists": [
+    "Seattle Symphony",
+    "Ricardo Averbach"
+   ],
+   "tracks": [
+    "Tiranga",
+    "Masoom",
+    "Pukaar",
+    "Bechain",
+    "Demonetisation 2016",
+    "Subah",
+    "Manuhaar",
+    "Mustakbil",
+    "The Flying Lotus"
+   ]
+  },
+  "https://music.apple.com/in/album/the-goat-life-aadujeevitham-original-motion-picture/1737015189": {
+   "artists": [
+    "Vijay Yesudas",
+    "Chinmayi Sripada",
+    "Rakshita Suresh",
+    "Jithin Raj",
+    "Navin Chander",
+    "Sanaa Moussa",
+    "Raja Hasan",
+    "Fiaz Mustafa"
+   ],
+   "tracks": [
+    "Omane",
+    "Periyone",
+    "Benevolent Breeze",
+    "Badaweih (Palestinian Folk Song)",
+    "Istigfar"
+   ]
+  },
+  "https://music.apple.com/in/album/the-hundred-foot-journey-original-motion-picture/1443769196": {
+   "artists": [
+    "Solange Merdinian",
+    "Nakash Aziz",
+    "KM Sufi Ensemble"
+   ],
+   "tracks": [
+    "Hassan Learns French Cooking",
+    "The Village of Saint Antonin",
+    "New Beginnings",
+    "Vintage Recipe",
+    "Mr. Kadam",
+    "The Clash",
+    "Destiny, Fire, War",
+    "The Gift",
+    "You Complete Me",
+    "Alone in Paris",
+    "India Calling",
+    "Reunion",
+    "End Credits Suite",
+    "My Mind Is a Stranger Without You",
+    "A La Hassan de Paris",
+    "Afreen"
+   ]
+  },
+  "https://music.apple.com/in/album/the-legend-of-bhagat-singh-original-motion/1536512188": {
+   "artists": [
+    "Sukhwinder Singh",
+    "Sonu Nigam",
+    "Alka Yagnik",
+    "Udit Narayan",
+    "Manmohan Waris",
+    "Hariharan",
+    "Karthik",
+    "Raquib"
+   ],
+   "tracks": [
+    "Des Mere Des",
+    "Dil Se Niklegi",
+    "Jogiya Jogiya",
+    "Kasam Tumko Watan",
+    "Mahive Mahive",
+    "Mera Rang De Basanti",
+    "Pagdi Sambhal Jatta",
+    "Sarfaroshi Ki Tamanna",
+    "Sarfaroshi Ki Tamanna (Sad Version)",
+    "Shora So Pehchaniye"
+   ]
+  },
+  "https://music.apple.com/in/album/the-life-of-muthu-original-motion-picture-soundtrack/1645357913": {
+   "artists": [
+    "Sam Vishal",
+    "Rakshita Suresh",
+    "Pooja AV",
+    "Chinmayi Sripada",
+    "Sarthak Kalyani"
+   ],
+   "tracks": [
+    "Ninne Thaladanne",
+    "Marachipomanna",
+    "Malle Poovu",
+    "Ninnu Talachitey"
+   ]
+  },
+  "https://music.apple.com/in/album/the-rahman-experience/6787035319": {
+   "artists": [
+    "Vijay Prakash",
+    "Kabilan",
+    "Thamarai",
+    "Sid Sriram",
+    "Sujatha",
+    "Vairamuthu",
+    "Shweta Mohan",
+    "Suzanne Dmello",
+    "Blaaze",
+    "Vivek",
+    "Adnan Sami",
+    "Chinmayi Sripada",
+    "Devan Ekambaram",
+    "Madhushree",
+    "Hentry Kuruvila",
+    "Vaalee",
+    "Karthik",
+    "Sunitha Sarathy",
+    "Unni Menon",
+    "Mano",
+    "K.S. Chithra",
+    "Sarthak Kalyani",
+    "Mira Sengupta",
+    "Johnson",
+    "Harini",
+    "Chinnaponnu",
+    "Sangeetha",
+    "Sreekanth Hariharan",
+    "Madhan Karky"
+   ],
+   "tracks": [
+    "Innum Konjam Neram",
+    "Hosanna",
+    "Nee Singam Dhan",
+    "Nenjam Ellam",
+    "Anbil Avan",
+    "Marudaani",
+    "Netru Illadha Maatram",
+    "Usure Pogudhey",
+    "Ennodu Nee Irundhaal",
+    "Veerapaandi Kotayyile",
+    "Tharangini",
+    "Theekuruvi",
+    "Yaaro Evalo",
+    "Sofia",
+    "Muzhumathi [Instrumental]"
+   ]
+  },
   "https://music.apple.com/in/album/thiruda-thiruda-original-motion-picture-soundtrack/586962151": {
    "artists": [
     "Mano",
@@ -911,6 +6166,46 @@
     "Thee Thee"
    ]
   },
+  "https://music.apple.com/in/album/thug-life-original-motion-picture-soundtrack/1819866712": {
+   "artists": [
+    "Siva Ananth",
+    "Karthik Netha",
+    "Vaishali Samant",
+    "Shakthisree Gopalan",
+    "Adithya RK",
+    "Kamal Haasan",
+    "Alexandra Joy",
+    "Shuba",
+    "Sarath Santosh",
+    "Dhee",
+    "Shruti Haasan",
+    "A.R. Ameen",
+    "Prashanth Venkat",
+    "Charulatha Mani",
+    "Paal Dabba",
+    "Rakshita Suresh",
+    "Thoughtsfornow",
+    "Chinmayi Sripada"
+   ],
+   "tracks": [
+    "Jinguchaa",
+    "Sugar Baby",
+    "Muththa Mazhai",
+    "Vinveli Nayaga",
+    "Anju Vanna Poove",
+    "O Maara",
+    "Engeyo",
+    "Let's Play",
+    "Anju Vanna Poove (Reprise)",
+    "Muththa Mazhai (Reprise)"
+   ]
+  },
+  "https://music.apple.com/in/album/title-teaser-from-inji-vellam-single/6808661764": {
+   "artists": [],
+   "tracks": [
+    "Title Teaser"
+   ]
+  },
   "https://music.apple.com/in/album/tu-hi-mera-dil-original-motion-picture-soundtrack/1849244935": {
    "artists": [
     "S.P. Balasubrahmanyam",
@@ -926,6 +6221,89 @@
     "Aye Chandni",
     "Geeton Mein Hardum",
     "Mohabbat Me Teri"
+   ]
+  },
+  "https://music.apple.com/in/album/tu-hi-re-chill-mix-single/6797503541": {
+   "artists": [
+    "VIBIE",
+    "Hariharan",
+    "Kavita Krishnamurthy"
+   ],
+   "tracks": [
+    "Tu Hi Re (Chill Mix)"
+   ]
+  },
+  "https://music.apple.com/in/album/tu-hi-re-reimagined-single/6795541919": {
+   "artists": [
+    "Ishaan Nigam",
+    "Aabhinav"
+   ],
+   "tracks": [
+    "Tu Hi Re - Reimagined"
+   ]
+  },
+  "https://music.apple.com/in/album/udhaya-original-motion-picture-soundtrack/1346817497": {
+   "artists": [
+    "Hariharan",
+    "Sadhana Sargam",
+    "Sukhwinder Singh",
+    "Karthik",
+    "Shankar Mahadevan",
+    "Gopika Poornima",
+    "S.P. Balasubrahmanyam",
+    "S. Janaki"
+   ],
+   "tracks": [
+    "Pookum Malarai",
+    "Udhaya Udhaya",
+    "Thiruvalli Keni Rani",
+    "Enna Enna",
+    "Inikum Thamizh"
+   ]
+  },
+  "https://music.apple.com/in/album/ufff-yeh-siyapaa-original-motion-picture-soundtrack-ep/1838731407": {
+   "artists": [
+    "Kumaar",
+    "Sunidhi Chauhan",
+    "Amitabh Bhattacharya",
+    "Mallika Barot",
+    "Iykki Berry",
+    "Benny Dayal",
+    "Nomi Gene"
+   ],
+   "tracks": [
+    "Dil Parinda",
+    "Tamancha",
+    "Naazuka",
+    "Darr Ke Aage Dance",
+    "Darr Ke Aage Dance \" / Female Version)"
+   ]
+  },
+  "https://music.apple.com/in/album/ummeed-global-ki-dilkashi-wali-rahmani-single/1772610404": {
+   "artists": [
+    "Adnan Pratapgarhi"
+   ],
+   "tracks": [
+    "Ummeed Global Ki Dilkashi Wali Rahmani"
+   ]
+  },
+  "https://music.apple.com/in/album/uttimeda-koodu-remix-from-oke-okkadu-single/1783380394": {
+   "artists": [
+    "Shankar Mahadevan",
+    "A.M. Ratnam"
+   ],
+   "tracks": [
+    "Uttimeda Koodu Remix"
+   ]
+  },
+  "https://music.apple.com/in/album/uyire-instrumental-original-motion-picture-soundtrack/1533352262": {
+   "artists": [],
+   "tracks": [
+    "Nenjinile Nenjinile",
+    "Santhosha Kanneere",
+    "Poongatrile",
+    "Thayya Thayya",
+    "Ennuyire"
    ]
   },
   "https://music.apple.com/in/album/uzhavan-original-motion-picture-soundtrack-ep/1872929442": {
@@ -949,6 +6327,24 @@
     "Raa Kozhi Rendum"
    ]
   },
+  "https://music.apple.com/in/album/vaishnav-jan-to-from-gandhi-godse-ek-yudh-single/1735117868": {
+   "artists": [],
+   "tracks": []
+  },
+  "https://music.apple.com/in/album/vande-mataram/274118901": {
+   "artists": [
+    "Nusrat Fateh Ali Khan"
+   ],
+   "tracks": [
+    "Maa Tujhe Salaam (Live)",
+    "Revival (Vande Mataram)",
+    "Gurus of Peace",
+    "Tauba Tauba",
+    "Only You",
+    "Missing (Vande Mataram)",
+    "Thai Mannai Vanakkam (Tamil Version of Maa Tujhe Salaam)"
+   ]
+  },
   "https://music.apple.com/in/album/vandicholai-chinnarasu-original-motion-picture-soundtrack/1705026001": {
    "artists": [
     "Swarnalatha",
@@ -967,9 +6363,211 @@
     "Chithirai Nilavu"
    ]
   },
+  "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-score/1670414172": {
+   "artists": [],
+   "tracks": [
+    "Muthu's Past",
+    "The Forbidden Iron",
+    "Parotta Shop",
+    "Muthu In Love",
+    "Idho Arambam",
+    "Innocence Lost",
+    "The Wild Ferris Wheel",
+    "Muthu Forgives",
+    "Something Fishy",
+    "Stand By Me",
+    "I'm Older Than You",
+    "Rawther's Theme",
+    "Muthu 2.0"
+   ]
+  },
+  "https://music.apple.com/in/album/vikramasimha-original-motion-picture-soundtrack/828945885": {
+   "artists": [
+    "S.P. Balasubrahmanyam",
+    "Mano",
+    "Sadhana Sargam",
+    "Hemachandra",
+    "Latha Rajinikanth",
+    "Chinmayi Sripada",
+    "Vikramasimha Ensemble",
+    "P. Unnikrishnan",
+    "London Sessions Orchestra",
+    "A. R. Raihanah"
+   ],
+   "tracks": [
+    "Choodham Aakasam Antham",
+    "Manasaayera",
+    "Yentho Nijame",
+    "Yedemaina Sakha",
+    "Hridhayam",
+    "Vikramasimhudive",
+    "Yedemaina Sakhi",
+    "Rana's Dream",
+    "Karma Veeruda"
+   ]
+  },
+  "https://music.apple.com/in/album/village-rocker-from-peddi-single/6783857449": {
+   "artists": [
+    "Nitesh Aher",
+    "Team A R R"
+   ],
+   "tracks": [
+    "Village Rocker"
+   ]
+  },
+  "https://music.apple.com/in/album/villain-original-soundtrack/372672184": {
+   "artists": [
+    "Naresh Iyer",
+    "Vijay Prakash",
+    "Keerthi Sagathia",
+    "Mustafa Kutoane",
+    "Karthik",
+    "Devi Sri Prasad",
+    "Benny Dayal",
+    "Anuradha Sriram",
+    "Ankitha",
+    "Bhagyaraj",
+    "Tanvi Shah",
+    "Subha",
+    "Suvi Suresh",
+    "Sangeetha"
+   ],
+   "tracks": [
+    "Veera Veera",
+    "Usure Poyene",
+    "Kullu Pudithe",
+    "Kaanala Chilaka",
+    "Kaavule",
+    "Gudaa Gudaa"
+   ]
+  },
+  "https://music.apple.com/in/album/vinnaithaandi-varuvaayaa-original-motion-picture-soundtrack/349285431": {
+   "artists": [
+    "Benny Dayal",
+    "Kalyani Menon",
+    "Chinmayi Sripada",
+    "Devan Ekambaram",
+    "Karthik",
+    "Vivek Agrawal",
+    "Vijay Prakash",
+    "Blaaze",
+    "Suzanne D'Mello",
+    "Naresh Iyer",
+    "Shreya Ghoshal",
+    "Alphons Joseph"
+   ],
+   "tracks": [
+    "Omana Penne",
+    "Anbil Avan",
+    "Vinnaithaandi Varuvaayaa",
+    "Hosanna",
+    "Kannukkul Kannai",
+    "Mannipaaya",
+    "Aaromale"
+   ]
+  },
   "https://music.apple.com/in/album/vishwa-vidhaata-original-motion-picture-soundtrack/1668793398": {
    "artists": [],
    "tracks": []
+  },
+  "https://music.apple.com/in/album/water-original-motion-picture-sounddtrack/1443291058": {
+   "artists": [
+    "Mychael Danna",
+    "Sadhana Sargam",
+    "Sukhwinder Singh",
+    "Raquib Alam",
+    "Richa Sharma",
+    "Surjo Battachariya",
+    "Ajay Chakraborthy",
+    "Kaushiki Chakraborthy"
+   ],
+   "tracks": [
+    "House of Widows",
+    "Chuyia Explores",
+    "Where Is She?",
+    "Chanchan",
+    "Kaalu",
+    "Can't Go Home",
+    "Piya Ho",
+    "Ladoo Dreams",
+    "Funeral",
+    "Carriage",
+    "Fatty",
+    "Naina Neer Baha",
+    "Kalyani Leaves",
+    "Shyam Rang Bhar Do",
+    "Turn the Boat Around",
+    "Walk Into River",
+    "Chuyia Is Gone",
+    "Vaishnava Janaiho",
+    "Train",
+    "Across the River"
+   ]
+  },
+  "https://music.apple.com/in/album/whistle-original-motion-picture-soundtrack/1484937004": {
+   "artists": [
+    "Madhura Dhara Talluri",
+    "Shashaa Tirupati",
+    "Sarath Santhosh",
+    "Revanth",
+    "Anurag Kulkarni",
+    "Chinmayi Sripada",
+    "Sireesha"
+   ],
+   "tracks": [
+    "Sivangivey",
+    "Verrekkiddam",
+    "Neethone",
+    "Maanini",
+    "Whistlu Whistlu Whistluma"
+   ]
+  },
+  "https://music.apple.com/in/album/yede-yedeydey-drill-mix-single/1878358166": {
+   "artists": [
+    "Sujatha",
+    "Vaishali",
+    "Subha",
+    "Richa Sharma",
+    "Veturi Sundararama Murthy"
+   ],
+   "tracks": [
+    "Yede Yedeydey (Drill Mix)"
+   ]
+  },
+  "https://music.apple.com/in/album/yemaaya-chesave-original-motion-picture-soundtrack/352317842": {
+   "artists": [
+    "Karthik",
+    "Benny Dayal",
+    "Kalyani Menon",
+    "Chinmayi Sripada",
+    "Devan Ekambaram",
+    "Vivek Agrawal",
+    "Vijay Prakash",
+    "Blaaze",
+    "Suzanne D'Mello",
+    "Naresh Iyer",
+    "Shreya Ghoshal",
+    "Alphons Joseph"
+   ],
+   "tracks": [
+    "Kundanapu Bomma",
+    "Manasaa",
+    "Swaasye",
+    "Ee Hridayam",
+    "Aakaasam",
+    "Vintunnavaa",
+    "Aaromale"
+   ]
+  },
+  "https://music.apple.com/in/album/yenge-enathu-kavithai-deep-house-mix-single/1882628554": {
+   "artists": [
+    "K.S. Chithra",
+    "Srinivas",
+    "Vairamuthu"
+   ],
+   "tracks": [
+    "Yenge Enathu Kavithai (Deep House Mix)"
+   ]
   },
   "https://music.apple.com/in/album/yoddha-original-motion-picture-soundtrack-ep/1710358145": {
    "artists": [
@@ -983,6 +6581,203 @@
     "Padakaali",
     "Yoddha Theme",
     "Kunu Kune"
+   ]
+  },
+  "https://music.apple.com/in/album/yuva-original-motion-picture-soundtrack/1126828448": {
+   "artists": [
+    "Karthik",
+    "Mehboob",
+    "Sunitha Sarathy",
+    "Lucky Ali",
+    "Madhushree",
+    "Shaheen",
+    "Adnan Sami",
+    "Alka Yagnik",
+    "Sunitha",
+    "Tanvi"
+   ],
+   "tracks": [
+    "Dhakka Laga Bukka Yuva",
+    "Khuda Hafiz Anjaani Anjaana",
+    "Kabhi Neem Neem",
+    "Dol Dol",
+    "Baadal",
+    "Fanaa"
+   ]
+  },
+  "https://music.apple.com/in/album/yuvvraaj-original-motion-picture-soundtrack/1544243088": {
+   "artists": [
+    "Sonu Nigam",
+    "Alka Yagnik",
+    "Benny Dayal",
+    "Roop Kumar Rathod",
+    "Salman Khan",
+    "Vijay Prakash",
+    "Naresh Iyer",
+    "Srinivas Kartik",
+    "Timmy",
+    "Sunaina",
+    "Vivieanne Pocha",
+    "Tina",
+    "Ember Blaaze",
+    "Shreya Ghoshal",
+    "Javed Ali",
+    "Srinivas"
+   ],
+   "tracks": [
+    "Dil Ka Rishta",
+    "Main Hoon Yuvvraaj (Dialogue Version)",
+    "Manmohini Morey",
+    "Mastam Mastam",
+    "Shano Shano",
+    "Shano Shano (Krishna Chetan Remix)",
+    "Tu Meri Dost Hain",
+    "Tu Muskura",
+    "Zindagi"
+   ]
+  },
+  "https://music.apple.com/in/album/zubeidaa-original-motion-picture-soundtrack/302388533": {
+   "artists": [
+    "Lata Mangeshkar",
+    "Kavita Krishnamurthy",
+    "Alka Yagnik",
+    "Sukhwinder Singh",
+    "Udit Narayan",
+    "Richa Sharma"
+   ],
+   "tracks": [
+    "Dheeme Dheeme",
+    "Main Albeli",
+    "Mehndi Hai Rachnewali",
+    "So Gaye Hain",
+    "Hai Na",
+    "Pyaara Sa Gaon",
+    "So Gaye Hain, Pt. 2",
+    "Chhodo More Baiyyan"
+   ]
+  },
+  "https://music.apple.com/us/album/gandhi-talks-original-motion-picture-soundtrack-ep/1873291949": {
+   "artists": [
+    "Khatija Rahman",
+    "Pa. Vijay",
+    "Mohammad Aslam",
+    "krithika Nelson",
+    "Amina Rafiq",
+    "Shridhar Ramesh",
+    "KJ Iyenar Anbugurudass",
+    "K J Ayyanar",
+    "Sreekanth Hariharan",
+    "Madrashe"
+   ],
+   "tracks": [
+    "Milirum Oliye",
+    "Rummy Rummy",
+    "Yetho Yetho",
+    "Gandhi Rap",
+    "Kalangaamale"
+   ]
+  },
+  "https://music.apple.com/us/album/gandhi-talks-original-motion-picture-soundtrack-ep/1873292048": {
+   "artists": [
+    "Vinayak Sasikumar",
+    "Abhilash Venkitachalam",
+    "Sruthy Sivadas",
+    "Yadu Krishnan K",
+    "Sivaangi Krishnakumar",
+    "Bharath K Rajesh",
+    "Jithin Raj",
+    "Khatija Rahman"
+   ],
+   "tracks": [
+    "Kiranam",
+    "Kallam Kallam",
+    "Orey Nila",
+    "Gandhi Rap",
+    "Shubharatri Than Maalakhaye"
+   ]
+  },
+  "https://music.apple.com/us/album/gandhi-talks-original-motion-picture-soundtrack-telugu/1873292215": {
+   "artists": [
+    "Rakendu Mouli",
+    "Nivas",
+    "Ram Babu Gosala (lyricist)",
+    "Pavithra Chari",
+    "Nayansee Sharma",
+    "Shibi Srinivasan",
+    "Sri Harsha Emani",
+    "Sarath Santosh",
+    "Srisha Vijayasekar",
+    "Poorna Chary"
+   ],
+   "tracks": [
+    "Kanthi Kiranam",
+    "Saddha Saddha",
+    "Padhe Padhe",
+    "Gandhi Rap",
+    "Nidhuromani"
+   ]
+  },
+  "https://music.apple.com/us/album/people-like-us-original-motion-picture-soundtrack/527424096": {
+   "artists": [
+    "Michael 'Nomad' Ripoll",
+    "Liz Phair"
+   ],
+   "tracks": [
+    "People Like Us",
+    "New York to L.A.",
+    "Dad's Studio",
+    "Dad's Shaving Kit",
+    "Following Frankie",
+    "Frankie's Burning Desire",
+    "Beat the Living",
+    "Welcome to People",
+    "Mom",
+    "Tacos",
+    "Discount Prom Dress",
+    "Airport Adventures",
+    "Six Rules",
+    "Breakfast for Mom / Just Be People",
+    "Crab Drumming / Finding Sam",
+    "I Am Your Brother",
+    "Family Pictures",
+    "Dotted Line"
+   ]
+  },
+  "https://music.apple.com/us/album/shirdi-sai-original-motion-picture-soundtrack/553193464": {
+   "artists": [
+    "M.M. Keeravani",
+    "Sunitha",
+    "Madhu Balakrishnan",
+    "Shankar Mahadevan",
+    "Nagarjuna Akkineni",
+    "Shweta Pandit",
+    "Deepu",
+    "Aditi Paul",
+    "Hariharan",
+    "Malavika",
+    "S.P. Balasubrahmanyam",
+    "Sonu Nigam",
+    "Teesha Nigam",
+    "Saikumar",
+    "Revanth",
+    "Rahul Sipligunj",
+    "A. Chaitra"
+   ],
+   "tracks": [
+    "Sadhaa Nimba",
+    "Sharanu Sharanu",
+    "Okkade Devudu",
+    "Nee Padhamula (Male)",
+    "Amaraaraama",
+    "Maanava Seve",
+    "Rama Navami",
+    "Sai Ante Thalli",
+    "Datthathreyuni",
+    "Ekkadayya Sai",
+    "Sai Paadham",
+    "Nee Padhamula",
+    "Vasthunnaa Baba",
+    "Aarathi"
    ]
   }
  },

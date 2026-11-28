@@ -9,11 +9,12 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_JSON = ROOT / "data" / "discography.json"
+DATA_JSON = ROOT / "dist" / "discography.json"
 SOURCE_DIR = ROOT / "data" / "source"
-LINK_CACHE = ROOT / "data" / "provider-links.json"
-WIKIPEDIA_SNAPSHOT = ROOT / "data" / "wikipedia-discography.json"
-CREDITS_CACHE = ROOT / "data" / "credits.json"
+CACHE_DIR = ROOT / "data" / "cache"
+LINK_CACHE = CACHE_DIR / "provider-links.json"
+WIKIPEDIA_SNAPSHOT = CACHE_DIR / "wikipedia-discography.json"
+CREDITS_CACHE = CACHE_DIR / "credits.json"
 INDEX_HTML = ROOT / "index.html"
 DIST_HTML = ROOT / "dist" / "arrahman-discography.html"
 WORKFLOW = ROOT / ".github" / "workflows" / "pages.yml"
@@ -264,7 +265,7 @@ def main() -> None:
         source_ids.add(category["id"])
         source_total += count_entries(category)
 
-    require(DATA_JSON.exists(), "missing data/discography.json")
+    require(DATA_JSON.exists(), "missing dist/discography.json; run python3 scripts/build.py")
     data = json.loads(DATA_JSON.read_text(encoding="utf-8"))
     categories = data.get("categories")
     require(isinstance(categories, list), "discography.json must contain a categories array")

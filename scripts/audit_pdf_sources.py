@@ -21,7 +21,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE_DIR = ROOT / "data" / "source"
-FILM_PDF = SOURCE_DIR / "ARRahman Discography Table - Sheet 1 - FILM.pdf"
+REFERENCE_DIR = ROOT / "data" / "reference"
+FILM_PDF = REFERENCE_DIR / "ARRahman Discography Table - Sheet 1 - FILM.pdf"
 FILM_JSON = SOURCE_DIR / "01-films.json"
 
 

@@ -945,7 +945,10 @@
         {
           "type": "work",
           "title": "Bombay Dreams (West End)",
-          "year": 2002
+          "year": 2002,
+          "links": {
+            "spotify": "https://open.spotify.com/album/6JPxsfBfaUuyrVesccEU9U"
+          }
         },
         {
           "type": "work",

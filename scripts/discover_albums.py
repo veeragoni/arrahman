@@ -52,9 +52,9 @@ from build import (
 )
 
 ROOT = Path(__file__).resolve().parent.parent
-STATE_PATH = ROOT / "data" / "discovery-state.json"
-ARTWORK_PATH = ROOT / "data" / "artwork.json"
-CREDITS_PATH = ROOT / "data" / "credits.json"
+STATE_PATH = build.STATE_DIR / "discovery-state.json"
+ARTWORK_PATH = build.ARTWORK_CACHE
+CREDITS_PATH = build.CREDITS_CACHE
 NEW_RELEASES_PATH = SOURCE_DIR / "06-new-releases.json"
 SPOTIFY_API = "https://api.spotify.com/v1"
 ITUNES_SEARCH_ENDPOINT = "https://itunes.apple.com/search"
@@ -1099,7 +1099,7 @@ def save_artwork_cache(cache, path=ARTWORK_PATH):
 
 def backfill_artwork(spotify, itunes, dry_run=False):
     """Cache album cover URLs (Spotify first, iTunes for Apple-only links)
-    into data/artwork.json, keyed by the entry's provider link."""
+    into data/cache/artwork.json, keyed by the entry's provider link."""
     categories = load_source_categories()
     cache = load_artwork_cache()
     by_url = cache["byUrl"]
@@ -1247,7 +1247,7 @@ def save_credits_cache(cache, path=CREDITS_PATH):
 
 def backfill_credits(spotify, itunes, limit=0, dry_run=False, path=CREDITS_PATH):
     """Cache performers and track names for linked albums into
-    data/credits.json, keyed by provider link, so the site can be searched by
+    data/cache/credits.json, keyed by provider link, so the site can be searched by
     singer or song. Spotify is asked first (twenty albums per request);
     entries with only an Apple Music link go through the iTunes lookup,
     which is rate limited and therefore honours ``limit``."""
@@ -1831,9 +1831,9 @@ def main():
     parser.add_argument("--backfill-dates", action="store_true",
                         help="Fill missing release dates from linked Spotify albums")
     parser.add_argument("--backfill-artwork", action="store_true",
-                        help="Cache album cover URLs for linked albums into data/artwork.json")
+                        help="Cache album cover URLs for linked albums into data/cache/artwork.json")
     parser.add_argument("--backfill-credits", action="store_true",
-                        help="Cache performers and track names for linked albums into data/credits.json")
+                        help="Cache performers and track names for linked albums into data/cache/credits.json")
     parser.add_argument("--backfill-limit", type=int, default=25,
                         help="Maximum existing entries to backfill per run; 0 for no limit")
     parser.add_argument("--relocate-forthcoming", action="store_true",

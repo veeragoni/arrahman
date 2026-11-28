@@ -67,7 +67,9 @@ jobs:
       - name: Commit and push updates
         id: commit
         run: |
-          git add data dist
+          # Only source data, caches and state are committed; dist/ is
+          # build output and is rebuilt by the Pages workflow.
+          git add data
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No catalog changes this week."
