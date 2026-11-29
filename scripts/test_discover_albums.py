@@ -647,6 +647,7 @@ class CreditsTests(unittest.TestCase):
         self.assertEqual(credits["artists"], ["Lead Singer", "Guest Singer"])
         self.assertEqual(credits["tracks"], ["Song One", "Song Two", "Song Three"])
         self.assertEqual(credits["trackIds"], ["11", "", "t3"])
+        self.assertEqual(credits["trackArtists"], [["Guest Singer"], ["Lead Singer"], ["Lead Singer"]])
 
     def test_credits_from_spotify_and_itunes_payloads(self) -> None:
         album = spotify_album(tracks={"items": [
@@ -654,7 +655,7 @@ class CreditsTests(unittest.TestCase):
         ]})
         self.assertEqual(
             discover_albums.spotify_album_credits(album),
-            {"artists": ["Singer A"], "tracks": ["Title"], "trackIds": ["sp1"]},
+            {"artists": ["Singer A"], "tracks": ["Title"], "trackIds": ["sp1"], "trackArtists": [["Singer A"]]},
         )
         payload = {"results": [
             {"wrapperType": "collection", "artistName": "A.R. Rahman"},
@@ -662,7 +663,7 @@ class CreditsTests(unittest.TestCase):
         ]}
         self.assertEqual(
             discover_albums.itunes_album_credits(payload),
-            {"artists": ["Singer B"], "tracks": ["Title"], "trackIds": ["1442492183"]},
+            {"artists": ["Singer B"], "tracks": ["Title"], "trackIds": ["1442492183"], "trackArtists": [["Singer B"]]},
         )
 
 

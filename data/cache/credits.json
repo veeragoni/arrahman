@@ -11,6 +11,34 @@
     "Shrinivas",
     "Sadhana Sargam"
    ],
+   "trackArtists": [
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Hariharan"
+    ],
+    [
+     "Srinivas",
+     "Sujata Trivedi"
+    ],
+    [],
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Sujata Mohan",
+     "Anuradha Shriram"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Shrinivas"
+    ],
+    [],
+    [
+     "Sadhana Sargam"
+    ]
+   ],
    "trackIds": [
     "1120993689",
     "1120993690",
@@ -44,6 +72,22 @@
     "A.R. Ameen",
     "Suzanne D'Mello"
    ],
+   "trackArtists": [
+    [
+     "Armaan Malik",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Blaaze",
+     "Kailash Kher",
+     "Nakash Aziz"
+    ],
+    [
+     "Kailash Kher",
+     "A.R. Ameen",
+     "Suzanne D'Mello"
+    ]
+   ],
    "trackIds": [
     "1702921230",
     "1702921232",
@@ -64,6 +108,22 @@
     "Bamba Bakya",
     "A.R. Ameen",
     "Suzanne D'Mello"
+   ],
+   "trackArtists": [
+    [
+     "Sid Sriram",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Blaaze",
+     "Arjun Chandy",
+     "Sid Sriram"
+    ],
+    [
+     "Bamba Bakya",
+     "A.R. Ameen",
+     "Suzanne D'Mello"
+    ]
    ],
    "trackIds": [
     "1702921735",
@@ -86,6 +146,22 @@
     "M.M. Keeravani",
     "A.R. Ameen",
     "Suzanne D'Mello"
+   ],
+   "trackArtists": [
+    [
+     "Sid Sriram",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Blaaze",
+     "Arjun Chandy",
+     "Nivas"
+    ],
+    [
+     "M.M. Keeravani",
+     "A.R. Ameen",
+     "Suzanne D'Mello"
+    ]
    ],
    "trackIds": [
     "1702916054",
@@ -116,6 +192,44 @@
     "Shashwat Singh",
     "Abhay Jodhpurkar",
     "Arjun Chandy"
+   ],
+   "trackArtists": [
+    [
+     "Arijit Singh",
+     "Chinmayi Sripada",
+     "Madhan Karky"
+    ],
+    [
+     "Sid Sriram",
+     "Sanah Moidutty",
+     "Jonita Gandhi",
+     "Madhan Karky"
+    ],
+    [
+     "Haricharan",
+     "Shashaa Tirupati",
+     "Vairamuthu"
+    ],
+    [
+     "Shakthisree Gopalan",
+     "Madhan Karky",
+     "Vairamuthu"
+    ],
+    [
+     "Srinivasa Krishnan",
+     "Hriday Gattani",
+     "Madhan Karky"
+    ],
+    [
+     "Benny Dayal",
+     "Shashwat Singh",
+     "Abhay Jodhpurkar",
+     "Vairamuthu"
+    ],
+    [
+     "Arjun Chandy",
+     "Madhan Karky"
+    ]
    ],
    "trackIds": [
     "1842073968",
@@ -153,6 +267,37 @@
     "Deepak",
     "Arjun Chandy"
    ],
+   "trackArtists": [
+    [
+     "Hriday Gattani",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Sid Sriram",
+     "Sanah Moidutty",
+     "Jonita Gandhi"
+    ],
+    [
+     "Haricharan",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Nithya Menen"
+    ],
+    [
+     "Srinivasa Krishnan",
+     "Hriday Gattani"
+    ],
+    [
+     "Benny Dayal",
+     "Sathyaprakash",
+     "Nivas",
+     "Deepak"
+    ],
+    [
+     "Arjun Chandy"
+    ]
+   ],
    "trackIds": [
     "1842068549",
     "1842068550",
@@ -184,6 +329,36 @@
     "Sujatha",
     "Shreedhar",
     "Srinivas Murthy"
+   ],
+   "trackArtists": [
+    [
+     "Usha Uthup"
+    ],
+    [
+     "Unni Krishnan",
+     "K.S. Chithra"
+    ],
+    [
+     "K.S. Chithra",
+     "Deena Chandra Dass"
+    ],
+    [
+     "Unni Menon",
+     "Sujatha"
+    ],
+    [
+     "Shreedhar"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Swarnalatha",
+     "Srinivas Murthy"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Swarnalatha"
+    ],
+    []
    ],
    "trackIds": [
     "1735489764",
@@ -218,6 +393,57 @@
     "Louis Armstrong",
     "Madhura Talluri",
     "Suzanne Dmello"
+   ],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Hiral Viradia"
+    ],
+    [],
+    [
+     "Dilshaad",
+     "Shabbir Shaikh"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Jonita Gandhi",
+     "Lady Kash"
+    ],
+    [
+     "Ella Fitzgerald",
+     "Louis Armstrong"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Hiral Viradia"
+    ],
+    [],
+    [
+     "Linda Lind"
+    ],
+    [
+     "Linda Lind"
+    ],
+    [
+     "Madhura Talluri",
+     "Suzanne Dmello",
+     "Hiral Viradia"
+    ],
+    [],
+    []
    ],
    "trackIds": [
     "1661083699",
@@ -301,6 +527,56 @@
     "Shreya Ghoshal",
     "Bela Shende"
    ],
+   "trackArtists": [
+    [
+     "Vijay Yesudas"
+    ],
+    [
+     "Benny Dayal"
+    ],
+    [
+     "Sreekanth Hariharan"
+    ],
+    [
+     "Shashaa Tirupati",
+     "Nikhita Gandhi"
+    ],
+    [
+     "Poorvi Koutish",
+     "Sarthak Kalyani"
+    ],
+    [
+     "Abhay Jodhpurkar",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "Sarthak Kalyani",
+     "Swagat Rathod",
+     "Srinisha Jayaseelan",
+     "thoughtsfornow"
+    ],
+    [
+     "Sid Sriram"
+    ],
+    [],
+    [
+     "Jonita Gandhi",
+     "Sharanya Srinivas",
+     "Sireesha"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Bela Shende"
+    ],
+    [
+     "Poorvi Koutish"
+    ]
+   ],
    "trackIds": [
     "1560166714",
     "1560166986",
@@ -351,6 +627,56 @@
     "Srieesha Bhagavatula",
     "Shreya Ghoshal",
     "Bela Shende"
+   ],
+   "trackArtists": [
+    [
+     "Vijay Yesudas"
+    ],
+    [
+     "Benny Dayal"
+    ],
+    [
+     "Sarthak Kalyani"
+    ],
+    [
+     "Shashaa Tirupati",
+     "Nikhita Gandhi"
+    ],
+    [
+     "Poorvi Koutish",
+     "Sarthak Kalyani"
+    ],
+    [
+     "Nakul Abhyankar",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Sid Sriram"
+    ],
+    [
+     "Sarthak Kalyani",
+     "Swagat Rathod",
+     "Poorvi Koutish",
+     "thoughtsfornow"
+    ],
+    [
+     "Sid Sriram"
+    ],
+    [],
+    [
+     "Shweta Mohan",
+     "Sharanya Srinivas",
+     "Srieesha Bhagavatula"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Bela Shende"
+    ],
+    [
+     "Poorvi Koutish"
+    ]
    ],
    "trackIds": [
     "1560093292",
@@ -486,6 +812,32 @@
     "Sujatha",
     "Shalini Singh"
    ],
+   "trackArtists": [
+    [
+     "Karthik",
+     "Lucky Ali",
+     "Shankar Mahadevan",
+     "Sunitha Sarathy"
+    ],
+    [
+     "Karthik"
+    ],
+    [
+     "Madhushree"
+    ],
+    [
+     "Blaaze",
+     "Shahin Badar"
+    ],
+    [
+     "Adnan Sami",
+     "Sujatha"
+    ],
+    [
+     "Shalini Singh",
+     "Sunitha Sarathy"
+    ]
+   ],
    "trackIds": [
     "212249990",
     "212250028",
@@ -509,6 +861,13 @@
     "Deepthi Suresh",
     "Freek"
    ],
+   "trackArtists": [
+    [
+     "Mayssa Karaa",
+     "Deepthi Suresh",
+     "Freek"
+    ]
+   ],
    "trackIds": [
     "1844583625"
    ],
@@ -527,6 +886,29 @@
     "Vijay Yesudas",
     "Sid Sriram",
     "Aparna Narayanan"
+   ],
+   "trackArtists": [
+    [
+     "Aditya Rao",
+     "Aaryan Dinesh Kanagaratnam",
+     "Sri Rascol"
+    ],
+    [
+     "Aditya Rao",
+     "Jonita Gandhi"
+    ],
+    [
+     "Sathya Prakash",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Vijay Yesudas"
+    ],
+    [
+     "Sid Sriram",
+     "Aaryan Dinesh Kanagaratnam",
+     "Aparna Narayanan"
+    ]
    ],
    "trackIds": [
     "1687694467",
@@ -555,6 +937,40 @@
     "Udit Narayan",
     "Parul Mishra",
     "P. Jayachandran"
+   ],
+   "trackArtists": [
+    [
+     "Rashid Ali"
+    ],
+    [
+     "Sonu Nigam",
+     "Alka Yagnik"
+    ],
+    [
+     "Sonu Nigam",
+     "Alka Yagnik"
+    ],
+    [
+     "Sonu Nigam",
+     "Sunidhi Chauhan"
+    ],
+    [],
+    [
+     "K.S. Chithra",
+     "Sukhwinder Singh",
+     "Naresh Iyer"
+    ],
+    [
+     "Udit Narayan"
+    ],
+    [
+     "Parul Mishra"
+    ],
+    [
+     "Alka Yagnik",
+     "P. Jayachandran"
+    ],
+    []
    ],
    "trackIds": [
     "1131050884",
@@ -595,6 +1011,27 @@
     "Deepak",
     "Pooja AV"
    ],
+   "trackArtists": [
+    [
+     "Sid Sriram",
+     "Shweta Mohan"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "G.V. Prakash Kumar",
+     "Naresh Iyer",
+     "Sharanya Srinivas",
+     "Vishwaprasadh"
+    ],
+    [
+     "Kailash Kher",
+     "Sathya Prakash",
+     "Deepak",
+     "Pooja AV"
+    ]
+   ],
    "trackIds": [
     "1297220780",
     "1297220781",
@@ -623,6 +1060,32 @@
     "Mohit Chauhan",
     "Suryansh"
    ],
+   "trackArtists": [
+    [
+     "Vikram Edke",
+     "Yasser Desai"
+    ],
+    [
+     "MC Heam",
+     "Shuba",
+     "Nivas"
+    ],
+    [
+     "Deepthi Suresh",
+     "Sarath Santhosh",
+     "Aravind Srinivas"
+    ],
+    [
+     "MC Heam",
+     "A.R. Ameen",
+     "Chinmayi Sripada"
+    ],
+    [
+     "MC Heam",
+     "Mohit Chauhan",
+     "Suryansh"
+    ]
+   ],
    "trackIds": [
     "1724165938",
     "1724166120",
@@ -649,6 +1112,28 @@
     "Anurag Kulkarni",
     "Deepthi Suresh",
     "Sreekanth Hariharan"
+   ],
+   "trackArtists": [
+    [
+     "Sarath Santhosh",
+     "Yogisekar"
+    ],
+    [
+     "A.R. Ameen",
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Shuba",
+     "Nivas"
+    ],
+    [
+     "Anurag Kulkarni"
+    ],
+    [
+     "Deepthi Suresh",
+     "Sreekanth Hariharan",
+     "Sarath Santhosh"
+    ]
    ],
    "trackIds": [
     "1704837380",
@@ -684,6 +1169,9 @@
   },
   "https://music.apple.com/in/album/al-maddath-maula-from-mangal-pandey-the-rising/1844431558": {
    "artists": [],
+   "trackArtists": [
+    []
+   ],
    "trackIds": [
     "1844431559"
    ],
@@ -730,6 +1218,32 @@
     "Srinivas",
     "S. Janaki"
    ],
+   "trackArtists": [
+    [
+     "Vairamuthu",
+     "K.S. Chithra"
+    ],
+    [
+     "Vairamuthu",
+     "S.P. Balasubrahmanyam",
+     "Swarnalatha"
+    ],
+    [
+     "Arivumathi",
+     "Shankar Mahadevan",
+     "Sadhana Sargam"
+    ],
+    [
+     "Vairamuthu",
+     "Karthik",
+     "Vasundhara Das"
+    ],
+    [
+     "Vairamuthu",
+     "Srinivas",
+     "S. Janaki"
+    ]
+   ],
    "trackIds": [
     "1838903824",
     "1838903825",
@@ -773,6 +1287,39 @@
     "Arijit Singh",
     "Jonita Gandhi"
    ],
+   "trackArtists": [
+    [
+     "Mohit Chauhan",
+     "Irshad Kamil"
+    ],
+    [
+     "Alka Yagnik",
+     "Richa Sharma",
+     "Pooja Tiwari",
+     "Yashika Sikka",
+     "Irshad Kamil"
+    ],
+    [
+     "Yashika Sikka",
+     "Irshad Kamil"
+    ],
+    [
+     "Mohit Chauhan",
+     "Romy",
+     "Suryansh",
+     "Inderpreet Singh",
+     "Irshad Kamil"
+    ],
+    [
+     "Kailash Kher",
+     "Irshad Kamil"
+    ],
+    [
+     "Arijit Singh",
+     "Jonita Gandhi",
+     "Irshad Kamil"
+    ]
+   ],
    "trackIds": [
     "1738489822",
     "1738489826",
@@ -807,6 +1354,40 @@
     "Mohd. Rafi",
     "Hariharan",
     "Haricharan"
+   ],
+   "trackArtists": [
+    [
+     "Naresh Iyer"
+    ],
+    [
+     "Shweta Mohan"
+    ],
+    [
+     "Javed Ali",
+     "KMMC Sufi Ensemble"
+    ],
+    [
+     "Madhushree",
+     "Vaishali",
+     "Chinmayi Sripada",
+     "Pooja",
+     "Sharanya Srinivas",
+     "Aanchal Sethi"
+    ],
+    [
+     "Karthik",
+     "Mili Nair"
+    ],
+    [
+     "Mohd. Rafi"
+    ],
+    [],
+    [],
+    [
+     "Hariharan",
+     "Haricharan",
+     "Pooja"
+    ]
    ],
    "trackIds": [
     "662043656",
@@ -858,6 +1439,37 @@
     "Shreya Ghoshal",
     "Sadhana Sargam"
    ],
+   "trackArtists": [
+    [
+     "Shankar Mahadevan",
+     "Blaaze",
+     "Pop Shalini",
+     "Vasundhara Das",
+     "Vaali"
+    ],
+    [
+     "Madhushree",
+     "Naresh Iyer",
+     "Vaali"
+    ],
+    [
+     "Hariharan",
+     "K.S. Chithra",
+     "Vaali"
+    ],
+    [
+     "Vaali"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Shreya Ghoshal",
+     "Vaali"
+    ],
+    [
+     "Sadhana Sargam",
+     "Vaali"
+    ]
+   ],
    "trackIds": [
     "1874980303",
     "1874980316",
@@ -892,6 +1504,18 @@
     "S.P. Balasubrahmanyam",
     "K.S. Chithra"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ]
+   ],
    "trackIds": [
     "1577922659",
     "1577922660",
@@ -915,6 +1539,35 @@
     "Shashaa Tirupati",
     "Rashid Ali"
    ],
+   "trackArtists": [
+    [
+     "Daler Mehndi",
+     "Irshad Kamil"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Haricharan",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Dhanush",
+     "Hiral Viradia"
+    ],
+    [
+     "Arijit Singh",
+     "Irshad Kamil"
+    ],
+    [
+     "Arijit Singh",
+     "Shashaa Tirupati",
+     "Irshad Kamil"
+    ],
+    [
+     "Rashid Ali"
+    ]
+   ],
    "trackIds": [
     "1598907457",
     "1598907458",
@@ -937,6 +1590,113 @@
   "https://music.apple.com/in/album/avengers-endgame-original-motion-picture-soundtrack/1460618908": {
    "artists": [
     "Alan Silvestri"
+   ],
+   "trackArtists": [
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ],
+    [
+     "Alan Silvestri"
+    ]
    ],
    "trackIds": [
     "1460618909",
@@ -1022,6 +1782,25 @@
     "Shashaa Tirupati",
     "A.R. Ameen"
    ],
+   "trackArtists": [
+    [
+     "Sarath Santhosh"
+    ],
+    [
+     "Anurag Kulkarni",
+     "Sanjith Hegde"
+    ],
+    [
+     "Nakul Abhyankar"
+    ],
+    [
+     "Sanjith Hegde",
+     "Shashaa Tirupati"
+    ],
+    [
+     "A.R. Ameen"
+    ]
+   ],
    "trackIds": [
     "1727339147",
     "1727339156",
@@ -1049,6 +1828,31 @@
     "Saindhavi",
     "Archith",
     "Dharshana"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Aslam",
+     "Ember rap"
+    ],
+    [
+     "Benny Dayal",
+     "Ujjayinee"
+    ],
+    [
+     "Naresh Iyer",
+     "Ujjayinee",
+     "Madhumitha"
+    ],
+    [
+     "Sriram Parthasarathy",
+     "Saindhavi"
+    ],
+    [
+     "Benny Dayal",
+     "Archith",
+     "Dharshana"
+    ]
    ],
    "trackIds": [
     "561074892",
@@ -1103,6 +1907,25 @@
     "Sujatha",
     "P. Jayachandran"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "Reena Bharadhwaj"
+    ],
+    [
+     "Shankar Mahadevan"
+    ],
+    [
+     "Karthik",
+     "Sujatha"
+    ],
+    [
+     "P. Jayachandran"
+    ],
+    [
+     "Karthik"
+    ]
+   ],
    "trackIds": [
     "946193330",
     "946193344",
@@ -1129,6 +1952,33 @@
     "Javed Ali",
     "Anandi Joshi",
     "Rabbani Mustafa Khan"
+   ],
+   "trackArtists": [
+    [
+     "Javed Akhtar",
+     "Sarthak Kalyani",
+     "Heer"
+    ],
+    [
+     "Javed Akhtar",
+     "Sonu Nigam",
+     "Heer"
+    ],
+    [
+     "Javed Akhtar",
+     "Anuradha Paudwal",
+     "Shaan"
+    ],
+    [
+     "Javed Akhtar",
+     "Javed Ali",
+     "Anandi Joshi",
+     "Rabbani Mustafa Khan"
+    ],
+    [
+     "Javed Akhtar",
+     "Sarthak Kalyani"
+    ]
    ],
    "trackIds": [
     "6800334044",
@@ -1275,6 +2125,26 @@
     "Akshara",
     "Vithusayni"
    ],
+   "trackArtists": [
+    [
+     "Shashaa Tirupati"
+    ],
+    [
+     "Vijay"
+    ],
+    [
+     "Sreekanth Hariharan",
+     "Madhura Dhara Talluri"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Madhura Dhara Talluri",
+     "Sireesha",
+     "Akshara",
+     "Vithusayni"
+    ],
+    []
+   ],
    "trackIds": [
     "1480710137",
     "1480710139",
@@ -1370,6 +2240,40 @@
     "Udit Narayan",
     "Madhushree"
    ],
+   "trackArtists": [
+    [
+     "Kylie Minogue",
+     "Sonu Nigam"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Shreya Ghoshal",
+     "Mayur Puri"
+    ],
+    [
+     "Vijay Prakash",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Rashid Ali"
+    ],
+    [
+     "Blaaze",
+     "Raqeeb Aalam",
+     "Sonu Kakkar",
+     "Jaspeert Singh",
+     "Neha Kakkar",
+     "Dilshad"
+    ],
+    [
+     "Sonu Nigam",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Udit Narayan",
+     "Madhushree"
+    ]
+   ],
    "trackIds": [
     "1130971735",
     "1130971739",
@@ -1409,6 +2313,43 @@
     "Shi Millhouse",
     "Raven Millhouse"
    ],
+   "trackArtists": [
+    [
+     "Kartik",
+     "Suzzane"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Vijay Prakash",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Rashid Ali",
+     "Yemayyindo",
+     "Kavitha Baliga"
+    ],
+    [
+     "Blaaze",
+     "Naresh Iyer",
+     "Vijay Prakash",
+     "Raqeeb Aalam",
+     "Raihanah",
+     "Sonu Kakkar"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Naresh Iyer"
+    ],
+    [
+     "Udit Narayan",
+     "Madhushree",
+     "Shi Millhouse",
+     "Raven Millhouse"
+    ]
+   ],
    "trackIds": [
     "1166527242",
     "1166527243",
@@ -1435,6 +2376,26 @@
     "Malgudi Shubha",
     "CHITRA",
     "S. Janaki"
+   ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "Sujatha"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Malgudi Shubha"
+    ],
+    [
+     "CHITRA",
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S. Janaki",
+     "S.P. Balasubrahmanyam"
+    ]
    ],
    "trackIds": [
     "1781393443",
@@ -1469,6 +2430,48 @@
     "Sharadha",
     "Anupama",
     "Malgudi Subha"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Sujatha Mohan",
+     "Noel James",
+     "Srinivas",
+     "Sivanesan",
+     "Ganga Sreenivasan",
+     "Renuka",
+     "Anuradha Sriram"
+    ],
+    [
+     "Sujatha Mohan",
+     "Anuradha Sriram",
+     "Chorus"
+    ],
+    [
+     "K.S. Chithra",
+     "Chorus"
+    ],
+    [
+     "Suresh Peters",
+     "Swarnalatha"
+    ],
+    [
+     "Hariharan",
+     "K.S. Chithra"
+    ],
+    [
+     "Hariharan",
+     "Swarnalatha",
+     "G.V. Prakash Kumar",
+     "Sharadha"
+    ],
+    [
+     "Noel James",
+     "Anupama",
+     "Malgudi Subha",
+     "G.V. Prakash Kumar"
+    ],
+    []
    ],
    "trackIds": [
     "1577791235",
@@ -1505,6 +2508,30 @@
     "Anupama",
     "Shuba"
    ],
+   "trackArtists": [
+    [
+     "K.S. Chithra"
+    ],
+    [
+     "Remo Fernandes"
+    ],
+    [
+     "Hariharan",
+     "K.S. Chithra"
+    ],
+    [
+     "Hariharan",
+     "G.V. Prakash Kumar",
+     "Shweta",
+     "Swarnlatha"
+    ],
+    [
+     "Pallavi",
+     "Anupama",
+     "Shuba"
+    ],
+    []
+   ],
    "trackIds": [
     "1442492391",
     "1442492561",
@@ -1534,6 +2561,44 @@
     "Sapna Mukherjee",
     "Satyanarayan Mishra",
     "4NRhythm"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Vijay Prakash"
+    ],
+    [
+     "Sonu Nigam",
+     "Nachiketa Chakraborty"
+    ],
+    [],
+    [
+     "Sonu Nigam",
+     "Anuradha Sriram"
+    ],
+    [
+     "RAFI",
+     "Rakeeb",
+     "Shaukar Ali"
+    ],
+    [
+     "Sapna Mukherjee",
+     "Satyanarayan Mishra"
+    ],
+    [
+     "4NRhythm"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
    ],
    "trackIds": [
     "131276852",
@@ -1593,6 +2658,36 @@
     "Udit Narayan",
     "Sadhana Sargam"
    ],
+   "trackArtists": [
+    [
+     "Karthik",
+     "K.S. Chithra",
+     "Sivaraman"
+    ],
+    [
+     "Karthik",
+     "DIMMI",
+     "Tippu"
+    ],
+    [
+     "Karthik",
+     "Kunal Ganjawala",
+     "Sunitha"
+    ],
+    [
+     "Lucky Ali",
+     "Plasi",
+     "Vasundhara Das"
+    ],
+    [
+     "Plasi",
+     "Vasundhara Das"
+    ],
+    [
+     "Udit Narayan",
+     "Sadhana Sargam"
+    ]
+   ],
    "trackIds": [
     "928328217",
     "928328221",
@@ -1631,6 +2726,48 @@
     "Clinton",
     "Shankar Mahadevan"
    ],
+   "trackArtists": [
+    [
+     "Adnan Sami",
+     "Sadhana Sargam",
+     "Vaalee"
+    ],
+    [
+     "Vasundara Das",
+     "Blaaze",
+     "Pa Vijay"
+    ],
+    [
+     "Karthik",
+     "Tippu",
+     "DIMMI",
+     "Pa Vijay"
+    ],
+    [
+     "Karthik",
+     "Kunal",
+     "Geroge",
+     "Anupama",
+     "Sunitha",
+     "Vaalee"
+    ],
+    [
+     "Karthik",
+     "ChitraSivaraman",
+     "Kabilan"
+    ],
+    [
+     "Lucky Ali",
+     "Clinton",
+     "Vasundara Das",
+     "Blaaze",
+     "Kabilan"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Vaalee"
+    ]
+   ],
    "trackIds": [
     "946183022",
     "946183023",
@@ -1663,6 +2800,33 @@
     "Shweta Mohan",
     "Aparna Narayanan",
     "Karthik"
+   ],
+   "trackArtists": [
+    [
+     "Shakthisree Gopalan"
+    ],
+    [],
+    [
+     "Sunitha Sarathy",
+     "Arjun Chandy",
+     "Sathya Prakash"
+    ],
+    [
+     "Shakthisree Gopalan",
+     "Lady Kash"
+    ],
+    [
+     "Mayssa Karaa",
+     "thoughtsfornow"
+    ],
+    [
+     "Anuradha Sriram",
+     "Shweta Mohan",
+     "Aparna Narayanan"
+    ],
+    [
+     "Karthik"
+    ]
    ],
    "trackIds": [
     "1437604279",
@@ -1698,6 +2862,32 @@
     "Tanvi Shah",
     "Tejinder Singh"
    ],
+   "trackArtists": [
+    [
+     "Abhay Jodhpurkar",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Arjun Chandy",
+     "Haricharan",
+     "Jonita Gandhi"
+    ],
+    [
+     "Shashaa Tirupati"
+    ],
+    [
+     "A. R. Raihanah",
+     "Tipu",
+     "Nikhita Gandhi"
+    ],
+    [
+     "Hriday Gattani",
+     "Tanvi Shah"
+    ],
+    [
+     "Tejinder Singh"
+    ]
+   ],
    "trackIds": [
     "1215599251",
     "1215599323",
@@ -1728,6 +2918,38 @@
     "MC Heam",
     "Mahsa Ahmadi",
     "Nooshin Ghayoor"
+   ],
+   "trackArtists": [
+    [
+     "Arijit Singh",
+     "Irshad Kamil"
+    ],
+    [
+     "Vaishali Samant",
+     "Irshad Kamil",
+     "Kshitij Patwardhan"
+    ],
+    [
+     "Hiral Viradia",
+     "Irshad Kamil"
+    ],
+    [
+     "Jonita Gandhi",
+     "Seeta Qasemie",
+     "Irshad Kamil"
+    ],
+    [
+     "MC Heam",
+     "Nakul Abhyankar"
+    ],
+    [
+     "Nakul Abhyankar",
+     "Kshitij Patwardhan"
+    ],
+    [
+     "Mahsa Ahmadi",
+     "Nooshin Ghayoor"
+    ]
    ],
    "trackIds": [
     "1796179956",
@@ -1762,6 +2984,34 @@
     "Mahsa Ahmadi",
     "Nooshin Ghayoor"
    ],
+   "trackArtists": [
+    [
+     "Nitesh Aher"
+    ],
+    [
+     "Anurag Kulkarni",
+     "Vaishali Samant"
+    ],
+    [
+     "Hiral Viradia",
+     "Sarath Santhosh"
+    ],
+    [
+     "Sireesha Bhagavatula"
+    ],
+    [
+     "MC Heam",
+     "Nakul Abhyankar"
+    ],
+    [
+     "Nakul Abhyankar",
+     "Kshitij Patwardhan"
+    ],
+    [
+     "Mahsa Ahmadi",
+     "Nooshin Ghayoor"
+    ]
+   ],
    "trackIds": [
     "1804908747",
     "1804908749",
@@ -1792,6 +3042,35 @@
     "S.P. Balasubrahmanyam",
     "G.V. Prakash Kumar",
     "Sujatha"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Anupama"
+    ],
+    [
+     "Srinivas",
+     "Suresh Peters"
+    ],
+    [
+     "Udit Narayan",
+     "Mano",
+     "K.S. Chithra"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "G.V. Prakash Kumar"
+    ],
+    [
+     "Sujatha"
+    ],
+    [
+     "Udit Narayan",
+     "Mano"
+    ]
    ],
    "trackIds": [
     "1338697588",
@@ -1826,6 +3105,27 @@
     "Mira Sengupta",
     "Keerthana Vaidyanathan"
    ],
+   "trackArtists": [
+    [
+     "Lavita Lobo",
+     "Suryansh",
+     "thoughtsfornow"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Nakul Abhyankar"
+    ],
+    [
+     "Abhijith Rao"
+    ],
+    [
+     "Sarthak Kalyani",
+     "Mira Sengupta"
+    ],
+    [
+     "Keerthana Vaidyanathan"
+    ]
+   ],
    "trackIds": [
     "1643168557",
     "1643168565",
@@ -1851,6 +3151,27 @@
     "Mira Sengupta",
     "Parvathy Jayadevan"
    ],
+   "trackArtists": [
+    [
+     "Luksimi Sivaneswaralingam",
+     "Sreekanth Hariharan",
+     "thoughtsfornow"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Sreekanth Hariharan"
+    ],
+    [
+     "Sreekanth Hariharan"
+    ],
+    [
+     "Sarthak Kalyani",
+     "Mira Sengupta"
+    ],
+    [
+     "Parvathy Jayadevan"
+    ]
+   ],
    "trackIds": [
     "1643173470",
     "1643173471",
@@ -1874,6 +3195,26 @@
     "Shreya Ghoshal",
     "Mira Sengupta",
     "Sireesha Bhagavatula"
+   ],
+   "trackArtists": [
+    [
+     "Haripriya",
+     "Nakul Abhyankar"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Nakul Abhyankar"
+    ],
+    [
+     "Sarthak Kalyani"
+    ],
+    [
+     "Sarthak Kalyani",
+     "Mira Sengupta"
+    ],
+    [
+     "Sireesha Bhagavatula"
+    ]
    ],
    "trackIds": [
     "1643166544",
@@ -1963,6 +3304,40 @@
     "Vinod Rathod",
     "Deena Chandra Dass"
    ],
+   "trackArtists": [
+    [
+     "Remo Fernandes"
+    ],
+    [
+     "Usha Uthup"
+    ],
+    [
+     "Asha Bhosle",
+     "K. J. Yesudas"
+    ],
+    [
+     "Asha Bhosle",
+     "K. J. Yesudas"
+    ],
+    [
+     "Asha Bhosle",
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "Ranu Mukherjee",
+     "Sonu Nigam",
+     "Neeraj Vora"
+    ],
+    [],
+    [
+     "Kavita Krishnamurthy",
+     "Vinod Rathod"
+    ],
+    [
+     "Asha Bhosle",
+     "Deena Chandra Dass"
+    ]
+   ],
    "trackIds": [
     "1553465319",
     "1553465320",
@@ -2020,6 +3395,48 @@
     "Shraddha Pandit",
     "Sujata Majumdar"
    ],
+   "trackArtists": [
+    [
+     "Amitabh Bachchan"
+    ],
+    [
+     "Javed Ali",
+     "Kailash Kher"
+    ],
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Blaaze",
+     "Benny Dayal",
+     "Viviane",
+     "Tanvi",
+     "Claire"
+    ],
+    [],
+    [
+     "Karthik",
+     "Naresh",
+     "Srinivas",
+     "Bonnie Chakraborty"
+    ],
+    [
+     "Ash King"
+    ],
+    [
+     "Rekha Bhardwaj"
+    ],
+    [
+     "Ustad Bade Ghulam Ali Khan",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Rekha Bhardwaj",
+     "Kishori Gowariker",
+     "Shraddha Pandit",
+     "Sujata Majumdar"
+    ]
+   ],
    "trackIds": [
     "1131692109",
     "1131692110",
@@ -2068,6 +3485,32 @@
     "Hariharan",
     "T L Maharajan"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "K. J. Yesudas",
+     "Madhu Sri"
+    ],
+    [],
+    [
+     "K.S. Chithra",
+     "Srinivas"
+    ],
+    [
+     "Sadana Sargam"
+    ],
+    [],
+    [],
+    [
+     "Madhu Sri"
+    ],
+    [
+     "Hariharan",
+     "T L Maharajan"
+    ]
+   ],
    "trackIds": [
     "1202580795",
     "1202580796",
@@ -2096,6 +3539,15 @@
     "S.P. Balasubrahmanyam",
     "K.S. Chithra"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ]
+   ],
    "trackIds": [
     "1686902877",
     "1686902880"
@@ -2118,6 +3570,35 @@
     "Raja Kumari",
     "Aditya Narayan",
     "Poorvi Koutish"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Mohit Chauhan",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Arijit Singh",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Jonita Gandhi",
+     "Hriday Gattani"
+    ],
+    [
+     "Sunidhi Chauhan",
+     "Hriday Gattani"
+    ],
+    [
+     "Sanaa Moussa",
+     "Raja Kumari"
+    ],
+    [
+     "Aditya Narayan",
+     "Poorvi Koutish"
+    ],
+    [],
+    []
    ],
    "trackIds": [
     "1522841930",
@@ -2152,6 +3633,30 @@
     "Remo Fernandes",
     "Devan Ekambaram",
     "Hariharan"
+   ],
+   "trackArtists": [
+    [
+     "Abhijeet"
+    ],
+    [
+     "Udit Narayan",
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "Srinivas",
+     "Swarnalatha"
+    ],
+    [
+     "Remo Fernandes",
+     "Devan Ekambaram"
+    ],
+    [
+     "Hariharan"
+    ],
+    [
+     "Srinivas",
+     "Udit Narayan"
+    ]
    ],
    "trackIds": [
     "302379628",
@@ -2188,6 +3693,44 @@
     "Raquib",
     "Himesh Reshammiya"
    ],
+   "trackArtists": [
+    [
+     "Kamaal Khan",
+     "Sujata Trivedi"
+    ],
+    [
+     "Udit Narayan",
+     "Alka Yagnik"
+    ],
+    [
+     "Sonu Nigam",
+     "Alka Yagnik"
+    ],
+    [
+     "Kamaal Khan",
+     "Sadhana Sargam"
+    ],
+    [
+     "KK",
+     "Alisha Chinai",
+     "Jayesh"
+    ],
+    [
+     "Madhushree",
+     "Pamela Jain",
+     "Gayatri",
+     "Karthik",
+     "Raquib"
+    ],
+    [
+     "Udit Narayan",
+     "Alka Yagnik",
+     "Jayesh"
+    ],
+    [
+     "Himesh Reshammiya"
+    ]
+   ],
    "trackIds": [
     "1139358775",
     "1139358776",
@@ -2222,6 +3765,31 @@
     "Sonu Nigam",
     "Kavita Krishnamurthy"
    ],
+   "trackArtists": [
+    [
+     "Sukhwinder Singh",
+     "Sapna Awasthi"
+    ],
+    [
+     "Lata Mangeshkar",
+     "M. G. Sreekumar"
+    ],
+    [
+     "Anuradha",
+     "Anupama"
+    ],
+    [
+     "Udit Narayan",
+     "Mahalaxmi"
+    ],
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Sonu Nigam",
+     "Kavita Krishnamurthy"
+    ]
+   ],
    "trackIds": [
     "1130322151",
     "1130322192",
@@ -2250,6 +3818,33 @@
     "Ranu Mukhrjee",
     "Kavita Krishnamurthy",
     "Sonu Nigam"
+   ],
+   "trackArtists": [
+    [
+     "Babul Supriyo",
+     "Srinivas"
+    ],
+    [
+     "Anuradha Paudwal",
+     "M. G Shreekumar"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Ranu Mukhrjee"
+    ],
+    [
+     "Sadhana Sargam",
+     "Srinivas"
+    ],
+    [
+     "Kavita Krishnamurthy",
+     "Sonu Nigam"
+    ],
+    [
+     "Sadhana Sargam"
+    ],
+    [],
+    []
    ],
    "trackIds": [
     "1140468371",
@@ -2283,6 +3878,36 @@
     "Suresh Peters",
     "Saleh Hamed",
     "Sujatha"
+   ],
+   "trackArtists": [
+    [
+     "Unni Menon",
+     "K.S. Chithra",
+     "Mano"
+    ],
+    [
+     "Mano"
+    ],
+    [
+     "Mano",
+     "K.S. Chithra"
+    ],
+    [
+     "G.V. Prakash Kumar"
+    ],
+    [
+     "Anupama"
+    ],
+    [
+     "Srinivas",
+     "Suresh Peters"
+    ],
+    [
+     "Saleh Hamed"
+    ],
+    [
+     "Sujatha"
+    ]
    ],
    "trackIds": [
     "586992233",
@@ -2320,6 +3945,52 @@
     "Kathri Gopalnath",
     "T K Kala"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "P. Susheela"
+    ],
+    [
+     "Prabhu",
+     "Sirija"
+    ],
+    [
+     "Prabhu"
+    ],
+    [
+     "R. Prasanna",
+     "Sujatha"
+    ],
+    [
+     "K J Jesudass"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "Khatri Gopalanath"
+    ],
+    [
+     "K.S. Chithra"
+    ],
+    [
+     "Noel James"
+    ],
+    [
+     "Kathri Gopalnath"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "T K Kala"
+    ]
+   ],
    "trackIds": [
     "1578440257",
     "1578440258",
@@ -2356,6 +4027,48 @@
     "K.S. Chithra",
     "Sujatha",
     "Mano"
+   ],
+   "trackArtists": [
+    [
+     "K.S. Chithra",
+     "Sujatha",
+     "Mano"
+    ],
+    [
+     "K.S. Chithra",
+     "Sujatha",
+     "Mano"
+    ],
+    [
+     "K.S. Chithra",
+     "Sujatha",
+     "Mano"
+    ],
+    [
+     "K.S. Chithra",
+     "Sujatha",
+     "Mano"
+    ],
+    [
+     "K.S. Chithra",
+     "Sujatha",
+     "Mano"
+    ],
+    [
+     "K.S. Chithra",
+     "Sujatha",
+     "Mano"
+    ],
+    [
+     "K.S. Chithra",
+     "Sujatha",
+     "Mano"
+    ],
+    [
+     "K.S. Chithra",
+     "Sujatha",
+     "Mano"
+    ]
    ],
    "trackIds": [
     "587055723",
@@ -2407,6 +4120,49 @@
     "Prabhakar",
     "Megha",
     "Sanjeev T"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Naresh Iyer",
+     "Arya",
+     "Jaspreet Singh"
+    ],
+    [
+     "Alphonse"
+    ],
+    [
+     "Leon D'souza",
+     "Suzanne D'Mello"
+    ],
+    [
+     "Clinton Cerejo",
+     "Kalyani Menon"
+    ],
+    [
+     "Madhushree"
+    ],
+    [
+     "Rashid Ali",
+     "Shreya Ghoshal",
+     "Timmy"
+    ],
+    [
+     "Javed Ali"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Prabhakar"
+    ],
+    [
+     "Megha"
+    ],
+    [
+     "Sanjeev T",
+     "Timmy"
+    ]
    ],
    "trackIds": [
     "492685700",
@@ -2472,6 +4228,43 @@
     "Unni Menon",
     "Gopika Poornima"
    ],
+   "trackArtists": [
+    [
+     "Srinivas",
+     "Chithra sivaraman",
+     "Mathangi",
+     "George Peter",
+     "Pa. Vijay"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Karjo Bhattacharya",
+     "Pa. Vijay"
+    ],
+    [
+     "Chandralekha Annupamaa",
+     "George Peter",
+     "Blaaze",
+     "Kunal Ganjawala",
+     "Aparna",
+     "Pa. Vijay"
+    ],
+    [
+     "S.P. Charan",
+     "Chinmayi Sripada",
+     "Pa. Vijay"
+    ],
+    [
+     "Unni Menon",
+     "Chinmayi Sripada",
+     "Chandralekha Annupamaa",
+     "Pa. Vijay"
+    ],
+    [
+     "Gopika Poornima",
+     "Pa. Vijay"
+    ]
+   ],
    "trackIds": [
     "1874972581",
     "1874972584",
@@ -2503,6 +4296,22 @@
   },
   "https://music.apple.com/in/album/enthiran-original-background-score/1444862137": {
    "artists": [],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "trackIds": [
     "1444862328",
     "1444862341",
@@ -2553,6 +4362,37 @@
     "Kirthi Sagathia",
     "Swetha Mohan"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "Khatija Rahman"
+    ],
+    [
+     "Vijay Prakash",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Kash n' Krissy"
+    ],
+    [
+     "Pradeep Vijay",
+     "Pravin Mani",
+     "Yogi B"
+    ],
+    [
+     "Hariharan",
+     "Sadhana Sargam"
+    ],
+    [
+     "Javed Ali",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Yogi B",
+     "Kirthi Sagathia",
+     "Swetha Mohan"
+    ]
+   ],
    "trackIds": [
     "1108797413",
     "1108797422",
@@ -2586,6 +4426,70 @@
     "Kadar Ghulam Mustafa",
     "Srinivas",
     "Murtujha Gulam Mustafa"
+   ],
+   "trackArtists": [
+    [
+     "Udit Narayan",
+     "Prashant Samaddar",
+     "Alka Yagnik"
+    ],
+    [
+     "Asha Bhosle"
+    ],
+    [
+     "Sonu Nigam"
+    ],
+    [
+     "Sunidhi Chauhan",
+     "Karsan Sargathiya"
+    ],
+    [
+     "Zubeen Garg"
+    ],
+    [
+     "Jaspinder Narula"
+    ],
+    [
+     "Kadar Ghulam Mustafa",
+     "Srinivas",
+     "Murtujha Gulam Mustafa"
+    ],
+    [
+     "Sonu Nigam",
+     "Alka Yagnik",
+     "Prashant Samaddar"
+    ],
+    [
+     "Udit Narayan",
+     "Prashant Samaddar",
+     "Alka Yagnik"
+    ],
+    [
+     "Asha Bhosle"
+    ],
+    [
+     "Sonu Nigam"
+    ],
+    [
+     "Sunidhi Chauhan",
+     "Karsan Sargathiya"
+    ],
+    [
+     "Zubeen Garg"
+    ],
+    [
+     "Jaspinder Narula"
+    ],
+    [
+     "Kadar Ghulam Mustafa",
+     "Srinivas",
+     "Murtujha Gulam Mustafa"
+    ],
+    [
+     "Sonu Nigam",
+     "Alka Yagnik",
+     "Prashant Samaddar"
+    ]
    ],
    "trackIds": [
     "1550865784",
@@ -2647,6 +4551,30 @@
     "Khatija Rahman",
     "Avadhoot Gupte"
    ],
+   "trackArtists": [
+    [
+     "Rahul Deshpande",
+     "Sameer Samant"
+    ],
+    [
+     "Bela Shende",
+     "Sameer Samant"
+    ],
+    [
+     "Anandi Joshi",
+     "Abhay Jodhpurkar",
+     "Sameer Samant"
+    ],
+    [
+     "Abhay Jodhpurkar",
+     "Khatija Rahman",
+     "Sameer Samant"
+    ],
+    [
+     "Avadhoot Gupte",
+     "Sameer Samant"
+    ]
+   ],
    "trackIds": [
     "1873240406",
     "1873240409",
@@ -2676,6 +4604,30 @@
     "Vishwadeep Zeest",
     "Kavikaar"
    ],
+   "trackArtists": [
+    [
+     "Arijit Singh",
+     "Sameer Samant"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Kumaar"
+    ],
+    [
+     "Hinanaaz Bali",
+     "Faiz Mustafa",
+     "Nirmika Singh"
+    ],
+    [
+     "Sarthak Kalyani",
+     "Khatija Rahman",
+     "Vishwadeep Zeest"
+    ],
+    [
+     "Kavikaar",
+     "Sameer Samant"
+    ]
+   ],
    "trackIds": [
     "1873236269",
     "1873236445",
@@ -2699,6 +4651,32 @@
     "Sujatha",
     "Minimi",
     "Swarlatha"
+   ],
+   "trackArtists": [
+    [
+     "K.S. Chithra",
+     "Mano"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "Mano",
+     "Sujatha"
+    ],
+    [
+     "Mano",
+     "Minimi"
+    ],
+    [
+     "Mano",
+     "Swarlatha"
+    ]
    ],
    "trackIds": [
     "586962152",
@@ -2728,6 +4706,27 @@
     "Shahul Hameed",
     "Swarnalatha"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "S. Janaki"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sujatha"
+    ],
+    [
+     "Sure Peters",
+     "N.I.L"
+    ],
+    [
+     "Min Mini"
+    ],
+    [
+     "Shahul Hameed",
+     "Swarnalatha"
+    ]
+   ],
    "trackIds": [
     "1578226993",
     "1578226994",
@@ -2755,6 +4754,28 @@
     "Minmini",
     "S. Janaki"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "Sujatha"
+    ],
+    [
+     "Sahul Hameed",
+     "Swarnalatha",
+     "Malgudi Shubha"
+    ],
+    [
+     "Suresh Peters",
+     "Mst.G.V.Prakash Kumar"
+    ],
+    [
+     "Minmini"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "S. Janaki"
+    ]
+   ],
    "trackIds": [
     "1836727043",
     "1836727044",
@@ -2778,6 +4799,26 @@
     "Suzanne",
     "Benny Dayal",
     "Karthik"
+   ],
+   "trackArtists": [
+    [
+     "Javed Ali",
+     "Sonu Nigam"
+    ],
+    [
+     "Suzanne"
+    ],
+    [
+     "Benny Dayal",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Karthik"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    []
    ],
    "trackIds": [
     "1133344521",
@@ -2808,6 +4849,36 @@
     "Vijaya Prakash",
     "Nivas",
     "Megha"
+   ],
+   "trackArtists": [
+    [
+     "Abhay Jodhpurkar",
+     "Mariya Roshini Vincent"
+    ],
+    [
+     "Sonu Kakkar",
+     "Apoorva",
+     "Abhay Jodhpurkar"
+    ],
+    [
+     "Naresh Iyer"
+    ],
+    [
+     "Vijaya Prakash",
+     "Chinmai"
+    ],
+    [
+     "Abhay Jodhpurkar",
+     "Chinmai"
+    ],
+    [
+     "Nivas",
+     "Shweta Mohan"
+    ],
+    [
+     "Shweta Mohan",
+     "Megha"
+    ]
    ],
    "trackIds": [
     "1485758858",
@@ -2848,6 +4919,42 @@
     "Kalpana",
     "Sonu Kakar"
    ],
+   "trackArtists": [
+    [
+     "Suresh Peters",
+     "Blazee"
+    ],
+    [
+     "Mahathi",
+     "Saindhavi"
+    ],
+    [
+     "Tanvi",
+     "Aslam",
+     "Shalini"
+    ],
+    [
+     "Naresh Iyer",
+     "Mahathi"
+    ],
+    [
+     "Naresh Iyer",
+     "Sowmiya"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sadhana Sargam",
+     "Reena Bhardwaj"
+    ],
+    [],
+    [
+     "Lenon James",
+     "Peermohamad",
+     "Ranjith",
+     "Kalpana",
+     "Sonu Kakar"
+    ]
+   ],
    "trackIds": [
     "951407296",
     "951407297",
@@ -2887,6 +4994,39 @@
     "Madhushree",
     "Madras Chorale Group"
    ],
+   "trackArtists": [
+    [
+     "Shreya Ghoshal",
+     "Uday Majumdar"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Murtuza Khan",
+     "Qadir Khan"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Maryem Tollar",
+     "Keerthi Sagathia"
+    ],
+    [
+     "Srinivas",
+     "Sujatha",
+     "Mohammed Aslam"
+    ],
+    [
+     "Karthik",
+     "Madhushree"
+    ],
+    [
+     "K.S. Chithra",
+     "Madras Chorale Group"
+    ]
+   ],
    "trackIds": [
     "275805968",
     "275805972",
@@ -2919,6 +5059,34 @@
     "Hariharan",
     "Sujatha"
    ],
+   "trackArtists": [
+    [
+     "Shreya Ghoshal",
+     "Uday Majumdar"
+    ],
+    [
+     "Chinmayi Sripada"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Maryem Tollar"
+    ],
+    [
+     "Karthik",
+     "Madhusri"
+    ],
+    [
+     "Hariharan",
+     "Sujatha"
+    ],
+    [
+     "K.S. Chithra"
+    ]
+   ],
    "trackIds": [
     "1023341743",
     "1023341746",
@@ -2949,6 +5117,26 @@
     "Faiz Mustafa",
     "Thoughtsfornow"
    ],
+   "trackArtists": [
+    [
+     "Hiral Viradia"
+    ],
+    [
+     "Pooja Tiwari",
+     "Javed Ali"
+    ],
+    [
+     "Tiger Shroff",
+     "Nisa Shetty"
+    ],
+    [
+     "Swagath Rathod",
+     "Faiz Mustafa"
+    ],
+    [
+     "Thoughtsfornow"
+    ]
+   ],
    "trackIds": [
     "1622149023",
     "1622149024",
@@ -2977,6 +5165,35 @@
     "Sunidhi Chauhan",
     "Shweta Pandit"
    ],
+   "trackArtists": [
+    [
+     "Sultana",
+     "Jyoti Nooran"
+    ],
+    [],
+    [
+     "Jonita Gandhi"
+    ],
+    [
+     "Kash",
+     "Krissy",
+     "Suvi Suresh"
+    ],
+    [
+     "Zeb",
+     "Alia Bhatt"
+    ],
+    [],
+    [
+     "Jonita Gandhi"
+    ],
+    [
+     "Sunidhi Chauhan"
+    ],
+    [
+     "Shweta Pandit"
+    ]
+   ],
    "trackIds": [
     "1116181291",
     "1116181297",
@@ -3004,6 +5221,11 @@
    "artists": [
     "Atikur Rahman Himel"
    ],
+   "trackArtists": [
+    [
+     "Atikur Rahman Himel"
+    ]
+   ],
    "trackIds": [
     "1653849781"
    ],
@@ -3020,6 +5242,29 @@
     "K. J. Yesudas",
     "Hariharan",
     "Kavita Krishnamurthy"
+   ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "Sadhana Sargam"
+    ],
+    [
+     "Suchitra Krishnamurthy"
+    ],
+    [
+     "Swarnalatha"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Swarnalatha"
+    ],
+    [
+     "K. J. Yesudas"
+    ],
+    [
+     "Hariharan",
+     "Kavita Krishnamurthy"
+    ]
    ],
    "trackIds": [
     "1544266178",
@@ -3063,6 +5308,43 @@
     "Minmini",
     "Hariharan"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "S. Janaki"
+    ],
+    [
+     "Sujatha"
+    ],
+    [
+     "MAÑO",
+     "Swarnalatha"
+    ],
+    [
+     "Suresh Peters",
+     "Noel James",
+     "Shankar Mahadevan"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Udit Narayan",
+     "Pallavi"
+    ],
+    [
+     "Sunanda",
+     "Minmini"
+    ],
+    [
+     "Hariharan"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Noel James"
+    ]
+   ],
    "trackIds": [
     "1541084842",
     "1541084843",
@@ -3097,6 +5379,35 @@
     "Shreya Ghoshal",
     "Natalie Di Luccio"
    ],
+   "trackArtists": [
+    [
+     "Vijay Prakash",
+     "Neeti Mohan"
+    ],
+    [
+     "Sid Sriram",
+     "Isshrathquadhre"
+    ],
+    [
+     "Nikhita Gandhi"
+    ],
+    [
+     "Haricharan",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Haricharan",
+     "Natalie Di Luccio"
+    ],
+    [
+     "Isshrathquadhre",
+     "Sid Sriram"
+    ],
+    [
+     "Vijay Prakash",
+     "Neeti Mohan"
+    ]
+   ],
    "trackIds": [
     "953411599",
     "953411600",
@@ -3129,6 +5440,35 @@
     "Harine",
     "Rajagopal"
    ],
+   "trackArtists": [
+    [
+     "Hariharan"
+    ],
+    [
+     "Asha Bhosle"
+    ],
+    [
+     "Mano"
+    ],
+    [
+     "Sandhya"
+    ],
+    [
+     "Mano"
+    ],
+    [
+     "P. Unnikrishnan",
+     "Bombay Jayashri"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Dominique"
+    ],
+    [
+     "Harine",
+     "Rajagopal"
+    ]
+   ],
    "trackIds": [
     "1175812241",
     "1175812242",
@@ -3152,6 +5492,7 @@
   },
   "https://music.apple.com/in/album/indian-original-soundtrack/1720723847": {
    "artists": [],
+   "trackArtists": [],
    "trackIds": [],
    "tracks": []
   },
@@ -3169,6 +5510,31 @@
     "Harini",
     "T L Maharajan",
     "Swarnalatha"
+   ],
+   "trackArtists": [
+    [
+     "G.V. Prakash Kumar",
+     "Sujatha",
+     "Anuradha Sriram",
+     "Swetha",
+     "Esther",
+     "Sharadha"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Seerkazhi Sivachidambaram"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "CHITRA"
+    ],
+    [
+     "Harini"
+    ],
+    [
+     "T L Maharajan",
+     "Swarnalatha"
+    ]
    ],
    "trackIds": [
     "1836708566",
@@ -3198,6 +5564,30 @@
     "Harini",
     "T.L. Maharajan",
     "Swarnalatha"
+   ],
+   "trackArtists": [
+    [
+     "Eeshwar",
+     "G.V. Prakash Kumar",
+     "Sujatha",
+     "Swetha",
+     "Anuradha Sriram",
+     "Sharada"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "Harini"
+    ],
+    [
+     "T.L. Maharajan",
+     "Swarnalatha"
+    ]
    ],
    "trackIds": [
     "1836830671",
@@ -3229,6 +5619,31 @@
     "Hiral Viradia",
     "Shreya Ghoshal"
    ],
+   "trackArtists": [
+    [],
+    [
+     "Khatija Rahman",
+     "Deepthi Suresh",
+     "Soundarya",
+     "Veena Murali",
+     "S. Sowmya"
+    ],
+    [
+     "Haricharan Seshadri",
+     "Bamba Bakya"
+    ],
+    [
+     "Niranjana Ramanan",
+     "Keerthana Vaidyanathan"
+    ],
+    [
+     "Sarthak Kalyani",
+     "Hiral Viradia"
+    ],
+    [
+     "Shreya Ghoshal"
+    ]
+   ],
    "trackIds": [
     "1706137492",
     "1706137500",
@@ -3248,6 +5663,7 @@
   },
   "https://music.apple.com/in/album/iruvar-original-soundtrack/1720714567": {
    "artists": [],
+   "trackArtists": [],
    "trackIds": [],
    "tracks": []
   },
@@ -3269,6 +5685,50 @@
     "Vasundhara Das",
     "Sukhwinder Singh",
     "Krishna Chetan"
+   ],
+   "trackArtists": [
+    [
+     "Rashid Ali"
+    ],
+    [
+     "Benny Dayal",
+     "Naresh Iyer",
+     "Satish Chakravarthy",
+     "Aslam",
+     "Blaaze",
+     "Tanvi",
+     "Bhargavi"
+    ],
+    [
+     "Runa"
+    ],
+    [
+     "Benny Dayal",
+     "Satish Chakravarthy",
+     "Sayonara",
+     "Darshana KT",
+     "Svetha",
+     "Bhargavi",
+     "Anupama"
+    ],
+    [],
+    [
+     "Rashid Ali",
+     "Vasundhara Das"
+    ],
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Benny Dayal",
+     "Naresh Iyer",
+     "Satish Chakravarthy",
+     "Aslam",
+     "Blaaze",
+     "Tanvi",
+     "Bhargavi",
+     "Krishna Chetan"
+    ]
    ],
    "trackIds": [
     "1121136870",
@@ -3303,6 +5763,36 @@
     "Javed Ali",
     "Shakthisree Gopalan",
     "Mohit Chauhan"
+   ],
+   "trackArtists": [
+    [
+     "Shah Rukh Khan"
+    ],
+    [
+     "Rabbi"
+    ],
+    [
+     "Raghav Mathur",
+     "Shilpa Rao"
+    ],
+    [
+     "Harshdeep Kaur"
+    ],
+    [
+     "Neeti Mohan"
+    ],
+    [
+     "Javed Ali",
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [],
+    [
+     "Mohit Chauhan",
+     "Shreya Ghoshal"
+    ]
    ],
    "trackIds": [
     "673998971",
@@ -3360,6 +5850,31 @@
     "Sangeeta",
     "Anuradha Sriram"
    ],
+   "trackArtists": [
+    [
+     "Hariharan",
+     "Sadhana Sargam"
+    ],
+    [
+     "Sonu Nigam"
+    ],
+    [
+     "Udit Narayan",
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "Sonu Nigam",
+     "Kavita Paudwal",
+     "Sangeeta"
+    ],
+    [
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "Hariharan",
+     "Anuradha Sriram"
+    ]
+   ],
    "trackIds": [
     "1358318199",
     "1358318200",
@@ -3388,6 +5903,27 @@
     "Sonu Nigam",
     "Harini"
    ],
+   "trackArtists": [
+    [
+     "Hariharan",
+     "Anuradha"
+    ],
+    [],
+    [
+     "Pallavi"
+    ],
+    [
+     "Nithya Sree"
+    ],
+    [
+     "UnniKrishnan",
+     "Sujatha"
+    ],
+    [
+     "Sonu Nigam",
+     "Harini"
+    ]
+   ],
    "trackIds": [
     "686344289",
     "686344291",
@@ -3414,6 +5950,38 @@
     "Sonu Nigam",
     "Karthik",
     "Vijay Yesudas"
+   ],
+   "trackArtists": [
+    [
+     "Rashid Ali",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Javed Ali"
+    ],
+    [
+     "Karthik"
+    ],
+    [
+     "Sonu Nigam"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Vijay Yesudas"
+    ],
+    [
+     "Javed Ali",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Sonu Nigam"
+    ],
+    [
+     "Rashid Ali"
+    ]
    ],
    "trackIds": [
     "1340748073",
@@ -3457,6 +6025,22 @@
     "Karthik",
     "Srinivas"
    ],
+   "trackArtists": [
+    [],
+    [
+     "Sadhana Sargam"
+    ],
+    [],
+    [
+     "K.S. Chithra",
+     "Karthik"
+    ],
+    [
+     "Srinivas"
+    ],
+    [],
+    []
+   ],
    "trackIds": [
     "1545573044",
     "1545573045",
@@ -3482,6 +6066,22 @@
     "Madhushree",
     "Karthik",
     "Srinivas"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Sadhana Sargam"
+    ],
+    [],
+    [
+     "Madhushree",
+     "Karthik"
+    ],
+    [
+     "Srinivas"
+    ],
+    [],
+    []
    ],
    "trackIds": [
     "1545576480",
@@ -3515,6 +6115,34 @@
     "Mahalakshmi",
     "Timmy"
    ],
+   "trackArtists": [
+    [
+     "Siva Sithambaram",
+     "Swarnalatha"
+    ],
+    [
+     "Unni Menon",
+     "S. Janaki"
+    ],
+    [
+     "Sujatha"
+    ],
+    [
+     "Srinivas",
+     "Sujatha"
+    ],
+    [
+     "Hariharan"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Mahalakshmi"
+    ],
+    [
+     "Srinivas",
+     "Timmy"
+    ]
+   ],
    "trackIds": [
     "686349894",
     "686349898",
@@ -3547,6 +6175,31 @@
     "STR",
     "Clinton",
     "Mano"
+   ],
+   "trackArtists": [
+    [
+     "Vasundhara Das"
+    ],
+    [
+     "P. Unnikrishnan",
+     "Harini"
+    ],
+    [
+     "Srinivas",
+     "Karthik"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Swarnalatha"
+    ],
+    [
+     "Tippu",
+     "STR"
+    ],
+    [
+     "Clinton",
+     "Mano"
+    ]
    ],
    "trackIds": [
     "302388219",
@@ -3582,6 +6235,43 @@
     "Mano",
     "Swarnalatha"
    ],
+   "trackArtists": [
+    [
+     "Suresh Peters",
+     "Shahul Hameed"
+    ],
+    [
+     "Unni Krishnan"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "S. Janaki"
+    ],
+    [
+     "Sujatha"
+    ],
+    [
+     "Suresh Peters",
+     "Shahul Hameed",
+     "Theanee Kunjaramma"
+    ],
+    [
+     "Sunanda",
+     "Minmini"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Udit Narayan",
+     "B. Pallavi"
+    ],
+    [
+     "P. Jayachandran"
+    ],
+    [
+     "Mano",
+     "Swarnalatha"
+    ]
+   ],
    "trackIds": [
     "1842069462",
     "1842069463",
@@ -3615,6 +6305,30 @@
     "Vrusha Balu",
     "Narayanan Ravishankar",
     "K.J Iyenar"
+   ],
+   "trackArtists": [
+    [
+     "Aravind Srinivas",
+     "Shridhar Ramesh",
+     "Pavan Bhat"
+    ],
+    [
+     "Ajay Krishna",
+     "Aparna Narayanan",
+     "Pavan Bhat"
+    ],
+    [
+     "Vrusha Balu",
+     "Pavan Bhat"
+    ],
+    [
+     "Narayanan Ravishankar",
+     "Pavan Bhat"
+    ],
+    [
+     "K.J Iyenar",
+     "Pavan Bhat"
+    ]
    ],
    "trackIds": [
     "1765069761",
@@ -3655,6 +6369,33 @@
     "Vani Jayaram",
     "Bela Shende"
    ],
+   "trackArtists": [
+    [
+     "Haricharan",
+     "Dr Narayan"
+    ],
+    [
+     "Haricharan",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "Shweta Mohan",
+     "Srinivas"
+    ],
+    [
+     "Mukesh"
+    ],
+    [
+     "Vani Jayaram"
+    ],
+    [
+     "Haricharan",
+     "Bela Shende"
+    ]
+   ],
    "trackIds": [
     "908588168",
     "908588169",
@@ -3676,6 +6417,7 @@
   },
   "https://music.apple.com/in/album/kabhi-na-kabhi-original-motion-picture-soundtrack/1668744438": {
    "artists": [],
+   "trackArtists": [],
    "trackIds": [],
    "tracks": []
   },
@@ -3690,6 +6432,30 @@
     "Aaryan Dinesh Kanagaratnam",
     "Chinmayi Sripada",
     "Tanvi Shah"
+   ],
+   "trackArtists": [
+    [
+     "Vijay Yesudas"
+    ],
+    [
+     "Sid Sriram"
+    ],
+    [
+     "Abhay Jodhpurkar",
+     "Harini"
+    ],
+    [],
+    [
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "Aaryan Dinesh Kanagaratnam",
+     "Chinmayi Sripada",
+     "Tanvi Shah"
+    ]
    ],
    "trackIds": [
     "585714008",
@@ -3720,6 +6486,29 @@
     "Aaryan Dinesh Kanagaratnam",
     "Chinmayi Sripada",
     "Tanvi Shah"
+   ],
+   "trackArtists": [
+    [
+     "Vijay Yesudas"
+    ],
+    [
+     "Sid Sriram"
+    ],
+    [
+     "Abhay Jodhpurkar"
+    ],
+    [],
+    [
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "Aaryan Dinesh Kanagaratnam",
+     "Chinmayi Sripada",
+     "Tanvi Shah"
+    ]
    ],
    "trackIds": [
     "589552710",
@@ -3766,6 +6555,38 @@
     "Devan Ekambaram",
     "P. Unnikrishnan"
    ],
+   "trackArtists": [
+    [
+     "Unni Menon",
+     "Vaali"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Swarnalatha",
+     "Vaali"
+    ],
+    [
+     "Unni Menon",
+     "Sreekumar",
+     "Kavita Krishnamurthy",
+     "Vaali"
+    ],
+    [
+     "Sreekumar",
+     "Srinivasan",
+     "Ganga",
+     "Kanchana",
+     "Vaali"
+    ],
+    [
+     "Devan Ekambaram",
+     "Vaali"
+    ],
+    [
+     "P. Unnikrishnan",
+     "Vaali"
+    ]
+   ],
    "trackIds": [
     "1874972202",
     "1874972203",
@@ -3790,6 +6611,23 @@
     "Alexandra Joy",
     "Shreya Ghoshal",
     "Shruti Haasan"
+   ],
+   "trackArtists": [
+    [
+     "Dhee"
+    ],
+    [
+     "Adithya RK",
+     "Alexandra Joy"
+    ],
+    [],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Shruti Haasan",
+     "Adithya RK"
+    ]
    ],
    "trackIds": [
     "1789107469",
@@ -3816,6 +6654,26 @@
     "Suba",
     "Sireesha Bhagavatula"
    ],
+   "trackArtists": [
+    [
+     "Dhee"
+    ],
+    [
+     "Adithya RK",
+     "Alexandra Joy"
+    ],
+    [
+     "Adithya RK",
+     "Punya Selva"
+    ],
+    [
+     "A.R. Ameen",
+     "Suba"
+    ],
+    [
+     "Sireesha Bhagavatula"
+    ]
+   ],
    "trackIds": [
     "1796810438",
     "1796810439",
@@ -3840,6 +6698,27 @@
     "Priya Jerson",
     "Suba",
     "Deepthi Suresh"
+   ],
+   "trackArtists": [
+    [
+     "A.R. Ameen",
+     "Pooja Venkat"
+    ],
+    [
+     "Adithya RK",
+     "Alexandra Joy"
+    ],
+    [
+     "Adithya RK",
+     "Priya Jerson"
+    ],
+    [
+     "A.R. Ameen",
+     "Suba"
+    ],
+    [
+     "Deepthi Suresh"
+    ]
    ],
    "trackIds": [
     "1812439298",
@@ -3866,6 +6745,27 @@
     "Suba",
     "Sireesha Bhagavatula"
    ],
+   "trackArtists": [
+    [
+     "A.R. Ameen",
+     "Pavithra Chari"
+    ],
+    [
+     "Adithya RK",
+     "Alexandra Joy"
+    ],
+    [
+     "Adithya RK",
+     "Punya Selva"
+    ],
+    [
+     "A.R. Ameen",
+     "Suba"
+    ],
+    [
+     "Sireesha Bhagavatula"
+    ]
+   ],
    "trackIds": [
     "1813338419",
     "1813338420",
@@ -3883,6 +6783,20 @@
   },
   "https://music.apple.com/in/album/kadhalikka-neramillai-ost-original-motion-picture-soundtrack/1828930313": {
    "artists": [],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "trackIds": [
     "1828930314",
     "1828930315",
@@ -3940,6 +6854,48 @@
     "Srinivas",
     "Sreenivos"
    ],
+   "trackArtists": [
+    [
+     "Hariharan",
+     "Bharathiar"
+    ],
+    [
+     "Sadhana Sargam",
+     "Vairamuthu"
+    ],
+    [
+     "K.S. Chithra",
+     "K. J. Yesudas",
+     "Vairamuthu"
+    ],
+    [
+     "Hariharan"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Vairamuthu"
+    ],
+    [
+     "Clinton",
+     "Devan Ekambaram",
+     "Dominique",
+     "Vairamuthu"
+    ],
+    [
+     "K.S. Chithra",
+     "Vairamuthu"
+    ],
+    [
+     "K.S. Chithra",
+     "Srinivas",
+     "Vairamuthu"
+    ],
+    [
+     "K.S. Chithra",
+     "Sreenivos",
+     "Vairamuthu"
+    ]
+   ],
    "trackIds": [
     "1717348191",
     "1717348195",
@@ -3979,6 +6935,31 @@
     "Harini",
     "Mukesh"
    ],
+   "trackArtists": [
+    [
+     "Hariharan"
+    ],
+    [
+     "Karthik",
+     "Chitra Iyer",
+     "Kadhir",
+     "Murtuza Khan"
+    ],
+    [
+     "Mathangi Jagdish",
+     "A.R. Reihana",
+     "Blaaze"
+    ],
+    [
+     "Unni Menon",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Johnson",
+     "Harini",
+     "Mukesh"
+    ]
+   ],
    "trackIds": [
     "1706179617",
     "1706179620",
@@ -4012,6 +6993,46 @@
     "Balram",
     "Febi",
     "Manicka Vinayagam"
+   ],
+   "trackArtists": [
+    [
+     "Vairamuthu",
+     "Chinmayi Sripada",
+     "P. Jayachandran"
+    ],
+    [
+     "Vairamuthu",
+     "P. Jayachandran",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Vairamuthu",
+     "Minmini"
+    ],
+    [
+     "Vairamuthu",
+     "Rafique",
+     "Noel James",
+     "Annupamaa",
+     "Swarnalatha"
+    ],
+    [
+     "Vairamuthu",
+     "Hariharan",
+     "Tippu",
+     "Sujatha Mohan",
+     "Karthik"
+    ],
+    [
+     "Vairamuthu"
+    ],
+    [
+     "Vairamuthu",
+     "M. S. Viswanathan",
+     "Balram",
+     "Febi",
+     "Manicka Vinayagam"
+    ]
    ],
    "trackIds": [
     "1734633229",
@@ -4072,6 +7093,30 @@
     "Malaysia Vasudevan",
     "Swarnalatha"
    ],
+   "trackArtists": [
+    [
+     "Unni Menon",
+     "Sujatha"
+    ],
+    [
+     "Shahul Hameed",
+     "Minmini"
+    ],
+    [
+     "UnniKrishnan",
+     "K.S. Chithra"
+    ],
+    [
+     "T K Kala"
+    ],
+    [
+     "Bharathiraja",
+     "Malaysia Vasudevan"
+    ],
+    [
+     "Swarnalatha"
+    ]
+   ],
    "trackIds": [
     "1577790857",
     "1577790861",
@@ -4126,6 +7171,29 @@
     "Asha Bhosle",
     "Kavita Krishnamurthy"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "S. Janaki"
+    ],
+    [
+     "Udit Narayan",
+     "Alka Yagnik"
+    ],
+    [
+     "Shweta Shetty",
+     "Suresh Peters",
+     "Swaranlata"
+    ],
+    [
+     "Hariharan",
+     "Asha Bhosle"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Kavita Krishnamurthy"
+    ]
+   ],
    "trackIds": [
     "1116397592",
     "1116397600",
@@ -4168,6 +7236,69 @@
     "Madhushree",
     "Sunitha Sarathy",
     "Mohd.Salamat"
+   ],
+   "trackArtists": [
+    [
+     "Alka Yagnik",
+     "Kailash Kher",
+     "Ayesha Darbar",
+     "Rakesh Pandit",
+     "S. Shailaja",
+     "Hariharan"
+    ],
+    [
+     "Udit Narayan",
+     "Madhushree"
+    ],
+    [
+     "Rashid Khan"
+    ],
+    [],
+    [
+     "Ismail Darbar"
+    ],
+    [
+     "Ismail Darbar"
+    ],
+    [
+     "Ismail Darbar"
+    ],
+    [
+     "Vijay Prakash"
+    ],
+    [
+     "Vijay Prakash"
+    ],
+    [
+     "Sunitha Sarathy"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Alka Yagnik"
+    ],
+    [
+     "Rashid Khan"
+    ],
+    [
+     "Kailash Kher",
+     "S. Shailaja",
+     "Mohd.Salamat",
+     "Ismail Darbar",
+     "Ayesha Darbar"
+    ],
+    [
+     "Udit Narayan",
+     "Alka Yagnik"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Ayesha Darbar",
+     "S. Shailaja"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Alka Yagnik"
+    ]
    ],
    "trackIds": [
     "1536603139",
@@ -4219,6 +7350,29 @@
     "T. K. Kala",
     "Sunandha"
    ],
+   "trackArtists": [
+    [
+     "Mano",
+     "Sujatha Mohan"
+    ],
+    [
+     "K.S. Chithra",
+     "Malaysia Vasudevan"
+    ],
+    [
+     "S. Janaki",
+     "P. Jayachandran"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sujatha Mohan"
+    ],
+    [
+     "Shahul Hameed",
+     "T. K. Kala",
+     "Sunandha"
+    ]
+   ],
    "trackIds": [
     "1773048472",
     "1773048475",
@@ -4244,6 +7398,33 @@
     "Shreya Ghoshal",
     "Karthik",
     "Raghav Mathur"
+   ],
+   "trackArtists": [
+    [
+     "Raihanna"
+    ],
+    [
+     "Arijit Singh",
+     "Jonita Gandhi"
+    ],
+    [
+     "Javed Ali"
+    ],
+    [
+     "Shashaa Tirupati"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Javed Ali"
+    ],
+    [],
+    [
+     "Karthik"
+    ],
+    [],
+    [
+     "Raghav Mathur"
+    ]
    ],
    "trackIds": [
     "1842072929",
@@ -4281,6 +7462,39 @@
     "Kochadaiiyaan Ensemble",
     "London Sessions Orchestra",
     "A. R. Raihanah"
+   ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sadhana Sargam"
+    ],
+    [
+     "Rajinikanth",
+     "Haricharan",
+     "V. Uma Shankar"
+    ],
+    [
+     "Latha Rajinikanth"
+    ],
+    [
+     "Srinivas",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Kochadaiiyaan Ensemble"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "London Sessions Orchestra"
+    ],
+    [
+     "A. R. Raihanah"
+    ]
    ],
    "trackIds": [
     "828908305",
@@ -4320,6 +7534,31 @@
     "Madhushree",
     "Harini"
    ],
+   "trackArtists": [
+    [
+     "Vijay Prakash",
+     "Tanvi Shah"
+    ],
+    [
+     "Naresh Iyer",
+     "Swetha Mohan"
+    ],
+    [],
+    [
+     "Javed Ali",
+     "Suchitra",
+     "Mili Nair"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Lady Kash N Krissy"
+    ],
+    [
+     "K.S. Chithra",
+     "Madhushree",
+     "Harini"
+    ]
+   ],
    "trackIds": [
     "381095185",
     "381095194",
@@ -4351,6 +7590,43 @@
     "Vasundhara Das",
     "Lata Mangeshkar",
     "Anuradha Sriram"
+   ],
+   "trackArtists": [
+    [
+     "Alka Yagnik",
+     "Sehar",
+     "Shaan",
+     "Shankar Mahadevan",
+     "Sukhwinder Singh",
+     "Udit Narayan"
+    ],
+    [
+     "Alka Yagnik",
+     "Srinivas",
+     "Sukhwinder Singh",
+     "Udit Narayan"
+    ],
+    [
+     "Asha Bhosle",
+     "Udit Narayan",
+     "Vaishali Samant"
+    ],
+    [
+     "Alka Yagnik",
+     "Udit Narayan",
+     "Vasundhara Das"
+    ],
+    [
+     "Srinivas"
+    ],
+    [],
+    [
+     "Lata Mangeshkar",
+     "Udit Narayan"
+    ],
+    [
+     "Anuradha Sriram"
+    ]
    ],
    "trackIds": [
     "305751199",
@@ -4386,6 +7662,31 @@
     "Asha Bhosle",
     "Viva"
    ],
+   "trackArtists": [
+    [
+     "Daler Mehndi",
+     "Kunal Ganjawala"
+    ],
+    [
+     "Shaan",
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "Kunal Ganjawala"
+    ],
+    [
+     "Hariharan",
+     "Udit Narayan",
+     "Madhushree"
+    ],
+    [
+     "Sonu Nigam",
+     "Asha Bhosle"
+    ],
+    [
+     "Viva"
+    ]
+   ],
    "trackIds": [
     "1139322690",
     "1139322691",
@@ -4420,6 +7721,36 @@
     "Mashook Rahman",
     "Sarath Santhosh"
    ],
+   "trackArtists": [
+    [
+     "Raqueeb Alam",
+     "Shankar Mahadevan",
+     "A.R. Reihana",
+     "Deepthi Suresh",
+     "Santhosh Hariharan"
+    ],
+    [
+     "Raqueeb Alam",
+     "Nakul Abhyankar"
+    ],
+    [
+     "Navneet Virk",
+     "Vijay Yesudas",
+     "Deepthi Suresh"
+    ],
+    [
+     "MC Heam",
+     "Shahul Hameed",
+     "Bamba Bakya",
+     "Deepthi Suresh",
+     "Akshaya Shivkumar"
+    ],
+    [
+     "MC Heam",
+     "Mashook Rahman",
+     "Sarath Santhosh"
+    ]
+   ],
    "trackIds": [
     "1733676134",
     "1733676327",
@@ -4447,6 +7778,30 @@
     "Shahul Hameed",
     "Akshaya Shivkumar",
     "Sarath Santhosh"
+   ],
+   "trackArtists": [
+    [
+     "Shankar Mahadevan",
+     "A. R. Raihanah",
+     "Deepthi Suresh",
+     "Bharath K Rajesh"
+    ],
+    [
+     "Nakul Abhyankar"
+    ],
+    [
+     "Vijay Yesudas",
+     "Deepthi Suresh"
+    ],
+    [
+     "Bamba Bakya",
+     "Shahul Hameed",
+     "Deepthi Suresh",
+     "Akshaya Shivkumar"
+    ],
+    [
+     "Sarath Santhosh"
+    ]
    ],
    "trackIds": [
     "1729599399",
@@ -4505,6 +7860,35 @@
     "Shiraz Uppal",
     "Shweta Pandit"
    ],
+   "trackArtists": [
+    [
+     "Nakash Aziz",
+     "Hriday Gattani",
+     "Amitabh Bhattacharya"
+    ],
+    [
+     "Raghav Mathur",
+     "Tanvi Shah",
+     "Amitabh Bhattacharya"
+    ],
+    [
+     "Hriday Gattani",
+     "Jonita Gandhi",
+     "Amitabh Bhattacharya"
+    ],
+    [
+     "Shiraz Uppal",
+     "Amitabh Bhattacharya"
+    ],
+    [
+     "Nakash Aziz",
+     "Shweta Pandit",
+     "Amitabh Bhattacharya"
+    ],
+    [
+     "Amitabh Bhattacharya"
+    ]
+   ],
    "trackIds": [
     "1842075084",
     "1842075085",
@@ -4544,6 +7928,26 @@
     "Neeti Mohan",
     "Haricharan"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "Jaspreet Jasz"
+    ],
+    [
+     "Aditi Paul",
+     "Srinivas"
+    ],
+    [
+     "Javed Ali"
+    ],
+    [
+     "Mano",
+     "Neeti Mohan"
+    ],
+    [
+     "Haricharan"
+    ]
+   ],
    "trackIds": [
     "1842072450",
     "1842072451",
@@ -4572,6 +7976,31 @@
     "Aaryan Dinesh Kanagaratnam",
     "Haricharan"
    ],
+   "trackArtists": [
+    [
+     "Mano",
+     "Neeti Mohan",
+     "Tanvi Shah",
+     "Madhan Karky"
+    ],
+    [
+     "Vairamuthu"
+    ],
+    [
+     "Srinivas",
+     "Aditi Paul",
+     "Vairamuthu"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Aaryan Dinesh Kanagaratnam",
+     "Vairamuthu"
+    ],
+    [
+     "Haricharan",
+     "Vairamuthu"
+    ]
+   ],
    "trackIds": [
     "1842073029",
     "1842073034",
@@ -4596,6 +8025,25 @@
     "Neeti Mohan",
     "Mano"
    ],
+   "trackArtists": [
+    [
+     "Srinivas",
+     "Adhithi"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "Neeti Mohan",
+     "Mano"
+    ]
+   ],
    "trackIds": [
     "1842074446",
     "1842074452",
@@ -4619,6 +8067,23 @@
     "Mano",
     "Unni Krishnan",
     "Sujatha"
+   ],
+   "trackArtists": [
+    [
+     "Aslam Mustafa"
+    ],
+    [],
+    [
+     "K.S. Chithra",
+     "Hariharan"
+    ],
+    [
+     "Mano"
+    ],
+    [
+     "Unni Krishnan",
+     "Sujatha"
+    ]
    ],
    "trackIds": [
     "1577789394",
@@ -4661,6 +8126,33 @@
     "A.R. Ameen",
     "Vadivelu"
    ],
+   "trackArtists": [
+    [
+     "Kalpana Raghavendar",
+     "Rakshita Suresh",
+     "Deepthi Suresh",
+     "Aparna Harikumar"
+    ],
+    [
+     "Vijay Yesudas",
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Deepthi Suresh",
+     "Sireesha Bhagavatula",
+     "Pavithra Chari"
+    ],
+    [
+     "Arivu"
+    ],
+    [
+     "A.R. Ameen"
+    ],
+    [
+     "Vadivelu"
+    ],
+    []
+   ],
    "trackIds": [
     "1690586449",
     "1690586454",
@@ -4692,6 +8184,32 @@
     "Saindhavi",
     "Benny Dayal"
    ],
+   "trackArtists": [
+    [
+     "Roshini",
+     "Mano"
+    ],
+    [
+     "Mano",
+     "Saketh",
+     "Krishnamurthy"
+    ],
+    [
+     "Krishna"
+    ],
+    [
+     "Kalpana",
+     "Tippu"
+    ],
+    [
+     "Saketh",
+     "Saindhavi"
+    ],
+    [
+     "Kalpana",
+     "Benny Dayal"
+    ]
+   ],
    "trackIds": [
     "1781392997",
     "1781392998",
@@ -4718,6 +8236,27 @@
     "Nakul Abhyankar",
     "Allahrakka Ameen",
     "Khatija Rahman"
+   ],
+   "trackArtists": [
+    [
+     "Narayanan Ravishankar",
+     "Amina Muhammed Rafiq",
+     "Snekan"
+    ],
+    [
+     "Nakul Abhyankar",
+     "Allahrakka Ameen",
+     "Snekan"
+    ],
+    [
+     "R. Shridhar",
+     "Snekan"
+    ],
+    [
+     "R. Shridhar",
+     "Khatija Rahman",
+     "Snekan"
+    ]
    ],
    "trackIds": [
     "1751289428",
@@ -4751,6 +8290,49 @@
     "Deepali Sahay",
     "Vipin Aneja",
     "Romy"
+   ],
+   "trackArtists": [
+    [
+     "Diljit Dosanjh",
+     "Irshad Kamil"
+    ],
+    [
+     "Vedang Raina",
+     "Nilanjana Ghosh",
+     "Irshad Kamil"
+    ],
+    [
+     "Irshad Kamil",
+     "Mohit Chauhan",
+     "Nargis",
+     "Pooja Tiwari"
+    ],
+    [
+     "Irshad Kamil",
+     "Adithya RK",
+     "Armaan Khan",
+     "Sameer Khan"
+    ],
+    [
+     "Irshad Kamil",
+     "Faheem Abdullah",
+     "Shilpa Rao",
+     "Antara Nandy",
+     "Heer"
+    ],
+    [
+     "Irshad Kamil",
+     "Deepali Sahay"
+    ],
+    [
+     "Irshad Kamil",
+     "Vipin Aneja"
+    ],
+    [
+     "Irshad Kamil",
+     "Armaan Khan",
+     "Romy"
+    ]
    ],
    "trackIds": [
     "6778782201",
@@ -4793,6 +8375,20 @@
     "Swetha Mohan",
     "K.S. Chithra"
    ],
+   "trackArtists": [
+    [
+     "Vijay Yesudas",
+     "Vinayak Sasikumar"
+    ],
+    [
+     "Swetha Mohan",
+     "Vinayak Sasikumar"
+    ],
+    [
+     "K.S. Chithra",
+     "Vinayak Sasikumar"
+    ]
+   ],
    "trackIds": [
     "6789017119",
     "6789017121",
@@ -4811,6 +8407,35 @@
     "Minmini",
     "Swaralatha",
     "Sujatha"
+   ],
+   "trackArtists": [
+    [
+     "Mano",
+     "K.S. Chithra"
+    ],
+    [
+     "Mano",
+     "K.S. Chithra"
+    ],
+    [
+     "Mano",
+     "K.S. Chithra"
+    ],
+    [
+     "Mano",
+     "K.S. Chithra",
+     "Sujatha",
+     "Minmini",
+     "Swaralatha"
+    ],
+    [
+     "Mano",
+     "Minmini"
+    ],
+    [
+     "Mano",
+     "Swaralatha"
+    ]
    ],
    "trackIds": [
     "586992995",
@@ -4840,6 +8465,32 @@
     "Shakthisree Gopalan",
     "Blaaze",
     "Syed Subhan"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Vijay Prakash",
+     "Sunitha Upadrashta"
+    ],
+    [
+     "Vijay Prakash",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Haricharan",
+     "Sathya Prakash",
+     "Nakash Aziz",
+     "Sunitha Upadrashta"
+    ],
+    [
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Blaaze"
+    ],
+    [
+     "Syed Subhan"
+    ]
    ],
    "trackIds": [
     "1002867816",
@@ -4871,6 +8522,31 @@
     "Shakthisree Gopalan",
     "Blaaze",
     "Yuvan Shankar Raja"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Vijay Prakash",
+     "Shweta Mohan"
+    ],
+    [
+     "Vijay Prakash",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Javed Ali",
+     "Haricharan",
+     "Nakash Aziz"
+    ],
+    [
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Blaaze"
+    ],
+    [
+     "Yuvan Shankar Raja"
+    ]
    ],
    "trackIds": [
     "646630023",
@@ -4904,6 +8580,31 @@
     "S.P. Balasubrahmanyam",
     "Noell"
    ],
+   "trackArtists": [
+    [
+     "Shahul Hameed",
+     "Swarnalatha"
+    ],
+    [
+     "Shobha Shanker"
+    ],
+    [
+     "Jayachandran",
+     "K.S. Chithra"
+    ],
+    [
+     "Sunandha",
+     "G.V. Prakash Kumar",
+     "T K Kala"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "Noell",
+     "G.V. Prakash Kumar"
+    ]
+   ],
    "trackIds": [
     "1577790602",
     "1577790603",
@@ -4930,6 +8631,29 @@
     "Alka Yagnik",
     "Murtuza Khan",
     "Qadir Khan"
+   ],
+   "trackArtists": [
+    [
+     "Reena Bhardwaj"
+    ],
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Sonu Nigam"
+    ],
+    [
+     "Asha Bhosle"
+    ],
+    [
+     "Alka Yagnik"
+    ],
+    [
+     "Murtuza Khan",
+     "Qadir Khan"
+    ],
+    [],
+    []
    ],
    "trackIds": [
     "302391748",
@@ -4984,6 +8708,27 @@
     "Deepak",
     "Pooja AV"
    ],
+   "trackArtists": [
+    [
+     "Sid Sriram",
+     "Shweta Mohan"
+    ],
+    [
+     "G.V. Prakash Kumar",
+     "Naresh Iyer",
+     "Sharanya Srinivas",
+     "Vishwaprasadh"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Kailash Kher",
+     "Sathya Prakash",
+     "Deepak",
+     "Pooja AV"
+    ]
+   ],
    "trackIds": [
     "1273602654",
     "1273602655",
@@ -5010,6 +8755,31 @@
     "Mano Swarnalatha",
     "Hariharan",
     "Sadhana Sargam"
+   ],
+   "trackArtists": [
+    [
+     "Sujatha",
+     "Malayia Vasudevan"
+    ],
+    [
+     "K.S. Chithra",
+     "P. Unnikrishnan",
+     "Shreeni"
+    ],
+    [
+     "Anuradha Sriram"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Subha"
+    ],
+    [
+     "Mano Swarnalatha"
+    ],
+    [
+     "Hariharan",
+     "Sadhana Sargam"
+    ]
    ],
    "trackIds": [
     "1175817940",
@@ -5045,6 +8815,23 @@
     "Shashaa Tirupati",
     "Abhilasha Sinha",
     "Khatija Rahman"
+   ],
+   "trackArtists": [
+    [
+     "Shashaa Tirupati"
+    ],
+    [
+     "Vishal Mishra"
+    ],
+    [
+     "Abhilasha Sinha"
+    ],
+    [
+     "Vishal Mishra"
+    ],
+    [
+     "Khatija Rahman"
+    ]
    ],
    "trackIds": [
     "1653398676",
@@ -5113,6 +8900,28 @@
     "Julia Gartha",
     "Khatija Rahman"
    ],
+   "trackArtists": [
+    [
+     "Shreya Ghoshal"
+    ],
+    [],
+    [
+     "Rakshita Suresh"
+    ],
+    [
+     "Shashaa Tirupati"
+    ],
+    [
+     "Shilpa Rao"
+    ],
+    [
+     "Kailash Kher"
+    ],
+    [
+     "Julia Gartha",
+     "Khatija Rahman"
+    ]
+   ],
    "trackIds": [
     "1576395278",
     "1576395281",
@@ -5146,6 +8955,31 @@
     "Hariharan",
     "Sadana Sargam"
    ],
+   "trackArtists": [
+    [
+     "M. Vasudevan",
+     "Sujatha"
+    ],
+    [
+     "Unnimenon",
+     "Shreeni",
+     "K.S. Chithra"
+    ],
+    [
+     "Anuradha Sriram"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "Krishnakumar",
+     "Febi Mani"
+    ],
+    [
+     "Hariharan",
+     "Sadana Sargam"
+    ]
+   ],
    "trackIds": [
     "1705056797",
     "1705056804",
@@ -5170,6 +9004,27 @@
     "Bela Shende",
     "Shashwat Singh",
     "Shashaa Tirupati"
+   ],
+   "trackArtists": [
+    [
+     "Arijit Singh",
+     "Bela Shende",
+     "Sanah Moidutty"
+    ],
+    [
+     "Sanah Moidutty"
+    ],
+    [
+     "Shashwat Singh",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Sanah Moidutty"
+    ],
+    [],
+    [],
+    [],
+    []
    ],
    "trackIds": [
     "1159724664",
@@ -5204,6 +9059,33 @@
     "Darshana KT",
     "Sudeep Jaipurwale"
    ],
+   "trackArtists": [
+    [
+     "Shashaa Tirupati"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Blaaze"
+    ],
+    [
+     "Jonita Gandhi",
+     "Rianjali"
+    ],
+    [
+     "Rianjali",
+     "Raja Kumari",
+     "Suzanne D'Mello"
+    ],
+    [
+     "Shashaa Tirupati"
+    ],
+    [
+     "Darshana KT"
+    ],
+    [
+     "Sudeep Jaipurwale"
+    ]
+   ],
    "trackIds": [
     "1252985377",
     "1252985378",
@@ -5232,6 +9114,29 @@
     "Mano",
     "Krishnaraja"
    ],
+   "trackArtists": [
+    [
+     "Prabhakar"
+    ],
+    [
+     "Prabhakar"
+    ],
+    [
+     "UnniKrishnan"
+    ],
+    [
+     "Anuradha Sriram"
+    ],
+    [
+     "Mano",
+     "Krishnaraja",
+     "Swarnalatha"
+    ],
+    [
+     "UnniKrishnan",
+     "Swarnalatha"
+    ]
+   ],
    "trackIds": [
     "1577945513",
     "1577945514",
@@ -5253,6 +9158,18 @@
    "artists": [
     "Double J The Rapper",
     "Arivu"
+   ],
+   "trackArtists": [
+    [],
+    [],
+    [
+     "Double J The Rapper"
+    ],
+    [],
+    [],
+    [
+     "Arivu"
+    ]
    ],
    "trackIds": [
     "1868441976",
@@ -5286,6 +9203,32 @@
     "Ila Arun",
     "Hariharan"
    ],
+   "trackArtists": [
+    [
+     "Noel James",
+     "Anto",
+     "Chandran",
+     "Srinivas"
+    ],
+    [
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Swarnalatha",
+     "Sadhana Sargam"
+    ],
+    [
+     "Sonu Nigam",
+     "Raquib Alam"
+    ],
+    [
+     "Ila Arun"
+    ],
+    [
+     "Hariharan"
+    ]
+   ],
    "trackIds": [
     "1540560379",
     "1540560382",
@@ -5317,6 +9260,38 @@
     "Swarnalatha",
     "Srinivas",
     "Kavita Krishnamurthy"
+   ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "Harini",
+     "Vairamuthu"
+    ],
+    [
+     "Hariharan",
+     "Mahalakshmi Iyer",
+     "Vairamuthu"
+    ],
+    [
+     "S. Janaki",
+     "Shankar Mahadevan",
+     "Vairamuthu"
+    ],
+    [
+     "Vasundhara Das",
+     "Pravin Mani",
+     "Vairamuthu"
+    ],
+    [
+     "Swarnalatha",
+     "Srinivas",
+     "Vairamuthu"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Kavita Krishnamurthy",
+     "Vairamuthu"
+    ]
    ],
    "trackIds": [
     "1874971240",
@@ -5350,6 +9325,27 @@
     "Mano",
     "Sujatha",
     "Hariharan"
+   ],
+   "trackArtists": [
+    [
+     "Udit Narayan",
+     "K.S. Chithra",
+     "G.V. Prakash Kumar"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Ila Arun"
+    ],
+    [
+     "Mano",
+     "Sujatha"
+    ],
+    [
+     "Hariharan"
+    ]
    ],
    "trackIds": [
     "1344830829",
@@ -5402,6 +9398,30 @@
     "Mano",
     "Sujatha"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "Makumba"
+    ],
+    [
+     "Udit Narayan",
+     "CHITRA",
+     "Kalayanimenon",
+     "G.V. Prakash Kumar"
+    ],
+    [
+     "Hariharan"
+    ],
+    [],
+    [
+     "S.P. Balasubrahmanyam",
+     "Theni Kunjaramma"
+    ],
+    [
+     "Mano",
+     "Sujatha"
+    ]
+   ],
    "trackIds": [
     "1577942842",
     "1577942843",
@@ -5442,6 +9462,72 @@
     "Febi Mani",
     "P. B. Sreenivas",
     "Nithyasree Mahadevan"
+   ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Harini"
+    ],
+    [
+     "Mano",
+     "Febi Mani"
+    ],
+    [
+     "P. B. Sreenivas",
+     "Nithyasree Mahadevan",
+     "Sriram"
+    ],
+    [
+     "Sriram"
+    ],
+    [
+     "Rajinikanth",
+     "Soundarya",
+     "Ramya Krishnan",
+     "Sitara",
+     "Nazar"
+    ],
+    [
+     "Rajinikanth",
+     "Soundarya",
+     "Ramya Krishnan",
+     "Sitara",
+     "Nazar"
+    ],
+    [
+     "Rajinikanth"
+    ],
+    [
+     "Rajinikanth"
+    ],
+    [
+     "Rajinikanth"
+    ],
+    [
+     "Rajinikanth"
+    ],
+    [
+     "Rajinikanth"
+    ],
+    [
+     "Rajinikanth"
+    ],
+    [
+     "Rajinikanth"
+    ],
+    [
+     "Rajinikanth"
+    ],
+    [
+     "Rajinikanth"
+    ],
+    [
+     "Rajinikanth",
+     "Ramya Krishnan"
+    ]
    ],
    "trackIds": [
     "1328764773",
@@ -5533,6 +9619,35 @@
     "Aparna Narayanan",
     "Sid Sriram"
    ],
+   "trackArtists": [
+    [
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Nakul Abhyankar"
+    ],
+    [
+     "Sunitha Sarathy",
+     "Nakul Abhyankar",
+     "Sathya Prakash"
+    ],
+    [
+     "Shakthisree Gopalan",
+     "Lady Kash"
+    ],
+    [
+     "Mayssa Karaa",
+     "thoughtsfornow"
+    ],
+    [
+     "Anuradha Sriram",
+     "Pooja AV",
+     "Aparna Narayanan"
+    ],
+    [
+     "Sid Sriram"
+    ]
+   ],
    "trackIds": [
     "1437605224",
     "1437605226",
@@ -5567,6 +9682,37 @@
     "Sanjeevani",
     "Hariharan"
    ],
+   "trackArtists": [
+    [
+     "Udit Narayan",
+     "Kavita Subrahmanyam"
+    ],
+    [
+     "Vasundhara Das",
+     "Shiraz Uppal",
+     "Pravin Mani"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Alka Yagnik"
+    ],
+    [
+     "Sunidhi Chauhan",
+     "Hans Raj Hans"
+    ],
+    [
+     "Abhijeet",
+     "Sanjeevani"
+    ],
+    [
+     "Hariharan",
+     "Kavita Subrahmanyam"
+    ],
+    [
+     "Udit Narayan",
+     "Kavita Subrahmanyam"
+    ]
+   ],
    "trackIds": [
     "1138978001",
     "1138978003",
@@ -5599,6 +9745,33 @@
     "Arivu",
     "A.R. Ameen",
     "Kailash Kher"
+   ],
+   "trackArtists": [
+    [
+     "Kalpana Raghavendar",
+     "Rakshita Suresh",
+     "Deepthi Suresh",
+     "Aparna Harikumar"
+    ],
+    [
+     "Vijay Yesudas",
+     "Khatija Rahman"
+    ],
+    [
+     "Deepthi Suresh",
+     "Sireesha Bhagavatula",
+     "Pavithra Chari"
+    ],
+    [
+     "Arivu"
+    ],
+    [
+     "A.R. Ameen"
+    ],
+    [
+     "Kailash Kher"
+    ],
+    []
    ],
    "trackIds": [
     "1697345038",
@@ -5635,6 +9808,36 @@
     "Surjo Bhattacharya",
     "Sreya",
     "Unni Menon"
+   ],
+   "trackArtists": [
+    [
+     "Anupama",
+     "Aparna",
+     "Kunal"
+    ],
+    [
+     "Karthik",
+     "Gopika Poornima"
+    ],
+    [
+     "Mano",
+     "P. Unnikrishnan",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Sri Parthasarathi",
+     "Chitra Sivaraman",
+     "Matangi"
+    ],
+    [
+     "Surjo Bhattacharya",
+     "Sreya"
+    ],
+    [
+     "Unni Menon",
+     "Anupama",
+     "Chinmayi Sripada"
+    ]
    ],
    "trackIds": [
     "928892058",
@@ -5693,6 +9896,39 @@
     "Hariharan",
     "Harini"
    ],
+   "trackArtists": [
+    [
+     "Aparna",
+     "Anupama",
+     "Chimayi"
+    ],
+    [
+     "P. Unnikrishnan",
+     "Sadanan Sargam"
+    ],
+    [
+     "Manickavinayagam",
+     "Nithya Sree"
+    ],
+    [
+     "Karthik",
+     "Blasee",
+     "Vijay Prakash",
+     "Sunitha"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sujatha"
+    ],
+    [
+     "Kunal",
+     "Sadana"
+    ],
+    [
+     "Hariharan",
+     "Harini"
+    ]
+   ],
    "trackIds": [
     "686953916",
     "686953917",
@@ -5717,6 +9953,32 @@
     "S.P. Balasubrahmanyam",
     "K.S. Chithra",
     "Chorus"
+   ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra",
+     "Chorus"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Chorus"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Chorus"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ]
    ],
    "trackIds": [
     "1836855150",
@@ -5763,6 +10025,34 @@
     "Gomathi",
     "Tanvi"
    ],
+   "trackArtists": [
+    [],
+    [
+     "S.P. Charan",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Sayonara",
+     "Kerolisa",
+     "Aslam"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Sunitha Sarathy"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Naresh Iyer"
+    ],
+    [
+     "Shrigali Shiva Chdambaram",
+     "Naresh Iyer",
+     "Gomathi"
+    ],
+    [
+     "Tanvi"
+    ]
+   ],
    "trackIds": [
     "930722937",
     "930722943",
@@ -5793,6 +10083,40 @@
     "Nikhita Gandhi",
     "K.S. Chithra",
     "A.R. Ameen"
+   ],
+   "trackArtists": [
+    [
+     "Aaryan Dinesh Kanagaratnam",
+     "Darshana KT",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Karthik"
+    ],
+    [
+     "Karthik",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Jonita Gandhi"
+    ],
+    [
+     "Shashaa Tirupati",
+     "Sathya Prakash"
+    ],
+    [
+     "Darshana KT",
+     "Nikhita Gandhi"
+    ],
+    [
+     "Jonita Gandhi"
+    ],
+    [
+     "K.S. Chithra"
+    ],
+    [
+     "A.R. Ameen"
+    ]
    ],
    "trackIds": [
     "980176946",
@@ -5830,6 +10154,43 @@
     "K.S. Chithra",
     "Dr Narayan",
     "A.R. Ameen"
+   ],
+   "trackArtists": [
+    [
+     "Aaryan Dinesh Kanagaratnam",
+     "Darshana KT",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Karthik"
+    ],
+    [
+     "Karthik",
+     "Shashaa Tirupati"
+    ],
+    [
+     "K. Krishna Chaitanya",
+     "Jonita Gandhi"
+    ],
+    [
+     "Shashaa Tirupati",
+     "Sathya Prakash"
+    ],
+    [
+     "Karthik",
+     "Darshana KT",
+     "Maria Roe Vincent"
+    ],
+    [
+     "Darshana KT"
+    ],
+    [
+     "K.S. Chithra",
+     "Dr Narayan"
+    ],
+    [
+     "A.R. Ameen"
+    ]
    ],
    "trackIds": [
     "980179179",
@@ -5874,6 +10235,43 @@
     "Tanishk Bagchi",
     "Jubin Nautiyal"
    ],
+   "trackArtists": [
+    [
+     "Srinidhi Venkatesh"
+    ],
+    [
+     "Arijit Singh"
+    ],
+    [
+     "Arjun Chandy",
+     "Neeti Mohan",
+     "Savithri R Prithvi"
+    ],
+    [
+     "Kaly",
+     "Hard Kaur",
+     "ADK",
+     "Shashaa Tirupati",
+     "Ashima Mahajan",
+     "Paroma Das Gupta"
+    ],
+    [
+     "Jonita Gandhi",
+     "Nakash Aziz"
+    ],
+    [
+     "A.R. Ameen"
+    ],
+    [
+     "Shashaa Tirupati"
+    ],
+    [
+     "Badshah",
+     "Tanishk Bagchi",
+     "Shashaa Tirupati",
+     "Jubin Nautiyal"
+    ]
+   ],
    "trackIds": [
     "1189133563",
     "1189133564",
@@ -5910,6 +10308,36 @@
     "Unnikrishnan",
     "K.S. Chithra"
    ],
+   "trackArtists": [
+    [
+     "Mano",
+     "Remo Fernandes"
+    ],
+    [
+     "Deena Chandra Dass",
+     "Chithra"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Swarnalatha",
+     "Neeraj Vora"
+    ],
+    [
+     "Asha Bhosle",
+     "Sujatha",
+     "K. J. Yesudas"
+    ],
+    [
+     "Unnikrishnan",
+     "K.S. Chithra"
+    ],
+    [
+     "Swarnalatha",
+     "S.P. Balasubrahmanyam",
+     "Asha Bhosle"
+    ],
+    []
+   ],
    "trackIds": [
     "1737066337",
     "1737066339",
@@ -5931,6 +10359,41 @@
   },
   "https://music.apple.com/in/album/padaiyappa-original-background-score/1859987155": {
    "artists": [],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "trackIds": [
     "1859987159",
     "1859987166",
@@ -6016,6 +10479,86 @@
     "Suresh Peters",
     "Srinivas"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "Mano",
+     "Sujatha",
+     "K. J. Yesudas",
+     "K.S. Chithra",
+     "T K Kala",
+     "P. Sunanda",
+     "Vandemataram Srinivas",
+     "Malgudi Shubha",
+     "Suresh Peters",
+     "Srinivas"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Mano",
+     "Sujatha",
+     "K. J. Yesudas",
+     "K.S. Chithra",
+     "T K Kala",
+     "P. Sunanda",
+     "Vandemataram Srinivas",
+     "Malgudi Shubha",
+     "Suresh Peters",
+     "Srinivas"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Mano",
+     "Sujatha",
+     "K. J. Yesudas",
+     "K.S. Chithra",
+     "T K Kala",
+     "P. Sunanda",
+     "Vandemataram Srinivas",
+     "Malgudi Shubha",
+     "Suresh Peters",
+     "Srinivas"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Mano",
+     "Sujatha",
+     "K. J. Yesudas",
+     "K.S. Chithra",
+     "T K Kala",
+     "P. Sunanda",
+     "Vandemataram Srinivas",
+     "Malgudi Shubha",
+     "Suresh Peters",
+     "Srinivas"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Mano",
+     "Sujatha",
+     "K. J. Yesudas",
+     "K.S. Chithra",
+     "T K Kala",
+     "P. Sunanda",
+     "Vandemataram Srinivas",
+     "Malgudi Shubha",
+     "Suresh Peters",
+     "Srinivas"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Mano",
+     "Sujatha",
+     "K. J. Yesudas",
+     "K.S. Chithra",
+     "T K Kala",
+     "P. Sunanda",
+     "Vandemataram Srinivas",
+     "Malgudi Shubha",
+     "Suresh Peters",
+     "Srinivas"
+    ]
+   ],
    "trackIds": [
     "591595511",
     "591595515",
@@ -6047,6 +10590,30 @@
     "Nithyasree Mahadevan",
     "Mathangi Jagdish"
    ],
+   "trackArtists": [
+    [
+     "Hariharan",
+     "Sujatha Mohan"
+    ],
+    [
+     "Karthik",
+     "Sadhana Sargam"
+    ],
+    [
+     "Swarnalatha",
+     "Arjun",
+     "Sri Ram Parthasarathy"
+    ],
+    [
+     "Unnikrishnan",
+     "Sujatha Mohan"
+    ],
+    [
+     "Shurjo Bhattacharya",
+     "Nithyasree Mahadevan",
+     "Mathangi Jagdish"
+    ]
+   ],
    "trackIds": [
     "1705947265",
     "1705947268",
@@ -6077,6 +10644,34 @@
     "Shankar Mahadevan",
     "Nityasree"
    ],
+   "trackArtists": [
+    [
+     "Rehana",
+     "Ganga",
+     "Poornima"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sadhana Sargam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sadhana Sargam"
+    ],
+    [
+     "Harini",
+     "Karthik"
+    ],
+    [
+     "Kalyani Menon",
+     "Sujatha",
+     "Sriram Narayana"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Nityasree"
+    ]
+   ],
    "trackIds": [
     "928322952",
     "928322953",
@@ -6100,6 +10695,18 @@
     "Shreya Ghoshal",
     "Hariharan"
    ],
+   "trackArtists": [
+    [
+     "Shreya Ghoshal",
+     "Hariharan"
+    ],
+    [
+     "Hans Raj Hans"
+    ],
+    [
+     "Hans Raj Hans"
+    ]
+   ],
    "trackIds": [
     "1255379213",
     "1255379216",
@@ -6119,6 +10726,22 @@
     "Sid Sriram",
     "Shuba",
     "Nivas"
+   ],
+   "trackArtists": [
+    [
+     "Yogisekar"
+    ],
+    [
+     "A.R. Ameen",
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Sid Sriram"
+    ],
+    [
+     "Shuba",
+     "Nivas"
+    ]
    ],
    "trackIds": [
     "1677929707",
@@ -6141,6 +10764,25 @@
     "Shahul Hameed",
     "Swarnalatha",
     "UnniKrishnan"
+   ],
+   "trackArtists": [
+    [
+     "Mano",
+     "Pallavi"
+    ],
+    [
+     "Shahul Hameed",
+     "K.S. Chithra"
+    ],
+    [
+     "Swarnalatha"
+    ],
+    [
+     "K.S. Chithra"
+    ],
+    [
+     "UnniKrishnan"
+    ]
    ],
    "trackIds": [
     "1577985796",
@@ -6166,6 +10808,45 @@
     "Jagapathi Babu",
     "Janhvi Kapoor",
     "Boman Irani"
+   ],
+   "trackArtists": [
+    [
+     "Divyenndu",
+     "Seenu"
+    ],
+    [
+     "Janhvi Kapoor"
+    ],
+    [
+     "Boman Irani"
+    ],
+    [
+     "Divyenndu",
+     "Ram Charan"
+    ],
+    [
+     "Divyenndu",
+     "Ram Charan"
+    ],
+    [
+     "Seenu"
+    ],
+    [
+     "Divyenndu",
+     "Ram Charan",
+     "Shiv Rajkumar"
+    ],
+    [
+     "Jagapathi Babu"
+    ],
+    [
+     "Jagapathi Babu",
+     "Ram Charan"
+    ],
+    [
+     "Ram Charan",
+     "Shiv Rajkumar"
+    ]
    ],
    "trackIds": [
     "6801460460",
@@ -6200,6 +10881,24 @@
     "Heer",
     "Nitesh Aher"
    ],
+   "trackArtists": [
+    [
+     "Mohit Chauhan",
+     "Raqueeb Alam"
+    ],
+    [
+     "Nakash Aziz",
+     "Raqueeb Alam"
+    ],
+    [
+     "Heer",
+     "Raqueeb Alam"
+    ],
+    [
+     "Nitesh Aher",
+     "Raqueeb Alam"
+    ]
+   ],
    "trackIds": [
     "6774108127",
     "6774108128",
@@ -6221,6 +10920,24 @@
     "Rakshita Suresh",
     "Sarath Santosh"
    ],
+   "trackArtists": [
+    [
+     "Sanjith Hegde",
+     "Varadaraj Chikkaballapura"
+    ],
+    [
+     "Haricharan",
+     "Varadaraj Chikkaballapura"
+    ],
+    [
+     "Rakshita Suresh",
+     "Varadaraj Chikkaballapura"
+    ],
+    [
+     "Sarath Santosh",
+     "Varadaraj Chikkaballapura"
+    ]
+   ],
    "trackIds": [
     "6774106618",
     "6774106619",
@@ -6241,6 +10958,24 @@
     "Jithin Raj",
     "Amritha Suresh",
     "Bharat K Rajesh"
+   ],
+   "trackArtists": [
+    [
+     "Benny Dayal",
+     "Siju Thuravoor"
+    ],
+    [
+     "Jithin Raj",
+     "Siju Thuravoor"
+    ],
+    [
+     "Amritha Suresh",
+     "Siju Thuravoor"
+    ],
+    [
+     "Bharat K Rajesh",
+     "Siju Thuravoor"
+    ]
    ],
    "trackIds": [
     "6774105650",
@@ -6265,6 +11000,25 @@
     "Kavinger Snekan",
     "Adithya RK"
    ],
+   "trackArtists": [
+    [
+     "A.R. Ameen",
+     "Vivek"
+    ],
+    [
+     "Yugendran Vasudevan",
+     "Vivek"
+    ],
+    [
+     "Andrea Jeremiah",
+     "Rakshita Suresh",
+     "Kavinger Snekan"
+    ],
+    [
+     "Adithya RK",
+     "Vivek"
+    ]
+   ],
    "trackIds": [
     "6774104986",
     "6774104988",
@@ -6285,6 +11039,23 @@
     "Balaji",
     "Rakshita Suresh",
     "Vishal Mishra"
+   ],
+   "trackArtists": [
+    [
+     "Mohit Chauhan",
+     "Balaji"
+    ],
+    [
+     "Anantha Sriram"
+    ],
+    [
+     "Rakshita Suresh",
+     "Anantha Sriram"
+    ],
+    [
+     "Vishal Mishra",
+     "Anantha Sriram"
+    ]
    ],
    "trackIds": [
     "6774104080",
@@ -6318,6 +11089,34 @@
     "Vishal Mishra",
     "Suzanne D'Mello"
    ],
+   "trackArtists": [
+    [
+     "MC Heam",
+     "Krystal"
+    ],
+    [
+     "Arijit Singh",
+     "Pooja Tiwari",
+     "Nisa Shetty",
+     "Rakshita Suresh"
+    ],
+    [
+     "Jubin Nautiyal",
+     "Shilpa Rao"
+    ],
+    [
+     "Rahul Dutta",
+     "Tirtha Bhattacharjee",
+     "Pijush Das",
+     "Shrayee Paul",
+     "Shalini Mukherjee",
+     "Dilasa Chowdhury"
+    ],
+    [
+     "Vishal Mishra",
+     "Suzanne D'Mello"
+    ]
+   ],
    "trackIds": [
     "1715815550",
     "1715815551",
@@ -6347,6 +11146,7 @@
   },
   "https://music.apple.com/in/album/ponniyin-selvan/1689558578": {
    "artists": [],
+   "trackArtists": [],
    "trackIds": [],
    "tracks": []
   },
@@ -6360,6 +11160,33 @@
     "Vishnu. Raj",
     "Vani Jayaram",
     "K.S. Chithra"
+   ],
+   "trackArtists": [
+    [
+     "Haricharan",
+     "Dr Narayan"
+    ],
+    [
+     "Parvathy",
+     "Haricharan"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "Bela Shende",
+     "Srinivas"
+    ],
+    [
+     "Vishnu. Raj"
+    ],
+    [
+     "Vani Jayaram"
+    ],
+    [
+     "Haricharan",
+     "K.S. Chithra"
+    ]
    ],
    "trackIds": [
     "933792997",
@@ -6402,6 +11229,29 @@
     "Srinivas",
     "Noel James"
    ],
+   "trackArtists": [
+    [],
+    [
+     "Mano",
+     "P. Unnikrishnan"
+    ],
+    [
+     "KK",
+     "Hariharan"
+    ],
+    [
+     "P. Unnikrishnan"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "O.S. Arun"
+    ],
+    [
+     "KK",
+     "Srinivas",
+     "Noel James"
+    ]
+   ],
    "trackIds": [
     "1387112732",
     "1387112733",
@@ -6429,6 +11279,34 @@
     "Hemachandra",
     "Vani Jayaram",
     "Maalavika Sundar"
+   ],
+   "trackArtists": [
+    [
+     "Haricharan",
+     "Dr Narayan"
+    ],
+    [
+     "Haricharan",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "Bela Shende",
+     "Srinivas"
+    ],
+    [
+     "Hemachandra"
+    ],
+    [
+     "Vani Jayaram"
+    ],
+    [
+     "Haricharan",
+     "Shashaa Tirupati",
+     "Maalavika Sundar"
+    ]
    ],
    "trackIds": [
     "1094209569",
@@ -6459,6 +11337,31 @@
     "P. Unnikrishnan",
     "Mano",
     "Swarna Latha"
+   ],
+   "trackArtists": [
+    [
+     "Suresh Peters",
+     "Shaul Hamid"
+    ],
+    [
+     "Suresh Peters",
+     "Shaul Hamid"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "S. Janki"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Udit Narayan"
+    ],
+    [
+     "P. Unnikrishnan"
+    ],
+    [
+     "Mano",
+     "Swarna Latha"
+    ]
    ],
    "trackIds": [
     "1383228341",
@@ -6492,6 +11395,44 @@
     "P. Unnikrishnan",
     "Srinivas"
    ],
+   "trackArtists": [
+    [
+     "Unni Menon",
+     "M. G. Sreekumar",
+     "Sivaganesh",
+     "A. M. Ratnam",
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "Sivaganesh",
+     "Yogindran",
+     "A. M. Ratnam",
+     "Devan Ekambaram",
+     "Febi Mani"
+    ],
+    [
+     "Swarnalatha",
+     "A. M. Ratnam",
+     "S.P Balasubramnyam",
+     "Sivaganesh"
+    ],
+    [
+     "P. Unnikrishnan",
+     "A. M. Ratnam",
+     "Sivaganesh"
+    ],
+    [
+     "Unni Menon",
+     "Sivaganesh",
+     "A. M. Ratnam"
+    ],
+    [
+     "M. G. Sreekumar",
+     "Srinivas",
+     "Sivaganesh",
+     "A. M. Ratnam"
+    ]
+   ],
    "trackIds": [
     "1329146897",
     "1329146898",
@@ -6523,6 +11464,41 @@
     "G.V. Prakash Kumar",
     "Shradha",
     "Aditya Narayan"
+   ],
+   "trackArtists": [
+    [
+     "MAÑO",
+     "Swarnalatha"
+    ],
+    [
+     "Harini"
+    ],
+    [
+     "Hariharan"
+    ],
+    [
+     "Udit Narayan",
+     "MAÑO"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "MAÑO"
+    ],
+    [
+     "Hariharan",
+     "Chitra"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Chitra"
+    ],
+    [
+     "Sujatha",
+     "Anuradha Shweta",
+     "G.V. Prakash Kumar",
+     "Shradha",
+     "Aditya Narayan"
+    ]
    ],
    "trackIds": [
     "1544266406",
@@ -6558,6 +11534,36 @@
     "Shankar Mahadevan",
     "Mahesh Vinayakram",
     "Sireesha Bhagavatula"
+   ],
+   "trackArtists": [
+    [
+     "Antara Nandy",
+     "Anantha Sriram"
+    ],
+    [
+     "Mano",
+     "Anurag Kulkarni",
+     "Anantha Sriram"
+    ],
+    [
+     "Sarath Santhosh",
+     "Anantha Sriram"
+    ],
+    [
+     "A. R. Reihana",
+     "Bamba Bakya",
+     "Anantha Sriram"
+    ],
+    [
+     "Shreya Ghoshal",
+     "Shankar Mahadevan",
+     "Mahesh Vinayakram",
+     "Anantha Sriram"
+    ],
+    [
+     "Sireesha Bhagavatula",
+     "Anantha Sriram"
+    ]
    ],
    "trackIds": [
     "1736019706",
@@ -6595,6 +11601,39 @@
     "Shankar Mahadevan",
     "Chinmayi Sriprada"
    ],
+   "trackArtists": [
+    [
+     "Anantha Sriram",
+     "Shakthisree Gopalan"
+    ],
+    [
+     "Sireesha Bhagavatula",
+     "Haripriya",
+     "Deepthi Suresh"
+    ],
+    [
+     "Haricharan"
+    ],
+    [
+     "Khatija Rahman"
+    ],
+    [
+     "Sireesha Bhagavatula"
+    ],
+    [
+     "Sathyaprakash",
+     "Dr. Narayanan",
+     "Sreekanth Hariharan",
+     "Nivas",
+     "Aravind Srinivas",
+     "Shenbagaraj G",
+     "TS Aiyappan"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Chinmayi Sriprada"
+    ]
+   ],
    "trackIds": [
     "1734625328",
     "1734625330",
@@ -6625,6 +11664,31 @@
     "S.P. Balasubrahmanyam",
     "Anupama"
    ],
+   "trackArtists": [
+    [
+     "Sujatha"
+    ],
+    [
+     "Sujatha",
+     "Malgudi Shubha",
+     "Minmini",
+     "Revathi"
+    ],
+    [
+     "Unni Menon"
+    ],
+    [
+     "Unni Menon",
+     "Sujatha"
+    ],
+    [
+     "P. Susheela"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Anupama"
+    ]
+   ],
    "trackIds": [
     "586976577",
     "586976578",
@@ -6654,6 +11718,32 @@
     "Anuradha Paudwal",
     "Lata Mangeshkar",
     "Kids"
+   ],
+   "trackArtists": [
+    [
+     "Shankar Mahadevan",
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "Udit Narayan",
+     "Kavita Krishnamurthy",
+     "Swarnalatha"
+    ],
+    [
+     "Udit Narayan",
+     "Hema Sardesai"
+    ],
+    [
+     "Sujatha"
+    ],
+    [
+     "Sonu Nigam",
+     "Anuradha Paudwal"
+    ],
+    [
+     "Lata Mangeshkar",
+     "Kids"
+    ]
    ],
    "trackIds": [
     "1126859340",
@@ -6689,6 +11779,39 @@
     "Javed Ali",
     "Kirti Sagathia",
     "Pooja AV"
+   ],
+   "trackArtists": [
+    [
+     "Jaswinder Singh",
+     "Shiraz Uppal"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Sukhwinder Singh",
+     "KMMC Sufi Ensemble"
+    ],
+    [
+     "Madhushree",
+     "Chinmayi Sripada",
+     "Vaishali",
+     "Aanchal Sethi"
+    ],
+    [
+     "Rashid Ali",
+     "Neeti Mohan"
+    ],
+    [
+     "Rabbi"
+    ],
+    [],
+    [],
+    [
+     "Javed Ali",
+     "Kirti Sagathia",
+     "Pooja AV"
+    ]
    ],
    "trackIds": [
     "656015921",
@@ -6727,6 +11850,31 @@
     "Sapna Awasthi",
     "Kunal Ganjawala"
    ],
+   "trackArtists": [
+    [
+     "Vijay Prakash",
+     "Mustafa Kutoane"
+    ],
+    [
+     "Karthik"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Am'nico"
+    ],
+    [
+     "Rekha Bhardwaj",
+     "Javed Ali"
+    ],
+    [
+     "Reena Bhardwaj"
+    ],
+    [
+     "Ila Arun",
+     "Sapna Awasthi",
+     "Kunal Ganjawala"
+    ]
+   ],
    "trackIds": [
     "1129369654",
     "1129369659",
@@ -6763,6 +11911,48 @@
     "Chinnaponnu",
     "Sangeetha",
     "The Chennai Strings Orchestra"
+   ],
+   "trackArtists": [
+    [
+     "Vijay Prakash",
+     "Mustafa Kutoane",
+     "Keerthi Sagathia"
+    ],
+    [
+     "Karthik"
+    ],
+    [
+     "Benny Dayal"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Anuradha Sriram"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Benny Dayal",
+     "Bhagyaraj",
+     "Tanvi Shah",
+     "A. R. Raihanah"
+    ],
+    [
+     "Jali Fily Cissokho"
+    ],
+    [
+     "Bruno Coon"
+    ],
+    [
+     "Seenu"
+    ],
+    [
+     "Chinnaponnu",
+     "Sangeetha"
+    ],
+    [
+     "The Chennai Strings Orchestra"
+    ]
    ],
    "trackIds": [
     "400323692",
@@ -6801,6 +11991,26 @@
     "ADK",
     "Ganavya Doraiswamy"
    ],
+   "trackArtists": [
+    [
+     "Dhanush"
+    ],
+    [
+     "Shweta Mohan",
+     "Gana Kadhar",
+     "Santhosh Narayanan"
+    ],
+    [
+     "Arivu"
+    ],
+    [
+     "ADK"
+    ],
+    [
+     "Ganavya Doraiswamy",
+     "Dhanush"
+    ]
+   ],
    "trackIds": [
     "1755895075",
     "1755895086",
@@ -6828,6 +12038,29 @@
     "Arivu",
     "Ganavya Doraiswamy",
     "Kalpradah"
+   ],
+   "trackArtists": [
+    [
+     "Hemachandra",
+     "Sarath Santosh",
+     "Chandrabose"
+    ],
+    [
+     "Vijay Prakash",
+     "Haripriya",
+     "Ramajogayya Sastry"
+    ],
+    [
+     "Arivu",
+     "Rakendu Mouli"
+    ],
+    [
+     "Rakendu Mouli"
+    ],
+    [
+     "Ganavya Doraiswamy",
+     "Kalpradah"
+    ]
    ],
    "trackIds": [
     "1758383607",
@@ -6860,6 +12093,40 @@
     "Rangan",
     "Kavitha Paudwal",
     "Sukhvindera Singh"
+   ],
+   "trackArtists": [
+    [
+     "P. Unnikrishnan",
+     "Udit Narayan",
+     "Harini"
+    ],
+    [
+     "Hariharan",
+     "Sujatha"
+    ],
+    [
+     "Sangeetha"
+    ],
+    [
+     "K. J. Yesudas",
+     "Sadhana Sargam"
+    ],
+    [
+     "Anupama",
+     "Swarna Latha"
+    ],
+    [
+     "Rangan"
+    ],
+    [
+     "Kavitha Paudwal",
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sukhvindera Singh",
+     "Swarna Latha"
+    ]
    ],
    "trackIds": [
     "1383240865",
@@ -6898,6 +12165,30 @@
     "Vaishali Samant",
     "Rakshita Suresh",
     "Antra Nandy"
+   ],
+   "trackArtists": [
+    [
+     "Shreya Ghoshal",
+     "Arijit Singh",
+     "Kumar Vishwas"
+    ],
+    [
+     "Vishal Dadlani",
+     "Kumar Vishwas"
+    ],
+    [
+     "A.R. Ameen",
+     "Vaishali Samant",
+     "Rakshita Suresh",
+     "Antra Nandy",
+     "Kumar Vishwas"
+    ],
+    [
+     "Hans Zimmer"
+    ],
+    [
+     "Hans Zimmer"
+    ]
    ],
    "trackIds": [
     "6825357150",
@@ -7030,6 +12321,7 @@
   },
   "https://music.apple.com/in/album/ramayana-the-introduction-theme-single/1824259377": {
    "artists": [],
+   "trackArtists": [],
    "trackIds": [],
    "tracks": []
   },
@@ -7070,6 +12362,44 @@
     "Lata Mangeshkar",
     "Aamir Khan"
    ],
+   "trackArtists": [
+    [
+     "Harshdeep Kaur"
+    ],
+    [
+     "Daler Mehndi",
+     "K.S. Chithra"
+    ],
+    [
+     "Naresh Iyer",
+     "Mohammed Aslam"
+    ],
+    [
+     "Madhushree",
+     "Naresh Iyer"
+    ],
+    [
+     "Nacim",
+     "Mohammed Aslam"
+    ],
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Blaaze",
+     "Naresh Iyer",
+     "Mohammed Aslam"
+    ],
+    [
+     "Lata Mangeshkar"
+    ],
+    [
+     "Aamir Khan"
+    ],
+    [
+     "Naresh Iyer"
+    ]
+   ],
    "trackIds": [
     "316981879",
     "316981880",
@@ -7107,6 +12437,38 @@
     "Aditya Narayan",
     "Chitra"
    ],
+   "trackArtists": [
+    [
+     "Hariharan",
+     "Swarnalatha"
+    ],
+    [
+     "Udit Narayan"
+    ],
+    [
+     "Shwetha Shetty"
+    ],
+    [
+     "Suresh Wadkar",
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "Asha Bhosle",
+     "Aditya Narayan"
+    ],
+    [],
+    [
+     "Asha Bhosle"
+    ],
+    [
+     "Udit Narayan",
+     "Chitra"
+    ],
+    [
+     "Hariharan",
+     "Swarnalatha"
+    ]
+   ],
    "trackIds": [
     "1550793662",
     "1550793663",
@@ -7138,6 +12500,31 @@
     "Mano",
     "Kavita Krishnamurthy",
     "Swarnalatha"
+   ],
+   "trackArtists": [
+    [
+     "Annupamaa"
+    ],
+    [
+     "Annupamaa"
+    ],
+    [
+     "Mano"
+    ],
+    [
+     "Hariharan",
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "S. Janaki"
+    ],
+    [
+     "Hariharan",
+     "Swarnalatha"
+    ],
+    [
+     "S. Janaki"
+    ]
    ],
    "trackIds": [
     "1394545950",
@@ -7191,6 +12578,25 @@
     "Vasundhara Das",
     "Udit Narayan"
    ],
+   "trackArtists": [
+    [
+     "Unni Menon"
+    ],
+    [
+     "P. Unnikrishnan",
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "Shankar Mahadevan"
+    ],
+    [
+     "Sadhana Sargam"
+    ],
+    [
+     "Vasundhara Das",
+     "Udit Narayan"
+    ]
+   ],
    "trackIds": [
     "1391654607",
     "1391654609",
@@ -7225,6 +12631,40 @@
     "Madhushree",
     "Srinivas D.",
     "Khatija Rahman"
+   ],
+   "trackArtists": [
+    [
+     "Suzanne",
+     "Kash n' Krissy"
+    ],
+    [
+     "Mohit Chauhan",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Pradeep Vijay",
+     "Pravin Mani",
+     "Rags"
+    ],
+    [
+     "Hariharan",
+     "Sadhana Sargam",
+     "Benny Dayal"
+    ],
+    [
+     "Javed Ali",
+     "Chinmayi Sripada",
+     "Clinton Cerejo"
+    ],
+    [
+     "Rags",
+     "Yogi B",
+     "Madhushree"
+    ],
+    [
+     "Srinivas D.",
+     "Khatija Rahman"
+    ]
    ],
    "trackIds": [
     "1127720963",
@@ -7267,6 +12707,42 @@
     "Swetha Mohan",
     "Tanvi Shah"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "Srinivas D.",
+     "Khatija Rahman"
+    ],
+    [
+     "Vijay Prakash",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Suzanne",
+     "Kash n' Krissy"
+    ],
+    [
+     "Pradeep Vijay",
+     "Pravin Mani",
+     "Yogi B"
+    ],
+    [
+     "Hariharan",
+     "Sadhana Sargam",
+     "Benny Dayal",
+     "Naresh Iyer"
+    ],
+    [
+     "Javed Ali",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Yogi B",
+     "Kirthi Sagathia",
+     "Swetha Mohan",
+     "Tanvi Shah"
+    ]
+   ],
    "trackIds": [
     "1241865622",
     "1241865626",
@@ -7296,6 +12772,50 @@
     "Kavita Subrahmanyam",
     "Suzanne D'Mello",
     "Ranbir Kapoor"
+   ],
+   "trackArtists": [
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Harshdeep Kaur"
+    ],
+    [
+     "Javed Ali",
+     "Mohit Chauhan"
+    ],
+    [
+     "Mohit Chauhan",
+     "Karthik"
+    ],
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Mohit Chauhan",
+     "Alma Ferovic"
+    ],
+    [],
+    [
+     "Kavita Subrahmanyam"
+    ],
+    [],
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Mohit Chauhan",
+     "Suzanne D'Mello"
+    ],
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Ranbir Kapoor"
+    ]
    ],
    "trackIds": [
     "1123241858",
@@ -7350,6 +12870,28 @@
     "Biju Narayanan",
     "G. Venugopal"
    ],
+   "trackArtists": [
+    [
+     "Unni Menon",
+     "Sujatha"
+    ],
+    [
+     "K.S. Chithra"
+    ],
+    [
+     "Biju Narayanan"
+    ],
+    [
+     "Unni Menon",
+     "Sujatha"
+    ],
+    [
+     "G. Venugopal"
+    ],
+    [
+     "K.S. Chithra"
+    ]
+   ],
    "trackIds": [
     "586988773",
     "586988827",
@@ -7376,6 +12918,32 @@
     "K.S. Chithra",
     "Anupama Deshpande",
     "Ravindra Sathe"
+   ],
+   "trackArtists": [
+    [
+     "Uttara Kelkar"
+    ],
+    [
+     "Sudesh Bhosle",
+     "Shweta Shetty"
+    ],
+    [
+     "Suresh Wadkar",
+     "K.S. Chithra"
+    ],
+    [
+     "Suresh Wadkar",
+     "Anupama Deshpande"
+    ],
+    [
+     "Suresh Wadkar"
+    ],
+    [
+     "Uttara Kelkar"
+    ],
+    [
+     "Ravindra Sathe"
+    ]
    ],
    "trackIds": [
     "586984145",
@@ -7404,6 +12972,29 @@
     "CHITRA",
     "Mano"
    ],
+   "trackArtists": [
+    [
+     "Minmini"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "CHITRA"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sujatha"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sujatha"
+    ],
+    [
+     "Minmini"
+    ],
+    [
+     "Mano"
+    ]
+   ],
    "trackIds": [
     "1837669840",
     "1837669843",
@@ -7430,6 +13021,29 @@
     "Unni Menon",
     "Hariharan"
    ],
+   "trackArtists": [
+    [
+     "Minmini"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "CHITRA"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sujatha"
+    ],
+    [
+     "Unni Menon",
+     "Sujatha"
+    ],
+    [
+     "Hariharan"
+    ],
+    [
+     "Minmini"
+    ]
+   ],
    "trackIds": [
     "1842069593",
     "1842069595",
@@ -7455,6 +13069,51 @@
     "Hariharan",
     "Baba Sehgal",
     "Shweta Shetty"
+   ],
+   "trackArtists": [
+    [
+     "Minmini"
+    ],
+    [
+     "Baba Sehgal",
+     "Shweta Shetty"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "Hariharan",
+     "K.S. Chithra"
+    ],
+    [
+     "Minmini"
+    ],
+    [
+     "Hariharan"
+    ],
+    [
+     "Minmini"
+    ],
+    [
+     "Baba Sehgal",
+     "Shweta Shetty"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "Hariharan"
+    ]
    ],
    "trackIds": [
     "587001059",
@@ -7497,6 +13156,28 @@
     "Vijay Prakash",
     "Sid Sriram"
    ],
+   "trackArtists": [
+    [
+     "Aditya Rao",
+     "ADK",
+     "Sri Rascol"
+    ],
+    [
+     "Haricharan",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Sathya Prakash",
+     "Shashaa Tirupati"
+    ],
+    [
+     "Vijay Prakash"
+    ],
+    [
+     "Sid Sriram",
+     "ADK"
+    ]
+   ],
    "trackIds": [
     "1123522398",
     "1123522410",
@@ -7532,6 +13213,46 @@
     "Asha Bhosle",
     "Karthik"
    ],
+   "trackArtists": [
+    [
+     "Sonu Nigam"
+    ],
+    [
+     "Mahalaxmi",
+     "Richa Sharma",
+     "Shoma",
+     "Vaishali"
+    ],
+    [
+     "Adnan Sami"
+    ],
+    [
+     "Murtuza",
+     "Qadir",
+     "Sadhana Sargam"
+    ],
+    [
+     "KK",
+     "Kunal Ganjawala",
+     "Shaan",
+     "Pravin Mani"
+    ],
+    [],
+    [
+     "Madhushree",
+     "Sadhana Sargam"
+    ],
+    [
+     "KK",
+     "Srinivas",
+     "Shaan",
+     "Kunal Ganjawala"
+    ],
+    [
+     "Asha Bhosle",
+     "Karthik"
+    ]
+   ],
    "trackIds": [
     "673594503",
     "673594504",
@@ -7560,6 +13281,16 @@
     "Sukhwinder Singh",
     "A.R. Ameen",
     "Anjali Gaikwad"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "A.R. Ameen",
+     "Anjali Gaikwad"
+    ]
    ],
    "trackIds": [
     "1237594376",
@@ -7590,6 +13321,38 @@
     "Vaishali",
     "Subha",
     "Richa Sharma"
+   ],
+   "trackArtists": [
+    [
+     "Naveen",
+     "S.P. Charan",
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "Srinivas"
+    ],
+    [
+     "Kalyani Menon",
+     "Harini",
+     "Kalpana"
+    ],
+    [
+     "Swarnalatha"
+    ],
+    [
+     "Hariharan",
+     "Clinton"
+    ],
+    [
+     "S. Janaki",
+     "Shankar Mahadevan"
+    ],
+    [
+     "Sujatha",
+     "Vaishali",
+     "Subha",
+     "Richa Sharma"
+    ]
    ],
    "trackIds": [
     "1329150079",
@@ -7624,6 +13387,33 @@
     "Naresh Iyer",
     "Reena Bhardwaj"
    ],
+   "trackArtists": [
+    [
+     "Benny Dayal",
+     "Blaaze",
+     "Javed Ali",
+     "Viviane Chaix"
+    ],
+    [
+     "Madhushree",
+     "Henry"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Indai Haza"
+    ],
+    [
+     "Benny Dayal",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Krish",
+     "Naresh Iyer"
+    ],
+    [
+     "Reena Bhardwaj"
+    ]
+   ],
    "trackIds": [
     "303019305",
     "303019313",
@@ -7643,6 +13433,20 @@
   },
   "https://music.apple.com/in/album/sangamam-original-soundtrack/1720720094": {
    "artists": [],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "trackIds": [
     "1720720309",
     "1720720311",
@@ -7686,6 +13490,31 @@
     "Nakash Aziz",
     "Nikhita Gandhi"
    ],
+   "trackArtists": [
+    [
+     "Sonu Nigam",
+     "Sunidhi Chauhan"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Shashwat Singh",
+     "Poorvi Koutish"
+    ],
+    [
+     "Papon",
+     "Ranbir Kapoor",
+     "Supriya Pathak"
+    ],
+    [
+     "Nakash Aziz"
+    ],
+    [
+     "Nikhita Gandhi"
+    ]
+   ],
    "trackIds": [
     "1405546220",
     "1405546221",
@@ -7719,6 +13548,36 @@
     "Sadhana Sargam",
     "Abhijeet"
    ],
+   "trackArtists": [
+    [
+     "Malaysia Vasudevan",
+     "Hema Sardesai"
+    ],
+    [
+     "Anuradha Sriram"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Shubaa"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Chithra K S",
+     "Srinivas"
+    ],
+    [
+     "Kavita Paudwal",
+     "K. K"
+    ],
+    [
+     "Hariharan",
+     "Sadhana Sargam"
+    ],
+    [
+     "Abhijeet",
+     "Hema Sardesai"
+    ]
+   ],
    "trackIds": [
     "1849247532",
     "1849247687",
@@ -7750,6 +13609,27 @@
     "Nakul Abhyankar",
     "Blaaze"
    ],
+   "trackArtists": [
+    [
+     "Bamba Bakya",
+     "Vipin Aneja",
+     "Aparna Narayanan"
+    ],
+    [
+     "Srinidhi Venkatesh"
+    ],
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Sid Sriram",
+     "Jonita Gandhi"
+    ],
+    [
+     "Nakul Abhyankar",
+     "Blaaze"
+    ]
+   ],
    "trackIds": [
     "1437977154",
     "1437977155",
@@ -7777,6 +13657,28 @@
     "Nakul Abhyankar",
     "Blaaze"
    ],
+   "trackArtists": [
+    [
+     "Bamba Bakya",
+     "Vipin Aneja",
+     "Aparna Narayanan"
+    ],
+    [
+     "Sid Sriram",
+     "Srinidhi Venkatesh"
+    ],
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Sid Sriram",
+     "Jonita Gandhi"
+    ],
+    [
+     "Nakul Abhyankar",
+     "Blaaze"
+    ]
+   ],
    "trackIds": [
     "1441099636",
     "1441099637",
@@ -7803,6 +13705,30 @@
     "Bamba Bakya",
     "Anthony Daasan",
     "Bombay Jayashri"
+   ],
+   "trackArtists": [
+    [
+     "Haricharan",
+     "Arjun Chandy"
+    ],
+    [
+     "Chinmayi Sripada"
+    ],
+    [
+     "G.V. Prakash Kumar",
+     "Sathyaprakash D",
+     "Arjun Chandy"
+    ],
+    [
+     "Sriram Parthasarathy"
+    ],
+    [
+     "Bamba Bakya",
+     "Anthony Daasan"
+    ],
+    [
+     "Bombay Jayashri"
+    ]
    ],
    "trackIds": [
     "1710357539",
@@ -7832,6 +13758,30 @@
     "Bamba Bakya",
     "Anthony Daasan",
     "Bombay Jayashri"
+   ],
+   "trackArtists": [
+    [
+     "Haricharan",
+     "Arjun Chandy"
+    ],
+    [
+     "Shashaa Tirupati"
+    ],
+    [
+     "G.V. Prakash Kumar",
+     "Sathyaprakash D",
+     "Arjun Chandy"
+    ],
+    [
+     "Sriram Parthasarathy"
+    ],
+    [
+     "Bamba Bakya",
+     "Anthony Daasan"
+    ],
+    [
+     "Bombay Jayashri"
+    ]
    ],
    "trackIds": [
     "1710358117",
@@ -7937,6 +13887,36 @@
     "Naresh Iyer",
     "Raqueeb Alam"
    ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam",
+     "A. R. Reihana",
+     "Benny"
+    ],
+    [
+     "Blaaze",
+     "Tanvi",
+     "Ravi 'Rags' Khote",
+     "Suresh Peters"
+    ],
+    [
+     "Hariharan",
+     "Madhushree"
+    ],
+    [
+     "Sayonara"
+    ],
+    [
+     "CHINMAYI",
+     "Udit Narayan"
+    ],
+    [
+     "Naresh Iyer",
+     "Blaaze",
+     "Raqueeb Alam"
+    ],
+    []
+   ],
    "trackIds": [
     "1619047420",
     "1619047421",
@@ -7971,6 +13951,37 @@
     "Blaaze",
     "Naresh",
     "Raqueeb Aalam"
+   ],
+   "trackArtists": [
+    [
+     "Javed Ali",
+     "Raihanah"
+    ],
+    [
+     "Ravi 'Rags' Khote",
+     "Tanvi",
+     "Suresh Peters"
+    ],
+    [
+     "Hariharan",
+     "Madhushree"
+    ],
+    [
+     "Udit Narayan",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Sayonara"
+    ],
+    [
+     "Blaaze",
+     "Naresh",
+     "Raqueeb Aalam"
+    ],
+    [
+     "Udit Narayan",
+     "Chinmayi Sripada"
+    ]
    ],
    "trackIds": [
     "349925106",
@@ -8011,6 +14022,42 @@
     "Vijay Yesudas",
     "Gomathi Sree"
    ],
+   "trackArtists": [
+    [
+     "Spbalasubramaniam",
+     "Raihanah",
+     "Benny",
+     "Chorus"
+    ],
+    [
+     "Rags",
+     "Tanvi",
+     "Suresh Peters",
+     "Blaaze"
+    ],
+    [
+     "Hariharan",
+     "Madhusree",
+     "Chorus"
+    ],
+    [
+     "Sayanora"
+    ],
+    [
+     "Udit Narayan",
+     "CHINMAYI"
+    ],
+    [
+     "Blaaze",
+     "Naresh Iyer",
+     "Raqueeb Alam"
+    ],
+    [
+     "Vijay Yesudas",
+     "Gomathi Sree",
+     "Chorus"
+    ]
+   ],
    "trackIds": [
     "6778657265",
     "6778657269",
@@ -8048,6 +14095,46 @@
     "Palakkad Sriram",
     "Blaaze"
    ],
+   "trackArtists": [
+    [
+     "Alka Yagnik",
+     "Ila Arun"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Tanvi Shah",
+     "Mahalakshmi Iyer",
+     "Vijay Prakash"
+    ],
+    [
+     "M.I.A."
+    ],
+    [
+     "Madhumitha"
+    ],
+    [
+     "Asad Sitar",
+     "Rashid Ali",
+     "Sanjay Joseph"
+    ],
+    [
+     "Palakkad Sriram",
+     "Madhumita"
+    ],
+    [
+     "Suzanne"
+    ],
+    [
+     "Madhumita"
+    ],
+    [
+     "Blaaze",
+     "Tanvi Shah"
+    ],
+    [
+     "Suzanne"
+    ]
+   ],
    "trackIds": [
     "1358474689",
     "1358474690",
@@ -8083,6 +14170,26 @@
     "Unni Menon",
     "Shankar Mahadevan"
    ],
+   "trackArtists": [
+    [
+     "Karthik",
+     "Chitra Sivaraman"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sujatha"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sadhana Sargam"
+    ],
+    [
+     "Unni Menon"
+    ],
+    [
+     "Shankar Mahadevan"
+    ]
+   ],
    "trackIds": [
     "1409775279",
     "1409775458",
@@ -8107,6 +14214,28 @@
     "Anupama",
     "Sujatha",
     "Janaki"
+   ],
+   "trackArtists": [
+    [
+     "Suresh Peters",
+     "Anupama"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "Mano",
+     "Sujatha"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Janaki"
+    ],
+    [
+     "Mano",
+     "K.S. Chithra"
+    ]
    ],
    "trackIds": [
     "586966299",
@@ -8135,6 +14264,34 @@
     "Sujatha",
     "S. Janaki"
    ],
+   "trackArtists": [
+    [
+     "Vairamuthu",
+     "Swarnalatha",
+     "Anupama",
+     "Suresh Peters"
+    ],
+    [
+     "Vairamuthu",
+     "S.P. Balasubrahmanyam",
+     "K.S. Chithra"
+    ],
+    [
+     "Vairamuthu",
+     "Mano",
+     "Sujatha"
+    ],
+    [
+     "Vairamuthu",
+     "S.P. Balasubrahmanyam",
+     "S. Janaki"
+    ],
+    [
+     "Mano",
+     "Vairamuthu",
+     "K.S. Chithra"
+    ]
+   ],
    "trackIds": [
     "1854746438",
     "1854746439",
@@ -8162,6 +14319,37 @@
     "Madhushree",
     "Vijay Prakash",
     "Ashutosh Gowariker"
+   ],
+   "trackArtists": [
+    [
+     "Udit Narayan",
+     "Master Vignesh",
+     "Pooja"
+    ],
+    [
+     "Alka Yagnik"
+    ],
+    [
+     "Udit Narayan",
+     "Hariharan",
+     "Kailash Kher"
+    ],
+    [
+     "Udit Narayan",
+     "Sadhana Sargam"
+    ],
+    [],
+    [
+     "Madhushree",
+     "Vijay Prakash",
+     "Ashutosh Gowariker"
+    ],
+    [
+     "Alka Yagnik",
+     "Udit Narayan"
+    ],
+    [],
+    []
    ],
    "trackIds": [
     "1120951283",
@@ -8201,6 +14389,51 @@
     "Shoma",
     "Hariharan",
     "Udit Narayan"
+   ],
+   "trackArtists": [
+    [],
+    [
+     "Anuradha Sriram",
+     "Sujatha",
+     "Sonu Nigam"
+    ],
+    [
+     "Kavita Krishnamurthy",
+     "Sukhwinder Singh"
+    ],
+    [
+     "Asha Bhosle",
+     "Richa Sharma",
+     "Aditya Narayan"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Alka Yagnik"
+    ],
+    [
+     "Madhu Vaishali",
+     "Shoma"
+    ],
+    [
+     "Hariharan",
+     "Sukhwinder Singh"
+    ],
+    [
+     "Richa Sharma",
+     "Sukhwinder Singh"
+    ],
+    [],
+    [
+     "Sukhwinder Singh",
+     "Alka Yagnik"
+    ],
+    [
+     "Alka Yagnik",
+     "Udit Narayan"
+    ],
+    [
+     "Sukhwinder Singh"
+    ]
    ],
    "trackIds": [
     "1536519639",
@@ -8260,6 +14493,42 @@
     "Sree Ram",
     "Kalpana"
    ],
+   "trackArtists": [
+    [
+     "Febi",
+     "Ganga"
+    ],
+    [
+     "Manoj",
+     "Arunthathi"
+    ],
+    [
+     "Kirshna Raj",
+     "Arunthathi"
+    ],
+    [
+     "Sree kumar",
+     "K.S. Chithra"
+    ],
+    [
+     "Febi",
+     "Ganga"
+    ],
+    [
+     "P. Unnikrishnan",
+     "Swarnalatha"
+    ],
+    [
+     "T.K.Kala"
+    ],
+    [
+     "Srinivas"
+    ],
+    [
+     "Sree Ram",
+     "Kalpana"
+    ]
+   ],
    "trackIds": [
     "686306896",
     "686306931",
@@ -8298,6 +14567,39 @@
     "Alma Ferovic",
     "Arjun Chandy"
    ],
+   "trackArtists": [
+    [
+     "Mohit Chauhan"
+    ],
+    [
+     "Mika Singh"
+    ],
+    [
+     "Alka Yagnik",
+     "Arijit Singh"
+    ],
+    [
+     "Arijit Singh",
+     "Shashwat Singh"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Haricharan",
+     "Haripriya"
+    ],
+    [
+     "Lucky Ali"
+    ],
+    [],
+    [
+     "Shashwat Singh",
+     "Pravin Mani"
+    ],
+    [
+     "Alma Ferovic",
+     "Arjun Chandy"
+    ]
+   ],
    "trackIds": [
     "1071074554",
     "1071074555",
@@ -8331,6 +14633,31 @@
     "Mathangi",
     "Vijaya"
    ],
+   "trackArtists": [
+    [
+     "Shaan"
+    ],
+    [
+     "Asha Bhosle",
+     "Sukhwinder Singh"
+    ],
+    [
+     "Sujata Bhattacharya"
+    ],
+    [
+     "Sujata Bhattacharya"
+    ],
+    [
+     "Sujata Bhattacharya"
+    ],
+    [
+     "Anupama",
+     "Mathangi"
+    ],
+    [
+     "Vijaya"
+    ]
+   ],
    "trackIds": [
     "1139211833",
     "1139211838",
@@ -8358,6 +14685,37 @@
     "Andrea Jeremiah",
     "Harihara Sudhan",
     "Mukesh"
+   ],
+   "trackArtists": [
+    [
+     "D. Imman",
+     "Shreya Ghoshal"
+    ],
+    [
+     "D. Imman",
+     "Krishnaraj"
+    ],
+    [
+     "D. Imman",
+     "Andrea Jeremiah"
+    ],
+    [
+     "D. Imman",
+     "Harihara Sudhan"
+    ],
+    [
+     "D. Imman",
+     "Mukesh"
+    ],
+    [
+     "D. Imman"
+    ],
+    [
+     "D. Imman"
+    ],
+    [
+     "D. Imman"
+    ]
    ],
    "trackIds": [
     "848910976",
@@ -8396,6 +14754,46 @@
     "Shankar Mahadevan",
     "Dhanush",
     "Amina Rafiq"
+   ],
+   "trackArtists": [
+    [
+     "Adithya RK",
+     "Mashook Rahman"
+    ],
+    [
+     "A.R. Ameen",
+     "Jonita Gandhi",
+     "Mashook Rahman"
+    ],
+    [
+     "Soubhagya Mohapatra",
+     "Snehan"
+    ],
+    [
+     "Mashook Rahman"
+    ],
+    [
+     "Khatija Rahman",
+     "Mashook Rahman"
+    ],
+    [
+     "Haricharan",
+     "Pa Vijay"
+    ],
+    [
+     "Palakad Sriram",
+     "Vivek"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Dhanush"
+    ],
+    [
+     "Khatija Rahman",
+     "Amina Rafiq",
+     "Adithya RK",
+     "Pa Vijay"
+    ]
    ],
    "trackIds": [
     "1857920883",
@@ -8438,6 +14836,47 @@
     "Guru Priya",
     "Amina Rafiq"
    ],
+   "trackArtists": [
+    [
+     "Nitesh Aher",
+     "Kalpradha Rajitha"
+    ],
+    [
+     "Nitesh Aher",
+     "Sanjana Kalmanje",
+     "Samrat"
+    ],
+    [
+     "Suryansh",
+     "Samrat"
+    ],
+    [
+     "Sarthak Kalyani",
+     "Samrat"
+    ],
+    [
+     "Khatija Rahman",
+     "Samrat"
+    ],
+    [
+     "Anurag Kulkarni",
+     "Samrat"
+    ],
+    [
+     "Sarath Santosh",
+     "Samrat"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Dhanush"
+    ],
+    [
+     "Adithya RK",
+     "Pa Vijay",
+     "Guru Priya",
+     "Amina Rafiq"
+    ]
+   ],
    "trackIds": [
     "1857920139",
     "1857920140",
@@ -8474,6 +14913,44 @@
     "Shankar Mahadevan",
     "Dhanush"
    ],
+   "trackArtists": [
+    [
+     "Arijit Singh",
+     "Irshad Kamil"
+    ],
+    [
+     "Nitesh Aher",
+     "Jonita Gandhi",
+     "Irshad Kamil"
+    ],
+    [
+     "Faheem Abdullah",
+     "Irshad Kamil"
+    ],
+    [
+     "Irshad Kamil"
+    ],
+    [
+     "Shilpa Rao",
+     "Irshad Kamil"
+    ],
+    [
+     "Darshan Raval",
+     "Irshad Kamil"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Irshad Kamil"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Dhanush"
+    ],
+    [
+     "Shilpa Rao",
+     "Irshad Kamil"
+    ]
+   ],
    "trackIds": [
     "1852500177",
     "1852500178",
@@ -8508,6 +14985,36 @@
     "Alisha Chinai",
     "Shankar Mahadevan"
    ],
+   "trackArtists": [
+    [
+     "Hema Sardesai"
+    ],
+    [
+     "Surjo Bhattacharya"
+    ],
+    [
+     "Asha Bhosle"
+    ],
+    [
+     "Asha Bhosle"
+    ],
+    [
+     "Roop Kumar Rathod"
+    ],
+    [
+     "Hema Sardesai"
+    ],
+    [
+     "Sujata Trivedi"
+    ],
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Alisha Chinai",
+     "Shankar Mahadevan"
+    ]
+   ],
    "trackIds": [
     "1282436994",
     "1282437020",
@@ -8533,6 +15040,13 @@
   },
   "https://music.apple.com/in/album/the-beloved/1741012990": {
    "artists": [],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "trackIds": [
     "1741013377",
     "1741013600",
@@ -8550,6 +15064,18 @@
   },
   "https://music.apple.com/in/album/the-fakir-of-venice/1779340115": {
    "artists": [],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "trackIds": [
     "1779340116",
     "1779340117",
@@ -8613,6 +15139,25 @@
     "Raja Hasan",
     "Faiz Mustafa"
    ],
+   "trackArtists": [
+    [
+     "Jithin Raj"
+    ],
+    [
+     "Vijay Yesudas",
+     "Chinmayi Sripada"
+    ],
+    [
+     "Navin Chander"
+    ],
+    [
+     "Sanaa Moussa"
+    ],
+    [
+     "Raja Hasan",
+     "Faiz Mustafa"
+    ]
+   ],
    "trackIds": [
     "1736566915",
     "1736566933",
@@ -8638,6 +15183,26 @@
     "Sanaa Moussa",
     "Raja Hasan",
     "Fiaz Mustafa"
+   ],
+   "trackArtists": [
+    [
+     "Vijay Yesudas",
+     "Chinmayi Sripada",
+     "Rakshita Suresh"
+    ],
+    [
+     "Jithin Raj"
+    ],
+    [
+     "Navin Chander"
+    ],
+    [
+     "Sanaa Moussa"
+    ],
+    [
+     "Raja Hasan",
+     "Fiaz Mustafa"
+    ]
    ],
    "trackIds": [
     "1737015193",
@@ -8708,6 +15273,44 @@
     "Karthik",
     "Raquib"
    ],
+   "trackArtists": [
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Alka Yagnik",
+     "Udit Narayan"
+    ],
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Alka Yagnik",
+     "Udit Narayan"
+    ],
+    [
+     "Sonu Nigam",
+     "Manmohan Waris"
+    ],
+    [
+     "Sukhwinder Singh"
+    ],
+    [
+     "Sonu Nigam"
+    ],
+    [
+     "Sonu Nigam",
+     "Hariharan"
+    ],
+    [
+     "Karthik",
+     "Raquib",
+     "Sukhwinder Singh"
+    ]
+   ],
    "trackIds": [
     "1536512189",
     "1536512191",
@@ -8740,6 +15343,20 @@
     "Pooja AV",
     "Chinmayi Sripada",
     "Sarthak Kalyani"
+   ],
+   "trackArtists": [
+    [
+     "Sam Vishal",
+     "Rakshita Suresh"
+    ],
+    [],
+    [
+     "Pooja AV"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Sarthak Kalyani"
+    ]
    ],
    "trackIds": [
     "1645358178",
@@ -8830,6 +15447,29 @@
     "Unni Menon",
     "Carolene"
    ],
+   "trackArtists": [
+    [
+     "Mano"
+    ],
+    [
+     "Shahul Hameed"
+    ],
+    [
+     "Anupama"
+    ],
+    [
+     "Unni Menon",
+     "Mano",
+     "K.S. Chithra"
+    ],
+    [
+     "Mano",
+     "K.S. Chithra"
+    ],
+    [
+     "Carolene"
+    ]
+   ],
    "trackIds": [
     "586962313",
     "586962314",
@@ -8866,6 +15506,50 @@
     "Rakshita Suresh",
     "Thoughtsfornow",
     "Vijay Yesudas"
+   ],
+   "trackArtists": [
+    [
+     "Mangli",
+     "Srikrishna",
+     "Aashima Mahajan",
+     "Vaishali Samant",
+     "Anantha Sriram"
+    ],
+    [
+     "Alexandra Joy",
+     "Shuba",
+     "Nakul Abhyankar",
+     "Anantha Sriram"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Anantha Sriram"
+    ],
+    [
+     "Alexandra Joy",
+     "A.R. Ameen",
+     "Anantha Sriram",
+     "Prashanth Venkat"
+    ],
+    [
+     "Charulatha Mani",
+     "Anantha Sriram"
+    ],
+    [
+     "Adithya RK",
+     "Rakendu Mouli"
+    ],
+    [
+     "Rakshita Suresh",
+     "Anantha Sriram"
+    ],
+    [
+     "Thoughtsfornow"
+    ],
+    [
+     "Vijay Yesudas",
+     "Anantha Sriram"
+    ]
    ],
    "trackIds": [
     "1816659056",
@@ -8911,6 +15595,51 @@
     "Thoughtsfornow",
     "Chinmayi Sripada"
    ],
+   "trackArtists": [
+    [
+     "Vaishali Samant",
+     "Shakthisree Gopalan",
+     "Adithya RK",
+     "Kamal Haasan"
+    ],
+    [
+     "Alexandra Joy",
+     "Shuba",
+     "Sarath Santosh",
+     "Siva Ananth"
+    ],
+    [
+     "Dhee",
+     "Siva Ananth"
+    ],
+    [
+     "Shruti Haasan",
+     "A.R. Ameen",
+     "Karthik Netha",
+     "Prashanth Venkat"
+    ],
+    [
+     "Charulatha Mani",
+     "Karthik Netha"
+    ],
+    [
+     "Paal Dabba"
+    ],
+    [
+     "Rakshita Suresh",
+     "Siva Ananth"
+    ],
+    [
+     "Thoughtsfornow"
+    ],
+    [
+     "Karthik Netha"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Siva Ananth"
+    ]
+   ],
    "trackIds": [
     "1819866716",
     "1819866721",
@@ -8952,6 +15681,29 @@
     "Nabarun Ghosh",
     "K.S. Chithra",
     "P. Susheela"
+   ],
+   "trackArtists": [
+    [
+     "Sujata"
+    ],
+    [
+     "Nabarun Ghosh",
+     "Sujata"
+    ],
+    [
+     "K.S. Chithra",
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "P. Susheela",
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam"
+    ]
    ],
    "trackIds": [
     "1849244936",
@@ -9006,6 +15758,27 @@
     "S.P. Balasubrahmanyam",
     "S. Janaki"
    ],
+   "trackArtists": [
+    [
+     "Hariharan"
+    ],
+    [
+     "Hariharan",
+     "Sadhana Sargam"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Karthik"
+    ],
+    [
+     "Shankar Mahadevan",
+     "Gopika Poornima"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "S. Janaki"
+    ]
+   ],
    "trackIds": [
     "1346817498",
     "1346817499",
@@ -9030,6 +15803,28 @@
     "Iykki Berry",
     "Benny Dayal",
     "Nomi Gene"
+   ],
+   "trackArtists": [
+    [
+     "Kumaar"
+    ],
+    [
+     "Sunidhi Chauhan",
+     "Amitabh Bhattacharya"
+    ],
+    [
+     "Kumaar",
+     "Mallika Barot",
+     "Iykki Berry"
+    ],
+    [
+     "Kumaar",
+     "Benny Dayal"
+    ],
+    [
+     "Kumaar",
+     "Nomi Gene"
+    ]
    ],
    "trackIds": [
     "1838731415",
@@ -9062,6 +15857,12 @@
     "Shankar Mahadevan",
     "A.M. Ratnam"
    ],
+   "trackArtists": [
+    [
+     "Shankar Mahadevan",
+     "A.M. Ratnam"
+    ]
+   ],
    "trackIds": [
     "1783380402"
    ],
@@ -9071,6 +15872,13 @@
   },
   "https://music.apple.com/in/album/uyire-instrumental-original-motion-picture-soundtrack/1533352262": {
    "artists": [],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "trackIds": [
     "1533352264",
     "1533352716",
@@ -9097,6 +15905,30 @@
     "Febi",
     "Hariharan",
     "Sukhwinder Singh"
+   ],
+   "trackArtists": [
+    [
+     "Srinivas",
+     "Sujatha"
+    ],
+    [
+     "S. Janaki"
+    ],
+    [
+     "Unni Menon",
+     "Swarnalatha"
+    ],
+    [
+     "Febi"
+    ],
+    [
+     "Hariharan",
+     "Subha"
+    ],
+    [
+     "Sukhwinder Singh",
+     "Subha"
+    ]
    ],
    "trackIds": [
     "1491710689",
@@ -9127,6 +15959,38 @@
     "Sujatha",
     "Swarnalatha"
    ],
+   "trackArtists": [
+    [
+     "Vaali",
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "Kathir",
+     "Shahul Hameed",
+     "G.V. Prakash Kumar",
+     "Sujatha"
+    ],
+    [
+     "Vaali",
+     "K.S. Chithra",
+     "G.V. Prakash Kumar"
+    ],
+    [
+     "Vaali",
+     "K.S. Chithra",
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "Vaali",
+     "K. J. Yesudas",
+     "K.S. Chithra"
+    ],
+    [
+     "Vaali",
+     "K. J. Yesudas",
+     "Swarnalatha"
+    ]
+   ],
    "trackIds": [
     "1872929443",
     "1872929444",
@@ -9146,6 +16010,7 @@
   },
   "https://music.apple.com/in/album/vaishnav-jan-to-from-gandhi-godse-ek-yudh-single/1735117868": {
    "artists": [],
+   "trackArtists": [],
    "trackIds": [],
    "tracks": []
   },
@@ -9182,6 +16047,26 @@
     "Jayachandran",
     "Minmini"
    ],
+   "trackArtists": [
+    [
+     "Shaghulhameeth"
+    ],
+    [
+     "Malkudi Subha",
+     "Swarnalatha"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Vani Jairam"
+    ],
+    [
+     "Swarnalatha"
+    ],
+    [
+     "Jayachandran",
+     "Minmini"
+    ]
+   ],
    "trackIds": [
     "1705026197",
     "1705026199",
@@ -9205,6 +16090,21 @@
     "Sarthak Kalyani",
     "Madhushree"
    ],
+   "trackArtists": [
+    [],
+    [
+     "Silambarasan TR",
+     "Rakshita Suresh"
+    ],
+    [],
+    [
+     "Shreya Ghoshal",
+     "Sarthak Kalyani"
+    ],
+    [
+     "Madhushree"
+    ]
+   ],
    "trackIds": [
     "1643146593",
     "1643146604",
@@ -9222,6 +16122,21 @@
   },
   "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-score/1670414172": {
    "artists": [],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "trackIds": [
     "1670414421",
     "1670414429",
@@ -9265,6 +16180,38 @@
     "P. Unnikrishnan",
     "London Sessions Orchestra",
     "A. R. Raihanah"
+   ],
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Sadhana Sargam"
+    ],
+    [
+     "Hemachandra",
+     "Mano"
+    ],
+    [
+     "Latha Rajinikanth"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Mano"
+    ],
+    [
+     "Vikramasimha Ensemble"
+    ],
+    [
+     "P. Unnikrishnan"
+    ],
+    [
+     "London Sessions Orchestra"
+    ],
+    [
+     "A. R. Raihanah"
+    ]
    ],
    "trackIds": [
     "828945895",
@@ -9318,6 +16265,35 @@
     "Suvi Suresh",
     "Sangeetha"
    ],
+   "trackArtists": [
+    [
+     "Vijay Prakash",
+     "Keerthi Sagathia",
+     "Mustafa Kutoane"
+    ],
+    [
+     "Karthik"
+    ],
+    [
+     "Devi Sri Prasad",
+     "Benny Dayal"
+    ],
+    [
+     "Anuradha Sriram",
+     "Naresh Iyer"
+    ],
+    [
+     "Ankitha"
+    ],
+    [
+     "Bhagyaraj",
+     "Tanvi Shah",
+     "Subha",
+     "Suvi Suresh",
+     "Naresh Iyer",
+     "Sangeetha"
+    ]
+   ],
    "trackIds": [
     "372672187",
     "372672195",
@@ -9350,6 +16326,34 @@
     "Shreya Ghoshal",
     "Alphons Joseph"
    ],
+   "trackArtists": [
+    [
+     "Benny Dayal",
+     "Kalyani Menon"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Devan Ekambaram"
+    ],
+    [
+     "Karthik",
+     "Vivek Agrawal"
+    ],
+    [
+     "Vijay Prakash",
+     "Blaaze",
+     "Suzanne D'Mello"
+    ],
+    [
+     "Naresh Iyer"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Alphons Joseph"
+    ]
+   ],
    "trackIds": [
     "349285473",
     "349285474",
@@ -9371,6 +16375,7 @@
   },
   "https://music.apple.com/in/album/vishwa-vidhaata-original-motion-picture-soundtrack/1668793398": {
    "artists": [],
+   "trackArtists": [],
    "trackIds": [],
    "tracks": []
   },
@@ -9384,6 +16389,72 @@
     "Surjo Battachariya",
     "Ajay Chakraborthy",
     "Kaushiki Chakraborthy"
+   ],
+   "trackArtists": [
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Sadhana Sargam",
+     "Sukhwinder Singh"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Sadhana Sargam"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Sadhana Sargam"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Raquib Alam",
+     "Richa Sharma",
+     "Surjo Battachariya"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Ajay Chakraborthy",
+     "Kaushiki Chakraborthy"
+    ],
+    [
+     "Mychael Danna"
+    ],
+    [
+     "Mychael Danna"
+    ]
    ],
    "trackIds": [
     "1443291070",
@@ -9440,6 +16511,25 @@
     "Chinmayi Sripada",
     "Sireesha"
    ],
+   "trackArtists": [
+    [
+     "Shashaa Tirupati",
+     "Sarath Santhosh"
+    ],
+    [
+     "Revanth"
+    ],
+    [
+     "Anurag Kulkarni",
+     "Madhura Dhara Talluri"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Madhura Dhara Talluri",
+     "Sireesha"
+    ],
+    []
+   ],
    "trackIds": [
     "1484937310",
     "1484937316",
@@ -9485,6 +16575,35 @@
     "Shreya Ghoshal",
     "Alphons Joseph"
    ],
+   "trackArtists": [
+    [
+     "Benny Dayal",
+     "Kalyani Menon"
+    ],
+    [
+     "Chinmayi Sripada",
+     "Devan Ekambaram"
+    ],
+    [
+     "Karthik",
+     "Vivek Agrawal"
+    ],
+    [
+     "Vijay Prakash",
+     "Blaaze",
+     "Suzanne D'Mello"
+    ],
+    [
+     "Naresh Iyer"
+    ],
+    [
+     "Karthik",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Alphons Joseph"
+    ]
+   ],
    "trackIds": [
     "352317852",
     "352317853",
@@ -9524,6 +16643,23 @@
     "M. G. Sreekumar",
     "Malgudi Subha"
    ],
+   "trackArtists": [
+    [
+     "K. J. Yesudas",
+     "Sujatha Mohan"
+    ],
+    [
+     "K. J. Yesudas",
+     "M. G. Sreekumar"
+    ],
+    [
+     "Malgudi Subha"
+    ],
+    [
+     "K. J. Yesudas",
+     "Sujatha Mohan"
+    ]
+   ],
    "trackIds": [
     "1710358148",
     "1710358250",
@@ -9549,6 +16685,31 @@
     "Alka Yagnik",
     "Sunitha",
     "Tanvi"
+   ],
+   "trackArtists": [
+    [
+     "Karthik",
+     "Mehboob"
+    ],
+    [
+     "Sunitha Sarathy",
+     "Lucky Ali",
+     "Karthik"
+    ],
+    [
+     "Madhushree"
+    ],
+    [
+     "Shaheen"
+    ],
+    [
+     "Adnan Sami",
+     "Alka Yagnik"
+    ],
+    [
+     "Sunitha",
+     "Tanvi"
+    ]
    ],
    "trackIds": [
     "1126828778",
@@ -9586,6 +16747,46 @@
     "Javed Ali",
     "Srinivas"
    ],
+   "trackArtists": [
+    [
+     "Sonu Nigam",
+     "Roop Kumar Rathod"
+    ],
+    [
+     "Salman Khan"
+    ],
+    [
+     "Vijay Prakash"
+    ],
+    [
+     "Sonu Nigam",
+     "Alka Yagnik",
+     "Benny Dayal",
+     "Naresh Iyer"
+    ],
+    [
+     "Sonu Nigam",
+     "Srinivas Kartik",
+     "Timmy",
+     "Sunaina",
+     "Vivieanne Pocha",
+     "Tina"
+    ],
+    [
+     "Ember Blaaze"
+    ],
+    [
+     "Benny Dayal",
+     "Shreya Ghoshal"
+    ],
+    [
+     "Alka Yagnik",
+     "Javed Ali"
+    ],
+    [
+     "Srinivas"
+    ]
+   ],
    "trackIds": [
     "1544243241",
     "1544243250",
@@ -9617,6 +16818,34 @@
     "Sukhwinder Singh",
     "Udit Narayan",
     "Richa Sharma"
+   ],
+   "trackArtists": [
+    [
+     "Kavita Krishnamurthy"
+    ],
+    [
+     "Kavita Krishnamurthy",
+     "Sukhwinder Singh"
+    ],
+    [
+     "Alka Yagnik"
+    ],
+    [
+     "Lata Mangeshkar"
+    ],
+    [
+     "Udit Narayan",
+     "Alka Yagnik"
+    ],
+    [
+     "Lata Mangeshkar"
+    ],
+    [
+     "Lata Mangeshkar"
+    ],
+    [
+     "Richa Sharma"
+    ]
    ],
    "trackIds": [
     "302388547",
@@ -9652,6 +16881,23 @@
   },
   "https://music.apple.com/us/album/2-0-original-sound-track/1702863121": {
    "artists": [],
+   "trackArtists": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "trackIds": [
     "1702863382",
     "1702863392",
@@ -9738,6 +16984,24 @@
     "Sanjith Hegde",
     "Shashaa Tirupati"
    ],
+   "trackArtists": [
+    [],
+    [
+     "Hriday Gattani",
+     "Naresh Iyer"
+    ],
+    [
+     "Mohit Chauhan",
+     "Nakul Abhyankar"
+    ],
+    [
+     "A.R. Ameen"
+    ],
+    [
+     "Sanjith Hegde",
+     "Shashaa Tirupati"
+    ]
+   ],
    "trackIds": [
     "1725104231",
     "1725104236",
@@ -9783,6 +17047,32 @@
     "Shashaa Tirupati",
     "A.R. Ameen"
    ],
+   "trackArtists": [
+    [
+     "Mano"
+    ],
+    [
+     "Shreya Ghoshal"
+    ],
+    [
+     "Haricharan",
+     "K.S. Chithra"
+    ],
+    [
+     "Dhanush",
+     "Sharanya Srinivas"
+    ],
+    [
+     "Srinivas"
+    ],
+    [
+     "Yazin Nizar",
+     "Shashaa Tirupati"
+    ],
+    [
+     "A.R. Ameen"
+    ]
+   ],
    "trackIds": [
     "1600031059",
     "1600031062",
@@ -9815,6 +17105,30 @@
     "Sreekanth Hariharan",
     "Madrashe"
    ],
+   "trackArtists": [
+    [
+     "Mohammad Aslam",
+     "krithika Nelson"
+    ],
+    [
+     "Khatija Rahman",
+     "Pa. Vijay"
+    ],
+    [
+     "Amina Rafiq",
+     "Shridhar Ramesh",
+     "Pa. Vijay"
+    ],
+    [
+     "KJ Iyenar Anbugurudass",
+     "K J Ayyanar"
+    ],
+    [
+     "Sreekanth Hariharan",
+     "Khatija Rahman",
+     "Madrashe"
+    ]
+   ],
    "trackIds": [
     "1873291952",
     "1873291953",
@@ -9840,6 +17154,30 @@
     "Bharath K Rajesh",
     "Jithin Raj",
     "Khatija Rahman"
+   ],
+   "trackArtists": [
+    [
+     "Abhilash Venkitachalam",
+     "Vinayak Sasikumar"
+    ],
+    [
+     "Sruthy Sivadas",
+     "Vinayak Sasikumar"
+    ],
+    [
+     "Yadu Krishnan K",
+     "Sivaangi Krishnakumar",
+     "Vinayak Sasikumar"
+    ],
+    [
+     "Bharath K Rajesh",
+     "Vinayak Sasikumar"
+    ],
+    [
+     "Jithin Raj",
+     "Khatija Rahman",
+     "Vinayak Sasikumar"
+    ]
    ],
    "trackIds": [
     "1873292069",
@@ -9869,6 +17207,29 @@
     "Srisha Vijayasekar",
     "Poorna Chary"
    ],
+   "trackArtists": [
+    [
+     "Nivas",
+     "Ram Babu Gosala (lyricist)"
+    ],
+    [
+     "Pavithra Chari",
+     "Rakendu Mouli"
+    ],
+    [
+     "Nayansee Sharma",
+     "Shibi Srinivasan",
+     "Sri Harsha Emani"
+    ],
+    [
+     "Rakendu Mouli"
+    ],
+    [
+     "Sarath Santosh",
+     "Srisha Vijayasekar",
+     "Poorna Chary"
+    ]
+   ],
    "trackIds": [
     "1873292219",
     "1873292223",
@@ -9893,6 +17254,27 @@
     "Nakul Abhyankar",
     "Allahrakka Ameen",
     "Khatija Rahman"
+   ],
+   "trackArtists": [
+    [
+     "Narayanan Ravishankar",
+     "Amina Muhammed Rafiq",
+     "Snekan"
+    ],
+    [
+     "Nakul Abhyankar",
+     "Allahrakka Ameen",
+     "Snekan"
+    ],
+    [
+     "R. Shridhar",
+     "Snekan"
+    ],
+    [
+     "R. Shridhar",
+     "Khatija Rahman",
+     "Snekan"
+    ]
    ],
    "trackIds": [
     "1751289428",
@@ -9965,6 +17347,29 @@
     "Runaa Rizvii Shivamani",
     "Nirmika Singh"
    ],
+   "trackArtists": [
+    [
+     "Sukhwinder Singh",
+     "Kumaar"
+    ],
+    [
+     "Nakash Aziz",
+     "Antara Nandy",
+     "Kumaar"
+    ],
+    [
+     "Arivu",
+     "MC Heam"
+    ],
+    [
+     "Nanku",
+     "MC Heam"
+    ],
+    [
+     "Runaa Rizvii Shivamani",
+     "Nirmika Singh"
+    ]
+   ],
    "trackIds": [
     "1758384437",
     "1758384740",
@@ -10015,6 +17420,52 @@
     "Nee Padhamula",
     "Vasthunnaa Baba",
     "Aarathi"
+   ]
+  },
+  "https://music.apple.com/us/album/the-goat-life-aadujeevitham-original-motion-picture/1736483873": {
+   "artists": [
+    "Jithin Raj",
+    "Armaan Malik",
+    "Chinmayi Sripada",
+    "Rakshita Suresh",
+    "Navin Chander",
+    "Sanaa Moussa",
+    "Raja Hasan",
+    "Faiz Mustafa"
+   ],
+   "trackArtists": [
+    [
+     "Jithin Raj"
+    ],
+    [
+     "Armaan Malik",
+     "Chinmayi Sripada",
+     "Rakshita Suresh"
+    ],
+    [
+     "Navin Chander"
+    ],
+    [
+     "Sanaa Moussa"
+    ],
+    [
+     "Raja Hasan",
+     "Faiz Mustafa"
+    ]
+   ],
+   "trackIds": [
+    "1736483885",
+    "1736484126",
+    "1736484239",
+    "1736484246",
+    "1736484499"
+   ],
+   "tracks": [
+    "MEHARBAAN O RAHMAAN",
+    "KHATTI SI WOH IMLI",
+    "Benevolent Breeze",
+    "Badaweih (Palestinian Folk Song)",
+    "Istigfar"
    ]
   },
   "https://music.apple.com/us/album/viceroys-house-original-motion-picture-soundtrack/1210498605": {
@@ -10068,6 +17519,32 @@
     "Madhusri",
     "Shankar Mahadevan",
     "Lucky Ali"
+   ],
+   "trackArtists": [
+    [
+     "Blazee",
+     "Shaheen"
+    ],
+    [
+     "Karthik"
+    ],
+    [
+     "Sunitha Sarathy",
+     "Tanvi"
+    ],
+    [
+     "Adnan Sami",
+     "Sujatha"
+    ],
+    [
+     "Madhusri"
+    ],
+    [
+     "Sunitha Sarathy",
+     "Shankar Mahadevan",
+     "Lucky Ali",
+     "Karthik"
+    ]
    ],
    "trackIds": [
     "931702284",

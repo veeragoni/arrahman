@@ -21,21 +21,33 @@ class CreditsTests(unittest.TestCase):
         apple = "https://music.apple.com/in/album/bombay/1442492180"
         categories = [{"id": "films", "title": "Films", "subsections": [{"id": "films-main", "title": "Films", "items": [{
             "type": "film", "year": 1995, "versions": [
-                {"language": "Telugu", "title": "Bombay", "links": {"appleMusic": apple}},
+                {"language": "Telugu", "title": "Bombay", "links": {"appleMusic": apple, "spotify": "https://open.spotify.com/album/tel?si=1"}},
                 {"language": "Hindi", "title": "Bombay", "links": {"appleMusic": apple + "9"}},
+                {"language": "Malayalam", "title": "Bombay", "links": {"appleMusic": apple + "8"}},
             ],
         }]}]}]
         with tempfile.TemporaryDirectory() as temp_dir:
             path = Path(temp_dir) / "credits.json"
             path.write_text(json.dumps({"byUrl": {
-                apple: {"artists": ["Hariharan"], "tracks": ["Vurike Chilakaa"], "trackIds": ["1442492183"]},
+                apple: {"artists": ["Hariharan"], "tracks": ["Vurike Chilakaa"], "trackIds": ["1442492183"],
+                        "trackArtists": [["Hariharan"]]},
+                "https://open.spotify.com/album/tel": {
+                    "artists": ["Hariharan"], "tracks": ["Kannanule", "Vurike Chilakaa"], "trackIds": ["sp1", "sp2"],
+                },
                 apple + "9": {"artists": [], "tracks": ["Tu Hi Re"]},
+                apple + "8": {"artists": [], "tracks": ["Kehna Hi Kya"], "trackIds": ["77"]},
             }}), encoding="utf-8")
             build.apply_credits(categories, path)
-        telugu, hindi = categories[0]["subsections"][0]["items"][0]["versions"]
-        self.assertEqual(telugu["tracks"], ["Vurike Chilakaa"])
-        self.assertEqual(telugu["trackIds"], ["1442492183"])
-        self.assertEqual(telugu["trackSource"], "appleMusic")
+        telugu, hindi, malayalam = categories[0]["subsections"][0]["items"][0]["versions"]
+        # Ids without per-song singers still say which provider they are for.
+        self.assertEqual((malayalam["trackIds"], malayalam["trackSource"]), (["77"], "appleMusic"))
+        self.assertNotIn("trackArtists", malayalam)
+        # Spotify's listing leads; the same songs' Apple Music ids ride along.
+        self.assertEqual(telugu["tracks"], ["Kannanule", "Vurike Chilakaa"])
+        self.assertEqual(telugu["trackIds"], ["sp1", "sp2"])
+        self.assertEqual(telugu["trackIdsBy"], {"appleMusic": ["", "1442492183"]})
+        self.assertNotIn("trackArtists", telugu)
+        self.assertEqual(telugu["trackSource"], "spotify")
         self.assertEqual(hindi["tracks"], ["Tu Hi Re"])
         self.assertNotIn("trackIds", hindi)
 

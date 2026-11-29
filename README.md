@@ -2,7 +2,7 @@
 
 A searchable archive of A. R. Rahman's work: film scores and their dubs, albums, singles, advertisements, stage and documentary work, collaborations and video performances, with links to Spotify, Apple Music, YouTube Music and YouTube.
 
-**Live site:** <https://arrahman.space> · installable on phones as an app
+**Live site:** <https://arrahman.space> · installable on phones as an app · [Explore it as a graph](https://arrahman.space/explore.html)
 
 > Compiled from the discography database curated by Gopal Srinivasan, Mohan Bhagavathi and Dinesh Vaidya. This is a fan archive, not affiliated with A. R. Rahman or his labels.
 
@@ -123,6 +123,7 @@ Pushing to `main` rebuilds and publishes the site automatically.
 | `data/reference/` | The original PDF tables the archive started from. | Nobody |
 | `dist/` | **Build output**, not in git: `discography.json` (what the site loads) and a single-file copy of the page. | `scripts/build.py` |
 | `index.html`, `app.js` | The page and its logic. | Developers |
+| `explore.html`, `explore.js` | The Explore page: the same data as a searchable graph of albums, songs, singers, directors, years and languages. It builds its graph and search index in the browser from `dist/discography.json` on every load, so new entries appear without any extra step. | Developers |
 | `manifest.webmanifest`, `sw.js`, `icons/` | What makes the site installable and usable offline. | Developers |
 | `scripts/` | Build, validation and the weekly automation. | Developers |
 

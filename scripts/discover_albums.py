@@ -1200,12 +1200,14 @@ def build_credits(track_rows):
     """{"artists": [...], "tracks": [...], "trackIds": [...]} from
     (track name, artist text, provider track id) rows. Artists are ordered
     by how many tracks they appear on, so the principal voices of an album
-    come first. "trackIds" lines up with "tracks" one to one ("" where the
+    come first. "trackArtists" (who is on each song) and "trackIds" line up
+    with "tracks" one to one; an id is "" where the
     provider gave no id), so the site can link a song directly."""
     counts = {}
     display = {}
     tracks = []
     track_ids = []
+    track_artists = []
     seen_tracks = set()
     for position, (track_name, artist_text, track_id) in enumerate(track_rows):
         name = clean_track_name(track_name)
@@ -1216,6 +1218,7 @@ def build_credits(track_rows):
             seen_tracks.add(key)
             tracks.append(name)
             track_ids.append(str(track_id or ""))
+            track_artists.append(split_artist_names(artist_text))
         for artist in split_artist_names(artist_text):
             artist_key = slugify(artist)
             if not artist_key:
@@ -1228,6 +1231,7 @@ def build_credits(track_rows):
         "artists": [display[key] for key in ordered[:CREDITS_MAX_ARTISTS]],
         "tracks": tracks[:CREDITS_MAX_TRACKS],
         "trackIds": track_ids[:CREDITS_MAX_TRACKS],
+        "trackArtists": track_artists[:CREDITS_MAX_TRACKS],
     }
 
 
@@ -1267,9 +1271,9 @@ def save_credits_cache(cache, path=CREDITS_PATH):
 def backfill_credits(spotify, itunes, limit=0, dry_run=False, path=CREDITS_PATH):
     """Cache performers and track names for linked albums into
     data/cache/credits.json, keyed by provider link, so the site can be searched by
-    singer or song and can link each song directly. Spotify is asked first (twenty albums per request);
-    entries with only an Apple Music link go through the iTunes lookup,
-    which is rate limited and therefore honours ``limit``."""
+    singer or song and can link each song directly on both providers. Spotify
+    albums are fetched twenty per request; Apple Music albums go through the
+    iTunes lookup, which is rate limited and therefore honours ``limit``."""
     categories = load_source_categories()
     cache = load_credits_cache(path)
     by_url = cache["byUrl"]
@@ -1281,18 +1285,16 @@ def backfill_credits(spotify, itunes, limit=0, dry_run=False, path=CREDITS_PATH)
         spotify_url = (links.get("spotify") or "").split("?")[0]
         album_id = spotify_album_id_from_url(spotify_url)
         apple_url = links.get("appleMusic", "")
-        cached_url = next((url for url in (spotify_url, apple_url) if url and url in by_url), "")
-        if cached_url and "trackIds" in by_url[cached_url]:
-            continue  # one provider's listing of the album is enough
-        # A listing cached before track ids were kept is fetched again from
-        # the same provider, so its songs can be linked directly.
-        spotify_ready = bool(spotify and spotify.available and album_id)
-        if cached_url and cached_url == spotify_url:
-            if spotify_ready:
-                spotify_urls_by_id[album_id] = spotify_url
-        elif spotify_ready and not cached_url:
+        # Each provider's own listing is kept, so a song can be linked
+        # directly on every provider the album is on. A listing cached
+        # before per-song details were kept is fetched again.
+        def missing(url):
+            cached = by_url.get(url)
+            return bool(url) and not (isinstance(cached, dict) and "trackIds" in cached and "trackArtists" in cached)
+
+        if spotify and spotify.available and album_id and missing(spotify_url):
             spotify_urls_by_id[album_id] = spotify_url
-        elif apple_url and apple_url not in apple_urls:
+        if missing(apple_url) and apple_url not in apple_urls:
             apple_urls.append(apple_url)
 
     if limit:

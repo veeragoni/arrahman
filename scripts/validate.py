@@ -156,6 +156,14 @@ def validate_credits_cache() -> None:
                 and len(track_ids) == len(credits["tracks"]),
                 f"credits.json {url} must list one trackIds string per track",
             )
+        track_artists = credits.get("trackArtists")
+        if track_artists is not None:
+            require(
+                isinstance(track_artists, list)
+                and len(track_artists) == len(credits["tracks"])
+                and all(isinstance(names, list) and all(isinstance(name, str) for name in names) for names in track_artists),
+                f"credits.json {url} must list the trackArtists of each track",
+            )
 
 
 def validate_suggestion_form() -> None:
@@ -217,6 +225,22 @@ def validate_pwa(html: str) -> None:
     for url in re.findall(r"'([^']+)'", precache.group(1)):
         target = ROOT / ("index.html" if url == "./" else url)
         require(target.exists(), f"sw.js precaches {url}, which does not exist")
+
+
+def validate_explore_page() -> None:
+    """The graph page reads the same generated data as the archive."""
+    page = ROOT / "explore.html"
+    script = ROOT / "explore.js"
+    require(page.exists() and script.exists(), "missing explore.html or explore.js")
+    html = page.read_text(encoding="utf-8")
+    require_analytics_notice(html, "explore.html")
+    require('<script src="./explore.js"></script>' in html, "explore.html must load explore.js")
+    require('href="./explore.html"' in INDEX_HTML.read_text(encoding="utf-8"), "index.html must link the explore page")
+    code = script.read_text(encoding="utf-8")
+    require("'./dist/discography.json'" in code, "explore.js must read dist/discography.json")
+    for name, value in re.findall(r"--c-(\w+): (#[0-9a-f]{6});", html):
+        rgb = ", ".join(str(int(value[i:i + 2], 16)) for i in (1, 3, 5))
+        require(f"{name}: '{rgb}'" in code, f"explore.js and explore.html must agree on the {name} colour")
 
 
 def find_provider_link(categories: list[dict], title: str, provider: str) -> str:
@@ -375,6 +399,7 @@ def main() -> None:
     for element_id in ("filter-open", "filter-sheet", "sheet-sections", "sheet-languages", "sheet-years"):
         require(f'id="{element_id}"' in html, f"index.html must include the phone filter sheet element #{element_id}")
     validate_pwa(html)
+    validate_explore_page()
     for element_id in ("result-prev", "result-next", "result-position"):
         require(f'id="{element_id}"' in html, f"index.html must include search result navigation element #{element_id}")
 

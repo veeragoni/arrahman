@@ -656,7 +656,9 @@ def apply_credits(categories, path=CREDITS_CACHE):
     """Attach cached performers and track names to entries by their provider
     links, so the site can be searched by singer or song title. Where the
     cache holds track ids, "trackIds" and "trackSource" (the provider they
-    belong to) go along so the site can link a song directly."""
+    belong to) go along so the site can link a song directly; "trackIdsBy"
+    adds the same songs' ids on the album's other provider, matched by
+    song title."""
     if not path.exists():
         return
     cache = json.loads(path.read_text(encoding="utf-8"))
@@ -681,6 +683,17 @@ def apply_credits(categories, path=CREDITS_CACHE):
         ):
             target["trackIds"] = track_ids
             target["trackSource"] = source
+        track_artists = credits.get("trackArtists")
+        if isinstance(track_artists, list) and len(track_artists) == len(target.get("tracks", [])) and any(track_artists):
+            target["trackArtists"] = track_artists
+        other_source = "appleMusic" if source == "spotify" else "spotify"
+        other_url = links.get("appleMusic", "") if source == "spotify" else (links.get("spotify") or "").split("?")[0]
+        other = by_url.get(other_url)
+        if isinstance(other, dict) and "trackIds" in target:
+            ids = dict(zip((slugify(name) for name in other.get("tracks", [])), other.get("trackIds", [])))
+            matched = [ids.get(slugify(name), "") for name in target["tracks"]]
+            if any(matched):
+                target["trackIdsBy"] = {other_source: matched}
 
 
 def apply_directors(categories, path=WIKIPEDIA_SNAPSHOT):
