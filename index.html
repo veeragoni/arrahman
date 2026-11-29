@@ -930,6 +930,9 @@
     min-height: 22px;
   }
 
+  /* In the report the provider row sits above the "Missing:" line. */
+  .quality-entry .entry-actions { margin-top: 0; padding-top: 0; }
+
   .missing-provider {
     display: inline-flex;
     align-items: center;
@@ -1810,6 +1813,11 @@
     <div class="suggest-field">
       <label class="suggest-name" for="suggest-date">Release date</label>
       <input class="suggest-input" id="suggest-date" type="text" inputmode="numeric" autocomplete="off" placeholder="DD-MM-YYYY">
+    </div>
+    <div class="suggest-field">
+      <label class="suggest-name" for="suggest-source">Source</label>
+      <div class="suggest-current">A link that confirms this entry: an article, the label's page, Wikipedia.</div>
+      <input class="suggest-input" id="suggest-source" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste a source link">
     </div>
   </div>
   <footer class="sheet-foot">

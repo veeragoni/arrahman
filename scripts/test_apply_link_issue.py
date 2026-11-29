@@ -172,6 +172,17 @@ class ApplyTests(unittest.TestCase):
         })
         self.assertEqual([field for field, _, _ in applied], ["spotify", "appleMusic", "youtube", "date"])
 
+    def test_source_link_is_added_to_the_entry_and_always_reviewed(self) -> None:
+        notes_field = "See https://example.com/review. Also https://example.com/review and nothing else"
+        applied, notes = self.apply(**{"spotify link": "", "youtube link": "", "source or notes": notes_field})
+        self.assertEqual(applied, [("source", "https://example.com/review", False)])
+        telugu = self.films()["subsections"][0]["items"][0]["versions"][1]
+        self.assertEqual(telugu["sources"], ["https://example.com/review"])
+
+        applied, notes = self.apply(**{"spotify link": "", "youtube link": "", "source or notes": notes_field})
+        self.assertEqual(applied, [])
+        self.assertTrue(any("already cited" in note for note in notes))
+
     def test_bad_date_is_reported_not_applied(self) -> None:
         applied, notes = self.apply(**{"spotify link": "", "youtube link": "", "release date": "31-02-2026"})
         self.assertEqual(applied, [])
@@ -215,7 +226,7 @@ class ApplyTests(unittest.TestCase):
         self.assertEqual(applied, [])
         self.assertTrue(any("No entry titled" in note for note in notes))
         applied, notes = apply_link_issue.apply_suggestion({"entry": "Roja"}, source_dir=self.source_dir)
-        self.assertEqual((applied, notes), ([], ["No links or release date were given."]))
+        self.assertEqual((applied, notes), ([], ["No links, release date or source were given."]))
 
     def test_summary_quotes_notes_without_applying_them(self) -> None:
         fields = apply_link_issue.parse_issue_form(ISSUE_BODY)

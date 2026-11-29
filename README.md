@@ -15,7 +15,7 @@ A searchable archive of A. R. Rahman's work: film scores and their dubs, albums,
 What happens next is automatic:
 
 - A **new link that checks out** (the provider's page title matches the entry and its language) is merged and published within a few minutes, and the issue is closed with a thank-you.
-- A **correction** to an existing link, a release date, or a link that could not be confirmed is turned into a pull request. The bot posts its link on the issue; a maintainer opens it and clicks **Merge pull request**, which publishes the change and closes the issue.
+- A **correction** to an existing link, a release date, a source citation, or a link that could not be confirmed is turned into a pull request. The bot posts its link on the issue; a maintainer opens it and clicks **Merge pull request**, which publishes the change and closes the issue.
 - A suggestion **opened or edited by a maintainer** (anyone with write access) is published straight away, corrections included. So a maintainer can also approve a visitor's suggestion by simply editing and saving the issue.
 - If something is wrong with the suggestion, the bot replies on the issue explaining what; editing the issue retries it.
 

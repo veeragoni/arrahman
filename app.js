@@ -640,14 +640,40 @@
     return `<a class="entry-edit" data-suggest="${registerSuggestion(item)}" href="${escapeHtml(suggestLinkUrl(item))}" target="_blank" rel="noopener" aria-label="Suggest a link or fix for ${escapeHtml(name)}" title="Suggest a link or fix">${EDIT_ICON}</a>`;
   }
 
+  // The loaded sections, so a gap in the report can be traced back to the
+  // entry it is about.
+  let loadedSections = [];
+
+  // The album a Missing Links / Sources row refers to: the report only
+  // carries its position, the links and date live on the entry itself.
+  function qualityTarget(item) {
+    const section = loadedSections.find(candidate => candidate.id === item.categoryId);
+    const subsection = section && (section.subsections || []).find(candidate => candidate.id === item.subsectionId);
+    const entry = subsection && (subsection.items || [])[(item.entryIndex || 0) - 1];
+    if (!entry) return null;
+    const target = item.versionIndex ? (entry.versions || [])[item.versionIndex - 1] : entry;
+    if (!target || (target.title || '') !== (item.label || '')) return null;
+    return {
+      links: target.links || {},
+      date: target.date || '',
+      providers: target.providers || entry.providers || subsection.providers || section.providers || providerOrder,
+    };
+  }
+
   function renderQualityItem(item, kind) {
     const label = item.label || 'Untitled';
     const language = item.language ? ` · ${item.language}` : '';
     const year = item.year || '—';
     const context = [item.category, item.subsection].filter(Boolean).join(' / ');
+    const target = qualityTarget(item) || { links: {}, date: '', providers: item.missing || providerOrder };
+    // Show the entry as its tile does — the links it already has open
+    // directly, the missing ones run a search — and name what is missing.
+    const missingNames = (item.missing || []).map(id => (providers[id] || {}).label).filter(Boolean).join(', ');
+    const icons = `<div class="entry-actions">${renderProviderLinks(filmProviderQuery(label, item.language), target.links, target.providers)}</div>`;
     const missing = kind === 'links'
-      ? `<div class="missing-list">${providerIcons(item.missing || [])}</div>`
-      : '<div class="missing-list source-missing">Source citation</div>';
+      ? `${icons}<div class="missing-list source-missing">Missing: ${escapeHtml(missingNames)}</div>`
+      : `${icons}<div class="missing-list source-missing">Missing: a source citation</div>`;
+    item = Object.assign({}, item, { links: target.links, date: target.date });
     const searchText = [label, language, year, context, (item.missing || []).join(' '), kind].join(' ').toLowerCase();
     return `<div class="entry quality-entry" data-search="${escapeHtml(searchText)}">
       <div class="entry-top">
@@ -694,6 +720,7 @@
   // ---------- Mount ----------
   function mount(discography) {
   const sections = discography.categories;
+  loadedSections = sections;
   const quality = discography.quality || { missingLinks: [], missingSources: [] };
   const main = document.getElementById('main');
   const empty = document.getElementById('empty');
@@ -1231,6 +1258,7 @@
   const suggestSheet = document.getElementById('suggest-sheet');
   const suggestFields = document.getElementById('suggest-fields');
   const suggestDate = document.getElementById('suggest-date');
+  const suggestSource = document.getElementById('suggest-source');
   const suggestGo = document.getElementById('suggest-go');
   const suggestHint = document.getElementById('suggest-hint');
   let suggestItem = null;
@@ -1261,6 +1289,8 @@
     });
     const date = suggestDate.value.trim();
     if (date && suggestItem && date !== (suggestItem.date || '')) changes['release-date'] = date;
+    const source = suggestSource.value.trim();
+    if (source) changes.notes = source;
     return changes;
   }
 
@@ -1291,6 +1321,7 @@
       input.placeholder = current ? `Paste a new ${provider.name} link to replace it` : `Paste the ${provider.name} link`;
     });
     suggestDate.value = item.date || '';
+    suggestSource.value = '';
     suggestHint.textContent = '';
     syncSuggestGo();
     if (typeof suggestSheet.showModal === 'function') suggestSheet.showModal();

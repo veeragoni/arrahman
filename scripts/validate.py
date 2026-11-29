@@ -173,7 +173,7 @@ def validate_suggestion_form() -> None:
     require("item.links" not in builder and "item.date" not in builder,
             "app.js must not pre-fill the issue form with an album's existing links or date")
     html = INDEX_HTML.read_text(encoding="utf-8")
-    for element_id in ("suggest-sheet", "suggest-fields", "suggest-paste", "suggest-date", "suggest-go"):
+    for element_id in ("suggest-sheet", "suggest-fields", "suggest-paste", "suggest-date", "suggest-source", "suggest-go"):
         require(f'id="{element_id}"' in html, f"index.html must include the suggest sheet element #{element_id}")
     for label in ("Entry", "Language", "Section", "Release date", "Spotify link", "Apple Music link",
                   "YouTube Music link", "YouTube link", "Source or notes"):

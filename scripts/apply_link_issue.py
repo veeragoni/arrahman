@@ -65,6 +65,7 @@ TRACKING_PARAMS = {"si", "feature", "pp", "uo", "app", "ls", "utm_source", "utm_
 YOUTUBE_HOSTS = {"www.youtube.com", "youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"}
 URL_PATTERN = re.compile(r"https?://[^\s<>\"')\]]+")
 MAX_FIELD_LENGTH = 300
+MAX_SOURCES = 3
 
 
 def parse_issue_form(body):
@@ -258,8 +259,15 @@ def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None):
     new_date = parse_release_date(date_answer)
     if date_answer and not new_date:
         notes.append(f"- Release date: `{date_answer[:40]}` is not a date in DD-MM-YYYY form.")
-    if not suggested and not new_date:
-        return [], notes + ["No links or release date were given."]
+    # Links in the "Source or notes" answer are citations for the entry.
+    new_sources = []
+    for found in URL_PATTERN.findall(fields.get("source or notes", "")):
+        source = found.rstrip(".,;")
+        if source not in new_sources:
+            new_sources.append(source)
+    new_sources = new_sources[:MAX_SOURCES]
+    if not suggested and not new_date and not new_sources:
+        return [], notes + ["No links, release date or source were given."]
 
     targets = find_targets(entry, fields.get("language", ""), fields.get("section", ""))
     if not targets:
@@ -313,6 +321,19 @@ def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None):
             notes.append(f"- Release date: {change} — needs review.")
         else:
             notes.append("- Release date: could not be written to the source file.")
+
+    existing_sources = list(target.get("sources") or [])
+    for source in new_sources:
+        if source in existing_sources:
+            notes.append(f"- Source: `{source}` is already cited.")
+            continue
+        existing_sources.append(source)
+        if dry_run or write_field(source_dir, subject, "sources", list(existing_sources)):
+            # A citation cannot be checked by a script; it always gets reviewed.
+            applied.append(("source", source, False))
+            notes.append(f"- Source: added `{source}` — needs review.")
+        else:
+            notes.append("- Source: could not be written to the source file.")
     return applied, notes
 
 
@@ -327,7 +348,7 @@ def render_summary(applied, notes, fields):
     remark = fields.get("source or notes", "")
     if remark:
         quoted = "\n".join(f"> {line}" for line in remark[:1500].split("\n"))
-        lines.extend(["", "Submitter's source or notes (not applied automatically):", "", quoted])
+        lines.extend(["", "Submitter's source or notes:", "", quoted])
     return "\n".join(lines) + "\n"
 
 
