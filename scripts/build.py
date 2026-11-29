@@ -74,7 +74,9 @@ class SpotifyAlbumResolution:
     best_url: str = ""
 FILM_SOUNDTRACK_URL_PATTERNS = {
     "spotify": re.compile(r"^https://open\.spotify\.com/album/"),
-    "youtubeMusic": re.compile(r"^https://music\.youtube\.com/(playlist|browse)"),
+    # YouTube Music often has a film's soundtrack only as a jukebox video,
+    # so a watch link is accepted there as well as an album or playlist.
+    "youtubeMusic": re.compile(r"^https://music\.youtube\.com/(watch|playlist|browse)"),
     "appleMusic": re.compile(r"^https://music\.apple\.com/.*/album/"),
 }
 COMMON_TITLE_TOKENS = {

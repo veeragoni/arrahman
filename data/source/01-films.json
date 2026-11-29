@@ -3172,7 +3172,8 @@
               "title": "Avengers-Endgame",
               "date": "2019",
               "links": {
-                "youtube": "https://www.youtube.com/watch?v=C_K3EcbVmHI"
+                "youtube": "https://www.youtube.com/watch?v=C_K3EcbVmHI",
+                "youtubeMusic": "https://music.youtube.com/watch?v=C_K3EcbVmHI"
               }
             },
             {
@@ -3236,7 +3237,10 @@
             {
               "language": "Hindi",
               "title": "Shikara (Background Score)",
-              "date": "07-02-2020"
+              "date": "07-02-2020",
+              "links": {
+                "youtubeMusic": "https://music.youtube.com/watch?v=zyZ3Lmvkl_A"
+              }
             }
           ]
         },

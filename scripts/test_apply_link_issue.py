@@ -197,6 +197,14 @@ class ApplyTests(unittest.TestCase):
         self.assertEqual(applied, [])
         self.assertTrue(any("album link, not a song" in note for note in notes))
 
+    def test_accepts_a_youtube_music_video_for_a_film(self) -> None:
+        url = "https://music.youtube.com/watch?v=zyZ3Lmvkl_A"
+        applied, notes = self.apply(**{
+            "spotify link": "", "youtube link": "", "youtube music link": url + "&si=abc&drli=1",
+        })
+        self.assertEqual([(key, value) for key, value, _ in applied], [("youtubeMusic", url)])
+        self.assertFalse(any("not a direct" in note for note in notes))
+
     def test_rejects_a_link_on_the_wrong_site(self) -> None:
         applied, notes = self.apply(**{"spotify link": "https://evil.example/album/x", "youtube link": ""})
         self.assertEqual(applied, [])

@@ -17,7 +17,9 @@ pull request for a maintainer instead.
 
 Safeguards:
 - the issue body is untrusted text and is only ever parsed, never executed;
-- a URL must be a direct link on the right provider (an album for films);
+- a URL must be a direct link on the right provider (an album for films,
+  though YouTube Music may also be a video, since many soundtracks are only
+  there as a jukebox);
 - a provider the entry's section does not use is skipped;
 - an entry that cannot be identified unambiguously is not touched.
 
@@ -61,7 +63,7 @@ PROVIDER_NAMES = {
 }
 EMPTY_ANSWERS = {"", "_no response_", "no response", "none", "n/a", "-"}
 # Share/tracking parameters that are not part of the address.
-TRACKING_PARAMS = {"si", "feature", "pp", "uo", "app", "ls", "utm_source", "utm_medium", "utm_campaign"}
+TRACKING_PARAMS = {"si", "drli", "feature", "pp", "uo", "app", "ls", "utm_source", "utm_medium", "utm_campaign"}
 YOUTUBE_HOSTS = {"www.youtube.com", "youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"}
 URL_PATTERN = re.compile(r"https?://[^\s<>\"')\]]+")
 MAX_FIELD_LENGTH = 300
@@ -292,7 +294,9 @@ def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None):
         if provider not in subject.get("providers", []):
             notes.append(f"- {name}: this section does not show {name} links; skipped.")
         elif not build.provider_url_allowed(provider, url, subject):
-            rule = " Films need an album link, not a song." if subject.get("categoryId") == "films" else ""
+            rule = ""
+            if subject.get("categoryId") == "films" and provider in build.FILM_SOUNDTRACK_URL_PATTERNS:
+                rule = " Films need an album link, not a song."
             notes.append(f"- {name}: `{url}` is not a direct {name} link this entry accepts.{rule}")
         elif existing.split("?")[0] == url.split("?")[0]:
             notes.append(f"- {name}: already linked to this address.")

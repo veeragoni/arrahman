@@ -86,7 +86,7 @@ Rules worth knowing:
 - Only `type` and `title` are required (films also need `year`, and each version needs `language` and `title`).
 - Dates are `DD-MM-YYYY`. Language is `Tamil`, `Telugu`, `Hindi`, `Malayalam`, `Kannada` or `Other`.
 - Link keys are `spotify`, `appleMusic`, `youtubeMusic`, `youtube` and `web`. Leave out any you don't have; the site shows a search link instead.
-- **Film links must point at the album**, not a song (`open.spotify.com/album/...`, not `/track/...`).
+- **Film links must point at the album**, not a song (`open.spotify.com/album/...`, not `/track/...`). The one exception is YouTube Music, where a video link (`music.youtube.com/watch?v=...`) is also accepted, since many soundtracks are only there as a jukebox.
 - Optional: `note` for a short remark, `sources` for a list of URLs that back the entry up.
 - Don't add covers, singers or song lists. Scripts fetch those from the link.
 
