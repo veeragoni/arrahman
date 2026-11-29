@@ -3566,7 +3566,13 @@
             {
               "language": "Malayalam",
               "title": "Malayan Kunju",
-              "date": "22-07-2022"
+              "date": "22-07-2022",
+              "links": {
+                "spotify": "https://open.spotify.com/album/0l8DnMlIkvUFWKECnj3Irv",
+                "appleMusic": "https://music.apple.com/in/album/malayankunju-original-motion-picture-soundtrack-single/6789017108",
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_mh0zcmC2AOomqzjS6RDwZrJO33y6QUpyk&drli=1",
+                "youtube": "https://youtu.be/VqiX5WQleis?is=Wyuy4QFGEKm9tv2T"
+              }
             }
           ]
         },
