@@ -45,6 +45,17 @@
           "sources": [
             "https://rahmaniac.com/"
           ]
+        },
+        {
+          "type": "work",
+          "title": "Rahmanify",
+          "note": "Filmography, albums, jingles and hidden gems to browse, with radio, quiz and polls",
+          "links": {
+            "web": "https://rahmanify.in/"
+          },
+          "sources": [
+            "https://rahmanify.in/"
+          ]
         }
       ]
     }
