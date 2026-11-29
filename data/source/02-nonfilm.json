@@ -249,7 +249,10 @@
           "year": 2025,
           "note": "1 song",
           "links": {
-            "spotify": "https://open.spotify.com/track/6CPUQ3k5OrorKCwDP2dhuf"
+            "spotify": "https://open.spotify.com/track/6CPUQ3k5OrorKCwDP2dhuf",
+            "appleMusic": "https://music.apple.com/us/song/satyam-shivam-sundaram/1810715283",
+            "youtubeMusic": "https://music.youtube.com/watch?v=K5mRTN9VOZw&drli=1",
+            "youtube": "https://www.youtube.com/watch?v=BeaAHxFl-6A"
           }
         },
         {
