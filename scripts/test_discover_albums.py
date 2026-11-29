@@ -639,24 +639,31 @@ class CreditsTests(unittest.TestCase):
 
     def test_artists_are_ordered_by_number_of_tracks(self) -> None:
         credits = discover_albums.build_credits([
-            ("Song One", "A.R. Rahman, Guest Singer"),
-            ("Song Two", "A.R. Rahman, Lead Singer"),
-            ("Song Three", "Lead Singer & A.R. Rahman"),
-            ("Song One", "A.R. Rahman, Guest Singer"),
+            ("Song One", "A.R. Rahman, Guest Singer", 11),
+            ("Song Two", "A.R. Rahman, Lead Singer", ""),
+            ("Song Three", "Lead Singer & A.R. Rahman", "t3"),
+            ("Song One", "A.R. Rahman, Guest Singer", 14),
         ])
         self.assertEqual(credits["artists"], ["Lead Singer", "Guest Singer"])
         self.assertEqual(credits["tracks"], ["Song One", "Song Two", "Song Three"])
+        self.assertEqual(credits["trackIds"], ["11", "", "t3"])
 
     def test_credits_from_spotify_and_itunes_payloads(self) -> None:
         album = spotify_album(tracks={"items": [
-            {"name": 'Title (From "Film")', "artists": [{"name": "A.R. Rahman"}, {"name": "Singer A"}]},
+            {"name": 'Title (From "Film")', "id": "sp1", "artists": [{"name": "A.R. Rahman"}, {"name": "Singer A"}]},
         ]})
-        self.assertEqual(discover_albums.spotify_album_credits(album), {"artists": ["Singer A"], "tracks": ["Title"]})
+        self.assertEqual(
+            discover_albums.spotify_album_credits(album),
+            {"artists": ["Singer A"], "tracks": ["Title"], "trackIds": ["sp1"]},
+        )
         payload = {"results": [
             {"wrapperType": "collection", "artistName": "A.R. Rahman"},
-            {"wrapperType": "track", "trackName": "Title", "artistName": "A.R. Rahman & Singer B"},
+            {"wrapperType": "track", "trackName": "Title", "trackId": 1442492183, "artistName": "A.R. Rahman & Singer B"},
         ]}
-        self.assertEqual(discover_albums.itunes_album_credits(payload), {"artists": ["Singer B"], "tracks": ["Title"]})
+        self.assertEqual(
+            discover_albums.itunes_album_credits(payload),
+            {"artists": ["Singer B"], "tracks": ["Title"], "trackIds": ["1442492183"]},
+        )
 
 
 class ExtrasRowTests(unittest.TestCase):

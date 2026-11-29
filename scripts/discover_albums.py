@@ -1196,15 +1196,18 @@ def clean_track_name(name):
     return " ".join(cleaned.split()).strip(" -–")
 
 
-def build_credits(track_pairs):
-    """{"artists": [...], "tracks": [...]} from (track name, artist text)
-    pairs. Artists are ordered by how many tracks they appear on, so the
-    principal voices of an album come first."""
+def build_credits(track_rows):
+    """{"artists": [...], "tracks": [...], "trackIds": [...]} from
+    (track name, artist text, provider track id) rows. Artists are ordered
+    by how many tracks they appear on, so the principal voices of an album
+    come first. "trackIds" lines up with "tracks" one to one ("" where the
+    provider gave no id), so the site can link a song directly."""
     counts = {}
     display = {}
     tracks = []
+    track_ids = []
     seen_tracks = set()
-    for position, (track_name, artist_text) in enumerate(track_pairs):
+    for position, (track_name, artist_text, track_id) in enumerate(track_rows):
         name = clean_track_name(track_name)
         key = slugify(name)
         if key in seen_tracks:
@@ -1212,6 +1215,7 @@ def build_credits(track_pairs):
         if key:
             seen_tracks.add(key)
             tracks.append(name)
+            track_ids.append(str(track_id or ""))
         for artist in split_artist_names(artist_text):
             artist_key = slugify(artist)
             if not artist_key:
@@ -1223,6 +1227,7 @@ def build_credits(track_pairs):
     return {
         "artists": [display[key] for key in ordered[:CREDITS_MAX_ARTISTS]],
         "tracks": tracks[:CREDITS_MAX_TRACKS],
+        "trackIds": track_ids[:CREDITS_MAX_TRACKS],
     }
 
 
@@ -1231,6 +1236,7 @@ def spotify_album_credits(album):
         (
             track.get("name", ""),
             ", ".join(artist.get("name", "") for artist in track.get("artists", []) if isinstance(artist, dict)),
+            track.get("id", ""),
         )
         for track in album_track_items(album)
     )
@@ -1239,7 +1245,7 @@ def spotify_album_credits(album):
 def itunes_album_credits(payload):
     results = payload.get("results", []) if isinstance(payload, dict) else []
     return build_credits(
-        (result.get("trackName", ""), result.get("artistName", ""))
+        (result.get("trackName", ""), result.get("artistName", ""), result.get("trackId", ""))
         for result in results
         if isinstance(result, dict) and result.get("wrapperType") == "track"
     )
@@ -1261,7 +1267,7 @@ def save_credits_cache(cache, path=CREDITS_PATH):
 def backfill_credits(spotify, itunes, limit=0, dry_run=False, path=CREDITS_PATH):
     """Cache performers and track names for linked albums into
     data/cache/credits.json, keyed by provider link, so the site can be searched by
-    singer or song. Spotify is asked first (twenty albums per request);
+    singer or song and can link each song directly. Spotify is asked first (twenty albums per request);
     entries with only an Apple Music link go through the iTunes lookup,
     which is rate limited and therefore honours ``limit``."""
     categories = load_source_categories()
@@ -1275,9 +1281,16 @@ def backfill_credits(spotify, itunes, limit=0, dry_run=False, path=CREDITS_PATH)
         spotify_url = (links.get("spotify") or "").split("?")[0]
         album_id = spotify_album_id_from_url(spotify_url)
         apple_url = links.get("appleMusic", "")
-        if spotify_url in by_url or (apple_url and apple_url in by_url):
+        cached_url = next((url for url in (spotify_url, apple_url) if url and url in by_url), "")
+        if cached_url and "trackIds" in by_url[cached_url]:
             continue  # one provider's listing of the album is enough
-        if spotify and spotify.available and album_id:
+        # A listing cached before track ids were kept is fetched again from
+        # the same provider, so its songs can be linked directly.
+        spotify_ready = bool(spotify and spotify.available and album_id)
+        if cached_url and cached_url == spotify_url:
+            if spotify_ready:
+                spotify_urls_by_id[album_id] = spotify_url
+        elif spotify_ready and not cached_url:
             spotify_urls_by_id[album_id] = spotify_url
         elif apple_url and apple_url not in apple_urls:
             apple_urls.append(apple_url)

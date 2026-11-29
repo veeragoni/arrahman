@@ -148,6 +148,14 @@ def validate_credits_cache() -> None:
                 isinstance(values, list) and all(isinstance(value, str) for value in values),
                 f"credits.json {url} must list {key} as strings",
             )
+        track_ids = credits.get("trackIds")
+        if track_ids is not None:
+            require(
+                isinstance(track_ids, list)
+                and all(isinstance(value, str) for value in track_ids)
+                and len(track_ids) == len(credits["tracks"]),
+                f"credits.json {url} must list one trackIds string per track",
+            )
 
 
 def validate_suggestion_form() -> None:

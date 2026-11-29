@@ -364,14 +364,36 @@
     return [].concat(target.artists || [], target.tracks || []).join(' ');
   }
 
+  // The address of one song on the album a track list came from.
+  function trackUrl(target, index) {
+    const id = (target.trackIds || [])[index];
+    const links = target.links || {};
+    if (!id) return '';
+    if (target.trackSource === 'spotify') return 'https://open.spotify.com/track/' + encodeURIComponent(id);
+    if (target.trackSource === 'appleMusic' && links.appleMusic) {
+      return links.appleMusic.split('?')[0] + '?i=' + encodeURIComponent(id);
+    }
+    return '';
+  }
+
   // Performers and songs across all of an entry's albums, de-duplicated.
+  // "sources" remembers, per song, each album it is on (a film's language
+  // version) and the song's own link there, so a search hit can say which
+  // language a song belongs to and open it directly.
   function mergeCredits(targets) {
-    const merged = { artists: [], tracks: [] };
+    const merged = { artists: [], tracks: [], sources: {} };
     ['artists', 'tracks'].forEach(key => {
       const seen = new Set();
-      targets.forEach(target => (target[key] || []).forEach(value => {
+      targets.forEach(target => (target[key] || []).forEach((value, index) => {
         const id = value.toLowerCase();
         if (!seen.has(id)) { seen.add(id); merged[key].push(value); }
+        if (key === 'tracks') {
+          (merged.sources[id] = merged.sources[id] || []).push({
+            label: target.language || '',
+            provider: target.trackSource || '',
+            url: trackUrl(target, index),
+          });
+        }
       }));
     });
     return merged;
@@ -1074,6 +1096,30 @@
   // Show which songs and performers a search hit when they are not already
   // on the card, so a match on a track name is never a mystery.
   const MATCHES_SHOWN = 4;
+  const TRACK_PROVIDER_NAMES = { spotify: 'Spotify', appleMusic: 'Apple Music' };
+
+  function trackLink(text, track, source) {
+    const where = [source.label, TRACK_PROVIDER_NAMES[source.provider]].filter(Boolean).join(', ');
+    const title = `Play ${track}${where ? ' (' + where + ')' : ''}`;
+    return `<a class="match-track" href="${escapeHtml(source.url)}" target="_blank" rel="noopener" title="${escapeHtml(title)}" aria-label="${escapeHtml(title)}">${escapeHtml(text)}</a>`;
+  }
+
+  // One matched song. On a single album the name itself opens the song and
+  // its language follows; a song on several language albums lists each
+  // language as its own link, so the right version is one tap away.
+  function renderTrackHit(track, sources) {
+    const labelled = sources.filter(source => source.label);
+    if (labelled.length > 1) {
+      const versions = labelled.map(source => (
+        source.url ? trackLink(source.label, track, source) : `<span class="match-lang">${escapeHtml(source.label)}</span>`
+      )).join(' ');
+      return `♪ ${escapeHtml(track)} ${versions}`;
+    }
+    const source = sources[0] || {};
+    const name = source.url ? trackLink(track, track, source) : escapeHtml(track);
+    return `♪ ${name}${source.label ? ` <span class="match-lang">${escapeHtml(source.label)}</span>` : ''}`;
+  }
+
   function showCreditMatches(terms) {
     const words = terms.filter(term => term.length >= 2);
     allEntries.forEach(el => {
@@ -1083,12 +1129,12 @@
       const hits = [];
       if (words.length && credits && !el.classList.contains('hidden')) {
         const matches = value => words.some(word => value.toLowerCase().indexOf(word) !== -1);
-        credits.tracks.filter(matches).forEach(track => hits.push('♪ ' + track));
-        credits.artists.slice(CREDITS_SHOWN).filter(matches).forEach(artist => hits.push(artist));
+        credits.tracks.filter(matches).forEach(track => hits.push(renderTrackHit(track, credits.sources[track.toLowerCase()] || [])));
+        credits.artists.slice(CREDITS_SHOWN).filter(matches).forEach(artist => hits.push(escapeHtml(artist)));
       }
       box.hidden = hits.length === 0;
       const more = hits.length - MATCHES_SHOWN;
-      box.textContent = hits.slice(0, MATCHES_SHOWN).join(' · ') + (more > 0 ? ` · +${more} more` : '');
+      box.innerHTML = hits.slice(0, MATCHES_SHOWN).join(' · ') + (more > 0 ? ` · +${more} more` : '');
     });
   }
 

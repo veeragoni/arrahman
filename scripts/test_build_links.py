@@ -16,6 +16,30 @@ import audit_pdf_sources
 import build
 
 
+class CreditsTests(unittest.TestCase):
+    def test_track_ids_follow_the_album_they_came_from(self) -> None:
+        apple = "https://music.apple.com/in/album/bombay/1442492180"
+        categories = [{"id": "films", "title": "Films", "subsections": [{"id": "films-main", "title": "Films", "items": [{
+            "type": "film", "year": 1995, "versions": [
+                {"language": "Telugu", "title": "Bombay", "links": {"appleMusic": apple}},
+                {"language": "Hindi", "title": "Bombay", "links": {"appleMusic": apple + "9"}},
+            ],
+        }]}]}]
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = Path(temp_dir) / "credits.json"
+            path.write_text(json.dumps({"byUrl": {
+                apple: {"artists": ["Hariharan"], "tracks": ["Vurike Chilakaa"], "trackIds": ["1442492183"]},
+                apple + "9": {"artists": [], "tracks": ["Tu Hi Re"]},
+            }}), encoding="utf-8")
+            build.apply_credits(categories, path)
+        telugu, hindi = categories[0]["subsections"][0]["items"][0]["versions"]
+        self.assertEqual(telugu["tracks"], ["Vurike Chilakaa"])
+        self.assertEqual(telugu["trackIds"], ["1442492183"])
+        self.assertEqual(telugu["trackSource"], "appleMusic")
+        self.assertEqual(hindi["tracks"], ["Tu Hi Re"])
+        self.assertNotIn("trackIds", hindi)
+
+
 class ProviderLinkResolutionTests(unittest.TestCase):
     def test_default_providers_include_regular_youtube(self) -> None:
         self.assertEqual(

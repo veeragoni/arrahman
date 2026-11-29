@@ -11,6 +11,17 @@
     "Shrinivas",
     "Sadhana Sargam"
    ],
+   "trackIds": [
+    "1120993689",
+    "1120993690",
+    "1120993764",
+    "1120993765",
+    "1120993766",
+    "1120993767",
+    "1120993774",
+    "1120993778",
+    "1120993779"
+   ],
    "tracks": [
     "Ruth Aa Gayee Re",
     "Dheemi Dheemi",
@@ -33,6 +44,11 @@
     "A.R. Ameen",
     "Suzanne D'Mello"
    ],
+   "trackIds": [
+    "1702921230",
+    "1702921232",
+    "1702921235"
+   ],
    "tracks": [
     "Mechanical Sundariye",
     "Rakshassi",
@@ -48,6 +64,11 @@
     "Bamba Bakya",
     "A.R. Ameen",
     "Suzanne D'Mello"
+   ],
+   "trackIds": [
+    "1702921735",
+    "1702921736",
+    "1702921738"
    ],
    "tracks": [
     "Endhira Logathu Sundariye",
@@ -65,6 +86,11 @@
     "M.M. Keeravani",
     "A.R. Ameen",
     "Suzanne D'Mello"
+   ],
+   "trackIds": [
+    "1702916054",
+    "1702916296",
+    "1702916297"
    ],
    "tracks": [
     "Yanthara Lokapu Sundarive",
@@ -90,6 +116,15 @@
     "Shashwat Singh",
     "Abhay Jodhpurkar",
     "Arjun Chandy"
+   ],
+   "trackIds": [
+    "1842073968",
+    "1842073969",
+    "1842073970",
+    "1842074212",
+    "1842074213",
+    "1842074214",
+    "1842074215"
    ],
    "tracks": [
     "Naan Un",
@@ -118,6 +153,15 @@
     "Deepak",
     "Arjun Chandy"
    ],
+   "trackIds": [
+    "1842068549",
+    "1842068550",
+    "1842068551",
+    "1842068554",
+    "1842068558",
+    "1842068769",
+    "1842068770"
+   ],
    "tracks": [
     "Prema Swaramulalo",
     "Manasuke",
@@ -141,6 +185,16 @@
     "Shreedhar",
     "Srinivas Murthy"
    ],
+   "trackIds": [
+    "1735489764",
+    "1735489766",
+    "1735489768",
+    "1735489771",
+    "1735489773",
+    "1735489782",
+    "1735489786",
+    "1735490027"
+   ],
    "tracks": [
     "Daud",
     "Ee Prayam Needera",
@@ -156,14 +210,44 @@
    "artists": [
     "Hiral Viradia",
     "Linda Lind",
-    "Suzanne Dmello",
     "Dilshaad",
     "Shabbir Shaikh",
     "Jonita Gandhi",
     "Lady Kash",
     "Ella Fitzgerald",
     "Louis Armstrong",
-    "Madhura Talluri"
+    "Madhura Talluri",
+    "Suzanne Dmello"
+   ],
+   "trackIds": [
+    "1661083699",
+    "1661083700",
+    "1661083709",
+    "1661083715",
+    "1661083719",
+    "1661083720",
+    "1661083721",
+    "1661083722",
+    "1661083723",
+    "1661083724",
+    "1661083816",
+    "1661083818",
+    "1661083819",
+    "1661083823",
+    "1661083826",
+    "1661083831",
+    "1661083833",
+    "1661083835",
+    "1661083836",
+    "1661083840",
+    "1661083842",
+    "1661083843",
+    "1661083845",
+    "1661083967",
+    "1661083968",
+    "1661083969",
+    "1661083972",
+    "1661083973"
    ],
    "tracks": [
     "Music Is Not For You Jay (Background Score)",
@@ -217,6 +301,22 @@
     "Shreya Ghoshal",
     "Bela Shende"
    ],
+   "trackIds": [
+    "1560166714",
+    "1560166986",
+    "1560166990",
+    "1560166991",
+    "1560166992",
+    "1560166995",
+    "1560166998",
+    "1560167000",
+    "1560167001",
+    "1560167004",
+    "1560167006",
+    "1560167007",
+    "1560167009",
+    "1560167010"
+   ],
    "tracks": [
     "Oor Aayiram Vaanavil",
     "Naalai Naalai",
@@ -251,6 +351,22 @@
     "Srieesha Bhagavatula",
     "Shreya Ghoshal",
     "Bela Shende"
+   ],
+   "trackIds": [
+    "1560093292",
+    "1560093297",
+    "1560093301",
+    "1560093304",
+    "1560093760",
+    "1560093761",
+    "1560093764",
+    "1560093768",
+    "1560093771",
+    "1560093785",
+    "1560093910",
+    "1560093914",
+    "1560093919",
+    "1560093928"
    ],
    "tracks": [
     "O Maanavaa",
@@ -303,6 +419,27 @@
     "Mano",
     "Dr. Narayan"
    ],
+   "trackIds": [
+    "6789199161",
+    "6789199166",
+    "6789199167",
+    "6789199169",
+    "6789199170",
+    "6789199172",
+    "6789199173",
+    "6789199175",
+    "6789199176",
+    "6789199177",
+    "6789199180",
+    "6789199394",
+    "6789199396",
+    "6789199398",
+    "6789199411",
+    "6789199416",
+    "6789199420",
+    "6789199422",
+    "6789199515"
+   ],
    "tracks": [
     "Ee Hridayam",
     "Yedemaina Sakhi",
@@ -329,6 +466,9 @@
    "artists": [
     "Vaishali Samant"
    ],
+   "trackIds": [
+    "1882330975"
+   ],
    "tracks": [
     "Aaya Re Toofan (Shubh Gudi Padwa - Marathi New Year Celebration)"
    ]
@@ -346,6 +486,14 @@
     "Sujatha",
     "Shalini Singh"
    ],
+   "trackIds": [
+    "212249990",
+    "212250028",
+    "212250042",
+    "212250092",
+    "212250097",
+    "212250120"
+   ],
    "tracks": [
     "Hey Goodbye Nanba",
     "Jana Gana Mana",
@@ -360,6 +508,9 @@
     "Mayssa Karaa",
     "Deepthi Suresh",
     "Freek"
+   ],
+   "trackIds": [
+    "1844583625"
    ],
    "tracks": [
     "Abdi Abdi [Original Motion Picture Soundtrack]"
@@ -376,6 +527,13 @@
     "Vijay Yesudas",
     "Sid Sriram",
     "Aparna Narayanan"
+   ],
+   "trackIds": [
+    "1687694467",
+    "1687694475",
+    "1687694723",
+    "1687694730",
+    "1687694744"
    ],
    "tracks": [
     "Showkali",
@@ -397,6 +555,18 @@
     "Udit Narayan",
     "Parul Mishra",
     "P. Jayachandran"
+   ],
+   "trackIds": [
+    "1131050884",
+    "1131050885",
+    "1131050886",
+    "1131050887",
+    "1131050986",
+    "1131050987",
+    "1131050988",
+    "1131050989",
+    "1131050993",
+    "1131050997"
    ],
    "tracks": [
     "Ishq Ada (Male Version)",
@@ -425,6 +595,12 @@
     "Deepak",
     "Pooja AV"
    ],
+   "trackIds": [
+    "1297220780",
+    "1297220781",
+    "1297220782",
+    "1297220783"
+   ],
    "tracks": [
     "Maayo",
     "Neeveyley Neeveyley",
@@ -447,6 +623,13 @@
     "Mohit Chauhan",
     "Suryansh"
    ],
+   "trackIds": [
+    "1724165938",
+    "1724166120",
+    "1724166129",
+    "1724166175",
+    "1724166186"
+   ],
    "tracks": [
     "Tu Hai Vanraaj",
     "Rowdy",
@@ -467,6 +650,13 @@
     "Deepthi Suresh",
     "Sreekanth Hariharan"
    ],
+   "trackIds": [
+    "1704837380",
+    "1704837384",
+    "1704837387",
+    "1704837388",
+    "1704837389"
+   ],
    "tracks": [
     "Rekkegaraga",
     "Guruthunda",
@@ -479,8 +669,24 @@
    "artists": [],
    "tracks": []
   },
+  "https://music.apple.com/in/album/ahimsa/1635127353": {
+   "artists": [
+    "U2"
+   ],
+   "trackIds": [
+    "1635127361",
+    "1635127668"
+   ],
+   "tracks": [
+    "Ahimsa",
+    "Ahimsa (KSHMR Remix)"
+   ]
+  },
   "https://music.apple.com/in/album/al-maddath-maula-from-mangal-pandey-the-rising/1844431558": {
    "artists": [],
+   "trackIds": [
+    "1844431559"
+   ],
    "tracks": [
     "Al Maddath Maula ) [feat. Kailash Kher, Murtaza Khan & Qadir]"
    ]
@@ -490,6 +696,15 @@
     "Mohammed Salamat",
     "Various Artists",
     "Traditional"
+   ],
+   "trackIds": [
+    "1456413155",
+    "1456413161",
+    "1456413162",
+    "1456413163",
+    "1456413164",
+    "1456413165",
+    "1456413166"
    ],
    "tracks": [
     "Marhaba Mustapha",
@@ -515,6 +730,13 @@
     "Srinivas",
     "S. Janaki"
    ],
+   "trackIds": [
+    "1838903824",
+    "1838903825",
+    "1838903827",
+    "1838903828",
+    "1838903829"
+   ],
    "tracks": [
     "Roja Solladi",
     "Sollaayo Sola Killi",
@@ -528,6 +750,9 @@
     "Rakshita Suresh",
     "Uthara Unnikrishnan",
     "Haripriya"
+   ],
+   "trackIds": [
+    "1687600866"
    ],
    "tracks": [
     "Allipoola Vennela (Telangana Jagruthi Bathukamma Song)"
@@ -547,6 +772,14 @@
     "Kailash Kher",
     "Arijit Singh",
     "Jonita Gandhi"
+   ],
+   "trackIds": [
+    "1738489822",
+    "1738489826",
+    "1738489838",
+    "1738489840",
+    "1738490189",
+    "1738490199"
    ],
    "tracks": [
     "Ishq Mitaye",
@@ -575,6 +808,17 @@
     "Hariharan",
     "Haricharan"
    ],
+   "trackIds": [
+    "662043656",
+    "662043657",
+    "662043659",
+    "662043661",
+    "662043665",
+    "662043666",
+    "662043667",
+    "662043668",
+    "662043689"
+   ],
    "tracks": [
     "Ambikapathy",
     "Kalaarasiga",
@@ -591,6 +835,9 @@
    "artists": [
     "Sadhana Sargam",
     "Vairamuthu"
+   ],
+   "trackIds": [
+    "1883276469"
    ],
    "tracks": [
     "Anbae Idhu Nejam (Lofi)"
@@ -611,6 +858,14 @@
     "Shreya Ghoshal",
     "Sadhana Sargam"
    ],
+   "trackIds": [
+    "1874980303",
+    "1874980316",
+    "1874980319",
+    "1874980563",
+    "1874980567",
+    "1874980569"
+   ],
    "tracks": [
     "Maramkothiye",
     "Mayilrage",
@@ -625,6 +880,9 @@
     "Asha Bhosle",
     "Zanai Bhosle"
    ],
+   "trackIds": [
+    "6808538544"
+   ],
    "tracks": [
     "Asha Forever"
    ]
@@ -633,6 +891,11 @@
    "artists": [
     "S.P. Balasubrahmanyam",
     "K.S. Chithra"
+   ],
+   "trackIds": [
+    "1577922659",
+    "1577922660",
+    "1577922661"
    ],
    "tracks": [
     "Kulu Kulu Endru",
@@ -652,6 +915,15 @@
     "Shashaa Tirupati",
     "Rashid Ali"
    ],
+   "trackIds": [
+    "1598907457",
+    "1598907458",
+    "1598907459",
+    "1598907460",
+    "1598907461",
+    "1598907462",
+    "1598907463"
+   ],
    "tracks": [
     "Garda",
     "Chaka Chak",
@@ -665,6 +937,43 @@
   "https://music.apple.com/in/album/avengers-endgame-original-motion-picture-soundtrack/1460618908": {
    "artists": [
     "Alan Silvestri"
+   ],
+   "trackIds": [
+    "1460618909",
+    "1460618912",
+    "1460618913",
+    "1460618914",
+    "1460618915",
+    "1460618916",
+    "1460618917",
+    "1460618919",
+    "1460618920",
+    "1460618921",
+    "1460618923",
+    "1460618924",
+    "1460618925",
+    "1460618926",
+    "1460618927",
+    "1460618928",
+    "1460618929",
+    "1460618930",
+    "1460618931",
+    "1460618932",
+    "1460618933",
+    "1460618934",
+    "1460618935",
+    "1460619026",
+    "1460619027",
+    "1460619028",
+    "1460619029",
+    "1460619030",
+    "1460619031",
+    "1460619032",
+    "1460619037",
+    "1460619038",
+    "1460619039",
+    "1460619040",
+    "1460619041"
    ],
    "tracks": [
     "Totally Fine",
@@ -713,6 +1022,13 @@
     "Shashaa Tirupati",
     "A.R. Ameen"
    ],
+   "trackIds": [
+    "1727339147",
+    "1727339156",
+    "1727339159",
+    "1727339162",
+    "1727339169"
+   ],
    "tracks": [
     "Vera Level Chinna",
     "Ayalaa Ayalaa",
@@ -734,6 +1050,14 @@
     "Archith",
     "Dharshana"
    ],
+   "trackIds": [
+    "561074892",
+    "561074893",
+    "561074899",
+    "561074903",
+    "561074904",
+    "561074905"
+   ],
    "tracks": [
     "Ella Pugazhum",
     "Ponmagal Vandaal",
@@ -745,6 +1069,18 @@
   },
   "https://music.apple.com/in/album/baab-original-soundtrack/6780555795": {
    "artists": [],
+   "trackIds": [
+    "6780556634",
+    "6780556640",
+    "6780556642",
+    "6780556645",
+    "6780556647",
+    "6780556649",
+    "6780556651",
+    "6780556922",
+    "6780556931",
+    "6780556932"
+   ],
    "tracks": [
     "Creature Strings",
     "Jinn",
@@ -767,12 +1103,46 @@
     "Sujatha",
     "P. Jayachandran"
    ],
+   "trackIds": [
+    "946193330",
+    "946193344",
+    "946193345",
+    "946193347",
+    "946193348"
+   ],
    "tracks": [
     "Baba Kichchu",
     "Dippu Dippu",
     "Maya Maya",
     "Rajayame",
     "Shakthi Kodu"
+   ]
+  },
+  "https://music.apple.com/in/album/batwara-1947-original-motion-picture-soundtrack-ep/6800334041": {
+   "artists": [
+    "Javed Akhtar",
+    "Sarthak Kalyani",
+    "Heer",
+    "Sonu Nigam",
+    "Anuradha Paudwal",
+    "Shaan",
+    "Javed Ali",
+    "Anandi Joshi",
+    "Rabbani Mustafa Khan"
+   ],
+   "trackIds": [
+    "6800334044",
+    "6800334045",
+    "6800334046",
+    "6800334047",
+    "6800334048"
+   ],
+   "tracks": [
+    "Chal Anjaane",
+    "Tabassum",
+    "Kahaan Chale Gaye Ho Ram",
+    "Dekhiye Jahaan Jaiye Kahin",
+    "Maa Kahaan Jaa Rahi Hai"
    ]
   },
   "https://music.apple.com/in/album/beethoven-moonlight-sonata-i-adagio-sostenuto-arr-a/1603660422": {
@@ -794,6 +1164,23 @@
     "Matt Dunkley",
     "Czech Film Orchestra and Chorus",
     "Sadhana Sargam"
+   ],
+   "trackIds": [
+    "193893678",
+    "193893746",
+    "193893801",
+    "193893916",
+    "193894230",
+    "193894332",
+    "193894403",
+    "193894410",
+    "193894415",
+    "193894423",
+    "193894428",
+    "193894481",
+    "193894628",
+    "193894645",
+    "193894978"
    ],
    "tracks": [
     "The Golden Era",
@@ -819,6 +1206,23 @@
     "Dilshaad Shabbir Shaikh",
     "MC Heam"
    ],
+   "trackIds": [
+    "1367133627",
+    "1367133628",
+    "1367133625",
+    "1367133615",
+    "1367133616",
+    "1367133617",
+    "1367133618",
+    "1367133619",
+    "1367133629",
+    "1367133620",
+    "1367133621",
+    "1367133622",
+    "1367133623",
+    "1367133624",
+    "1367133626"
+   ],
    "tracks": [
     "Ala Re Ala",
     "Ey Chhote Motor Chala",
@@ -841,6 +1245,9 @@
    "artists": [
     "Vaishali Samant"
    ],
+   "trackIds": [
+    "1882330753"
+   ],
    "tracks": [
     "Bhagwe Ki Shaan (Aaya Re Toofaan)"
    ]
@@ -849,6 +1256,9 @@
    "artists": [
     "A.R. Ameen",
     "Jasleen Royal"
+   ],
+   "trackIds": [
+    "1869221757"
    ],
    "tracks": [
     "Bheegi Bheegi"
@@ -864,6 +1274,13 @@
     "Sireesha",
     "Akshara",
     "Vithusayni"
+   ],
+   "trackIds": [
+    "1480710137",
+    "1480710139",
+    "1480710140",
+    "1480710143",
+    "1480710269"
    ],
    "tracks": [
     "Singappenney",
@@ -881,6 +1298,32 @@
     "a-ha",
     "Amer Chadha-Patel",
     "Heera"
+   ],
+   "trackIds": [
+    "1471237206",
+    "1471237210",
+    "1471237211",
+    "1471237212",
+    "1471237218",
+    "1471237219",
+    "1471237220",
+    "1471237221",
+    "1471237222",
+    "1471237223",
+    "1471237224",
+    "1471237225",
+    "1471237286",
+    "1471237290",
+    "1471237291",
+    "1471237293",
+    "1471237294",
+    "1471237295",
+    "1471237307",
+    "1471237346",
+    "1471237347",
+    "1471237348",
+    "1471237350",
+    "1471237351"
    ],
    "tracks": [
     "Ode to Javed / Javed's Poem",
@@ -927,6 +1370,15 @@
     "Udit Narayan",
     "Madhushree"
    ],
+   "trackIds": [
+    "1130971735",
+    "1130971739",
+    "1130971741",
+    "1130971742",
+    "1130971743",
+    "1130971753",
+    "1130971756"
+   ],
    "tracks": [
     "Chiggy Wiggy",
     "Aaj Dil Gustakh Hai",
@@ -957,6 +1409,15 @@
     "Shi Millhouse",
     "Raven Millhouse"
    ],
+   "trackIds": [
+    "1166527242",
+    "1166527243",
+    "1166527244",
+    "1166527245",
+    "1166527252",
+    "1166527256",
+    "1166527257"
+   ],
    "tracks": [
     "Chiggy Wiggy",
     "Gundey Lo",
@@ -974,6 +1435,13 @@
     "Malgudi Shubha",
     "CHITRA",
     "S. Janaki"
+   ],
+   "trackIds": [
+    "1781393443",
+    "1781393444",
+    "1781393445",
+    "1781393446",
+    "1781393447"
    ],
    "tracks": [
     "Accha Telugu",
@@ -1002,6 +1470,17 @@
     "Anupama",
     "Malgudi Subha"
    ],
+   "trackIds": [
+    "1577791235",
+    "1577791956",
+    "1577791957",
+    "1577791958",
+    "1577791959",
+    "1577791960",
+    "1577791961",
+    "1577791962",
+    "1577791963"
+   ],
    "tracks": [
     "Bombay Theme",
     "Idhu Annai Bhoomi",
@@ -1026,6 +1505,14 @@
     "Anupama",
     "Shuba"
    ],
+   "trackIds": [
+    "1442492391",
+    "1442492561",
+    "1442492571",
+    "1442492574",
+    "1442492576",
+    "1442492584"
+   ],
    "tracks": [
     "Kannanule",
     "Adi Arabi Kadalandam",
@@ -1047,6 +1534,27 @@
     "Sapna Mukherjee",
     "Satyanarayan Mishra",
     "4NRhythm"
+   ],
+   "trackIds": [
+    "131276852",
+    "131276914",
+    "131276943",
+    "131276964",
+    "131276982",
+    "131277000",
+    "131277080",
+    "131277131",
+    "131277182",
+    "131277195",
+    "131277218",
+    "131277223",
+    "131277235",
+    "131277278",
+    "131277306",
+    "131277346",
+    "131277456",
+    "131277489",
+    "131277519"
    ],
    "tracks": [
     "Aazadi",
@@ -1085,6 +1593,14 @@
     "Udit Narayan",
     "Sadhana Sargam"
    ],
+   "trackIds": [
+    "928328217",
+    "928328221",
+    "928328222",
+    "928328223",
+    "928328228",
+    "928328230"
+   ],
    "tracks": [
     "Ale Ale",
     "Girl Friend",
@@ -1115,6 +1631,15 @@
     "Clinton",
     "Shankar Mahadevan"
    ],
+   "trackIds": [
+    "946183022",
+    "946183023",
+    "946183031",
+    "946183032",
+    "946183039",
+    "946183041",
+    "946183043"
+   ],
    "tracks": [
     "Boom Boom",
     "Dating",
@@ -1138,6 +1663,15 @@
     "Shweta Mohan",
     "Aparna Narayanan",
     "Karthik"
+   ],
+   "trackIds": [
+    "1437604279",
+    "1437604280",
+    "1437604281",
+    "1437604282",
+    "1437604283",
+    "1437604284",
+    "1437604285"
    ],
    "tracks": [
     "Bhoomi Bhoomi",
@@ -1164,6 +1698,14 @@
     "Tanvi Shah",
     "Tejinder Singh"
    ],
+   "trackIds": [
+    "1215599251",
+    "1215599323",
+    "1215599335",
+    "1215599487",
+    "1215599526",
+    "1215599545"
+   ],
    "tracks": [
     "Allei Allei",
     "Hamsaro",
@@ -1186,6 +1728,15 @@
     "MC Heam",
     "Mahsa Ahmadi",
     "Nooshin Ghayoor"
+   ],
+   "trackIds": [
+    "1796179956",
+    "1796179959",
+    "1796179962",
+    "1796179965",
+    "1796180360",
+    "1796180361",
+    "1796180364"
    ],
    "tracks": [
     "Jaane Tu",
@@ -1211,6 +1762,15 @@
     "Mahsa Ahmadi",
     "Nooshin Ghayoor"
    ],
+   "trackIds": [
+    "1804908747",
+    "1804908749",
+    "1804908750",
+    "1804908751",
+    "1804908753",
+    "1804908754",
+    "1804908755"
+   ],
    "tracks": [
     "Praanamlo",
     "Jai Shambho",
@@ -1232,6 +1792,16 @@
     "S.P. Balasubrahmanyam",
     "G.V. Prakash Kumar",
     "Sujatha"
+   ],
+   "trackIds": [
+    "1338697588",
+    "1338697590",
+    "1338697593",
+    "1338698177",
+    "1338698178",
+    "1338698195",
+    "1338698196",
+    "1338698197"
    ],
    "tracks": [
     "Chor Chor Theme (Instrumental)",
@@ -1256,6 +1826,13 @@
     "Mira Sengupta",
     "Keerthana Vaidyanathan"
    ],
+   "trackIds": [
+    "1643168557",
+    "1643168565",
+    "1643168782",
+    "1643168790",
+    "1643168797"
+   ],
    "tracks": [
     "Adheeraa",
     "Dumbi Dumbi",
@@ -1274,6 +1851,13 @@
     "Mira Sengupta",
     "Parvathy Jayadevan"
    ],
+   "trackIds": [
+    "1643173470",
+    "1643173471",
+    "1643173472",
+    "1643173473",
+    "1643173475"
+   ],
    "tracks": [
     "Hey Dheera",
     "Thumbi Thullal",
@@ -1290,6 +1874,13 @@
     "Shreya Ghoshal",
     "Mira Sengupta",
     "Sireesha Bhagavatula"
+   ],
+   "trackIds": [
+    "1643166544",
+    "1643166545",
+    "1643166548",
+    "1643166549",
+    "1643166553"
    ],
    "tracks": [
     "Adheeraa",
@@ -1310,6 +1901,11 @@
     "Gayatri Asokan",
     "Sangeetha Sreekanth"
    ],
+   "trackIds": [
+    "1753417053",
+    "1753417054",
+    "1753417055"
+   ],
    "tracks": [
     "Kumbari Komban",
     "Oo Kanmani",
@@ -1318,6 +1914,23 @@
   },
   "https://music.apple.com/in/album/couples-retreat-original-motion-picture-soundtrack/714526034": {
    "artists": [],
+   "trackIds": [
+    "714526049",
+    "714526054",
+    "714526060",
+    "714526064",
+    "714526069",
+    "714526072",
+    "714526098",
+    "714526102",
+    "714526105",
+    "714526113",
+    "714526148",
+    "714526152",
+    "714526158",
+    "714526164",
+    "714526170"
+   ],
    "tracks": [
     "Sajna",
     "Kurukuru Kan (Afro Nisha)",
@@ -1350,6 +1963,17 @@
     "Vinod Rathod",
     "Deena Chandra Dass"
    ],
+   "trackIds": [
+    "1553465319",
+    "1553465320",
+    "1553465321",
+    "1553465323",
+    "1553465325",
+    "1553465336",
+    "1553465409",
+    "1553465422",
+    "1553465423"
+   ],
    "tracks": [
     "Daud",
     "Daud (Bhangra)",
@@ -1365,6 +1989,9 @@
   "https://music.apple.com/in/album/deewaana-deewaana-e-sitar-version-single/6783645750": {
    "artists": [
     "Mehtab Ali Niazi"
+   ],
+   "trackIds": [
+    "6783645753"
    ],
    "tracks": [
     "Deewaana Deewaana (E-Sitar Version)"
@@ -1393,6 +2020,18 @@
     "Shraddha Pandit",
     "Sujata Majumdar"
    ],
+   "trackIds": [
+    "1131692109",
+    "1131692110",
+    "1131692261",
+    "1131692263",
+    "1131692270",
+    "1131692271",
+    "1131692273",
+    "1131692274",
+    "1131692276",
+    "1131692279"
+   ],
    "tracks": [
     "Noor",
     "Arziyan",
@@ -1411,6 +2050,9 @@
     "Abhimanyu-Pragya",
     "Sukhwinder Singh"
    ],
+   "trackIds": [
+    "6796354529"
+   ],
    "tracks": [
     "Des Mere Des (Lofi Mix)"
    ]
@@ -1425,6 +2067,17 @@
     "Sadana Sargam",
     "Hariharan",
     "T L Maharajan"
+   ],
+   "trackIds": [
+    "1202580795",
+    "1202580796",
+    "1202580803",
+    "1202580804",
+    "1202580818",
+    "1202580819",
+    "1202580820",
+    "1202580851",
+    "1202580852"
    ],
    "tracks": [
     "Deenana Munnana",
@@ -1442,6 +2095,10 @@
    "artists": [
     "S.P. Balasubrahmanyam",
     "K.S. Chithra"
+   ],
+   "trackIds": [
+    "1686902877",
+    "1686902880"
    ],
    "tracks": [
     "Main Delhi Ka Shehzada",
@@ -1461,6 +2118,17 @@
     "Raja Kumari",
     "Aditya Narayan",
     "Poorvi Koutish"
+   ],
+   "trackIds": [
+    "1522841930",
+    "1522841933",
+    "1522842100",
+    "1522842103",
+    "1522842104",
+    "1522842105",
+    "1522842109",
+    "1522842112",
+    "1522842116"
    ],
    "tracks": [
     "Dil Bechara",
@@ -1484,6 +2152,14 @@
     "Remo Fernandes",
     "Devan Ekambaram",
     "Hariharan"
+   ],
+   "trackIds": [
+    "302379628",
+    "302379630",
+    "302379631",
+    "302379635",
+    "302379638",
+    "302379641"
    ],
    "tracks": [
     "Ae Nazneen Suno Na",
@@ -1512,6 +2188,16 @@
     "Raquib",
     "Himesh Reshammiya"
    ],
+   "trackIds": [
+    "1139358775",
+    "1139358776",
+    "1139358777",
+    "1139358779",
+    "1139358780",
+    "1139358781",
+    "1139358788",
+    "1139358789"
+   ],
    "tracks": [
     "Dil Ne Jise Apna Kahaa",
     "Bindiya Chamakne Lagi",
@@ -1536,6 +2222,14 @@
     "Sonu Nigam",
     "Kavita Krishnamurthy"
    ],
+   "trackIds": [
+    "1130322151",
+    "1130322192",
+    "1130322222",
+    "1130322244",
+    "1130322254",
+    "1130322255"
+   ],
    "tracks": [
     "Chaiyya Chaiyya",
     "Jiya Jale",
@@ -1556,6 +2250,16 @@
     "Ranu Mukhrjee",
     "Kavita Krishnamurthy",
     "Sonu Nigam"
+   ],
+   "trackIds": [
+    "1140468371",
+    "1140468372",
+    "1140468376",
+    "1140468380",
+    "1140468381",
+    "1140468383",
+    "1140468385",
+    "1140468386"
    ],
    "tracks": [
     "Taram Pum Taram Pum",
@@ -1579,6 +2283,16 @@
     "Suresh Peters",
     "Saleh Hamed",
     "Sujatha"
+   ],
+   "trackIds": [
+    "586992233",
+    "586992237",
+    "586992248",
+    "586992293",
+    "586992412",
+    "586992555",
+    "586992563",
+    "586992614"
    ],
    "tracks": [
     "Veera Bobbili Kotalo",
@@ -1606,6 +2320,21 @@
     "Kathri Gopalnath",
     "T K Kala"
    ],
+   "trackIds": [
+    "1578440257",
+    "1578440258",
+    "1578440259",
+    "1578440260",
+    "1578440261",
+    "1578440262",
+    "1578440263",
+    "1578440264",
+    "1578440265",
+    "1578440266",
+    "1578440267",
+    "1578440268",
+    "1578440269"
+   ],
    "tracks": [
     "Anjali Anjali",
     "Mettuppodu Mettuppodu",
@@ -1628,6 +2357,16 @@
     "Sujatha",
     "Mano"
    ],
+   "trackIds": [
+    "587055723",
+    "587055819",
+    "587055822",
+    "587055823",
+    "587055826",
+    "587055827",
+    "587055828",
+    "587055830"
+   ],
    "tracks": [
     "Kodite Kolatam",
     "Kalame Kammaga Sage",
@@ -1642,6 +2381,9 @@
   "https://music.apple.com/in/album/ecstasy-ep/1889304138": {
    "artists": [
     "Sami Yusuf"
+   ],
+   "trackIds": [
+    "1889304139"
    ],
    "tracks": [
     "Ecstasy"
@@ -1666,6 +2408,20 @@
     "Megha",
     "Sanjeev T"
    ],
+   "trackIds": [
+    "492685700",
+    "492685701",
+    "492685704",
+    "492685712",
+    "492685717",
+    "492685718",
+    "492685720",
+    "492685721",
+    "492685722",
+    "492685723",
+    "492685724",
+    "492685725"
+   ],
    "tracks": [
     "Kya Hai Mohabbat",
     "Dost Hai (Girl I Loved You)",
@@ -1684,6 +2440,12 @@
   "https://music.apple.com/in/album/elevate-ep/1588475395": {
    "artists": [
     "K. Rahman"
+   ],
+   "trackIds": [
+    "1588475396",
+    "1588475397",
+    "1588475398",
+    "1588475399"
    ],
    "tracks": [
     "Hold Me Down",
@@ -1710,6 +2472,14 @@
     "Unni Menon",
     "Gopika Poornima"
    ],
+   "trackIds": [
+    "1874972581",
+    "1874972584",
+    "1874972585",
+    "1874972586",
+    "1874972587",
+    "1874972588"
+   ],
    "tracks": [
     "Asathura Asathura",
     "Azhaginna Azhagi",
@@ -1724,12 +2494,31 @@
     "Shankar Mahadevan",
     "Vairamuthu"
    ],
+   "trackIds": [
+    "1869826646"
+   ],
    "tracks": [
     "Enna Solla Pogirai (Electronic Mix)"
    ]
   },
   "https://music.apple.com/in/album/enthiran-original-background-score/1444862137": {
    "artists": [],
+   "trackIds": [
+    "1444862328",
+    "1444862341",
+    "1444862347",
+    "1444862582",
+    "1444862597",
+    "1444862609",
+    "1444862615",
+    "1444862619",
+    "1444862802",
+    "1444862808",
+    "1444862815",
+    "1444862819",
+    "1444862825",
+    "1444863015"
+   ],
    "tracks": [
     "Vasigaran's Lab",
     "Enthiran",
@@ -1747,6 +2536,42 @@
     "Chitti Bids Farewell"
    ]
   },
+  "https://music.apple.com/in/album/enthiran-original-motion-picture-soundtrack/1108797266": {
+   "artists": [
+    "Yogi B",
+    "S.P. Balasubrahmanyam",
+    "Khatija Rahman",
+    "Vijay Prakash",
+    "Shreya Ghoshal",
+    "Kash n' Krissy",
+    "Pradeep Vijay",
+    "Pravin Mani",
+    "Hariharan",
+    "Sadhana Sargam",
+    "Javed Ali",
+    "Chinmayi Sripada",
+    "Kirthi Sagathia",
+    "Swetha Mohan"
+   ],
+   "trackIds": [
+    "1108797413",
+    "1108797422",
+    "1108797429",
+    "1108797527",
+    "1108797531",
+    "1108797563",
+    "1108797565"
+   ],
+   "tracks": [
+    "Puthiya Manidha",
+    "Kadhal Anukkal",
+    "Irumbile Oru Idhaiyam",
+    "Chitti Dance Showcase",
+    "Arima Arima",
+    "Kilimanjaro",
+    "Boom Boom Robot Da"
+   ]
+  },
   "https://music.apple.com/in/album/fiza-original-motion-picture-soundtrack/1550865778": {
    "artists": [
     "Prashant Samaddar",
@@ -1761,6 +2586,24 @@
     "Kadar Ghulam Mustafa",
     "Srinivas",
     "Murtujha Gulam Mustafa"
+   ],
+   "trackIds": [
+    "1550865784",
+    "1550866027",
+    "1550866033",
+    "1550866036",
+    "1550866038",
+    "1550866043",
+    "1550866045",
+    "1550866049",
+    "1550866050",
+    "1550866051",
+    "1550866052",
+    "1550866053",
+    "1550866054",
+    "1550866055",
+    "1550866296",
+    "1550866297"
    ],
    "tracks": [
     "Aaja Mahiya",
@@ -1787,6 +2630,9 @@
     "Ujaan Mukherjee",
     "Soham Naik"
    ],
+   "trackIds": [
+    "6766454952"
+   ],
    "tracks": [
     "Future Talk (Kuchi Kuchi Rakkamma)"
    ]
@@ -1800,6 +2646,13 @@
     "Anandi Joshi",
     "Khatija Rahman",
     "Avadhoot Gupte"
+   ],
+   "trackIds": [
+    "1873240406",
+    "1873240409",
+    "1873240416",
+    "1873240426",
+    "1873240479"
    ],
    "tracks": [
     "Soneri Kirane",
@@ -1823,6 +2676,13 @@
     "Vishwadeep Zeest",
     "Kavikaar"
    ],
+   "trackIds": [
+    "1873236269",
+    "1873236445",
+    "1873236452",
+    "1873236560",
+    "1873236566"
+   ],
    "tracks": [
     "Sunhari Kirne",
     "Inqalabi Ziddi",
@@ -1839,6 +2699,14 @@
     "Sujatha",
     "Minimi",
     "Swarlatha"
+   ],
+   "trackIds": [
+    "586962152",
+    "586962156",
+    "586962157",
+    "586962158",
+    "586962159",
+    "586962163"
    ],
    "tracks": [
     "Nagumomu Nagma",
@@ -1860,6 +2728,13 @@
     "Shahul Hameed",
     "Swarnalatha"
    ],
+   "trackIds": [
+    "1578226993",
+    "1578226994",
+    "1578226995",
+    "1578226996",
+    "1578226997"
+   ],
    "tracks": [
     "Ottagtha Katikko",
     "En Veettu Thottathil",
@@ -1880,6 +2755,13 @@
     "Minmini",
     "S. Janaki"
    ],
+   "trackIds": [
+    "1836727043",
+    "1836727044",
+    "1836727045",
+    "1836727046",
+    "1836727047"
+   ],
    "tracks": [
     "Naa Intimundunna",
     "Mudinepalli",
@@ -1896,6 +2778,14 @@
     "Suzanne",
     "Benny Dayal",
     "Karthik"
+   ],
+   "trackIds": [
+    "1133344521",
+    "1133344522",
+    "1133344523",
+    "1133344524",
+    "1133344528",
+    "1133344530"
    ],
    "tracks": [
     "Guzarish",
@@ -1918,6 +2808,15 @@
     "Vijaya Prakash",
     "Nivas",
     "Megha"
+   ],
+   "trackIds": [
+    "1485758858",
+    "1485758879",
+    "1485758981",
+    "1485758990",
+    "1485759044",
+    "1485759057",
+    "1485759064"
    ],
    "tracks": [
     "Aalapane Mellane",
@@ -1949,6 +2848,16 @@
     "Kalpana",
     "Sonu Kakar"
    ],
+   "trackIds": [
+    "951407296",
+    "951407297",
+    "951407298",
+    "951407299",
+    "951407300",
+    "951407301",
+    "951407302",
+    "951407303"
+   ],
    "tracks": [
     "Ilamai (Remix)",
     "Innisai (Remix)",
@@ -1978,6 +2887,15 @@
     "Madhushree",
     "Madras Chorale Group"
    ],
+   "trackIds": [
+    "275805968",
+    "275805972",
+    "275805976",
+    "275805980",
+    "275805984",
+    "275805988",
+    "275805992"
+   ],
    "tracks": [
     "Nannare (Tamil Version)",
     "Aaruyire",
@@ -2001,6 +2919,15 @@
     "Hariharan",
     "Sujatha"
    ],
+   "trackIds": [
+    "1023341743",
+    "1023341746",
+    "1023341747",
+    "1023342005",
+    "1023342115",
+    "1023342116",
+    "1023342117"
+   ],
    "tracks": [
     "Merisindi Megham",
     "Nuvvu Lekha",
@@ -2021,6 +2948,13 @@
     "Swagath Rathod",
     "Faiz Mustafa",
     "Thoughtsfornow"
+   ],
+   "trackIds": [
+    "1622149023",
+    "1622149024",
+    "1622149025",
+    "1622149176",
+    "1622149177"
    ],
    "tracks": [
     "Dafa Kar",
@@ -2043,6 +2977,17 @@
     "Sunidhi Chauhan",
     "Shweta Pandit"
    ],
+   "trackIds": [
+    "1116181291",
+    "1116181297",
+    "1116181298",
+    "1116181299",
+    "1116181309",
+    "1116181313",
+    "1116181314",
+    "1116181315",
+    "1116181316"
+   ],
    "tracks": [
     "Patakha Guddi",
     "Maahi Ve",
@@ -2059,6 +3004,9 @@
    "artists": [
     "Atikur Rahman Himel"
    ],
+   "trackIds": [
+    "1653849781"
+   ],
    "tracks": [
     "Himel on Fire"
    ]
@@ -2073,6 +3021,14 @@
     "Hariharan",
     "Kavita Krishnamurthy"
    ],
+   "trackIds": [
+    "1544266178",
+    "1544266180",
+    "1544266183",
+    "1544266189",
+    "1544266190",
+    "1544266196"
+   ],
    "tracks": [
     "Kashtiyan Bhi (Jhankar)",
     "Latka (Jhankar)",
@@ -2084,6 +3040,9 @@
   },
   "https://music.apple.com/in/album/hum-haar-nahi-maanenge-single/1817149012": {
    "artists": [],
+   "trackIds": [
+    "1817149013"
+   ],
    "tracks": [
     "Hum Haar Nahi Maanenge"
    ]
@@ -2103,6 +3062,17 @@
     "Sunanda",
     "Minmini",
     "Hariharan"
+   ],
+   "trackIds": [
+    "1541084842",
+    "1541084843",
+    "1541084845",
+    "1541084846",
+    "1541084847",
+    "1541084849",
+    "1541084977",
+    "1541084981",
+    "1541084982"
    ],
    "tracks": [
     "Gopala Gopala (Jhankar)",
@@ -2127,6 +3097,15 @@
     "Shreya Ghoshal",
     "Natalie Di Luccio"
    ],
+   "trackIds": [
+    "953411599",
+    "953411600",
+    "953411604",
+    "953411605",
+    "953411606",
+    "953411607",
+    "953411608"
+   ],
    "tracks": [
     "Pareshanayya",
     "Nuvvunte Naa Jathagaa",
@@ -2150,6 +3129,16 @@
     "Harine",
     "Rajagopal"
    ],
+   "trackIds": [
+    "1175812241",
+    "1175812242",
+    "1175812243",
+    "1175812245",
+    "1175812246",
+    "1175812247",
+    "1175812248",
+    "1175812252"
+   ],
    "tracks": [
     "Kallagganthalu Kattadhoi",
     "Vennelaa",
@@ -2163,6 +3152,7 @@
   },
   "https://music.apple.com/in/album/indian-original-soundtrack/1720723847": {
    "artists": [],
+   "trackIds": [],
    "tracks": []
   },
   "https://music.apple.com/in/album/indira-original-motion-picture-soundtrack-ep/1836708564": {
@@ -2178,8 +3168,14 @@
     "CHITRA",
     "Harini",
     "T L Maharajan",
-    "Swarnalatha",
-    "Hariharan"
+    "Swarnalatha"
+   ],
+   "trackIds": [
+    "1836708566",
+    "1836708659",
+    "1836708660",
+    "1836708661",
+    "1836708662"
    ],
    "tracks": [
     "Acham Acham Illai",
@@ -2201,8 +3197,14 @@
     "K.S. Chithra",
     "Harini",
     "T.L. Maharajan",
-    "Swarnalatha",
-    "Hariharan"
+    "Swarnalatha"
+   ],
+   "trackIds": [
+    "1836830671",
+    "1836830672",
+    "1836830673",
+    "1836830674",
+    "1836830675"
    ],
    "tracks": [
     "Jai Andamantha",
@@ -2227,6 +3229,14 @@
     "Hiral Viradia",
     "Shreya Ghoshal"
    ],
+   "trackIds": [
+    "1706137492",
+    "1706137500",
+    "1706137971",
+    "1706138118",
+    "1706138327",
+    "1706138348"
+   ],
    "tracks": [
     "Shadow of Night",
     "Kaayam",
@@ -2238,6 +3248,7 @@
   },
   "https://music.apple.com/in/album/iruvar-original-soundtrack/1720714567": {
    "artists": [],
+   "trackIds": [],
    "tracks": []
   },
   "https://music.apple.com/in/album/jaane-tu-ya-jaane-na-original-motion-picture-soundtrack/1121136760": {
@@ -2258,6 +3269,16 @@
     "Vasundhara Das",
     "Sukhwinder Singh",
     "Krishna Chetan"
+   ],
+   "trackIds": [
+    "1121136870",
+    "1121136876",
+    "1121136888",
+    "1121136889",
+    "1121136900",
+    "1121136901",
+    "1121136902",
+    "1121136903"
    ],
    "tracks": [
     "Kabhi Kabhi Aditi",
@@ -2283,6 +3304,17 @@
     "Shakthisree Gopalan",
     "Mohit Chauhan"
    ],
+   "trackIds": [
+    "673998971",
+    "673998975",
+    "673998979",
+    "673998984",
+    "673998988",
+    "673999053",
+    "673999057",
+    "673999081",
+    "673999087"
+   ],
    "tracks": [
     "Jab Tak Hai Jaan- Poem",
     "Challa",
@@ -2299,6 +3331,9 @@
    "artists": [
     "The Pussycat Dolls"
    ],
+   "trackIds": [
+    "1445277970"
+   ],
    "tracks": [
     "Jai Ho! (You Are My Destiny) [feat. Nicole Scherzinger]"
    ]
@@ -2306,6 +3341,9 @@
   "https://music.apple.com/in/album/jan-gan-man/455937911": {
    "artists": [
     "D.K. Pattamal"
+   ],
+   "trackIds": [
+    "455937930"
    ],
    "tracks": [
     "Jana Gana Mana (Collective Vocal Version)"
@@ -2321,6 +3359,14 @@
     "Kavita Paudwal",
     "Sangeeta",
     "Anuradha Sriram"
+   ],
+   "trackIds": [
+    "1358318199",
+    "1358318200",
+    "1358318411",
+    "1358318412",
+    "1358318413",
+    "1358318414"
    ],
    "tracks": [
     "Ajooba",
@@ -2342,6 +3388,14 @@
     "Sonu Nigam",
     "Harini"
    ],
+   "trackIds": [
+    "686344289",
+    "686344291",
+    "686344294",
+    "686344297",
+    "686344302",
+    "686344370"
+   ],
    "tracks": [
     "Anbae Anbae",
     "Columbus Columbus",
@@ -2361,6 +3415,17 @@
     "Karthik",
     "Vijay Yesudas"
    ],
+   "trackIds": [
+    "1340748073",
+    "1340748075",
+    "1340748077",
+    "1340748094",
+    "1340748096",
+    "1340748100",
+    "1340748439",
+    "1340748527",
+    "1340748529"
+   ],
    "tracks": [
     "Cry Cry",
     "Maiyya Yashodha, Pt. 1",
@@ -2378,6 +3443,9 @@
     "Lata Mangeshkar",
     "M. G. Sreekumar"
    ],
+   "trackIds": [
+    "6771803151"
+   ],
    "tracks": [
     "Jiya Jale (Remix)"
    ]
@@ -2388,6 +3456,15 @@
     "K.S. Chithra",
     "Karthik",
     "Srinivas"
+   ],
+   "trackIds": [
+    "1545573044",
+    "1545573045",
+    "1545573046",
+    "1545573049",
+    "1545573050",
+    "1545573051",
+    "1545573052"
    ],
    "tracks": [
     "Azeem O Shaan",
@@ -2405,6 +3482,15 @@
     "Madhushree",
     "Karthik",
     "Srinivas"
+   ],
+   "trackIds": [
+    "1545576480",
+    "1545576481",
+    "1545576752",
+    "1545576760",
+    "1545576762",
+    "1545576765",
+    "1545576772"
    ],
    "tracks": [
     "Azeem O Shaan",
@@ -2429,6 +3515,15 @@
     "Mahalakshmi",
     "Timmy"
    ],
+   "trackIds": [
+    "686349894",
+    "686349898",
+    "686349900",
+    "686349902",
+    "686349904",
+    "686349906",
+    "686350051"
+   ],
    "tracks": [
     "Anjathey Jeeva",
     "Kaadhal Kaditham",
@@ -2452,6 +3547,14 @@
     "STR",
     "Clinton",
     "Mano"
+   ],
+   "trackIds": [
+    "302388219",
+    "302388224",
+    "302388228",
+    "302388241",
+    "302388266",
+    "302388276"
    ],
    "tracks": [
     "Ye Ye Enna Aachu",
@@ -2479,6 +3582,17 @@
     "Mano",
     "Swarnalatha"
    ],
+   "trackIds": [
+    "1842069462",
+    "1842069463",
+    "1842069464",
+    "1842069465",
+    "1842069466",
+    "1842069467",
+    "1842069468",
+    "1842069469",
+    "1842069470"
+   ],
    "tracks": [
     "Urvashi Uravashi (Tamil)",
     "Ennavale Adi Ennavale",
@@ -2502,6 +3616,13 @@
     "Narayanan Ravishankar",
     "K.J Iyenar"
    ],
+   "trackIds": [
+    "1765069761",
+    "1765069763",
+    "1765069764",
+    "1765069765",
+    "1765069766"
+   ],
    "tracks": [
     "Asamaana Asurano",
     "Nee Miramirane",
@@ -2515,6 +3636,9 @@
     "Unnikrishnan",
     "Kavita Krishnamurthy",
     "Vairamuthu"
+   ],
+   "trackIds": [
+    "1694885769"
    ],
    "tracks": [
     "Kaatre En Vaasal Vandhaai [Afro Mix]"
@@ -2531,6 +3655,15 @@
     "Vani Jayaram",
     "Bela Shende"
    ],
+   "trackIds": [
+    "908588168",
+    "908588169",
+    "908588172",
+    "908588174",
+    "908588187",
+    "908588196",
+    "908588201"
+   ],
    "tracks": [
     "Vaanga Makka Vaanga",
     "Aye Mr. Minor!",
@@ -2543,6 +3676,7 @@
   },
   "https://music.apple.com/in/album/kabhi-na-kabhi-original-motion-picture-soundtrack/1668744438": {
    "artists": [],
+   "trackIds": [],
    "tracks": []
   },
   "https://music.apple.com/in/album/kadal-original-motion-picture-soundtrack/585713899": {
@@ -2556,6 +3690,15 @@
     "Aaryan Dinesh Kanagaratnam",
     "Chinmayi Sripada",
     "Tanvi Shah"
+   ],
+   "trackIds": [
+    "585714008",
+    "585714012",
+    "585714019",
+    "585714026",
+    "585714027",
+    "585714029",
+    "585714036"
    ],
    "tracks": [
     "Chithirai Nela",
@@ -2578,6 +3721,15 @@
     "Chinmayi Sripada",
     "Tanvi Shah"
    ],
+   "trackIds": [
+    "589552710",
+    "589552713",
+    "589552714",
+    "589552716",
+    "589552717",
+    "589552718",
+    "589552749"
+   ],
    "tracks": [
     "Chitti Zaabili",
     "Yadike",
@@ -2592,6 +3744,9 @@
    "artists": [
     "S.P. Charan",
     "Vairamuthu"
+   ],
+   "trackIds": [
+    "1687939750"
    ],
    "tracks": [
     "Kadhal Sadugudu [Trap Mix]"
@@ -2611,6 +3766,14 @@
     "Devan Ekambaram",
     "P. Unnikrishnan"
    ],
+   "trackIds": [
+    "1874972202",
+    "1874972203",
+    "1874972205",
+    "1874972207",
+    "1874972211",
+    "1874972212"
+   ],
    "tracks": [
     "Enna Vilai",
     "Kadalenum",
@@ -2618,6 +3781,29 @@
     "Nenichapadi",
     "Oh Maria",
     "Roja Roja"
+   ]
+  },
+  "https://music.apple.com/in/album/kadhalikka-neramillai-original-motion-picture-soundtrack/1789107196": {
+   "artists": [
+    "Adithya RK",
+    "Dhee",
+    "Alexandra Joy",
+    "Shreya Ghoshal",
+    "Shruti Haasan"
+   ],
+   "trackIds": [
+    "1789107469",
+    "1789107471",
+    "1789107472",
+    "1789107476",
+    "1789107477"
+   ],
+   "tracks": [
+    "Yennai Izhukkuthadi",
+    "Lavender Neramae",
+    "Muevelo",
+    "Baby Chiki Chiki",
+    "It's A Break Up Da"
    ]
   },
   "https://music.apple.com/in/album/kadhalikka-neramillai-original-motion-picture-soundtrack/1796810437": {
@@ -2629,6 +3815,13 @@
     "A.R. Ameen",
     "Suba",
     "Sireesha Bhagavatula"
+   ],
+   "trackIds": [
+    "1796810438",
+    "1796810439",
+    "1796810440",
+    "1796810441",
+    "1796810442"
    ],
    "tracks": [
     "Oye Mayavi",
@@ -2648,6 +3841,13 @@
     "Suba",
     "Deepthi Suresh"
    ],
+   "trackIds": [
+    "1812439298",
+    "1812439299",
+    "1812439300",
+    "1812439301",
+    "1812439302"
+   ],
    "tracks": [
     "Mizhikkulire",
     "Lavender Varname",
@@ -2666,6 +3866,13 @@
     "Suba",
     "Sireesha Bhagavatula"
    ],
+   "trackIds": [
+    "1813338419",
+    "1813338420",
+    "1813338421",
+    "1813338422",
+    "1813338423"
+   ],
    "tracks": [
     "Yeh Jo Thodi Thodi",
     "Lavender Din Hue",
@@ -2676,6 +3883,20 @@
   },
   "https://music.apple.com/in/album/kadhalikka-neramillai-ost-original-motion-picture-soundtrack/1828930313": {
    "artists": [],
+   "trackIds": [
+    "1828930314",
+    "1828930315",
+    "1828930316",
+    "1828930317",
+    "1828930319",
+    "1828930320",
+    "1828930321",
+    "1828930322",
+    "1828930323",
+    "1828930324",
+    "1828930325",
+    "1828930326"
+   ],
    "tracks": [
     "Wedding Bells",
     "Walk The Line",
@@ -2697,6 +3918,9 @@
     "Anuradha Paudwal",
     "Shaan"
    ],
+   "trackIds": [
+    "6793186515"
+   ],
    "tracks": [
     "Kahaan Chale Gaye Ho Ram"
    ]
@@ -2715,6 +3939,17 @@
     "Dominique",
     "Srinivas",
     "Sreenivos"
+   ],
+   "trackIds": [
+    "1717348191",
+    "1717348195",
+    "1717348197",
+    "1717348200",
+    "1717348201",
+    "1717348202",
+    "1717348203",
+    "1717348207",
+    "1717348208"
    ],
    "tracks": [
     "Chuttum Vizhi",
@@ -2744,6 +3979,13 @@
     "Harini",
     "Mukesh"
    ],
+   "trackIds": [
+    "1706179617",
+    "1706179620",
+    "1706179624",
+    "1706179630",
+    "1706179966"
+   ],
    "tracks": [
     "Azhagiya Cinderalla",
     "Anaarkali",
@@ -2771,6 +4013,15 @@
     "Febi",
     "Manicka Vinayagam"
    ],
+   "trackIds": [
+    "1734633229",
+    "1734633232",
+    "1734633233",
+    "1734633239",
+    "1734633253",
+    "1734633407",
+    "1734633412"
+   ],
    "tracks": [
     "Oru Dheivam Thantha Poove - Female",
     "Oru Dheivam Thantha Poove - Male",
@@ -2790,6 +4041,14 @@
     "Swarnalatha",
     "Vidyasagar",
     "Arjun"
+   ],
+   "trackIds": [
+    "603998123",
+    "603998125",
+    "603998126",
+    "603998127",
+    "603998129",
+    "603998145"
    ],
    "tracks": [
     "Kannile Kannile",
@@ -2813,6 +4072,14 @@
     "Malaysia Vasudevan",
     "Swarnalatha"
    ],
+   "trackIds": [
+    "1577790857",
+    "1577790861",
+    "1577790862",
+    "1577790864",
+    "1577790866",
+    "1577790867"
+   ],
    "tracks": [
     "Poralea Ponnu Thai-Happy",
     "Pachai Kili Paadum Paattu",
@@ -2827,6 +4094,9 @@
     "Shankar Mahadevan",
     "Kavita Krishnamurthy"
    ],
+   "trackIds": [
+    "6771803593"
+   ],
    "tracks": [
     "Kay Sera Sera (Remix)"
    ]
@@ -2835,6 +4105,9 @@
    "artists": [
     "Hannah V",
     "Vedam"
+   ],
+   "trackIds": [
+    "6808570431"
    ],
    "tracks": [
     "Kehna Hi Kya (Instrumental)"
@@ -2853,6 +4126,13 @@
     "Asha Bhosle",
     "Kavita Krishnamurthy"
    ],
+   "trackIds": [
+    "1116397592",
+    "1116397600",
+    "1116397601",
+    "1116397608",
+    "1116397611"
+   ],
    "tracks": [
     "Chumma De Chumma De",
     "Dil Se Dil Jara Mila Hi Lo",
@@ -2864,6 +4144,9 @@
   "https://music.apple.com/in/album/khoj-single/1743718518": {
    "artists": [
     "Anisur Rahman Rana"
+   ],
+   "trackIds": [
+    "1743718519"
    ],
    "tracks": [
     "Khoj"
@@ -2885,6 +4168,24 @@
     "Madhushree",
     "Sunitha Sarathy",
     "Mohd.Salamat"
+   ],
+   "trackIds": [
+    "1536603139",
+    "1536603142",
+    "1536603143",
+    "1536603144",
+    "1536603145",
+    "1536603146",
+    "1536603147",
+    "1536603148",
+    "1536603149",
+    "1536603150",
+    "1536603151",
+    "1536603152",
+    "1536603153",
+    "1536603154",
+    "1536603246",
+    "1536603248"
    ],
    "tracks": [
     "Chilman Uthegi Nahin",
@@ -2918,6 +4219,13 @@
     "T. K. Kala",
     "Sunandha"
    ],
+   "trackIds": [
+    "1773048472",
+    "1773048475",
+    "1773048488",
+    "1773048495",
+    "1773048498"
+   ],
    "tracks": [
     "Aathangarai Maramea Adhil (Original Motion Picture Soundtrack)",
     "Thean Kizhakku Cheemaielea (Original Motion Picture Soundtrack)",
@@ -2936,6 +4244,17 @@
     "Shreya Ghoshal",
     "Karthik",
     "Raghav Mathur"
+   ],
+   "trackIds": [
+    "1842072929",
+    "1842072930",
+    "1842072931",
+    "1842072935",
+    "1842072936",
+    "1842072938",
+    "1842072940",
+    "1842072941",
+    "1842072942"
    ],
    "tracks": [
     "Aye Jawaan",
@@ -2962,6 +4281,17 @@
     "Kochadaiiyaan Ensemble",
     "London Sessions Orchestra",
     "A. R. Raihanah"
+   ],
+   "trackIds": [
+    "828908305",
+    "828908307",
+    "828908308",
+    "828908313",
+    "828908316",
+    "828908317",
+    "828908321",
+    "828908322",
+    "828908326"
    ],
    "tracks": [
     "Engae Pogudho Vaanam",
@@ -2990,6 +4320,14 @@
     "Madhushree",
     "Harini"
    ],
+   "trackIds": [
+    "381095185",
+    "381095194",
+    "381095204",
+    "381095214",
+    "381095234",
+    "381095362"
+   ],
    "tracks": [
     "Power Star",
     "Amma Thale",
@@ -3014,6 +4352,16 @@
     "Lata Mangeshkar",
     "Anuradha Sriram"
    ],
+   "trackIds": [
+    "305751199",
+    "305751200",
+    "305751202",
+    "305751207",
+    "305751208",
+    "305751212",
+    "305751217",
+    "305751218"
+   ],
    "tracks": [
     "Ghanan Ghanan",
     "Mitwa",
@@ -3037,6 +4385,14 @@
     "Sonu Nigam",
     "Asha Bhosle",
     "Viva"
+   ],
+   "trackIds": [
+    "1139322690",
+    "1139322691",
+    "1139322695",
+    "1139322697",
+    "1139322698",
+    "1139322700"
    ],
    "tracks": [
     "Nachley",
@@ -3064,6 +4420,13 @@
     "Mashook Rahman",
     "Sarath Santhosh"
    ],
+   "trackIds": [
+    "1733676134",
+    "1733676327",
+    "1733676332",
+    "1733676340",
+    "1733676346"
+   ],
    "tracks": [
     "Ja Se Jalsa",
     "Hey Pari",
@@ -3085,6 +4448,13 @@
     "Akshaya Shivkumar",
     "Sarath Santhosh"
    ],
+   "trackIds": [
+    "1729599399",
+    "1729599405",
+    "1729599681",
+    "1729599684",
+    "1729599686"
+   ],
    "tracks": [
     "Theru Jaathara",
     "Ae Bulley",
@@ -3095,6 +4465,20 @@
   },
   "https://music.apple.com/in/album/le-musk-original-soundtrack/1762627690": {
    "artists": [],
+   "trackIds": [
+    "1762627695",
+    "1762628036",
+    "1762628044",
+    "1762628052",
+    "1762628058",
+    "1762628243",
+    "1762628251",
+    "1762628267",
+    "1762628462",
+    "1762628471",
+    "1762628752",
+    "1762628765"
+   ],
    "tracks": [
     "The Broken Past (feat. Sanaa Moussa & Linda Lind)",
     "Pavlo’s Introduction",
@@ -3121,6 +4505,14 @@
     "Shiraz Uppal",
     "Shweta Pandit"
    ],
+   "trackIds": [
+    "1842075084",
+    "1842075085",
+    "1842075086",
+    "1842075087",
+    "1842075088",
+    "1842075089"
+   ],
    "tracks": [
     "Tu Shining",
     "Mawwali Qawwali",
@@ -3133,6 +4525,9 @@
   "https://music.apple.com/in/album/light-upon-light-feat-sami-yusuf-single/1487391864": {
    "artists": [
     "Sami Yusuf"
+   ],
+   "trackIds": [
+    "1487391872"
    ],
    "tracks": [
     "Light Upon Light (feat. Sami Yusuf)"
@@ -3148,6 +4543,13 @@
     "Mano",
     "Neeti Mohan",
     "Haricharan"
+   ],
+   "trackIds": [
+    "1842072450",
+    "1842072451",
+    "1842072455",
+    "1842072457",
+    "1842072459"
    ],
    "tracks": [
     "Ranga Ranga",
@@ -3170,6 +4572,13 @@
     "Aaryan Dinesh Kanagaratnam",
     "Haricharan"
    ],
+   "trackIds": [
+    "1842073029",
+    "1842073034",
+    "1842073036",
+    "1842073038",
+    "1842073039"
+   ],
    "tracks": [
     "Mona Gasolina",
     "Indiane Vaa",
@@ -3186,6 +4595,13 @@
     "S.P. Balasubrahmanyam",
     "Neeti Mohan",
     "Mano"
+   ],
+   "trackIds": [
+    "1842074446",
+    "1842074452",
+    "1842074455",
+    "1842074950",
+    "1842074974"
    ],
    "tracks": [
     "Vo Manmadhaa",
@@ -3204,6 +4620,13 @@
     "Unni Krishnan",
     "Sujatha"
    ],
+   "trackIds": [
+    "1577789394",
+    "1577789395",
+    "1577789396",
+    "1577789397",
+    "1577789398"
+   ],
    "tracks": [
     "Samba Samba",
     "No Problem",
@@ -3216,6 +4639,9 @@
    "artists": [
     "VDJ Fly",
     "Lata Mangeshkar"
+   ],
+   "trackIds": [
+    "6764877693"
    ],
    "tracks": [
     "Luka Chuppi (Synthwave)"
@@ -3234,6 +4660,15 @@
     "Arivu",
     "A.R. Ameen",
     "Vadivelu"
+   ],
+   "trackIds": [
+    "1690586449",
+    "1690586454",
+    "1690586455",
+    "1690586456",
+    "1690586459",
+    "1690586462",
+    "1690586463"
    ],
    "tracks": [
     "Kodi Parakura Kaalam",
@@ -3257,6 +4692,14 @@
     "Saindhavi",
     "Benny Dayal"
    ],
+   "trackIds": [
+    "1781392997",
+    "1781392998",
+    "1781393209",
+    "1781393210",
+    "1781393211",
+    "1781393212"
+   ],
    "tracks": [
     "Madanapally Povaddammo",
     "Padara Padara Bhai",
@@ -3275,6 +4718,12 @@
     "Nakul Abhyankar",
     "Allahrakka Ameen",
     "Khatija Rahman"
+   ],
+   "trackIds": [
+    "1751289428",
+    "1751289435",
+    "1751289744",
+    "1751289749"
    ],
    "tracks": [
     "Uyir Kaadhal",
@@ -3303,6 +4752,16 @@
     "Vipin Aneja",
     "Romy"
    ],
+   "trackIds": [
+    "6778782201",
+    "6778782202",
+    "6778782204",
+    "6778782205",
+    "6778782208",
+    "6778782209",
+    "6778782212",
+    "6778782213"
+   ],
    "tracks": [
     "Kya Kamaal Hai",
     "Maskara",
@@ -3320,6 +4779,9 @@
     "Irshad Kamil",
     "Imtiaz Ali"
    ],
+   "trackIds": [
+    "1886701897"
+   ],
    "tracks": [
     "Main Vaapas Aaunga Teaser Theme"
    ]
@@ -3330,6 +4792,11 @@
     "Vijay Yesudas",
     "Swetha Mohan",
     "K.S. Chithra"
+   ],
+   "trackIds": [
+    "6789017119",
+    "6789017121",
+    "6789017123"
    ],
    "tracks": [
     "Cholappenne",
@@ -3344,6 +4811,14 @@
     "Minmini",
     "Swaralatha",
     "Sujatha"
+   ],
+   "trackIds": [
+    "586992995",
+    "586993185",
+    "586993398",
+    "586993418",
+    "586993426",
+    "586993698"
    ],
    "tracks": [
     "Enna Mogham Hannarama",
@@ -3366,6 +4841,15 @@
     "Blaaze",
     "Syed Subhan"
    ],
+   "trackIds": [
+    "1002867816",
+    "1002867817",
+    "1002867820",
+    "1002867821",
+    "1002867822",
+    "1002867824",
+    "1002867825"
+   ],
    "tracks": [
     "Manasaa Padhaa",
     "Inka Koncham Saeppu",
@@ -3387,6 +4871,15 @@
     "Shakthisree Gopalan",
     "Blaaze",
     "Yuvan Shankar Raja"
+   ],
+   "trackIds": [
+    "646630023",
+    "646630025",
+    "646630027",
+    "646630030",
+    "646630035",
+    "646630038",
+    "646630044"
    ],
    "tracks": [
     "Nenjae Yezhu",
@@ -3411,6 +4904,14 @@
     "S.P. Balasubrahmanyam",
     "Noell"
    ],
+   "trackIds": [
+    "1577790602",
+    "1577790603",
+    "1577790604",
+    "1577790605",
+    "1577790726",
+    "1577790727"
+   ],
    "tracks": [
     "Madrasa Suthi Paakka",
     "Maargazhi Poovea",
@@ -3429,6 +4930,16 @@
     "Alka Yagnik",
     "Murtuza Khan",
     "Qadir Khan"
+   ],
+   "trackIds": [
+    "302391748",
+    "302391749",
+    "302391750",
+    "302391755",
+    "302391757",
+    "302391758",
+    "302391763",
+    "302391771"
    ],
    "tracks": [
     "Yeh Rishta",
@@ -3452,6 +4963,9 @@
     "Armaan Malik",
     "Asees Kaur"
    ],
+   "trackIds": [
+    "1572815496"
+   ],
    "tracks": [
     "Meri Pukaar Suno"
    ]
@@ -3469,6 +4983,12 @@
     "Sathya Prakash",
     "Deepak",
     "Pooja AV"
+   ],
+   "trackIds": [
+    "1273602654",
+    "1273602655",
+    "1273602659",
+    "1273602660"
    ],
    "tracks": [
     "Maacho",
@@ -3491,6 +5011,14 @@
     "Hariharan",
     "Sadhana Sargam"
    ],
+   "trackIds": [
+    "1175817940",
+    "1175818181",
+    "1175818185",
+    "1175818187",
+    "1175818191",
+    "1175818195"
+   ],
    "tracks": [
     "Oh Vaana Padithe",
     "Machili Patnam Mamidi",
@@ -3504,6 +5032,9 @@
    "artists": [
     "Mostafijur Rahman"
    ],
+   "trackIds": [
+    "1816635943"
+   ],
    "tracks": [
     "Midnight Confessions (Male Version)"
    ]
@@ -3514,6 +5045,13 @@
     "Shashaa Tirupati",
     "Abhilasha Sinha",
     "Khatija Rahman"
+   ],
+   "trackIds": [
+    "1653398676",
+    "1653398677",
+    "1653398678",
+    "1653398679",
+    "1653398680"
    ],
    "tracks": [
     "Tum Bhi Raahi",
@@ -3527,6 +5065,24 @@
    "artists": [
     "Vairamuthu",
     "KT Tunstall"
+   ],
+   "trackIds": [
+    "1442837294",
+    "1442837295",
+    "1442837296",
+    "1442837298",
+    "1442837300",
+    "1442837303",
+    "1442837304",
+    "1442837305",
+    "1442837307",
+    "1442837309",
+    "1442837310",
+    "1442837314",
+    "1442837318",
+    "1442837320",
+    "1442837472",
+    "1442837473"
    ],
    "tracks": [
     "Makhna",
@@ -3557,6 +5113,15 @@
     "Julia Gartha",
     "Khatija Rahman"
    ],
+   "trackIds": [
+    "1576395278",
+    "1576395281",
+    "1576395282",
+    "1576395288",
+    "1576395291",
+    "1576395292",
+    "1576395293"
+   ],
    "tracks": [
     "Param Sundari",
     "Rihaayi De",
@@ -3581,6 +5146,14 @@
     "Hariharan",
     "Sadana Sargam"
    ],
+   "trackIds": [
+    "1705056797",
+    "1705056804",
+    "1705056810",
+    "1705056816",
+    "1705056820",
+    "1705057128"
+   ],
    "tracks": [
     "Poo Pookkum Osai Adhai",
     "Huu Huu Lalala-Manamadurai",
@@ -3597,6 +5170,16 @@
     "Bela Shende",
     "Shashwat Singh",
     "Shashaa Tirupati"
+   ],
+   "trackIds": [
+    "1159724664",
+    "1159724674",
+    "1159724676",
+    "1159724682",
+    "1159724683",
+    "1159724684",
+    "1159724691",
+    "1159724707"
    ],
    "tracks": [
     "Mohenjo Mohenjo",
@@ -3621,6 +5204,15 @@
     "Darshana KT",
     "Sudeep Jaipurwale"
    ],
+   "trackIds": [
+    "1252985377",
+    "1252985378",
+    "1252985379",
+    "1252985380",
+    "1252985474",
+    "1252985476",
+    "1252985480"
+   ],
    "tracks": [
     "O Sona Tere Liye",
     "Kooke Kawn",
@@ -3640,6 +5232,14 @@
     "Mano",
     "Krishnaraja"
    ],
+   "trackIds": [
+    "1577945513",
+    "1577945514",
+    "1577945515",
+    "1577945516",
+    "1577945517",
+    "1577945518"
+   ],
    "tracks": [
     "Endhan Uyiril",
     "Ajantha Oviyam",
@@ -3653,6 +5253,14 @@
    "artists": [
     "Double J The Rapper",
     "Arivu"
+   ],
+   "trackIds": [
+    "1868441976",
+    "1868442577",
+    "1868442578",
+    "1868442579",
+    "1868442580",
+    "1868442582"
    ],
    "tracks": [
     "Macarena",
@@ -3678,6 +5286,14 @@
     "Ila Arun",
     "Hariharan"
    ],
+   "trackIds": [
+    "1540560379",
+    "1540560382",
+    "1540560384",
+    "1540560387",
+    "1540560388",
+    "1540560389"
+   ],
    "tracks": [
     "Kaun Hai Yeh Apsara",
     "Machli Paani Bina",
@@ -3702,6 +5318,14 @@
     "Srinivas",
     "Kavita Krishnamurthy"
    ],
+   "trackIds": [
+    "1874971240",
+    "1874971468",
+    "1874971471",
+    "1874971473",
+    "1874971477",
+    "1874971484"
+   ],
    "tracks": [
     "Azhagana Rakshasiyea",
     "Kurukku Siruthvalea",
@@ -3713,6 +5337,7 @@
   },
   "https://music.apple.com/in/album/muharram-tajiya-jharni-marsiya-dhun-muharram-dhun-single/1700412701": {
    "artists": [],
+   "trackIds": [],
    "tracks": []
   },
   "https://music.apple.com/in/album/muthu-maharaja-original-motion-picture-soundtrack/1344830825": {
@@ -3725,6 +5350,13 @@
     "Mano",
     "Sujatha",
     "Hariharan"
+   ],
+   "trackIds": [
+    "1344830829",
+    "1344831106",
+    "1344831622",
+    "1344831628",
+    "1344831629"
    ],
    "tracks": [
     "Phulwali Ne Loota Mujh Ko",
@@ -3741,6 +5373,13 @@
     "Harish",
     "Venugopal",
     "Chandru Obaiah"
+   ],
+   "trackIds": [
+    "1881535166",
+    "1881535323",
+    "1881535328",
+    "1881535344",
+    "1881535417"
    ],
    "tracks": [
     "Gondaladalli",
@@ -3763,6 +5402,14 @@
     "Mano",
     "Sujatha"
    ],
+   "trackIds": [
+    "1577942842",
+    "1577942843",
+    "1577942844",
+    "1577942845",
+    "1577942846",
+    "1577942847"
+   ],
    "tracks": [
     "Oruvan Oruvan Mudalali",
     "Kulu Valilay",
@@ -3774,6 +5421,9 @@
   },
   "https://music.apple.com/in/album/nahin-saamne-tu-instrumental-single/1883974613": {
    "artists": [],
+   "trackIds": [
+    "1883974614"
+   ],
    "tracks": [
     "Nahin Saamne Tu (Instrumental)"
    ]
@@ -3792,6 +5442,25 @@
     "Febi Mani",
     "P. B. Sreenivas",
     "Nithyasree Mahadevan"
+   ],
+   "trackIds": [
+    "1328764773",
+    "1328765031",
+    "1328765032",
+    "1328765037",
+    "1328765038",
+    "1328765308",
+    "1328765312",
+    "1328765313",
+    "1328765315",
+    "1328765563",
+    "1328765564",
+    "1328765568",
+    "1328765571",
+    "1328765576",
+    "1328765581",
+    "1328765586",
+    "1328766054"
    ],
    "tracks": [
     "Narasimha",
@@ -3816,6 +5485,22 @@
   "https://music.apple.com/in/album/navaratna-malika-dasara-pada/1508286507": {
    "artists": [
     "Purandara Dasara Bhakta Bandugalu"
+   ],
+   "trackIds": [
+    "1508286510",
+    "1508286846",
+    "1508286851",
+    "1508286855",
+    "1508286858",
+    "1508286861",
+    "1508286864",
+    "1508286871",
+    "1508287225",
+    "1508287231",
+    "1508287234",
+    "1508287235",
+    "1508287542",
+    "1508287549"
    ],
    "tracks": [
     "Dasara Shloka",
@@ -3848,6 +5533,15 @@
     "Aparna Narayanan",
     "Sid Sriram"
    ],
+   "trackIds": [
+    "1437605224",
+    "1437605226",
+    "1437605228",
+    "1437605229",
+    "1437605382",
+    "1437605383",
+    "1437605384"
+   ],
    "tracks": [
     "Bhaga Bhaga",
     "Neeli Kanumallo",
@@ -3873,6 +5567,15 @@
     "Sanjeevani",
     "Hariharan"
    ],
+   "trackIds": [
+    "1138978001",
+    "1138978003",
+    "1138978005",
+    "1138978007",
+    "1138978008",
+    "1138978009",
+    "1138978010"
+   ],
    "tracks": [
     "Chalo Chale Mitwa",
     "Shakalaka Baby",
@@ -3896,6 +5599,15 @@
     "Arivu",
     "A.R. Ameen",
     "Kailash Kher"
+   ],
+   "trackIds": [
+    "1697345038",
+    "1697345045",
+    "1697345046",
+    "1697345123",
+    "1697345131",
+    "1697345137",
+    "1697345138"
    ],
    "tracks": [
     "Thoda Chariche Samayam",
@@ -3924,6 +5636,14 @@
     "Sreya",
     "Unni Menon"
    ],
+   "trackIds": [
+    "928892058",
+    "928892065",
+    "928892066",
+    "928892067",
+    "928892073",
+    "928892076"
+   ],
    "tracks": [
     "Kama Kama",
     "Yedo Yedo",
@@ -3937,12 +5657,18 @@
    "artists": [
     "RAM"
    ],
+   "trackIds": [
+    "1886720120"
+   ],
    "tracks": [
     "Nenjukkule (Instrumental)"
    ]
   },
   "https://music.apple.com/in/album/netru-illatha-maatram-rendition-single/1895378208": {
    "artists": [],
+   "trackIds": [
+    "6763567235"
+   ],
    "tracks": [
     "Netru Illatha Maatram (Rendition)"
    ]
@@ -3967,6 +5693,15 @@
     "Hariharan",
     "Harini"
    ],
+   "trackIds": [
+    "686953916",
+    "686953917",
+    "686953921",
+    "686953922",
+    "686953926",
+    "686953927",
+    "686953950"
+   ],
    "tracks": [
     "If You Wanna",
     "Kalayil Dinavum",
@@ -3983,6 +5718,14 @@
     "K.S. Chithra",
     "Chorus"
    ],
+   "trackIds": [
+    "1836855150",
+    "1836855151",
+    "1836855152",
+    "1836855153",
+    "1836855155",
+    "1836855156"
+   ],
    "tracks": [
     "Gulebakavali Kavalikatho",
     "Hai Shabba",
@@ -3996,6 +5739,10 @@
    "artists": [
     "Chandralekha Annupamaa",
     "M S Balasubramaniam"
+   ],
+   "trackIds": [
+    "1876146888",
+    "1876146893"
    ],
    "tracks": [
     "Nisa Risa (Re Imagined)",
@@ -4015,6 +5762,15 @@
     "Shrigali Shiva Chdambaram",
     "Gomathi",
     "Tanvi"
+   ],
+   "trackIds": [
+    "930722937",
+    "930722943",
+    "930722951",
+    "930722956",
+    "930722958",
+    "930722961",
+    "930722964"
    ],
    "tracks": [
     "New York Nagarama",
@@ -4037,6 +5793,17 @@
     "Nikhita Gandhi",
     "K.S. Chithra",
     "A.R. Ameen"
+   ],
+   "trackIds": [
+    "980176946",
+    "980176949",
+    "980176950",
+    "980176951",
+    "980176952",
+    "980176953",
+    "980176954",
+    "980177315",
+    "980177316"
    ],
    "tracks": [
     "Kaara Aattakkaara",
@@ -4063,6 +5830,17 @@
     "K.S. Chithra",
     "Dr Narayan",
     "A.R. Ameen"
+   ],
+   "trackIds": [
+    "980179179",
+    "980179180",
+    "980179181",
+    "980179182",
+    "980179183",
+    "980179184",
+    "980179185",
+    "980179186",
+    "980179187"
    ],
    "tracks": [
     "Raara Aatagaada",
@@ -4096,6 +5874,16 @@
     "Tanishk Bagchi",
     "Jubin Nautiyal"
    ],
+   "trackIds": [
+    "1189133563",
+    "1189133564",
+    "1189133567",
+    "1189133573",
+    "1189133598",
+    "1189133600",
+    "1189134856",
+    "1189134857"
+   ],
    "tracks": [
     "Ok Jaanu Title Track",
     "Enna Sona",
@@ -4122,6 +5910,15 @@
     "Unnikrishnan",
     "K.S. Chithra"
    ],
+   "trackIds": [
+    "1737066337",
+    "1737066339",
+    "1737066342",
+    "1737066343",
+    "1737066345",
+    "1737067127",
+    "1737067128"
+   ],
    "tracks": [
     "Ottamdhan",
     "Sooriyanaai",
@@ -4134,6 +5931,41 @@
   },
   "https://music.apple.com/in/album/padaiyappa-original-background-score/1859987155": {
    "artists": [],
+   "trackIds": [
+    "1859987159",
+    "1859987166",
+    "1859987169",
+    "1859987175",
+    "1859987178",
+    "1859987483",
+    "1859987486",
+    "1859987491",
+    "1859987497",
+    "1859987730",
+    "1859987737",
+    "1859987740",
+    "1859987742",
+    "1859987749",
+    "1859987846",
+    "1859987855",
+    "1859987860",
+    "1859987861",
+    "1859987870",
+    "1859987873",
+    "1859987876",
+    "1859987886",
+    "1859987888",
+    "1859987889",
+    "1859987894",
+    "1859987897",
+    "1859987902",
+    "1859987904",
+    "1859987907",
+    "1859987908",
+    "1859988550",
+    "1859988557",
+    "1859988559"
+   ],
    "tracks": [
     "Theme",
     "Love Letter",
@@ -4184,6 +6016,14 @@
     "Suresh Peters",
     "Srinivas"
    ],
+   "trackIds": [
+    "591595511",
+    "591595515",
+    "591595518",
+    "591595521",
+    "591595526",
+    "591595610"
+   ],
    "tracks": [
     "Raagaala Silakaa",
     "Neelimabbu Kondallona",
@@ -4206,6 +6046,13 @@
     "Shurjo Bhattacharya",
     "Nithyasree Mahadevan",
     "Mathangi Jagdish"
+   ],
+   "trackIds": [
+    "1705947265",
+    "1705947268",
+    "1705947272",
+    "1705947276",
+    "1705947279"
    ],
    "tracks": [
     "Dolna Dolna",
@@ -4230,6 +6077,14 @@
     "Shankar Mahadevan",
     "Nityasree"
    ],
+   "trackIds": [
+    "928322952",
+    "928322953",
+    "928322955",
+    "928322962",
+    "928322966",
+    "928322971"
+   ],
    "tracks": [
     "Paravasam Paravasam",
     "Cheliya Kushalama",
@@ -4244,6 +6099,11 @@
     "Hans Raj Hans",
     "Shreya Ghoshal",
     "Hariharan"
+   ],
+   "trackIds": [
+    "1255379213",
+    "1255379216",
+    "1255379217"
    ],
    "tracks": [
     "Do Dilon Ke",
@@ -4260,6 +6120,12 @@
     "Shuba",
     "Nivas"
    ],
+   "trackIds": [
+    "1677929707",
+    "1677929708",
+    "1677929709",
+    "1677929710"
+   ],
    "tracks": [
     "Namma Satham",
     "Ninaivirukka",
@@ -4275,6 +6141,13 @@
     "Shahul Hameed",
     "Swarnalatha",
     "UnniKrishnan"
+   ],
+   "trackIds": [
+    "1577985796",
+    "1577985797",
+    "1577985798",
+    "1577985799",
+    "1577985800"
    ],
    "tracks": [
     "Sevvaanam",
@@ -4293,6 +6166,18 @@
     "Jagapathi Babu",
     "Janhvi Kapoor",
     "Boman Irani"
+   ],
+   "trackIds": [
+    "6801460460",
+    "6801460461",
+    "6801460462",
+    "6801460463",
+    "6801460464",
+    "6801460465",
+    "6801460466",
+    "6801460467",
+    "6801460468",
+    "6801460469"
    ],
    "tracks": [
     "Cricket Over Wrestling Legacy",
@@ -4315,6 +6200,12 @@
     "Heer",
     "Nitesh Aher"
    ],
+   "trackIds": [
+    "6774108127",
+    "6774108128",
+    "6774108129",
+    "6774108130"
+   ],
    "tracks": [
     "Chikiri Chikiri",
     "Rai Rai Raa Raa",
@@ -4330,6 +6221,12 @@
     "Rakshita Suresh",
     "Sarath Santosh"
    ],
+   "trackIds": [
+    "6774106618",
+    "6774106619",
+    "6774106620",
+    "6774106621"
+   ],
    "tracks": [
     "Chikiri Chikiri",
     "Hoy Hoy Veeraa",
@@ -4344,6 +6241,12 @@
     "Jithin Raj",
     "Amritha Suresh",
     "Bharat K Rajesh"
+   ],
+   "trackIds": [
+    "6774105650",
+    "6774105651",
+    "6774105652",
+    "6774105938"
    ],
    "tracks": [
     "Chikiri Chikiri",
@@ -4362,6 +6265,12 @@
     "Kavinger Snekan",
     "Adithya RK"
    ],
+   "trackIds": [
+    "6774104986",
+    "6774104988",
+    "6774104989",
+    "6774104990"
+   ],
    "tracks": [
     "Chikiri Chikiri",
     "Rai Rai Raa Raa",
@@ -4376,6 +6285,12 @@
     "Balaji",
     "Rakshita Suresh",
     "Vishal Mishra"
+   ],
+   "trackIds": [
+    "6774104080",
+    "6774104083",
+    "6774104084",
+    "6774104086"
    ],
    "tracks": [
     "Chikiri Chikiri",
@@ -4403,6 +6318,13 @@
     "Vishal Mishra",
     "Suzanne D'Mello"
    ],
+   "trackIds": [
+    "1715815550",
+    "1715815551",
+    "1715815552",
+    "1715815553",
+    "1715815554"
+   ],
    "tracks": [
     "Rampage",
     "Main Parwaana",
@@ -4416,12 +6338,16 @@
     "Abhimanyu-Pragya",
     "Sukhwinder Singh"
    ],
+   "trackIds": [
+    "6797981731"
+   ],
    "tracks": [
     "Ponni Nadhi (Lofi Mix)"
    ]
   },
   "https://music.apple.com/in/album/ponniyin-selvan/1689558578": {
    "artists": [],
+   "trackIds": [],
    "tracks": []
   },
   "https://music.apple.com/in/album/pradhi-nayagan-original-motion-picture-soundtrack/933792995": {
@@ -4435,6 +6361,15 @@
     "Vani Jayaram",
     "K.S. Chithra"
    ],
+   "trackIds": [
+    "933792997",
+    "933793001",
+    "933793002",
+    "933793003",
+    "933793004",
+    "933793007",
+    "933793008"
+   ],
    "tracks": [
     "Vaa Changaadhi Vaa Vaa",
     "Aye Kochu Kalla",
@@ -4447,6 +6382,10 @@
   },
   "https://music.apple.com/in/album/pray-for-me-brother-single/1444055097": {
    "artists": [],
+   "trackIds": [
+    "1444055238",
+    "1444055254"
+   ],
    "tracks": [
     "Pray for Me Brother (feat. Blaaze)",
     "Pray for Me Brother (Instrumental)"
@@ -4462,6 +6401,14 @@
     "O.S. Arun",
     "Srinivas",
     "Noel James"
+   ],
+   "trackIds": [
+    "1387112732",
+    "1387112733",
+    "1387113221",
+    "1387113222",
+    "1387113231",
+    "1387113244"
    ],
    "tracks": [
     "Mustafa Mustafa",
@@ -4483,6 +6430,15 @@
     "Vani Jayaram",
     "Maalavika Sundar"
    ],
+   "trackIds": [
+    "1094209569",
+    "1094209570",
+    "1094209722",
+    "1094209726",
+    "1094209737",
+    "1094209739",
+    "1094209742"
+   ],
    "tracks": [
     "Randi Babu Randi",
     "Hey Hey Mister",
@@ -4503,6 +6459,14 @@
     "P. Unnikrishnan",
     "Mano",
     "Swarna Latha"
+   ],
+   "trackIds": [
+    "1383228341",
+    "1383228346",
+    "1383228348",
+    "1383228349",
+    "1383230448",
+    "1383230464"
    ],
    "tracks": [
     "Ooravasi Ooravasi",
@@ -4528,6 +6492,14 @@
     "P. Unnikrishnan",
     "Srinivas"
    ],
+   "trackIds": [
+    "1329146897",
+    "1329146898",
+    "1329146899",
+    "1329146900",
+    "1329146904",
+    "1329146905"
+   ],
    "tracks": [
     "Dhandiya",
     "Oh Mariyaa",
@@ -4551,6 +6523,16 @@
     "G.V. Prakash Kumar",
     "Shradha",
     "Aditya Narayan"
+   ],
+   "trackIds": [
+    "1544266406",
+    "1544266413",
+    "1544266506",
+    "1544266510",
+    "1544266514",
+    "1544266516",
+    "1544266517",
+    "1544266520"
    ],
    "tracks": [
     "Barasnewali Hai Barkha (Jhankar)",
@@ -4576,6 +6558,14 @@
     "Shankar Mahadevan",
     "Mahesh Vinayakram",
     "Sireesha Bhagavatula"
+   ],
+   "trackIds": [
+    "1736019706",
+    "1736019918",
+    "1736019920",
+    "1736019922",
+    "1736019923",
+    "1736019924"
    ],
    "tracks": [
     "Alanai Neekai - Telugu",
@@ -4605,6 +6595,15 @@
     "Shankar Mahadevan",
     "Chinmayi Sriprada"
    ],
+   "trackIds": [
+    "1734625328",
+    "1734625330",
+    "1734625332",
+    "1734625333",
+    "1734625334",
+    "1734625335",
+    "1734625336"
+   ],
    "tracks": [
     "Aaganandhe [Telugu]",
     "Alupae Ledhe",
@@ -4625,6 +6624,14 @@
     "P. Susheela",
     "S.P. Balasubrahmanyam",
     "Anupama"
+   ],
+   "trackIds": [
+    "586976577",
+    "586976578",
+    "586976579",
+    "586976580",
+    "586976582",
+    "586976585"
    ],
    "tracks": [
     "Netru Illatha Maatram",
@@ -4647,6 +6654,14 @@
     "Anuradha Paudwal",
     "Lata Mangeshkar",
     "Kids"
+   ],
+   "trackIds": [
+    "1126859340",
+    "1126859453",
+    "1126859605",
+    "1126859606",
+    "1126859608",
+    "1126859611"
    ],
    "tracks": [
     "Kay Sera Sera",
@@ -4675,6 +6690,17 @@
     "Kirti Sagathia",
     "Pooja AV"
    ],
+   "trackIds": [
+    "656015921",
+    "656015922",
+    "656015923",
+    "656015927",
+    "656016011",
+    "656016012",
+    "656016089",
+    "656016090",
+    "656016091"
+   ],
    "tracks": [
     "Raanjhanaa",
     "Banarasiya",
@@ -4700,6 +6726,14 @@
     "Ila Arun",
     "Sapna Awasthi",
     "Kunal Ganjawala"
+   ],
+   "trackIds": [
+    "1129369654",
+    "1129369659",
+    "1129369660",
+    "1129369664",
+    "1129369667",
+    "1129369671"
    ],
    "tracks": [
     "Beera Beera",
@@ -4730,6 +6764,19 @@
     "Sangeetha",
     "The Chennai Strings Orchestra"
    ],
+   "trackIds": [
+    "400323692",
+    "400323968",
+    "400324232",
+    "400324249",
+    "400324255",
+    "400324547",
+    "400324972",
+    "400325008",
+    "400325074",
+    "400325127",
+    "400325129"
+   ],
    "tracks": [
     "Veera",
     "Usure Pogudhey",
@@ -4754,6 +6801,13 @@
     "ADK",
     "Ganavya Doraiswamy"
    ],
+   "trackIds": [
+    "1755895075",
+    "1755895086",
+    "1755895092",
+    "1755895093",
+    "1755895094"
+   ],
    "tracks": [
     "Adangaatha Asuran",
     "Water Packet",
@@ -4774,6 +6828,13 @@
     "Arivu",
     "Ganavya Doraiswamy",
     "Kalpradah"
+   ],
+   "trackIds": [
+    "1758383607",
+    "1758383620",
+    "1758383625",
+    "1758383993",
+    "1758384112"
    ],
    "tracks": [
     "Thala Vanchi Eragade",
@@ -4800,6 +6861,16 @@
     "Kavitha Paudwal",
     "Sukhvindera Singh"
    ],
+   "trackIds": [
+    "1383240865",
+    "1383240914",
+    "1383240915",
+    "1383240917",
+    "1383240918",
+    "1383240919",
+    "1383240922",
+    "1383240925"
+   ],
    "tracks": [
     "Soniya Soniya",
     "Chandruni Takinadi",
@@ -4813,6 +6884,7 @@
   },
   "https://music.apple.com/in/album/rama-theme-from-ramayana-original-motion-picture-soundtrack/1889942914": {
    "artists": [],
+   "trackIds": [],
    "tracks": []
   },
   "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-hindi/6825357149": {
@@ -4826,6 +6898,13 @@
     "Vaishali Samant",
     "Rakshita Suresh",
     "Antra Nandy"
+   ],
+   "trackIds": [
+    "6825357150",
+    "6825357151",
+    "6825357152",
+    "6825357154",
+    "6825357155"
    ],
    "tracks": [
     "Jai Jai Ram",
@@ -4848,6 +6927,13 @@
     "Antra Nandy",
     "Kumar Vishwas"
    ],
+   "trackIds": [
+    "6825355062",
+    "6825355063",
+    "6825355064",
+    "6825355065",
+    "6825355066"
+   ],
    "tracks": [
     "Jai Jai Rama",
     "Ravana Tandava",
@@ -4868,6 +6954,13 @@
     "Rakshita Suresh",
     "Antra Nandy",
     "Kumar Vishwas"
+   ],
+   "trackIds": [
+    "6825354772",
+    "6825354773",
+    "6825354774",
+    "6825354775",
+    "6825354776"
    ],
    "tracks": [
     "Jai Jai Rama",
@@ -4892,6 +6985,13 @@
     "Antra Nandy",
     "Kumar Vishwas"
    ],
+   "trackIds": [
+    "6825356119",
+    "6825356120",
+    "6825356121",
+    "6825356122",
+    "6825356123"
+   ],
    "tracks": [
     "Jai Jai Rama",
     "Ravana Tandavam",
@@ -4913,6 +7013,13 @@
     "Antra Nandy",
     "Kumar Vishwas"
    ],
+   "trackIds": [
+    "6825356574",
+    "6825356577",
+    "6825356578",
+    "6825356580",
+    "6825356581"
+   ],
    "tracks": [
     "Jai Jai Rama",
     "Ravana Tandavam",
@@ -4923,12 +7030,16 @@
   },
   "https://music.apple.com/in/album/ramayana-the-introduction-theme-single/1824259377": {
    "artists": [],
+   "trackIds": [],
    "tracks": []
   },
   "https://music.apple.com/in/album/ramayana-the-introduction-theme-single/6796798789": {
    "artists": [
     "Hans Zimmer",
     "Kumar Vishwas"
+   ],
+   "trackIds": [
+    "6796798791"
    ],
    "tracks": [
     "Ramayana (The Introduction Theme)"
@@ -4937,6 +7048,9 @@
   "https://music.apple.com/in/album/ramayana-trailer-theme-from-ramayana-single/6797398143": {
    "artists": [
     "Hans Zimmer"
+   ],
+   "trackIds": [
+    "6797398144"
    ],
    "tracks": [
     "Ramayana Trailer Theme"
@@ -4955,6 +7069,18 @@
     "Blaaze",
     "Lata Mangeshkar",
     "Aamir Khan"
+   ],
+   "trackIds": [
+    "316981879",
+    "316981880",
+    "316981881",
+    "316981883",
+    "316981885",
+    "316981886",
+    "316981888",
+    "316981890",
+    "316981893",
+    "316981894"
    ],
    "tracks": [
     "Ik Onkar",
@@ -4981,6 +7107,17 @@
     "Aditya Narayan",
     "Chitra"
    ],
+   "trackIds": [
+    "1550793662",
+    "1550793663",
+    "1550793664",
+    "1550793665",
+    "1550793906",
+    "1550793907",
+    "1550793908",
+    "1550793909",
+    "1550793911"
+   ],
    "tracks": [
     "Hai Rama",
     "Kya Kare Kya Na Kare",
@@ -5002,6 +7139,15 @@
     "Kavita Krishnamurthy",
     "Swarnalatha"
    ],
+   "trackIds": [
+    "1394545950",
+    "1394545954",
+    "1394545956",
+    "1394546315",
+    "1394546318",
+    "1394546319",
+    "1394546501"
+   ],
    "tracks": [
     "Aiyayo",
     "Dinakatha",
@@ -5015,6 +7161,15 @@
   "https://music.apple.com/in/album/raunaq/921556820": {
    "artists": [
     "Kapil Sibal"
+   ],
+   "trackIds": [
+    "921556824",
+    "921556826",
+    "921556827",
+    "921556828",
+    "921556830",
+    "921556831",
+    "921556832"
    ],
    "tracks": [
     "Laadli (feat. Lata Mangeshkar)",
@@ -5035,6 +7190,13 @@
     "Sadhana Sargam",
     "Vasundhara Das",
     "Udit Narayan"
+   ],
+   "trackIds": [
+    "1391654607",
+    "1391654609",
+    "1391654611",
+    "1391654615",
+    "1391655108"
    ],
    "tracks": [
     "Kadhile Nadhiche (Water)",
@@ -5063,6 +7225,15 @@
     "Madhushree",
     "Srinivas D.",
     "Khatija Rahman"
+   ],
+   "trackIds": [
+    "1127720963",
+    "1127720976",
+    "1127720980",
+    "1127721017",
+    "1127721021",
+    "1127721024",
+    "1127721028"
    ],
    "tracks": [
     "Naina Miley",
@@ -5096,6 +7267,15 @@
     "Swetha Mohan",
     "Tanvi Shah"
    ],
+   "trackIds": [
+    "1241865622",
+    "1241865626",
+    "1241865627",
+    "1241865628",
+    "1241865629",
+    "1241865630",
+    "1241865631"
+   ],
    "tracks": [
     "O Maramanishi",
     "Neelo Valapu",
@@ -5116,6 +7296,22 @@
     "Kavita Subrahmanyam",
     "Suzanne D'Mello",
     "Ranbir Kapoor"
+   ],
+   "trackIds": [
+    "1123241858",
+    "1123241859",
+    "1123241860",
+    "1123241921",
+    "1123241922",
+    "1123241923",
+    "1123241924",
+    "1123241925",
+    "1123241926",
+    "1123241927",
+    "1123241928",
+    "1123241929",
+    "1123241930",
+    "1123241931"
    ],
    "tracks": [
     "Phir Se Ud Chala",
@@ -5139,6 +7335,9 @@
     "SarpDansh",
     "K.S. Chithra"
    ],
+   "trackIds": [
+    "1878089751"
+   ],
    "tracks": [
     "Rogi Mai (Kehna Hi Kya)"
    ]
@@ -5150,6 +7349,14 @@
     "K.S. Chithra",
     "Biju Narayanan",
     "G. Venugopal"
+   ],
+   "trackIds": [
+    "586988773",
+    "586988827",
+    "586988828",
+    "586988871",
+    "586988872",
+    "586988873"
    ],
    "tracks": [
     "Oru Mandasmitham",
@@ -5170,6 +7377,15 @@
     "Anupama Deshpande",
     "Ravindra Sathe"
    ],
+   "trackIds": [
+    "586984145",
+    "586984213",
+    "586984214",
+    "586984217",
+    "586984219",
+    "586984220",
+    "586984221"
+   ],
    "tracks": [
     "Bhole Man Majhe (Version, 1)",
     "Rukamani Rukamani (Marathi Version)",
@@ -5187,6 +7403,14 @@
     "Sujatha",
     "CHITRA",
     "Mano"
+   ],
+   "trackIds": [
+    "1837669840",
+    "1837669843",
+    "1837669844",
+    "1837669845",
+    "1837669846",
+    "1837669847"
    ],
    "tracks": [
     "Chinna Chinna Aasha",
@@ -5206,6 +7430,14 @@
     "Unni Menon",
     "Hariharan"
    ],
+   "trackIds": [
+    "1842069593",
+    "1842069595",
+    "1842069596",
+    "1842069597",
+    "1842069598",
+    "1842069599"
+   ],
    "tracks": [
     "Chinna Chinna Asai",
     "Rukkumani Rukkumani",
@@ -5223,6 +7455,20 @@
     "Hariharan",
     "Baba Sehgal",
     "Shweta Shetty"
+   ],
+   "trackIds": [
+    "587001059",
+    "587001060",
+    "587001061",
+    "587001062",
+    "587001063",
+    "587001065",
+    "587001066",
+    "587001189",
+    "587001190",
+    "587001191",
+    "587001193",
+    "587001195"
    ],
    "tracks": [
     "Chhoti Si Aasha (Version, 1)",
@@ -5250,6 +7496,13 @@
     "Shashaa Tirupati",
     "Vijay Prakash",
     "Sid Sriram"
+   ],
+   "trackIds": [
+    "1123522398",
+    "1123522410",
+    "1123522412",
+    "1123522419",
+    "1123522487"
    ],
    "tracks": [
     "Shokilla",
@@ -5279,6 +7532,17 @@
     "Asha Bhosle",
     "Karthik"
    ],
+   "trackIds": [
+    "673594503",
+    "673594504",
+    "673594507",
+    "673594550",
+    "673594553",
+    "673594556",
+    "673594557",
+    "673594560",
+    "673594563"
+   ],
    "tracks": [
     "Saathiya",
     "Chhalka Chhalka Re",
@@ -5296,6 +7560,11 @@
     "Sukhwinder Singh",
     "A.R. Ameen",
     "Anjali Gaikwad"
+   ],
+   "trackIds": [
+    "1237594376",
+    "1237594378",
+    "1237594661"
    ],
    "tracks": [
     "Hind Mere Jind",
@@ -5322,6 +7591,15 @@
     "Subha",
     "Richa Sharma"
    ],
+   "trackIds": [
+    "1329150079",
+    "1329150080",
+    "1329150081",
+    "1329150082",
+    "1329150083",
+    "1329150084",
+    "1329150086"
+   ],
    "tracks": [
     "Kailove Chedugudu",
     "Snehithudaa",
@@ -5346,6 +7624,14 @@
     "Naresh Iyer",
     "Reena Bhardwaj"
    ],
+   "trackIds": [
+    "303019305",
+    "303019313",
+    "303019319",
+    "303019328",
+    "303019416",
+    "303019434"
+   ],
    "tracks": [
     "Taxi Taxi",
     "Marudaani",
@@ -5357,6 +7643,20 @@
   },
   "https://music.apple.com/in/album/sangamam-original-soundtrack/1720720094": {
    "artists": [],
+   "trackIds": [
+    "1720720309",
+    "1720720311",
+    "1720720315",
+    "1720720320",
+    "1720720321",
+    "1720720325",
+    "1720720326",
+    "1720720329",
+    "1720720331",
+    "1720720332",
+    "1720720336",
+    "1720720428"
+   ],
    "tracks": [
     "Title Credits-Sangamam",
     "Intro Scene Of Avudapillai",
@@ -5386,6 +7686,14 @@
     "Nakash Aziz",
     "Nikhita Gandhi"
    ],
+   "trackIds": [
+    "1405546220",
+    "1405546221",
+    "1405546222",
+    "1405546223",
+    "1405546226",
+    "1405546227"
+   ],
    "tracks": [
     "Main Badhiya Tu Bhi Badhiya",
     "Kar Har Maidaan Fateh",
@@ -5411,6 +7719,15 @@
     "Sadhana Sargam",
     "Abhijeet"
    ],
+   "trackIds": [
+    "1849247532",
+    "1849247687",
+    "1849247691",
+    "1849247696",
+    "1849247705",
+    "1849247706",
+    "1849247707"
+   ],
    "tracks": [
     "Awaara Bhanwre Jo Haule",
     "Hema Sardesai",
@@ -5433,6 +7750,13 @@
     "Nakul Abhyankar",
     "Blaaze"
    ],
+   "trackIds": [
+    "1437977154",
+    "1437977155",
+    "1437977159",
+    "1437977161",
+    "1437977162"
+   ],
    "tracks": [
     "Simtaangaran",
     "Oru Viral Puratchi",
@@ -5453,6 +7777,13 @@
     "Nakul Abhyankar",
     "Blaaze"
    ],
+   "trackIds": [
+    "1441099636",
+    "1441099637",
+    "1441099638",
+    "1441099641",
+    "1441099642"
+   ],
    "tracks": [
     "Rapta Maara",
     "Vulikithe Vudhyamam",
@@ -5472,6 +7803,14 @@
     "Bamba Bakya",
     "Anthony Daasan",
     "Bombay Jayashri"
+   ],
+   "trackIds": [
+    "1710357539",
+    "1710357550",
+    "1710357743",
+    "1710357745",
+    "1710357748",
+    "1710357753"
    ],
    "tracks": [
     "Sarvam Thaala Mayam",
@@ -5494,6 +7833,14 @@
     "Anthony Daasan",
     "Bombay Jayashri"
    ],
+   "trackIds": [
+    "1710358117",
+    "1710358338",
+    "1710358342",
+    "1710358349",
+    "1710358352",
+    "1710358360"
+   ],
    "tracks": [
     "Sarvam Thaala Mayam",
     "Maya Maya",
@@ -5510,6 +7857,32 @@
    ],
    "tracks": [
     "Set Me Free"
+   ]
+  },
+  "https://music.apple.com/in/album/set-me-free/586957087": {
+   "artists": [
+    "Shubhaa",
+    "Noel",
+    "Ashley",
+    "Kanchana"
+   ],
+   "trackIds": [
+    "586957311",
+    "586957321",
+    "586957324",
+    "586957325",
+    "586957326",
+    "586957328",
+    "586957409"
+   ],
+   "tracks": [
+    "Over the Hill",
+    "Zombie",
+    "Boogie Night",
+    "Set Me Free",
+    "Heart Break",
+    "She Says",
+    "Dark Moon"
    ]
   },
   "https://music.apple.com/in/album/shikara/1529463575": {
@@ -5540,6 +7913,9 @@
     "Sujatha",
     "P. Bhaskaran"
    ],
+   "trackIds": [
+    "1883050158"
+   ],
    "tracks": [
     "Shyama Sundara Kera Kedaara Bhoomi"
    ]
@@ -5560,6 +7936,15 @@
     "Udit Narayan",
     "Naresh Iyer",
     "Raqueeb Alam"
+   ],
+   "trackIds": [
+    "1619047420",
+    "1619047421",
+    "1619047422",
+    "1619047423",
+    "1619047424",
+    "1619047425",
+    "1619047426"
    ],
    "tracks": [
     "Balleikka",
@@ -5586,6 +7971,15 @@
     "Blaaze",
     "Naresh",
     "Raqueeb Aalam"
+   ],
+   "trackIds": [
+    "349925106",
+    "349925107",
+    "349925108",
+    "349925111",
+    "349925115",
+    "349925146",
+    "349925156"
    ],
    "tracks": [
     "Suraj Hai Chanda Hai",
@@ -5617,6 +8011,15 @@
     "Vijay Yesudas",
     "Gomathi Sree"
    ],
+   "trackIds": [
+    "6778657265",
+    "6778657269",
+    "6778657270",
+    "6778657271",
+    "6778657272",
+    "6778657273",
+    "6778657274"
+   ],
    "tracks": [
     "Balleilakka",
     "Style",
@@ -5645,6 +8048,18 @@
     "Palakkad Sriram",
     "Blaaze"
    ],
+   "trackIds": [
+    "1358474689",
+    "1358474690",
+    "1358474691",
+    "1358474695",
+    "1358474696",
+    "1358474702",
+    "1358474705",
+    "1358474706",
+    "1358474707",
+    "1358474708"
+   ],
    "tracks": [
     "Ringa Ringa",
     "Jai Ho",
@@ -5668,6 +8083,13 @@
     "Unni Menon",
     "Shankar Mahadevan"
    ],
+   "trackIds": [
+    "1409775279",
+    "1409775458",
+    "1409775852",
+    "1409775866",
+    "1409775871"
+   ],
    "tracks": [
     "Nenthukitten",
     "Rasiga En Rasiga",
@@ -5685,6 +8107,13 @@
     "Anupama",
     "Sujatha",
     "Janaki"
+   ],
+   "trackIds": [
+    "586966299",
+    "586966300",
+    "586966303",
+    "586966305",
+    "586966308"
    ],
    "tracks": [
     "Super Police",
@@ -5706,6 +8135,13 @@
     "Sujatha",
     "S. Janaki"
    ],
+   "trackIds": [
+    "1854746438",
+    "1854746439",
+    "1854746718",
+    "1854746719",
+    "1854746720"
+   ],
    "tracks": [
     "Manmatha Nee Yaarada",
     "Mama Love Pannuga",
@@ -5726,6 +8162,17 @@
     "Madhushree",
     "Vijay Prakash",
     "Ashutosh Gowariker"
+   ],
+   "trackIds": [
+    "1120951283",
+    "1120951295",
+    "1120951296",
+    "1120951317",
+    "1120951318",
+    "1120951319",
+    "1120951323",
+    "1120951324",
+    "1120951325"
    ],
    "tracks": [
     "Yeh Tara Woh Tara",
@@ -5755,6 +8202,20 @@
     "Hariharan",
     "Udit Narayan"
    ],
+   "trackIds": [
+    "1536519639",
+    "1536519640",
+    "1536519643",
+    "1536519650",
+    "1536519653",
+    "1536519659",
+    "1536519878",
+    "1536519883",
+    "1536519891",
+    "1536519896",
+    "1536519898",
+    "1536519902"
+   ],
    "tracks": [
     "Beat Of Passion",
     "Ishq Bina",
@@ -5776,6 +8237,9 @@
     "Sonu Nigam",
     "Heer"
    ],
+   "trackIds": [
+    "6798680359"
+   ],
    "tracks": [
     "Tabassum"
    ]
@@ -5793,9 +8257,19 @@
     "Swarnalatha",
     "T.K.Kala",
     "Srinivas",
-    "Sujatha",
     "Sree Ram",
     "Kalpana"
+   ],
+   "trackIds": [
+    "686306896",
+    "686306931",
+    "686306991",
+    "686306995",
+    "686306999",
+    "686307000",
+    "686307001",
+    "686307007",
+    "686307015"
    ],
    "tracks": [
     "Adi Manjakilanka",
@@ -5824,6 +8298,17 @@
     "Alma Ferovic",
     "Arjun Chandy"
    ],
+   "trackIds": [
+    "1071074554",
+    "1071074555",
+    "1071074558",
+    "1071074681",
+    "1071074684",
+    "1071074691",
+    "1071074694",
+    "1071074697",
+    "1071074704"
+   ],
    "tracks": [
     "Matargashti",
     "Heer Toh Badi Sad Hai",
@@ -5846,6 +8331,15 @@
     "Mathangi",
     "Vijaya"
    ],
+   "trackIds": [
+    "1139211833",
+    "1139211838",
+    "1139211839",
+    "1139211842",
+    "1139211843",
+    "1139211844",
+    "1139211848"
+   ],
    "tracks": [
     "Khoyee Khoyee Aankhein",
     "Meherbaan Meherbaan",
@@ -5864,6 +8358,16 @@
     "Andrea Jeremiah",
     "Harihara Sudhan",
     "Mukesh"
+   ],
+   "trackIds": [
+    "848910976",
+    "848910977",
+    "848910978",
+    "848910985",
+    "848910986",
+    "848910989",
+    "848910990",
+    "848910991"
    ],
    "tracks": [
     "Aanazhagu",
@@ -5892,6 +8396,17 @@
     "Shankar Mahadevan",
     "Dhanush",
     "Amina Rafiq"
+   ],
+   "trackIds": [
+    "1857920883",
+    "1857920884",
+    "1857920885",
+    "1857920886",
+    "1857920887",
+    "1857920888",
+    "1857920889",
+    "1857920890",
+    "1857920891"
    ],
    "tracks": [
     "O Kadhale",
@@ -5923,6 +8438,17 @@
     "Guru Priya",
     "Amina Rafiq"
    ],
+   "trackIds": [
+    "1857920139",
+    "1857920140",
+    "1857920141",
+    "1857920142",
+    "1857920143",
+    "1857920144",
+    "1857920145",
+    "1857920146",
+    "1857920147"
+   ],
    "tracks": [
     "Prema Maayalo",
     "Vinagalava",
@@ -5948,6 +8474,17 @@
     "Shankar Mahadevan",
     "Dhanush"
    ],
+   "trackIds": [
+    "1852500177",
+    "1852500178",
+    "1852500179",
+    "1852500180",
+    "1852500181",
+    "1852500182",
+    "1852500183",
+    "1852500184",
+    "1852500185"
+   ],
    "tracks": [
     "Tere Ishk Mein",
     "Usey Kehna",
@@ -5971,6 +8508,17 @@
     "Alisha Chinai",
     "Shankar Mahadevan"
    ],
+   "trackIds": [
+    "1282436994",
+    "1282437020",
+    "1282437027",
+    "1282437034",
+    "1282437193",
+    "1282437202",
+    "1282437209",
+    "1282437218",
+    "1282437409"
+   ],
    "tracks": [
     "Toofan Ki Raat",
     "Dheem Ta Dare",
@@ -5983,8 +8531,37 @@
     "Jumbalika"
    ]
   },
+  "https://music.apple.com/in/album/the-beloved/1741012990": {
+   "artists": [],
+   "trackIds": [
+    "1741013377",
+    "1741013600",
+    "1741013611",
+    "1741013620",
+    "1741013626"
+   ],
+   "tracks": [
+    "King Of Kerala",
+    "Friendship",
+    "Mirage",
+    "The Beloved",
+    "The Train of Dreams"
+   ]
+  },
   "https://music.apple.com/in/album/the-fakir-of-venice/1779340115": {
    "artists": [],
+   "trackIds": [
+    "1779340116",
+    "1779340117",
+    "1779340118",
+    "1779340119",
+    "1779340120",
+    "1779340122",
+    "1779340123",
+    "1779340124",
+    "1779340125",
+    "1779340126"
+   ],
    "tracks": [
     "Alone Master",
     "Anatomy of Soul Master",
@@ -6003,6 +8580,17 @@
     "Seattle Symphony",
     "Ricardo Averbach"
    ],
+   "trackIds": [
+    "1442877641",
+    "1442877643",
+    "1442877645",
+    "1442877647",
+    "1442877653",
+    "1442877656",
+    "1442877660",
+    "1442877670",
+    "1442878183"
+   ],
    "tracks": [
     "Tiranga",
     "Masoom",
@@ -6015,6 +8603,31 @@
     "The Flying Lotus"
    ]
   },
+  "https://music.apple.com/in/album/the-goat-life-aadujeevitham-original-motion-picture/1736566761": {
+   "artists": [
+    "Jithin Raj",
+    "Vijay Yesudas",
+    "Chinmayi Sripada",
+    "Navin Chander",
+    "Sanaa Moussa",
+    "Raja Hasan",
+    "Faiz Mustafa"
+   ],
+   "trackIds": [
+    "1736566915",
+    "1736566933",
+    "1736567199",
+    "1736567423",
+    "1736567433"
+   ],
+   "tracks": [
+    "TEJAME RAHMAANEY",
+    "SARASA RAAGA KILIKINCHITA",
+    "Benevolent Breeze",
+    "Badaweih (Palestinian Folk Song)",
+    "Istigfar"
+   ]
+  },
   "https://music.apple.com/in/album/the-goat-life-aadujeevitham-original-motion-picture/1737015189": {
    "artists": [
     "Vijay Yesudas",
@@ -6025,6 +8638,13 @@
     "Sanaa Moussa",
     "Raja Hasan",
     "Fiaz Mustafa"
+   ],
+   "trackIds": [
+    "1737015193",
+    "1737015963",
+    "1737015967",
+    "1737015974",
+    "1737016115"
    ],
    "tracks": [
     "Omane",
@@ -6039,6 +8659,24 @@
     "Solange Merdinian",
     "Nakash Aziz",
     "KM Sufi Ensemble"
+   ],
+   "trackIds": [
+    "1443769200",
+    "1443769205",
+    "1443769206",
+    "1443769210",
+    "1443769332",
+    "1443769335",
+    "1443769338",
+    "1443769340",
+    "1443769343",
+    "1443769346",
+    "1443769348",
+    "1443769350",
+    "1443769353",
+    "1443769356",
+    "1443769359",
+    "1443769571"
    ],
    "tracks": [
     "Hassan Learns French Cooking",
@@ -6070,6 +8708,18 @@
     "Karthik",
     "Raquib"
    ],
+   "trackIds": [
+    "1536512189",
+    "1536512191",
+    "1536512193",
+    "1536512194",
+    "1536512437",
+    "1536512438",
+    "1536512440",
+    "1536512441",
+    "1536512445",
+    "1536512447"
+   ],
    "tracks": [
     "Des Mere Des",
     "Dil Se Niklegi",
@@ -6090,6 +8740,12 @@
     "Pooja AV",
     "Chinmayi Sripada",
     "Sarthak Kalyani"
+   ],
+   "trackIds": [
+    "1645358178",
+    "1645358191",
+    "1645358198",
+    "1645358476"
    ],
    "tracks": [
     "Ninne Thaladanne",
@@ -6130,6 +8786,23 @@
     "Sreekanth Hariharan",
     "Madhan Karky"
    ],
+   "trackIds": [
+    "6787035325",
+    "6787035420",
+    "6787035425",
+    "6787035427",
+    "6787035428",
+    "6787035431",
+    "6787035432",
+    "6787035433",
+    "6787035435",
+    "6787035436",
+    "6787035437",
+    "6787035438",
+    "6787035439",
+    "6787035440",
+    "6787035441"
+   ],
    "tracks": [
     "Innum Konjam Neram",
     "Hosanna",
@@ -6157,6 +8830,14 @@
     "Unni Menon",
     "Carolene"
    ],
+   "trackIds": [
+    "586962313",
+    "586962314",
+    "586962319",
+    "586962320",
+    "586962322",
+    "586962323"
+   ],
    "tracks": [
     "Kannum Kannum",
     "Rasathi",
@@ -6164,6 +8845,49 @@
     "Veerapandi Kotayyile",
     "Putham Puthu Bhoomi",
     "Thee Thee"
+   ]
+  },
+  "https://music.apple.com/in/album/thug-life-original-motion-picture-soundtrack/1816659053": {
+   "artists": [
+    "Anantha Sriram",
+    "Alexandra Joy",
+    "Mangli",
+    "Srikrishna",
+    "Aashima Mahajan",
+    "Vaishali Samant",
+    "Shuba",
+    "Nakul Abhyankar",
+    "Chinmayi Sripada",
+    "A.R. Ameen",
+    "Prashanth Venkat",
+    "Charulatha Mani",
+    "Adithya RK",
+    "Rakendu Mouli",
+    "Rakshita Suresh",
+    "Thoughtsfornow",
+    "Vijay Yesudas"
+   ],
+   "trackIds": [
+    "1816659056",
+    "1816659057",
+    "1816659061",
+    "1816659063",
+    "1816659067",
+    "1816659070",
+    "1816659071",
+    "1816659073",
+    "1816659075"
+   ],
+   "tracks": [
+    "Jinguchaa",
+    "Sugar Baby",
+    "Muddu Vaana",
+    "Visvada Naayakaa",
+    "Achcha Vanne Poovvaa",
+    "O Maara",
+    "Andaala Musuru",
+    "Let's Play",
+    "Achcha Vanne Poovvaa (Reprise)"
    ]
   },
   "https://music.apple.com/in/album/thug-life-original-motion-picture-soundtrack/1819866712": {
@@ -6187,6 +8911,18 @@
     "Thoughtsfornow",
     "Chinmayi Sripada"
    ],
+   "trackIds": [
+    "1819866716",
+    "1819866721",
+    "1819866725",
+    "1819866727",
+    "1819866880",
+    "1819866889",
+    "1819866893",
+    "1819866897",
+    "1819866902",
+    "1819866906"
+   ],
    "tracks": [
     "Jinguchaa",
     "Sugar Baby",
@@ -6202,6 +8938,9 @@
   },
   "https://music.apple.com/in/album/title-teaser-from-inji-vellam-single/6808661764": {
    "artists": [],
+   "trackIds": [
+    "6808661916"
+   ],
    "tracks": [
     "Title Teaser"
    ]
@@ -6213,6 +8952,14 @@
     "Nabarun Ghosh",
     "K.S. Chithra",
     "P. Susheela"
+   ],
+   "trackIds": [
+    "1849244936",
+    "1849244937",
+    "1849244938",
+    "1849244941",
+    "1849244943",
+    "1849244949"
    ],
    "tracks": [
     "Dil Ka Raja",
@@ -6229,6 +8976,9 @@
     "Hariharan",
     "Kavita Krishnamurthy"
    ],
+   "trackIds": [
+    "6797503542"
+   ],
    "tracks": [
     "Tu Hi Re (Chill Mix)"
    ]
@@ -6237,6 +8987,9 @@
    "artists": [
     "Ishaan Nigam",
     "Aabhinav"
+   ],
+   "trackIds": [
+    "6795541920"
    ],
    "tracks": [
     "Tu Hi Re - Reimagined"
@@ -6252,6 +9005,13 @@
     "Gopika Poornima",
     "S.P. Balasubrahmanyam",
     "S. Janaki"
+   ],
+   "trackIds": [
+    "1346817498",
+    "1346817499",
+    "1346817500",
+    "1346817501",
+    "1346817506"
    ],
    "tracks": [
     "Pookum Malarai",
@@ -6271,6 +9031,13 @@
     "Benny Dayal",
     "Nomi Gene"
    ],
+   "trackIds": [
+    "1838731415",
+    "1838731664",
+    "1838731666",
+    "1838731669",
+    "1838731671"
+   ],
    "tracks": [
     "Dil Parinda",
     "Tamancha",
@@ -6283,6 +9050,9 @@
    "artists": [
     "Adnan Pratapgarhi"
    ],
+   "trackIds": [
+    "1772610405"
+   ],
    "tracks": [
     "Ummeed Global Ki Dilkashi Wali Rahmani"
    ]
@@ -6292,18 +9062,57 @@
     "Shankar Mahadevan",
     "A.M. Ratnam"
    ],
+   "trackIds": [
+    "1783380402"
+   ],
    "tracks": [
     "Uttimeda Koodu Remix"
    ]
   },
   "https://music.apple.com/in/album/uyire-instrumental-original-motion-picture-soundtrack/1533352262": {
    "artists": [],
+   "trackIds": [
+    "1533352264",
+    "1533352716",
+    "1533352718",
+    "1533352719",
+    "1533352720"
+   ],
    "tracks": [
     "Nenjinile Nenjinile",
     "Santhosha Kanneere",
     "Poongatrile",
     "Thayya Thayya",
     "Ennuyire"
+   ]
+  },
+  "https://music.apple.com/in/album/uyire-original-motion-picture-soundtrack/1491710683": {
+   "artists": [
+    "Subha",
+    "Srinivas",
+    "Sujatha",
+    "S. Janaki",
+    "Unni Menon",
+    "Swarnalatha",
+    "Febi",
+    "Hariharan",
+    "Sukhwinder Singh"
+   ],
+   "trackIds": [
+    "1491710689",
+    "1491710696",
+    "1491710700",
+    "1491710704",
+    "1491711047",
+    "1491711055"
+   ],
+   "tracks": [
+    "Ennuyire",
+    "Nenjinile",
+    "Poongatrile",
+    "Santhosha Kanneere",
+    "Thayya Thayya, Pt. 1",
+    "Thayya Thayya, Pt. 2"
    ]
   },
   "https://music.apple.com/in/album/uzhavan-original-motion-picture-soundtrack-ep/1872929442": {
@@ -6318,6 +9127,14 @@
     "Sujatha",
     "Swarnalatha"
    ],
+   "trackIds": [
+    "1872929443",
+    "1872929444",
+    "1872929445",
+    "1872929446",
+    "1872929447",
+    "1872929448"
+   ],
    "tracks": [
     "Pennalla Pennalla Oothapoo",
     "Maari Mazhai Peyyatho",
@@ -6329,11 +9146,21 @@
   },
   "https://music.apple.com/in/album/vaishnav-jan-to-from-gandhi-godse-ek-yudh-single/1735117868": {
    "artists": [],
+   "trackIds": [],
    "tracks": []
   },
   "https://music.apple.com/in/album/vande-mataram/274118901": {
    "artists": [
     "Nusrat Fateh Ali Khan"
+   ],
+   "trackIds": [
+    "274118911",
+    "274119053",
+    "274119061",
+    "274119076",
+    "274119091",
+    "274119106",
+    "274119120"
    ],
    "tracks": [
     "Maa Tujhe Salaam (Live)",
@@ -6355,6 +9182,13 @@
     "Jayachandran",
     "Minmini"
    ],
+   "trackIds": [
+    "1705026197",
+    "1705026199",
+    "1705026208",
+    "1705026219",
+    "1705026221"
+   ],
    "tracks": [
     "Senthamizh Nattu Thamizhachiea",
     "Kattu Panamanram Pola",
@@ -6363,8 +9197,46 @@
     "Chithirai Nilavu"
    ]
   },
+  "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-motion-picture-soundtrack/1643146584": {
+   "artists": [
+    "Silambarasan TR",
+    "Rakshita Suresh",
+    "Shreya Ghoshal",
+    "Sarthak Kalyani",
+    "Madhushree"
+   ],
+   "trackIds": [
+    "1643146593",
+    "1643146604",
+    "1643146939",
+    "1643146940",
+    "1643146945"
+   ],
+   "tracks": [
+    "Muthu's Journey",
+    "Kaalathukkum Nee Venum",
+    "Marakkuma Nenjam",
+    "Unna Nenachadhum",
+    "Mallipoo"
+   ]
+  },
   "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-score/1670414172": {
    "artists": [],
+   "trackIds": [
+    "1670414421",
+    "1670414429",
+    "1670414431",
+    "1670414435",
+    "1670414438",
+    "1670414440",
+    "1670414443",
+    "1670414956",
+    "1670414962",
+    "1670414965",
+    "1670414967",
+    "1670414969",
+    "1670414971"
+   ],
    "tracks": [
     "Muthu's Past",
     "The Forbidden Iron",
@@ -6394,6 +9266,17 @@
     "London Sessions Orchestra",
     "A. R. Raihanah"
    ],
+   "trackIds": [
+    "828945895",
+    "828945896",
+    "828945898",
+    "828945900",
+    "828945901",
+    "828945902",
+    "828945906",
+    "828945908",
+    "828945909"
+   ],
    "tracks": [
     "Choodham Aakasam Antham",
     "Manasaayera",
@@ -6410,6 +9293,9 @@
    "artists": [
     "Nitesh Aher",
     "Team A R R"
+   ],
+   "trackIds": [
+    "6783857451"
    ],
    "tracks": [
     "Village Rocker"
@@ -6431,6 +9317,14 @@
     "Subha",
     "Suvi Suresh",
     "Sangeetha"
+   ],
+   "trackIds": [
+    "372672187",
+    "372672195",
+    "372672208",
+    "372672212",
+    "372672216",
+    "372672226"
    ],
    "tracks": [
     "Veera Veera",
@@ -6456,6 +9350,15 @@
     "Shreya Ghoshal",
     "Alphons Joseph"
    ],
+   "trackIds": [
+    "349285473",
+    "349285474",
+    "349285475",
+    "349285476",
+    "349285477",
+    "349285478",
+    "349285479"
+   ],
    "tracks": [
     "Omana Penne",
     "Anbil Avan",
@@ -6468,6 +9371,7 @@
   },
   "https://music.apple.com/in/album/vishwa-vidhaata-original-motion-picture-soundtrack/1668793398": {
    "artists": [],
+   "trackIds": [],
    "tracks": []
   },
   "https://music.apple.com/in/album/water-original-motion-picture-sounddtrack/1443291058": {
@@ -6480,6 +9384,28 @@
     "Surjo Battachariya",
     "Ajay Chakraborthy",
     "Kaushiki Chakraborthy"
+   ],
+   "trackIds": [
+    "1443291070",
+    "1443291383",
+    "1443291391",
+    "1443291552",
+    "1443291560",
+    "1443291570",
+    "1443291578",
+    "1443291795",
+    "1443291806",
+    "1443291817",
+    "1443292007",
+    "1443292014",
+    "1443292022",
+    "1443292156",
+    "1443292167",
+    "1443292177",
+    "1443292304",
+    "1443292309",
+    "1443292319",
+    "1443292486"
    ],
    "tracks": [
     "House of Widows",
@@ -6514,6 +9440,13 @@
     "Chinmayi Sripada",
     "Sireesha"
    ],
+   "trackIds": [
+    "1484937310",
+    "1484937316",
+    "1484937321",
+    "1484937330",
+    "1484937335"
+   ],
    "tracks": [
     "Sivangivey",
     "Verrekkiddam",
@@ -6529,6 +9462,9 @@
     "Subha",
     "Richa Sharma",
     "Veturi Sundararama Murthy"
+   ],
+   "trackIds": [
+    "1878358170"
    ],
    "tracks": [
     "Yede Yedeydey (Drill Mix)"
@@ -6549,6 +9485,15 @@
     "Shreya Ghoshal",
     "Alphons Joseph"
    ],
+   "trackIds": [
+    "352317852",
+    "352317853",
+    "352317857",
+    "352317861",
+    "352317864",
+    "352317865",
+    "352317866"
+   ],
    "tracks": [
     "Kundanapu Bomma",
     "Manasaa",
@@ -6565,6 +9510,9 @@
     "Srinivas",
     "Vairamuthu"
    ],
+   "trackIds": [
+    "1882628562"
+   ],
    "tracks": [
     "Yenge Enathu Kavithai (Deep House Mix)"
    ]
@@ -6575,6 +9523,12 @@
     "Sujatha Mohan",
     "M. G. Sreekumar",
     "Malgudi Subha"
+   ],
+   "trackIds": [
+    "1710358148",
+    "1710358250",
+    "1710358253",
+    "1710358254"
    ],
    "tracks": [
     "Maampoove",
@@ -6595,6 +9549,14 @@
     "Alka Yagnik",
     "Sunitha",
     "Tanvi"
+   ],
+   "trackIds": [
+    "1126828778",
+    "1126829181",
+    "1126829184",
+    "1126829189",
+    "1126829192",
+    "1126829389"
    ],
    "tracks": [
     "Dhakka Laga Bukka Yuva",
@@ -6624,6 +9586,17 @@
     "Javed Ali",
     "Srinivas"
    ],
+   "trackIds": [
+    "1544243241",
+    "1544243250",
+    "1544243647",
+    "1544243675",
+    "1544243747",
+    "1544244020",
+    "1544244033",
+    "1544244311",
+    "1544244344"
+   ],
    "tracks": [
     "Dil Ka Rishta",
     "Main Hoon Yuvvraaj (Dialogue Version)",
@@ -6645,6 +9618,16 @@
     "Udit Narayan",
     "Richa Sharma"
    ],
+   "trackIds": [
+    "302388547",
+    "302388549",
+    "302388554",
+    "302388581",
+    "302388592",
+    "302388595",
+    "302388596",
+    "302388601"
+   ],
    "tracks": [
     "Dheeme Dheeme",
     "Main Albeli",
@@ -6654,6 +9637,169 @@
     "Pyaara Sa Gaon",
     "So Gaye Hain, Pt. 2",
     "Chhodo More Baiyyan"
+   ]
+  },
+  "https://music.apple.com/ng/album/the-unsung-single/1736083696": {
+   "artists": [
+    "Firdaus Orchestra"
+   ],
+   "trackIds": [
+    "1736084125"
+   ],
+   "tracks": [
+    "The Unsung"
+   ]
+  },
+  "https://music.apple.com/us/album/2-0-original-sound-track/1702863121": {
+   "artists": [],
+   "trackIds": [
+    "1702863382",
+    "1702863392",
+    "1702863412",
+    "1702863420",
+    "1702863427",
+    "1702863616",
+    "1702863622",
+    "1702863630",
+    "1702863638",
+    "1702863750",
+    "1702863759",
+    "1702863896",
+    "1702863902",
+    "1702863907",
+    "1702863911"
+   ],
+   "tracks": [
+    "Eerie Flapping",
+    "It's Over",
+    "Will You Believe",
+    "Shadow's Journey",
+    "We Need Chitti",
+    "You Are Next",
+    "Army Attack",
+    "Interval",
+    "Nila's Espionage",
+    "Grand Son",
+    "Let The Game Begins",
+    "The Unknown",
+    "You Will Be Avenged",
+    "Replication",
+    "Pakshirajan's Story"
+   ]
+  },
+  "https://music.apple.com/us/album/aachi-aachi-from-inji-vellam-single/6839100949": {
+   "artists": [
+    "Vaishali Samant",
+    "Sharanya Srinivas",
+    "Ilango Krishnan",
+    "Vinayak Sasikumar"
+   ],
+   "trackIds": [
+    "6839100950"
+   ],
+   "tracks": [
+    "Aachi Aachi"
+   ]
+  },
+  "https://music.apple.com/us/album/allaahu-akbar/1836804341": {
+   "artists": [
+    "Sujatha",
+    "Sagul Hameed",
+    "Mano"
+   ],
+   "trackIds": [
+    "1836804342",
+    "1836804343",
+    "1836804344",
+    "1836804345",
+    "1836804496",
+    "1836804497",
+    "1836804498",
+    "1836804499"
+   ],
+   "tracks": [
+    "Allaahu Akbar",
+    "Udayangal Yellamum",
+    "Arpudangal Cheyyum",
+    "Deen Valarkkum",
+    "Arulana Thendral",
+    "Iraiyonin",
+    "Arulin Vadivaga",
+    "Yella Pugazhum"
+   ]
+  },
+  "https://music.apple.com/us/album/ayalaan-original-motion-picture-soundtrack-ep/1725104215": {
+   "artists": [
+    "Hriday Gattani",
+    "Naresh Iyer",
+    "Mohit Chauhan",
+    "Nakul Abhyankar",
+    "A.R. Ameen",
+    "Sanjith Hegde",
+    "Shashaa Tirupati"
+   ],
+   "trackIds": [
+    "1725104231",
+    "1725104236",
+    "1725104272",
+    "1725104277",
+    "1725104296"
+   ],
+   "tracks": [
+    "Vera Level Sago",
+    "Ayalaa Ayalaa",
+    "Suro Suro",
+    "Maanja Nee",
+    "Chella Rangi"
+   ]
+  },
+  "https://music.apple.com/us/album/beethoven-moonlight-sonata-i-adagio-sostenuto-arr-a/1603660422": {
+   "artists": [
+    "Firdaus Orchestra",
+    "Yasmina Sabbah",
+    "Kseniia Baknina",
+    "Tamara Tomanovic",
+    "Vesislava Todorova",
+    "Olena Ponpon",
+    "Lidia Stankulova"
+   ],
+   "trackIds": [
+    "1603660425"
+   ],
+   "tracks": [
+    "Beethoven: Moonlight Sonata: I. Adagio Sostenuto (Arr. A. R. Rahman)"
+   ]
+  },
+  "https://music.apple.com/us/album/galatta-kalyaanam-original-motion-picture-soundtrack/1600031056": {
+   "artists": [
+    "Mano",
+    "Shreya Ghoshal",
+    "Haricharan",
+    "K.S. Chithra",
+    "Dhanush",
+    "Sharanya Srinivas",
+    "Srinivas",
+    "Yazin Nizar",
+    "Shashaa Tirupati",
+    "A.R. Ameen"
+   ],
+   "trackIds": [
+    "1600031059",
+    "1600031062",
+    "1600031063",
+    "1600031064",
+    "1600031065",
+    "1600031066",
+    "1600031067"
+   ],
+   "tracks": [
+    "Mannaarkudi",
+    "Chakka Chakalathi",
+    "Murali Mogha",
+    "Little Little",
+    "Idhudhaan En Kadhai",
+    "Kaadhalai Solla Mudiyatha",
+    "Sooraavali Ponnu"
    ]
   },
   "https://music.apple.com/us/album/gandhi-talks-original-motion-picture-soundtrack-ep/1873291949": {
@@ -6668,6 +9814,13 @@
     "K J Ayyanar",
     "Sreekanth Hariharan",
     "Madrashe"
+   ],
+   "trackIds": [
+    "1873291952",
+    "1873291953",
+    "1873291955",
+    "1873291957",
+    "1873292679"
    ],
    "tracks": [
     "Milirum Oliye",
@@ -6687,6 +9840,13 @@
     "Bharath K Rajesh",
     "Jithin Raj",
     "Khatija Rahman"
+   ],
+   "trackIds": [
+    "1873292069",
+    "1873292072",
+    "1873292074",
+    "1873292075",
+    "1873292076"
    ],
    "tracks": [
     "Kiranam",
@@ -6709,6 +9869,13 @@
     "Srisha Vijayasekar",
     "Poorna Chary"
    ],
+   "trackIds": [
+    "1873292219",
+    "1873292223",
+    "1873292716",
+    "1873292718",
+    "1873292720"
+   ],
    "tracks": [
     "Kanthi Kiranam",
     "Saddha Saddha",
@@ -6717,10 +9884,53 @@
     "Nidhuromani"
    ]
   },
+  "https://music.apple.com/us/album/maidaan-original-motion-picture-soundtrack/1751289424": {
+   "artists": [
+    "Snekan",
+    "R. Shridhar",
+    "Narayanan Ravishankar",
+    "Amina Muhammed Rafiq",
+    "Nakul Abhyankar",
+    "Allahrakka Ameen",
+    "Khatija Rahman"
+   ],
+   "trackIds": [
+    "1751289428",
+    "1751289435",
+    "1751289744",
+    "1751289749"
+   ],
+   "tracks": [
+    "Uyir Kaadhal",
+    "Team India Vellum",
+    "Unarvai Udaikka Mattome",
+    "Ulagam Oru Naal"
+   ]
+  },
   "https://music.apple.com/us/album/people-like-us-original-motion-picture-soundtrack/527424096": {
    "artists": [
     "Michael 'Nomad' Ripoll",
     "Liz Phair"
+   ],
+   "trackIds": [
+    "527424156",
+    "527424160",
+    "527424163",
+    "527424169",
+    "527424172",
+    "527424208",
+    "527424209",
+    "527424210",
+    "527424212",
+    "527424213",
+    "527424215",
+    "527424216",
+    "527424219",
+    "527424220",
+    "527424221",
+    "527424222",
+    "527424227",
+    "527424228"
    ],
    "tracks": [
     "People Like Us",
@@ -6741,6 +9951,33 @@
     "I Am Your Brother",
     "Family Pictures",
     "Dotted Line"
+   ]
+  },
+  "https://music.apple.com/us/album/raayan-original-motion-picture-soundtrack-ep/1758384414": {
+   "artists": [
+    "Kumaar",
+    "MC Heam",
+    "Sukhwinder Singh",
+    "Nakash Aziz",
+    "Antara Nandy",
+    "Arivu",
+    "Nanku",
+    "Runaa Rizvii Shivamani",
+    "Nirmika Singh"
+   ],
+   "trackIds": [
+    "1758384437",
+    "1758384740",
+    "1758384741",
+    "1758384747",
+    "1758384752"
+   ],
+   "tracks": [
+    "Koi Tod Na Iska",
+    "Mood Kirkira",
+    "Raayan Rumble",
+    "Sarvsresth",
+    "Oh Raaya"
    ]
   },
   "https://music.apple.com/us/album/shirdi-sai-original-motion-picture-soundtrack/553193464": {
@@ -6778,6 +10015,75 @@
     "Nee Padhamula",
     "Vasthunnaa Baba",
     "Aarathi"
+   ]
+  },
+  "https://music.apple.com/us/album/viceroys-house-original-motion-picture-soundtrack/1210498605": {
+   "artists": [],
+   "trackIds": [
+    "1210498869",
+    "1210498881",
+    "1210498957",
+    "1210498972",
+    "1210499012",
+    "1210499039",
+    "1210499143",
+    "1210499304",
+    "1210499314",
+    "1210499427",
+    "1210499506",
+    "1210499528",
+    "1210499535",
+    "1210499539",
+    "1210499817",
+    "1210499824"
+   ],
+   "tracks": [
+    "Viceroy's House",
+    "Displacement",
+    "Swearing In",
+    "Jinnah Meets Mountbatten",
+    "Limerence",
+    "Gandhi",
+    "Pamela and Alia Bond",
+    "Dickie Is the Man (feat. Rekha Sawhney)",
+    "Two Broken Hearts",
+    "Ahimsa (feat. Rekha Sawhney)",
+    "The Partition (feat. Anand Bhate & Rekha Sawhney)",
+    "Classified",
+    "The Birth of Two Nations",
+    "Exodus (feat. Anand Bhate & Rekha Sawhney)",
+    "Jeet Finds Alia",
+    "The Cost of Freedom"
+   ]
+  },
+  "https://music.apple.com/us/album/yuva-original-motion-picture-soundtrack/931702206": {
+   "artists": [
+    "Karthik",
+    "Sunitha Sarathy",
+    "Blazee",
+    "Shaheen",
+    "Tanvi",
+    "Adnan Sami",
+    "Sujatha",
+    "Madhusri",
+    "Shankar Mahadevan",
+    "Lucky Ali"
+   ],
+   "trackIds": [
+    "931702284",
+    "931702287",
+    "931702295",
+    "931702303",
+    "931702339",
+    "931702341"
+   ],
+   "tracks": [
+    "Dol Dol Dol",
+    "Janaganamana",
+    "Deham Thiri",
+    "Vachinda Megham",
+    "Sankurathri Kodi",
+    "Hey Goodbye Priya"
    ]
   }
  },

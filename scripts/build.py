@@ -654,23 +654,33 @@ def apply_artwork(categories, path=ARTWORK_CACHE):
 
 def apply_credits(categories, path=CREDITS_CACHE):
     """Attach cached performers and track names to entries by their provider
-    links, so the site can be searched by singer or song title."""
+    links, so the site can be searched by singer or song title. Where the
+    cache holds track ids, "trackIds" and "trackSource" (the provider they
+    belong to) go along so the site can link a song directly."""
     if not path.exists():
         return
     cache = json.loads(path.read_text(encoding="utf-8"))
     by_url = cache.get("byUrl", {}) if isinstance(cache, dict) else {}
     for _subject, target in iter_link_targets(categories):
         links = target.get("links", {})
-        credits = (
-            by_url.get((links.get("spotify") or "").split("?")[0])
-            or by_url.get(links.get("appleMusic", ""))
-        )
+        source, credits = "spotify", by_url.get((links.get("spotify") or "").split("?")[0])
+        if not credits:
+            source, credits = "appleMusic", by_url.get(links.get("appleMusic", ""))
         if not isinstance(credits, dict):
             continue
         for key in ("artists", "tracks"):
             values = [value for value in credits.get(key, []) if isinstance(value, str) and value]
             if values:
                 target[key] = values
+        track_ids = credits.get("trackIds")
+        if (
+            isinstance(track_ids, list)
+            and len(track_ids) == len(target.get("tracks", []))
+            and len(track_ids) == len(credits.get("tracks", []))
+            and any(track_ids)
+        ):
+            target["trackIds"] = track_ids
+            target["trackSource"] = source
 
 
 def apply_directors(categories, path=WIKIPEDIA_SNAPSHOT):
