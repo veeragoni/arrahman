@@ -18,6 +18,48 @@
       "items": [
         {
           "type": "work",
+          "title": "Jai Jai Rama (From \"Ramayana\") [MALAYALAM]",
+          "note": "Malayalam · Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/4Fd75458DvNuOS4xTd2qPf",
+            "appleMusic": "https://music.apple.com/in/album/jai-jai-rama-from-ramayana-malayalam-single/6816113218"
+          },
+          "sources": [
+            "https://open.spotify.com/album/4Fd75458DvNuOS4xTd2qPf"
+          ],
+          "year": 2026,
+          "date": "25-09-2026"
+        },
+        {
+          "type": "work",
+          "title": "Jai Jai Rama (From \"Ramayana\") [KANNADA]",
+          "note": "Kannada · Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/0Q42eGU6PhUVnGiNc2b5ZT",
+            "appleMusic": "https://music.apple.com/in/album/jai-jai-rama-from-ramayana-kannada-single/6816109776"
+          },
+          "sources": [
+            "https://open.spotify.com/album/0Q42eGU6PhUVnGiNc2b5ZT"
+          ],
+          "year": 2026,
+          "date": "25-09-2026"
+        },
+        {
+          "type": "work",
+          "title": "Jai Jai Ram (From \"Ramayana\")",
+          "note": "Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/1vgA0OMWlZrFsnza2ql0IZ",
+            "appleMusic": "https://music.apple.com/in/album/jai-jai-ram-from-ramayana-single/6811746467"
+          },
+          "sources": [
+            "https://open.spotify.com/album/1vgA0OMWlZrFsnza2ql0IZ"
+          ],
+          "year": 2026,
+          "date": "14-09-2026"
+        },
+        {
+          "type": "work",
           "title": "Muththa Mazhai Eclipsa Audio",
           "note": "Single · Auto-added via weekly Spotify discovery",
           "links": {
@@ -25,6 +67,19 @@
           },
           "sources": [
             "https://open.spotify.com/album/1zu7AsPs34sjovKjo5dULI"
+          ],
+          "year": 2026,
+          "date": "10-09-2026"
+        },
+        {
+          "type": "work",
+          "title": "Anju Vanna Poove Eclipsa Audio",
+          "note": "Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/4AnYE7t64zpvsULaXdXvLo"
+          },
+          "sources": [
+            "https://open.spotify.com/album/4AnYE7t64zpvsULaXdXvLo"
           ],
           "year": 2026,
           "date": "10-09-2026"

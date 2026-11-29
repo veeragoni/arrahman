@@ -987,7 +987,8 @@
               "date": "1998",
               "links": {
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_k9XlXl1MViJ",
-                "appleMusic": "https://music.apple.com/in/album/uyire-original-motion-picture-soundtrack/1491710683"
+                "appleMusic": "https://music.apple.com/in/album/uyire-original-motion-picture-soundtrack/1491710683",
+                "spotify": "https://open.spotify.com/album/4Lpme9j90TFp5j3UGOeYTU"
               }
             },
             {
@@ -1014,7 +1015,8 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/0k86Kvn1tWnPdBucZEfRhW",
                 "appleMusic": "https://music.apple.com/in/album/uyire-instrumental-original-motion-picture-soundtrack/1533352262"
-              }
+              },
+              "date": "21-08-1998"
             }
           ]
         },
@@ -1098,7 +1100,8 @@
               "title": "Padaiyappa",
               "date": "10-04-1999",
               "links": {
-                "spotify": "https://open.spotify.com/album/3BUCp9GEhWyl9Jj9mfvSPJ"
+                "spotify": "https://open.spotify.com/album/3BUCp9GEhWyl9Jj9mfvSPJ",
+                "appleMusic": "https://music.apple.com/in/album/padayappa-original-motion-picture-soundtrack/1408109233"
               }
             },
             {
@@ -1116,7 +1119,8 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/6o4v88RU1YBb0mjjQPt83k",
                 "appleMusic": "https://music.apple.com/in/album/padaiyappa-original-background-score/1859987155"
-              }
+              },
+              "date": "09-12-2025"
             }
           ]
         },
@@ -2343,7 +2347,8 @@
               "date": "01-10-2010",
               "links": {
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_jGWD5pCLGTJ",
-                "appleMusic": "https://music.apple.com/in/album/enthiran-original-motion-picture-soundtrack/1108797266"
+                "appleMusic": "https://music.apple.com/in/album/enthiran-original-motion-picture-soundtrack/1108797266",
+                "spotify": "https://open.spotify.com/album/64fHKUIMRdOSsIpF6lLWqo"
               }
             },
             {
@@ -2386,7 +2391,8 @@
               "date": "10-09-2010",
               "links": {
                 "spotify": "https://open.spotify.com/album/2KuHX2KKB5225pSiA1h7m9",
-                "appleMusic": "https://music.apple.com/in/album/komaram-puli-original-motion-picture-soundtrack/381095159"
+                "appleMusic": "https://music.apple.com/in/album/komaram-puli-original-motion-picture-soundtrack/381095159",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_HMohESmip6Q"
               }
             }
           ]
@@ -3472,7 +3478,10 @@
             },
             {
               "language": "Tamil",
-              "title": "Ponniyin Selvan Part 1 (Background Score)"
+              "title": "Ponniyin Selvan Part 1 (Background Score)",
+              "links": {
+                "spotify": "https://open.spotify.com/album/23HAmfHXpbuaGW2PRgHUu1"
+              }
             }
           ]
         },
@@ -4312,7 +4321,8 @@
               "date": "12-01-2026",
               "links": {
                 "spotify": "https://open.spotify.com/album/7omX16YyXSriNwsHkE2OFh",
-                "appleMusic": "https://music.apple.com/in/album/moonwalk-original-motion-picture-soundtrack-ep/1868441975"
+                "appleMusic": "https://music.apple.com/in/album/moonwalk-original-motion-picture-soundtrack-ep/1868441975",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_whSUOYTX18a"
               }
             }
           ]
@@ -4381,7 +4391,8 @@
               "date": "05-11-2026",
               "links": {
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_WtZmBdWHFnl",
-                "appleMusic": "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-tamil/6825356118"
+                "appleMusic": "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-tamil/6825356118",
+                "spotify": "https://open.spotify.com/album/7CoIMQXFRFOr1PgKS9ecsM"
               }
             },
             {
@@ -4728,7 +4739,8 @@
           "date": "29-01-2027",
           "links": {
             "appleMusic": "https://music.apple.com/us/album/aachi-aachi-from-inji-vellam-single/6839100949",
-            "youtube": "https://youtu.be/hsrO7UK6b3E"
+            "youtube": "https://youtu.be/hsrO7UK6b3E",
+            "spotify": "https://open.spotify.com/album/1kh5N4HNo4AnNstoL8q2PT"
           }
         },
         {
@@ -4737,7 +4749,10 @@
           "note": "Dir. BharatBala · Completed · Auto-added from Wikipedia discography",
           "sources": [
             "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
-          ]
+          ],
+          "links": {
+            "spotify": "https://open.spotify.com/album/2WSfhVd261luZu0mvkAM14"
+          }
         }
       ]
     },

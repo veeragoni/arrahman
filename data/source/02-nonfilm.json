@@ -36,7 +36,8 @@
             "appleMusic": "https://music.apple.com/us/album/allaahu-akbar/1836804341",
             "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lRsVCwJayr7vVoyFYn0cAe1SYHvMLOCrI",
             "youtube": "https://www.youtube.com/watch?v=6szoIsA9hTE"
-          }
+          },
+          "date": "01-08-2014"
         },
         {
           "type": "work",
@@ -767,7 +768,8 @@
             "appleMusic": "https://music.apple.com/us/album/beethoven-moonlight-sonata-i-adagio-sostenuto-arr-a/1603660422",
             "youtubeMusic": "https://music.youtube.com/watch?v=v9lNu-jgUfs&drli=1",
             "youtube": "https://www.youtube.com/watch?v=TEUZDxiMvCU"
-          }
+          },
+          "date": "28-01-2022"
         },
         {
           "type": "work",
@@ -972,7 +974,8 @@
           "year": 2002,
           "links": {
             "spotify": "https://open.spotify.com/album/6JPxsfBfaUuyrVesccEU9U"
-          }
+          },
+          "date": "19-06-2002"
         },
         {
           "type": "work",
