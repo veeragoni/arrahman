@@ -3236,7 +3236,10 @@
             {
               "language": "Hindi",
               "title": "Shikara (Background Score)",
-              "date": "07-02-2020"
+              "date": "07-02-2020",
+              "links": {
+                "youtube": "https://www.youtube.com/watch?v=zyZ3Lmvkl_A"
+              }
             }
           ]
         },
