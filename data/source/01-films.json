@@ -3312,27 +3312,6 @@
           "versions": [
             {
               "language": "Tamil",
-              "title": "Song - Shirdi Sai",
-              "date": "2021"
-            },
-            {
-              "language": "Telugu",
-              "title": "Song - Shirdi Sai",
-              "date": "2021"
-            },
-            {
-              "language": "Hindi",
-              "title": "Song - Shirdi Sai",
-              "date": "2020"
-            }
-          ]
-        },
-        {
-          "type": "film",
-          "year": 2021,
-          "versions": [
-            {
-              "language": "Tamil",
               "title": "Galatta Kalyanam",
               "date": "2021",
               "links": {
