@@ -30,7 +30,13 @@
         {
           "type": "work",
           "title": "Deen Isai Maalai",
-          "year": 1989
+          "year": 1989,
+          "links": {
+            "spotify": "https://open.spotify.com/album/3vy8D10gMBODPdFBs4RcdW",
+            "appleMusic": "https://music.apple.com/us/album/allaahu-akbar/1836804341",
+            "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lRsVCwJayr7vVoyFYn0cAe1SYHvMLOCrI",
+            "youtube": "https://www.youtube.com/watch?v=6szoIsA9hTE"
+          }
         },
         {
           "type": "work",
