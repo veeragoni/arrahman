@@ -372,7 +372,12 @@
         {
           "type": "work",
           "title": "Firdaus Studio Sessions",
-          "year": 2022
+          "year": 2022,
+          "links": {
+            "appleMusic": "https://music.apple.com/ng/album/the-unsung-single/1736083696",
+            "youtubeMusic": "https://music.youtube.com/watch?v=UxHbPSeWGWw&drli=1",
+            "youtube": "https://www.youtube.com/watch?v=UxHbPSeWGWw"
+          }
         },
         {
           "type": "work",
