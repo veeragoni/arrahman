@@ -52,6 +52,54 @@ class CreditsTests(unittest.TestCase):
         self.assertNotIn("trackIds", hindi)
 
 
+    def test_rahman_is_credited_on_the_songs_he_sings(self) -> None:
+        categories = [{"id": "films", "title": "Films", "subsections": [{"id": "films-main", "title": "Films", "items": [{
+            "type": "film", "year": 1995, "versions": [
+                {"language": "Tamil", "title": "Bombay", "tracks": ["Kannalane", "Uyire Uyire"],
+                 "artists": ["K.S. Chithra"], "trackArtists": [["K.S. Chithra"], ["Hariharan"]]},
+                {"language": "Hindi", "title": "Bombay", "tracks": ["Kehna Hi Kya"]},
+            ],
+        }]}]}]
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = Path(temp_dir) / "wikipedia.json"
+            path.write_text(json.dumps({"sections": [{"id": "as-playback-singer", "entries": [
+                {"year": 1995, "title": "Kannalanae", "work": "Bombay", "language": "Tamil"},
+                {"year": 1995, "title": "Not On The Album", "work": "Bombay", "language": "Tamil"},
+            ]}]}), encoding="utf-8")
+            self.assertEqual(build.apply_composer_vocals(categories, path), 1)
+        tamil, hindi = categories[0]["subsections"][0]["items"][0]["versions"]
+        self.assertEqual(tamil["trackArtists"], [["A. R. Rahman", "K.S. Chithra"], ["Hariharan"]])
+        self.assertEqual(tamil["artists"], ["K.S. Chithra", "A. R. Rahman"])
+        self.assertNotIn("trackArtists", hindi)
+
+
+    def test_lyricists_follow_the_language_of_each_version(self) -> None:
+        categories = [{"id": "films", "title": "Films", "subsections": [{"id": "films-main", "title": "Films", "items": [{
+            "type": "film", "year": 1995, "versions": [
+                {"language": "Tamil", "title": "Bombay", "tracks": ["Kannalane", "Humma Humma"]},
+                {"language": "Hindi", "title": "Bombay", "tracks": ["Kehna Hi Kya"]},
+                {"language": "Telugu", "title": "Bombayi", "tracks": ["Kannanule"]},
+            ],
+        }]}]}]
+        with tempfile.TemporaryDirectory() as temp_dir:
+            snapshot = Path(temp_dir) / "wikipedia.json"
+            snapshot.write_text(json.dumps({"sections": [{"id": "original-scores/1990s", "kind": "film", "entries": [
+                {"year": 1995, "title": "Bombay", "article": "Bombay_(1995_film)", "language": "Tamil"},
+            ]}]}), encoding="utf-8")
+            cache = Path(temp_dir) / "lyricists.json"
+            cache.write_text(json.dumps({"byArticle": {"Bombay_(1995_film)": {
+                "languages": {"": ["Vairamuthu"], "Tamil": ["Vaali"], "Hindi": ["Mehboob Kotwal"]},
+                "songs": [{"title": "Humma Humma", "language": "Tamil", "lyricists": ["Vaali"]}],
+            }}}), encoding="utf-8")
+            self.assertEqual(build.apply_lyricists(categories, cache, snapshot), 2)
+        tamil, hindi, telugu = categories[0]["subsections"][0]["items"][0]["versions"]
+        # Names given without a language belong to the original version only.
+        self.assertEqual(tamil["lyricists"], ["Vaali", "Vairamuthu"])
+        self.assertEqual(tamil["trackLyricists"], [[], ["Vaali"]])
+        self.assertEqual(hindi["lyricists"], ["Mehboob Kotwal"])
+        self.assertNotIn("lyricists", telugu)
+
+
 class ProviderLinkResolutionTests(unittest.TestCase):
     def test_default_providers_include_regular_youtube(self) -> None:
         self.assertEqual(

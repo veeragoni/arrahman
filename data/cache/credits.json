@@ -11,6 +11,7 @@
     "Shrinivas",
     "Sadhana Sargam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sukhwinder Singh"
@@ -22,7 +23,9 @@
      "Srinivas",
      "Sujata Trivedi"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Sukhwinder Singh"
     ],
@@ -34,7 +37,9 @@
      "Sukhwinder Singh",
      "Shrinivas"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Sadhana Sargam"
     ]
@@ -72,6 +77,7 @@
     "A.R. Ameen",
     "Suzanne D'Mello"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Armaan Malik",
@@ -109,17 +115,21 @@
     "A.R. Ameen",
     "Suzanne D'Mello"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Sid Sriram",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Blaaze",
      "Arjun Chandy",
      "Sid Sriram"
     ],
     [
+     "A. R. Rahman",
      "Bamba Bakya",
      "A.R. Ameen",
      "Suzanne D'Mello"
@@ -147,6 +157,7 @@
     "A.R. Ameen",
     "Suzanne D'Mello"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sid Sriram",
@@ -193,40 +204,48 @@
     "Abhay Jodhpurkar",
     "Arjun Chandy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Arijit Singh",
      "Chinmayi Sripada",
      "Madhan Karky"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram",
      "Sanah Moidutty",
      "Jonita Gandhi",
      "Madhan Karky"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Shashaa Tirupati",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Shakthisree Gopalan",
      "Madhan Karky",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Srinivasa Krishnan",
      "Hriday Gattani",
      "Madhan Karky"
     ],
     [
+     "A. R. Rahman",
      "Benny Dayal",
      "Shashwat Singh",
      "Abhay Jodhpurkar",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Arjun Chandy",
      "Madhan Karky"
     ]
@@ -267,34 +286,42 @@
     "Deepak",
     "Arjun Chandy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Hriday Gattani",
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram",
      "Sanah Moidutty",
      "Jonita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Nithya Menen"
     ],
     [
+     "A. R. Rahman",
      "Srinivasa Krishnan",
      "Hriday Gattani"
     ],
     [
+     "A. R. Rahman",
      "Benny Dayal",
      "Sathyaprakash",
      "Nivas",
      "Deepak"
     ],
     [
+     "A. R. Rahman",
      "Arjun Chandy"
     ]
    ],
@@ -330,9 +357,11 @@
     "Shreedhar",
     "Srinivas Murthy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
-     "Usha Uthup"
+     "Usha Uthup",
+     "A. R. Rahman"
     ],
     [
      "Unni Krishnan",
@@ -347,6 +376,7 @@
      "Sujatha"
     ],
     [
+     "A. R. Rahman",
      "Shreedhar"
     ],
     [
@@ -358,7 +388,9 @@
      "S.P. Balasubrahmanyam",
      "Swarnalatha"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1735489764",
@@ -394,56 +426,105 @@
     "Madhura Talluri",
     "Suzanne Dmello"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Hiral Viradia"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Dilshaad",
      "Shabbir Shaikh"
     ],
-    [],
-    [],
-    [],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Jonita Gandhi",
      "Lady Kash"
     ],
     [
+     "A. R. Rahman",
      "Ella Fitzgerald",
      "Louis Armstrong"
     ],
-    [],
-    [],
-    [],
-    [],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Hiral Viradia"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Linda Lind"
     ],
     [
+     "A. R. Rahman",
      "Linda Lind"
     ],
     [
+     "A. R. Rahman",
      "Madhura Talluri",
      "Suzanne Dmello",
      "Hiral Viradia"
     ],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1661083699",
@@ -527,53 +608,69 @@
     "Shreya Ghoshal",
     "Bela Shende"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vijay Yesudas"
     ],
     [
+     "A. R. Rahman",
      "Benny Dayal"
     ],
     [
+     "A. R. Rahman",
      "Sreekanth Hariharan"
     ],
     [
+     "A. R. Rahman",
      "Shashaa Tirupati",
      "Nikhita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Poorvi Koutish",
      "Sarthak Kalyani"
     ],
     [
+     "A. R. Rahman",
      "Abhay Jodhpurkar",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "Sarthak Kalyani",
      "Swagat Rathod",
      "Srinisha Jayaseelan",
      "thoughtsfornow"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Jonita Gandhi",
      "Sharanya Srinivas",
      "Sireesha"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Bela Shende"
     ],
     [
+     "A. R. Rahman",
      "Poorvi Koutish"
     ]
    ],
@@ -628,53 +725,69 @@
     "Shreya Ghoshal",
     "Bela Shende"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vijay Yesudas"
     ],
     [
+     "A. R. Rahman",
      "Benny Dayal"
     ],
     [
+     "A. R. Rahman",
      "Sarthak Kalyani"
     ],
     [
+     "A. R. Rahman",
      "Shashaa Tirupati",
      "Nikhita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Poorvi Koutish",
      "Sarthak Kalyani"
     ],
     [
+     "A. R. Rahman",
      "Nakul Abhyankar",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram"
     ],
     [
+     "A. R. Rahman",
      "Sarthak Kalyani",
      "Swagat Rathod",
      "Poorvi Koutish",
      "thoughtsfornow"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Shweta Mohan",
      "Sharanya Srinivas",
      "Srieesha Bhagavatula"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Bela Shende"
     ],
     [
+     "A. R. Rahman",
      "Poorvi Koutish"
     ]
    ],
@@ -745,6 +858,109 @@
     "Mano",
     "Dr. Narayan"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Vijay Prakash",
+     "Suzanne Dmello",
+     "Blaaze",
+     "Anantha Sriram"
+    ],
+    [
+     "A. R. Rahman",
+     "P. Unnikrishnan"
+    ],
+    [
+     "A. R. Rahman",
+     "Sid Sriram",
+     "Issrath Quadhri",
+     "Ramajogayya Sastry"
+    ],
+    [
+     "A. R. Rahman",
+     "Hriday Gattani",
+     "Chinmayi Sripada",
+     "Chandra Bose"
+    ],
+    [
+     "A. R. Rahman",
+     "Javed Ali",
+     "Suchitra",
+     "Mili Nair"
+    ],
+    [
+     "A. R. Rahman",
+     "Shakthisree Gopalan"
+    ],
+    [
+     "A. R. Rahman",
+     "Chinmayi Sripada",
+     "Devan Ekambaram",
+     "Anantha Sriram"
+    ],
+    [
+     "A. R. Rahman",
+     "Haricharan",
+     "Shreya Ghoshal",
+     "Anantha Sriram"
+    ],
+    [
+     "A. R. Rahman",
+     "Karthik"
+    ],
+    [
+     "A. R. Rahman",
+     "Abhay Jodhpurkar",
+     "Chinmayi Sripada"
+    ],
+    [
+     "A. R. Rahman",
+     "Karthik"
+    ],
+    [
+     "A. R. Rahman",
+     "Karthik",
+     "Shreya Ghoshal"
+    ],
+    [
+     "A. R. Rahman",
+     "Sid Sriram",
+     "Sanah Moidutty",
+     "Jonita Gandhi",
+     "Chandra Bose"
+    ],
+    [
+     "A. R. Rahman",
+     "Vijay Prakash",
+     "Sunitha Upadrashta"
+    ],
+    [
+     "A. R. Rahman",
+     "Abhay Jodhpurkar",
+     "Harini"
+    ],
+    [
+     "A. R. Rahman",
+     "Naresh Iyer",
+     "Swetha Mohan"
+    ],
+    [
+     "A. R. Rahman",
+     "Benny Dayal",
+     "Kalyani Menon"
+    ],
+    [
+     "A. R. Rahman",
+     "Neeti Mohan",
+     "Mano"
+    ],
+    [
+     "A. R. Rahman",
+     "Haricharan",
+     "Dr. Narayan"
+    ]
+   ],
    "trackIds": [
     "6789199161",
     "6789199166",
@@ -792,6 +1008,13 @@
    "artists": [
     "Vaishali Samant"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Vaishali Samant"
+    ]
+   ],
    "trackIds": [
     "1882330975"
    ],
@@ -812,28 +1035,35 @@
     "Sujatha",
     "Shalini Singh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Karthik",
      "Lucky Ali",
      "Shankar Mahadevan",
      "Sunitha Sarathy"
     ],
     [
+     "A. R. Rahman",
      "Karthik"
     ],
     [
+     "A. R. Rahman",
      "Madhushree"
     ],
     [
+     "A. R. Rahman",
      "Blaaze",
      "Shahin Badar"
     ],
     [
+     "A. R. Rahman",
      "Adnan Sami",
      "Sujatha"
     ],
     [
+     "A. R. Rahman",
      "Shalini Singh",
      "Sunitha Sarathy"
     ]
@@ -861,11 +1091,13 @@
     "Deepthi Suresh",
     "Freek"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mayssa Karaa",
      "Deepthi Suresh",
-     "Freek"
+     "Freek",
+     "A. R. Rahman"
     ]
    ],
    "trackIds": [
@@ -887,24 +1119,30 @@
     "Sid Sriram",
     "Aparna Narayanan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Aditya Rao",
      "Aaryan Dinesh Kanagaratnam",
      "Sri Rascol"
     ],
     [
+     "A. R. Rahman",
      "Aditya Rao",
      "Jonita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Sathya Prakash",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Vijay Yesudas"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram",
      "Aaryan Dinesh Kanagaratnam",
      "Aparna Narayanan"
@@ -938,6 +1176,7 @@
     "Parul Mishra",
     "P. Jayachandran"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Rashid Ali"
@@ -954,7 +1193,9 @@
      "Sonu Nigam",
      "Sunidhi Chauhan"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "K.S. Chithra",
      "Sukhwinder Singh",
@@ -970,7 +1211,9 @@
      "Alka Yagnik",
      "P. Jayachandran"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1131050884",
@@ -1011,21 +1254,26 @@
     "Deepak",
     "Pooja AV"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Sid Sriram",
      "Shweta Mohan"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "G.V. Prakash Kumar",
      "Naresh Iyer",
      "Sharanya Srinivas",
      "Vishwaprasadh"
     ],
     [
+     "A. R. Rahman",
      "Kailash Kher",
      "Sathya Prakash",
      "Deepak",
@@ -1060,27 +1308,33 @@
     "Mohit Chauhan",
     "Suryansh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vikram Edke",
      "Yasser Desai"
     ],
     [
+     "A. R. Rahman",
      "MC Heam",
      "Shuba",
      "Nivas"
     ],
     [
+     "A. R. Rahman",
      "Deepthi Suresh",
      "Sarath Santhosh",
      "Aravind Srinivas"
     ],
     [
+     "A. R. Rahman",
      "MC Heam",
      "A.R. Ameen",
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "MC Heam",
      "Mohit Chauhan",
      "Suryansh"
@@ -1113,23 +1367,29 @@
     "Deepthi Suresh",
     "Sreekanth Hariharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Sarath Santhosh",
      "Yogisekar"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen",
      "Shakthisree Gopalan"
     ],
     [
+     "A. R. Rahman",
      "Shuba",
      "Nivas"
     ],
     [
+     "A. R. Rahman",
      "Anurag Kulkarni"
     ],
     [
+     "A. R. Rahman",
      "Deepthi Suresh",
      "Sreekanth Hariharan",
      "Sarath Santhosh"
@@ -1158,6 +1418,17 @@
    "artists": [
     "U2"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "U2",
+     "A. R. Rahman"
+    ],
+    [
+     "U2",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1635127361",
     "1635127668"
@@ -1169,8 +1440,11 @@
   },
   "https://music.apple.com/in/album/al-maddath-maula-from-mangal-pandey-the-rising/1844431558": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1844431559"
@@ -1184,6 +1458,31 @@
     "Mohammed Salamat",
     "Various Artists",
     "Traditional"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "Mohammed Salamat"
+    ],
+    [
+     "Mohammed Salamat"
+    ],
+    [
+     "Mohammed Salamat"
+    ],
+    [
+     "Mohammed Salamat"
+    ],
+    [
+     "Mohammed Salamat"
+    ],
+    [
+     "Various Artists",
+     "Traditional"
+    ]
    ],
    "trackIds": [
     "1456413155",
@@ -1218,27 +1517,33 @@
     "Srinivas",
     "S. Janaki"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Vairamuthu",
+     "A. R. Rahman",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "S.P. Balasubrahmanyam",
      "Swarnalatha"
     ],
     [
      "Arivumathi",
+     "A. R. Rahman",
      "Shankar Mahadevan",
      "Sadhana Sargam"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "Karthik",
      "Vasundhara Das"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "Srinivas",
      "S. Janaki"
@@ -1265,6 +1570,15 @@
     "Uthara Unnikrishnan",
     "Haripriya"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Rakshita Suresh",
+     "Uthara Unnikrishnan",
+     "Haripriya"
+    ]
+   ],
    "trackIds": [
     "1687600866"
    ],
@@ -1287,6 +1601,7 @@
     "Arijit Singh",
     "Jonita Gandhi"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mohit Chauhan",
@@ -1311,6 +1626,7 @@
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Kailash Kher",
      "Irshad Kamil"
     ],
@@ -1355,18 +1671,23 @@
     "Hariharan",
     "Haricharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Naresh Iyer"
     ],
     [
+     "A. R. Rahman",
      "Shweta Mohan"
     ],
     [
+     "A. R. Rahman",
      "Javed Ali",
      "KMMC Sufi Ensemble"
     ],
     [
+     "A. R. Rahman",
      "Madhushree",
      "Vaishali",
      "Chinmayi Sripada",
@@ -1375,15 +1696,22 @@
      "Aanchal Sethi"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Mili Nair"
     ],
     [
+     "A. R. Rahman",
      "Mohd. Rafi"
     ],
-    [],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Hariharan",
      "Haricharan",
      "Pooja"
@@ -1417,6 +1745,14 @@
     "Sadhana Sargam",
     "Vairamuthu"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Sadhana Sargam",
+     "A. R. Rahman",
+     "Vairamuthu"
+    ]
+   ],
    "trackIds": [
     "1883276469"
    ],
@@ -1439,8 +1775,10 @@
     "Shreya Ghoshal",
     "Sadhana Sargam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shankar Mahadevan",
      "Blaaze",
      "Pop Shalini",
@@ -1448,24 +1786,29 @@
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "Madhushree",
      "Naresh Iyer",
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "Hariharan",
      "K.S. Chithra",
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "Shreya Ghoshal",
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "Sadhana Sargam",
      "Vaali"
     ]
@@ -1492,6 +1835,14 @@
     "Asha Bhosle",
     "Zanai Bhosle"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Asha Bhosle",
+     "Zanai Bhosle"
+    ]
+   ],
    "trackIds": [
     "6808538544"
    ],
@@ -1504,6 +1855,7 @@
     "S.P. Balasubrahmanyam",
     "K.S. Chithra"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -1539,6 +1891,7 @@
     "Shashaa Tirupati",
     "Rashid Ali"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Daler Mehndi",
@@ -1591,6 +1944,7 @@
    "artists": [
     "Alan Silvestri"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Alan Silvestri"
@@ -1782,22 +2136,28 @@
     "Shashaa Tirupati",
     "A.R. Ameen"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Sarath Santhosh"
     ],
     [
+     "A. R. Rahman",
      "Anurag Kulkarni",
      "Sanjith Hegde"
     ],
     [
+     "A. R. Rahman",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "Sanjith Hegde",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen"
     ]
    ],
@@ -1829,8 +2189,11 @@
     "Archith",
     "Dharshana"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Aslam",
      "Ember rap"
@@ -1873,6 +2236,39 @@
   },
   "https://music.apple.com/in/album/baab-original-soundtrack/6780555795": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6780556634",
     "6780556640",
@@ -1907,6 +2303,7 @@
     "Sujatha",
     "P. Jayachandran"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -1953,29 +2350,35 @@
     "Anandi Joshi",
     "Rabbani Mustafa Khan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Javed Akhtar",
      "Sarthak Kalyani",
      "Heer"
     ],
     [
+     "A. R. Rahman",
      "Javed Akhtar",
      "Sonu Nigam",
      "Heer"
     ],
     [
+     "A. R. Rahman",
      "Javed Akhtar",
      "Anuradha Paudwal",
      "Shaan"
     ],
     [
+     "A. R. Rahman",
      "Javed Akhtar",
      "Javed Ali",
      "Anandi Joshi",
      "Rabbani Mustafa Khan"
     ],
     [
+     "A. R. Rahman",
      "Javed Akhtar",
      "Sarthak Kalyani"
     ]
@@ -2014,6 +2417,84 @@
     "Matt Dunkley",
     "Czech Film Orchestra and Chorus",
     "Sadhana Sargam"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Sadhana Sargam"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ],
+    [
+     "A. R. Rahman",
+     "Matt Dunkley",
+     "Czech Film Orchestra and Chorus"
+    ]
    ],
    "trackIds": [
     "193893678",
@@ -2056,6 +2537,59 @@
     "Dilshaad Shabbir Shaikh",
     "MC Heam"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Dilshaad Shabbir Shaikh",
+     "Nikhita Gandhi",
+     "MC Heam"
+    ],
+    [
+     "Dilshaad Shabbir Shaikh",
+     "Nikhita Gandhi",
+     "MC Heam"
+    ],
+    [
+     "Nikhita Gandhi",
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1367133627",
     "1367133628",
@@ -2095,6 +2629,13 @@
    "artists": [
     "Vaishali Samant"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Vaishali Samant"
+    ]
+   ],
    "trackIds": [
     "1882330753"
    ],
@@ -2106,6 +2647,14 @@
    "artists": [
     "A.R. Ameen",
     "Jasleen Royal"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A.R. Ameen",
+     "A. R. Rahman",
+     "Jasleen Royal"
+    ]
    ],
    "trackIds": [
     "1869221757"
@@ -2125,25 +2674,32 @@
     "Akshara",
     "Vithusayni"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Vijay"
     ],
     [
+     "A. R. Rahman",
      "Sreekanth Hariharan",
      "Madhura Dhara Talluri"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada",
      "Madhura Dhara Talluri",
      "Sireesha",
      "Akshara",
      "Vithusayni"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1480710137",
@@ -2168,6 +2724,81 @@
     "a-ha",
     "Amer Chadha-Patel",
     "Heera"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "Pet Shop Boys"
+    ],
+    [
+     "a-ha"
+    ],
+    [
+     "Blinded By The Light cast"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Blinded By The Light cast"
+    ],
+    [
+     "Blinded By The Light cast"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Blinded By The Light cast"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Amer Chadha-Patel"
+    ],
+    [
+     "Blinded By The Light cast"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Blinded By The Light cast"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Heera"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "Bruce Springsteen"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1471237206",
@@ -2240,6 +2871,7 @@
     "Udit Narayan",
     "Madhushree"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Kylie Minogue",
@@ -2313,6 +2945,7 @@
     "Shi Millhouse",
     "Raven Millhouse"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Kartik",
@@ -2377,6 +3010,7 @@
     "CHITRA",
     "S. Janaki"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam"
@@ -2431,8 +3065,11 @@
     "Anupama",
     "Malgudi Subha"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Sujatha Mohan",
      "Noel James",
@@ -2449,9 +3086,11 @@
     ],
     [
      "K.S. Chithra",
+     "A. R. Rahman",
      "Chorus"
     ],
     [
+     "A. R. Rahman",
      "Suresh Peters",
      "Swarnalatha"
     ],
@@ -2469,9 +3108,12 @@
      "Noel James",
      "Anupama",
      "Malgudi Subha",
+     "A. R. Rahman",
      "G.V. Prakash Kumar"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1577791235",
@@ -2508,6 +3150,7 @@
     "Anupama",
     "Shuba"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "K.S. Chithra"
@@ -2530,7 +3173,9 @@
      "Anupama",
      "Shuba"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1442492391",
@@ -2562,8 +3207,11 @@
     "Satyanarayan Mishra",
     "4NRhythm"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Vijay Prakash"
     ],
@@ -2571,12 +3219,15 @@
      "Sonu Nigam",
      "Nachiketa Chakraborty"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Sonu Nigam",
      "Anuradha Sriram"
     ],
     [
+     "A. R. Rahman",
      "RAFI",
      "Rakeeb",
      "Shaukar Ali"
@@ -2588,17 +3239,39 @@
     [
      "4NRhythm"
     ],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "131276852",
@@ -2658,6 +3331,7 @@
     "Udit Narayan",
     "Sadhana Sargam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Karthik",
@@ -2726,6 +3400,7 @@
     "Clinton",
     "Shankar Mahadevan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Adnan Sami",
@@ -2753,6 +3428,7 @@
     ],
     [
      "Karthik",
+     "A. R. Rahman",
      "ChitraSivaraman",
      "Kabilan"
     ],
@@ -2801,30 +3477,39 @@
     "Aparna Narayanan",
     "Karthik"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shakthisree Gopalan"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Sunitha Sarathy",
      "Arjun Chandy",
      "Sathya Prakash"
     ],
     [
+     "A. R. Rahman",
      "Shakthisree Gopalan",
      "Lady Kash"
     ],
     [
+     "A. R. Rahman",
      "Mayssa Karaa",
      "thoughtsfornow"
     ],
     [
+     "A. R. Rahman",
      "Anuradha Sriram",
      "Shweta Mohan",
      "Aparna Narayanan"
     ],
     [
+     "A. R. Rahman",
      "Karthik"
     ]
    ],
@@ -2862,29 +3547,36 @@
     "Tanvi Shah",
     "Tejinder Singh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Abhay Jodhpurkar",
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "Arjun Chandy",
      "Haricharan",
      "Jonita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "A. R. Raihanah",
      "Tipu",
      "Nikhita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Hriday Gattani",
      "Tanvi Shah"
     ],
     [
+     "A. R. Rahman",
      "Tejinder Singh"
     ]
    ],
@@ -2919,34 +3611,42 @@
     "Mahsa Ahmadi",
     "Nooshin Ghayoor"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Arijit Singh",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Vaishali Samant",
      "Irshad Kamil",
      "Kshitij Patwardhan"
     ],
     [
+     "A. R. Rahman",
      "Hiral Viradia",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Jonita Gandhi",
      "Seeta Qasemie",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "MC Heam",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "Nakul Abhyankar",
      "Kshitij Patwardhan"
     ],
     [
+     "A. R. Rahman",
      "Mahsa Ahmadi",
      "Nooshin Ghayoor"
     ]
@@ -2984,30 +3684,38 @@
     "Mahsa Ahmadi",
     "Nooshin Ghayoor"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Nitesh Aher"
     ],
     [
+     "A. R. Rahman",
      "Anurag Kulkarni",
      "Vaishali Samant"
     ],
     [
+     "A. R. Rahman",
      "Hiral Viradia",
      "Sarath Santhosh"
     ],
     [
+     "A. R. Rahman",
      "Sireesha Bhagavatula"
     ],
     [
+     "A. R. Rahman",
      "MC Heam",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "Nakul Abhyankar",
      "Kshitij Patwardhan"
     ],
     [
+     "A. R. Rahman",
      "Mahsa Ahmadi",
      "Nooshin Ghayoor"
     ]
@@ -3043,8 +3751,11 @@
     "G.V. Prakash Kumar",
     "Sujatha"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Anupama"
     ],
@@ -3105,24 +3816,30 @@
     "Mira Sengupta",
     "Keerthana Vaidyanathan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Lavita Lobo",
      "Suryansh",
      "thoughtsfornow"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "Abhijith Rao"
     ],
     [
+     "A. R. Rahman",
      "Sarthak Kalyani",
      "Mira Sengupta"
     ],
     [
+     "A. R. Rahman",
      "Keerthana Vaidyanathan"
     ]
    ],
@@ -3151,24 +3868,30 @@
     "Mira Sengupta",
     "Parvathy Jayadevan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Luksimi Sivaneswaralingam",
      "Sreekanth Hariharan",
      "thoughtsfornow"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Sreekanth Hariharan"
     ],
     [
+     "A. R. Rahman",
      "Sreekanth Hariharan"
     ],
     [
+     "A. R. Rahman",
      "Sarthak Kalyani",
      "Mira Sengupta"
     ],
     [
+     "A. R. Rahman",
      "Parvathy Jayadevan"
     ]
    ],
@@ -3196,23 +3919,29 @@
     "Mira Sengupta",
     "Sireesha Bhagavatula"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Haripriya",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "Sarthak Kalyani"
     ],
     [
+     "A. R. Rahman",
      "Sarthak Kalyani",
      "Mira Sengupta"
     ],
     [
+     "A. R. Rahman",
      "Sireesha Bhagavatula"
     ]
    ],
@@ -3242,6 +3971,26 @@
     "Gayatri Asokan",
     "Sangeetha Sreekanth"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Suresh Peters",
+     "Vidhu Prathap",
+     "Ranjini Jose"
+    ],
+    [
+     "Suresh Peters",
+     "Afsal",
+     "Jyotsna",
+     "Gireesh Puthenchery"
+    ],
+    [
+     "Suresh Peters",
+     "Gayatri Asokan",
+     "Sangeetha Sreekanth",
+     "Gireesh Puthenchery"
+    ]
+   ],
    "trackIds": [
     "1753417053",
     "1753417054",
@@ -3255,6 +4004,54 @@
   },
   "https://music.apple.com/in/album/couples-retreat-original-motion-picture-soundtrack/714526034": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "714526049",
     "714526054",
@@ -3304,6 +4101,7 @@
     "Vinod Rathod",
     "Deena Chandra Dass"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Remo Fernandes"
@@ -3328,7 +4126,9 @@
      "Sonu Nigam",
      "Neeraj Vora"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Kavita Krishnamurthy",
      "Vinod Rathod"
@@ -3365,6 +4165,13 @@
    "artists": [
     "Mehtab Ali Niazi"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Mehtab Ali Niazi",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6783645753"
    ],
@@ -3395,6 +4202,7 @@
     "Shraddha Pandit",
     "Sujata Majumdar"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Amitabh Bachchan"
@@ -3413,7 +4221,9 @@
      "Tanvi",
      "Claire"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Karthik",
      "Naresh",
@@ -3467,6 +4277,14 @@
     "Abhimanyu-Pragya",
     "Sukhwinder Singh"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Abhimanyu-Pragya",
+     "A. R. Rahman",
+     "Sukhwinder Singh"
+    ]
+   ],
    "trackIds": [
     "6796354529"
    ],
@@ -3485,6 +4303,7 @@
     "Hariharan",
     "T L Maharajan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam"
@@ -3493,7 +4312,9 @@
      "K. J. Yesudas",
      "Madhu Sri"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "K.S. Chithra",
      "Srinivas"
@@ -3501,8 +4322,12 @@
     [
      "Sadana Sargam"
     ],
-    [],
-    [],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Madhu Sri"
     ],
@@ -3539,11 +4364,14 @@
     "S.P. Balasubrahmanyam",
     "K.S. Chithra"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "K.S. Chithra"
     ]
@@ -3571,34 +4399,47 @@
     "Aditya Narayan",
     "Poorvi Koutish"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Mohit Chauhan",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Arijit Singh",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Jonita Gandhi",
      "Hriday Gattani"
     ],
     [
+     "A. R. Rahman",
      "Sunidhi Chauhan",
      "Hriday Gattani"
     ],
     [
+     "A. R. Rahman",
      "Sanaa Moussa",
      "Raja Kumari"
     ],
     [
+     "A. R. Rahman",
      "Aditya Narayan",
      "Poorvi Koutish"
     ],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1522841930",
@@ -3634,26 +4475,33 @@
     "Devan Ekambaram",
     "Hariharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Abhijeet"
     ],
     [
+     "A. R. Rahman",
      "Udit Narayan",
      "Kavita Krishnamurthy"
     ],
     [
+     "A. R. Rahman",
      "Srinivas",
      "Swarnalatha"
     ],
     [
+     "A. R. Rahman",
      "Remo Fernandes",
      "Devan Ekambaram"
     ],
     [
+     "A. R. Rahman",
      "Hariharan"
     ],
     [
+     "A. R. Rahman",
      "Srinivas",
      "Udit Narayan"
     ]
@@ -3693,6 +4541,7 @@
     "Raquib",
     "Himesh Reshammiya"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Kamaal Khan",
@@ -3765,6 +4614,7 @@
     "Sonu Nigam",
     "Kavita Krishnamurthy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sukhwinder Singh",
@@ -3775,6 +4625,7 @@
      "M. G. Sreekumar"
     ],
     [
+     "A. R. Rahman",
      "Anuradha",
      "Anupama"
     ],
@@ -3819,6 +4670,7 @@
     "Kavita Krishnamurthy",
     "Sonu Nigam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Babul Supriyo",
@@ -3843,8 +4695,12 @@
     [
      "Sadhana Sargam"
     ],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1140468371",
@@ -3879,6 +4735,7 @@
     "Saleh Hamed",
     "Sujatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Unni Menon",
@@ -3945,6 +4802,7 @@
     "Kathri Gopalnath",
     "T K Kala"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -4028,6 +4886,7 @@
     "Sujatha",
     "Mano"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "K.S. Chithra",
@@ -4095,6 +4954,13 @@
    "artists": [
     "Sami Yusuf"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Sami Yusuf"
+    ]
+   ],
    "trackIds": [
     "1889304139"
    ],
@@ -4121,47 +4987,61 @@
     "Megha",
     "Sanjeev T"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Naresh Iyer",
      "Arya",
+     "A. R. Rahman",
      "Jaspreet Singh"
     ],
     [
-     "Alphonse"
+     "Alphonse",
+     "A. R. Rahman"
     ],
     [
      "Leon D'souza",
-     "Suzanne D'Mello"
+     "Suzanne D'Mello",
+     "A. R. Rahman"
     ],
     [
      "Clinton Cerejo",
-     "Kalyani Menon"
+     "Kalyani Menon",
+     "A. R. Rahman"
     ],
     [
+     "A. R. Rahman",
      "Madhushree"
     ],
     [
      "Rashid Ali",
      "Shreya Ghoshal",
-     "Timmy"
+     "Timmy",
+     "A. R. Rahman"
     ],
     [
-     "Javed Ali"
+     "Javed Ali",
+     "A. R. Rahman"
     ],
     [
-     "Shreya Ghoshal"
+     "Shreya Ghoshal",
+     "A. R. Rahman"
     ],
     [
-     "Prabhakar"
+     "Prabhakar",
+     "A. R. Rahman"
     ],
     [
-     "Megha"
+     "Megha",
+     "A. R. Rahman"
     ],
     [
      "Sanjeev T",
-     "Timmy"
+     "Timmy",
+     "A. R. Rahman"
     ]
    ],
    "trackIds": [
@@ -4197,6 +5077,21 @@
    "artists": [
     "K. Rahman"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "K. Rahman"
+    ],
+    [
+     "K. Rahman"
+    ],
+    [
+     "K. Rahman"
+    ],
+    [
+     "K. Rahman"
+    ]
+   ],
    "trackIds": [
     "1588475396",
     "1588475397",
@@ -4228,8 +5123,10 @@
     "Unni Menon",
     "Gopika Poornima"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Srinivas",
      "Chithra sivaraman",
      "Mathangi",
@@ -4237,11 +5134,13 @@
      "Pa. Vijay"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Karjo Bhattacharya",
      "Pa. Vijay"
     ],
     [
+     "A. R. Rahman",
      "Chandralekha Annupamaa",
      "George Peter",
      "Blaaze",
@@ -4250,17 +5149,20 @@
      "Pa. Vijay"
     ],
     [
+     "A. R. Rahman",
      "S.P. Charan",
      "Chinmayi Sripada",
      "Pa. Vijay"
     ],
     [
+     "A. R. Rahman",
      "Unni Menon",
      "Chinmayi Sripada",
      "Chandralekha Annupamaa",
      "Pa. Vijay"
     ],
     [
+     "A. R. Rahman",
      "Gopika Poornima",
      "Pa. Vijay"
     ]
@@ -4287,6 +5189,14 @@
     "Shankar Mahadevan",
     "Vairamuthu"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Shankar Mahadevan",
+     "A. R. Rahman",
+     "Vairamuthu"
+    ]
+   ],
    "trackIds": [
     "1869826646"
    ],
@@ -4296,21 +5206,50 @@
   },
   "https://music.apple.com/in/album/enthiran-original-background-score/1444862137": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1444862328",
@@ -4362,9 +5301,11 @@
     "Kirthi Sagathia",
     "Swetha Mohan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
+     "A. R. Rahman",
      "Khatija Rahman"
     ],
     [
@@ -4372,6 +5313,7 @@
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Kash n' Krissy"
     ],
     [
@@ -4427,6 +5369,7 @@
     "Srinivas",
     "Murtujha Gulam Mustafa"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Udit Narayan",
@@ -4452,6 +5395,7 @@
     [
      "Kadar Ghulam Mustafa",
      "Srinivas",
+     "A. R. Rahman",
      "Murtujha Gulam Mustafa"
     ],
     [
@@ -4483,6 +5427,7 @@
     [
      "Kadar Ghulam Mustafa",
      "Srinivas",
+     "A. R. Rahman",
      "Murtujha Gulam Mustafa"
     ],
     [
@@ -4534,6 +5479,15 @@
     "Ujaan Mukherjee",
     "Soham Naik"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Reena Gilbert",
+     "Ujaan Mukherjee",
+     "Soham Naik",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6766454952"
    ],
@@ -4551,27 +5505,33 @@
     "Khatija Rahman",
     "Avadhoot Gupte"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Rahul Deshpande",
+     "A. R. Rahman",
      "Sameer Samant"
     ],
     [
      "Bela Shende",
+     "A. R. Rahman",
      "Sameer Samant"
     ],
     [
      "Anandi Joshi",
      "Abhay Jodhpurkar",
+     "A. R. Rahman",
      "Sameer Samant"
     ],
     [
      "Abhay Jodhpurkar",
      "Khatija Rahman",
+     "A. R. Rahman",
      "Sameer Samant"
     ],
     [
      "Avadhoot Gupte",
+     "A. R. Rahman",
      "Sameer Samant"
     ]
    ],
@@ -4604,27 +5564,33 @@
     "Vishwadeep Zeest",
     "Kavikaar"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Arijit Singh",
+     "A. R. Rahman",
      "Sameer Samant"
     ],
     [
      "Shreya Ghoshal",
+     "A. R. Rahman",
      "Kumaar"
     ],
     [
      "Hinanaaz Bali",
      "Faiz Mustafa",
+     "A. R. Rahman",
      "Nirmika Singh"
     ],
     [
      "Sarthak Kalyani",
      "Khatija Rahman",
+     "A. R. Rahman",
      "Vishwadeep Zeest"
     ],
     [
      "Kavikaar",
+     "A. R. Rahman",
      "Sameer Samant"
     ]
    ],
@@ -4652,30 +5618,37 @@
     "Minimi",
     "Swarlatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "K.S. Chithra",
-     "Mano"
+     "Mano",
+     "A. R. Rahman"
     ],
     [
      "S.P. Balasubrahmanyam",
-     "K.S. Chithra"
+     "K.S. Chithra",
+     "A. R. Rahman"
     ],
     [
      "S.P. Balasubrahmanyam",
-     "K.S. Chithra"
+     "K.S. Chithra",
+     "A. R. Rahman"
     ],
     [
      "Mano",
-     "Sujatha"
+     "Sujatha",
+     "A. R. Rahman"
     ],
     [
      "Mano",
-     "Minimi"
+     "Minimi",
+     "A. R. Rahman"
     ],
     [
      "Mano",
-     "Swarlatha"
+     "Swarlatha",
+     "A. R. Rahman"
     ]
    ],
    "trackIds": [
@@ -4706,6 +5679,7 @@
     "Shahul Hameed",
     "Swarnalatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -4754,6 +5728,7 @@
     "Minmini",
     "S. Janaki"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -4800,6 +5775,7 @@
     "Benny Dayal",
     "Karthik"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Javed Ali",
@@ -4818,7 +5794,9 @@
     [
      "Shreya Ghoshal"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1133344521",
@@ -4850,6 +5828,7 @@
     "Nivas",
     "Megha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Abhay Jodhpurkar",
@@ -4919,6 +5898,7 @@
     "Kalpana",
     "Sonu Kakar"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Suresh Peters",
@@ -4946,7 +5926,9 @@
      "Sadhana Sargam",
      "Reena Bhardwaj"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Lenon James",
      "Peermohamad",
@@ -4994,35 +5976,43 @@
     "Madhushree",
     "Madras Chorale Group"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Uday Majumdar"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada",
      "Murtuza Khan",
      "Qadir Khan"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada",
      "Maryem Tollar",
      "Keerthi Sagathia"
     ],
     [
+     "A. R. Rahman",
      "Srinivas",
      "Sujatha",
      "Mohammed Aslam"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Madhushree"
     ],
     [
+     "A. R. Rahman",
      "K.S. Chithra",
      "Madras Chorale Group"
     ]
@@ -5059,12 +6049,14 @@
     "Hariharan",
     "Sujatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Shreya Ghoshal",
      "Uday Majumdar"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada"
     ],
     [
@@ -5084,6 +6076,7 @@
      "Sujatha"
     ],
     [
+     "A. R. Rahman",
      "K.S. Chithra"
     ]
    ],
@@ -5117,23 +6110,29 @@
     "Faiz Mustafa",
     "Thoughtsfornow"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Hiral Viradia"
     ],
     [
+     "A. R. Rahman",
      "Pooja Tiwari",
      "Javed Ali"
     ],
     [
+     "A. R. Rahman",
      "Tiger Shroff",
      "Nisa Shetty"
     ],
     [
+     "A. R. Rahman",
      "Swagath Rathod",
      "Faiz Mustafa"
     ],
     [
+     "A. R. Rahman",
      "Thoughtsfornow"
     ]
    ],
@@ -5165,12 +6164,15 @@
     "Sunidhi Chauhan",
     "Shweta Pandit"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sultana",
      "Jyoti Nooran"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Jonita Gandhi"
     ],
@@ -5183,7 +6185,9 @@
      "Zeb",
      "Alia Bhatt"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Jonita Gandhi"
     ],
@@ -5221,6 +6225,7 @@
    "artists": [
     "Atikur Rahman Himel"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Atikur Rahman Himel"
@@ -5243,6 +6248,7 @@
     "Hariharan",
     "Kavita Krishnamurthy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -5285,6 +6291,12 @@
   },
   "https://music.apple.com/in/album/hum-haar-nahi-maanenge-single/1817149012": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1817149013"
    ],
@@ -5308,6 +6320,7 @@
     "Minmini",
     "Hariharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -5341,6 +6354,7 @@
      "Hariharan"
     ],
     [
+     "A. R. Rahman",
      "Shankar Mahadevan",
      "Noel James"
     ]
@@ -5379,31 +6393,39 @@
     "Shreya Ghoshal",
     "Natalie Di Luccio"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Neeti Mohan"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram",
      "Isshrathquadhre"
     ],
     [
+     "A. R. Rahman",
      "Nikhita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Natalie Di Luccio"
     ],
     [
+     "A. R. Rahman",
      "Isshrathquadhre",
      "Sid Sriram"
     ],
     [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Neeti Mohan"
     ]
@@ -5440,6 +6462,7 @@
     "Harine",
     "Rajagopal"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Hariharan"
@@ -5492,6 +6515,7 @@
   },
   "https://music.apple.com/in/album/indian-original-soundtrack/1720723847": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -5511,6 +6535,7 @@
     "T L Maharajan",
     "Swarnalatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "G.V. Prakash Kumar",
@@ -5565,6 +6590,7 @@
     "T.L. Maharajan",
     "Swarnalatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Eeshwar",
@@ -5619,9 +6645,13 @@
     "Hiral Viradia",
     "Shreya Ghoshal"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Khatija Rahman",
      "Deepthi Suresh",
      "Soundarya",
@@ -5629,18 +6659,22 @@
      "S. Sowmya"
     ],
     [
+     "A. R. Rahman",
      "Haricharan Seshadri",
      "Bamba Bakya"
     ],
     [
+     "A. R. Rahman",
      "Niranjana Ramanan",
      "Keerthana Vaidyanathan"
     ],
     [
+     "A. R. Rahman",
      "Sarthak Kalyani",
      "Hiral Viradia"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal"
     ]
    ],
@@ -5663,6 +6697,7 @@
   },
   "https://music.apple.com/in/album/iruvar-original-soundtrack/1720714567": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -5686,6 +6721,7 @@
     "Sukhwinder Singh",
     "Krishna Chetan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Rashid Ali"
@@ -5711,7 +6747,9 @@
      "Bhargavi",
      "Anupama"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Rashid Ali",
      "Vasundhara Das"
@@ -5764,6 +6802,7 @@
     "Shakthisree Gopalan",
     "Mohit Chauhan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Shah Rukh Khan"
@@ -5788,7 +6827,9 @@
     [
      "Shreya Ghoshal"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Mohit Chauhan",
      "Shreya Ghoshal"
@@ -5821,6 +6862,13 @@
    "artists": [
     "The Pussycat Dolls"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "The Pussycat Dolls"
+    ]
+   ],
    "trackIds": [
     "1445277970"
    ],
@@ -5828,9 +6876,81 @@
     "Jai Ho! (You Are My Destiny) [feat. Nicole Scherzinger]"
    ]
   },
+  "https://music.apple.com/in/album/jai-jai-ram-from-ramayana-single/6811746467": {
+   "artists": [
+    "Shreya Ghoshal",
+    "Arijit Singh",
+    "Kumar Vishwas"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Shreya Ghoshal",
+     "Arijit Singh",
+     "Kumar Vishwas"
+    ]
+   ],
+   "trackIds": [
+    "6811746468"
+   ],
+   "tracks": [
+    "Jai Jai Ram"
+   ]
+  },
+  "https://music.apple.com/in/album/jai-jai-rama-from-ramayana-kannada-single/6816109776": {
+   "artists": [
+    "Raghav Kaushik",
+    "Rakshita Suresh",
+    "Varadaraj Chikkaballapura"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Raghav Kaushik",
+     "Rakshita Suresh",
+     "Varadaraj Chikkaballapura"
+    ]
+   ],
+   "trackIds": [
+    "6816109779"
+   ],
+   "tracks": [
+    "Jai Jai Rama - Kannada"
+   ]
+  },
+  "https://music.apple.com/in/album/jai-jai-rama-from-ramayana-malayalam-single/6816113218": {
+   "artists": [
+    "Haricharan",
+    "Amritha Rajan",
+    "Vinayak Sasikumar"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Haricharan",
+     "Amritha Rajan",
+     "Vinayak Sasikumar"
+    ]
+   ],
+   "trackIds": [
+    "6816113536"
+   ],
+   "tracks": [
+    "Jai Jai Rama - MALAYALAM"
+   ]
+  },
   "https://music.apple.com/in/album/jan-gan-man/455937911": {
    "artists": [
     "D.K. Pattamal"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "D.K. Pattamal"
+    ]
    ],
    "trackIds": [
     "455937930"
@@ -5850,6 +6970,7 @@
     "Sangeeta",
     "Anuradha Sriram"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Hariharan",
@@ -5903,12 +7024,15 @@
     "Sonu Nigam",
     "Harini"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Hariharan",
      "Anuradha"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Pallavi"
     ],
@@ -5951,6 +7075,7 @@
     "Karthik",
     "Vijay Yesudas"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Rashid Ali",
@@ -6011,6 +7136,14 @@
     "Lata Mangeshkar",
     "M. G. Sreekumar"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Lata Mangeshkar",
+     "M. G. Sreekumar",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6771803151"
    ],
@@ -6025,21 +7158,33 @@
     "Karthik",
     "Srinivas"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Sadhana Sargam"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "K.S. Chithra",
      "Karthik"
     ],
     [
+     "A. R. Rahman",
      "Srinivas"
     ],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1545573044",
@@ -6067,21 +7212,33 @@
     "Karthik",
     "Srinivas"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Sadhana Sargam"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Madhushree",
      "Karthik"
     ],
     [
+     "A. R. Rahman",
      "Srinivas"
     ],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1545576480",
@@ -6115,6 +7272,7 @@
     "Mahalakshmi",
     "Timmy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Siva Sithambaram",
@@ -6176,27 +7334,34 @@
     "Clinton",
     "Mano"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vasundhara Das"
     ],
     [
+     "A. R. Rahman",
      "P. Unnikrishnan",
      "Harini"
     ],
     [
+     "A. R. Rahman",
      "Srinivas",
      "Karthik"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "Swarnalatha"
     ],
     [
+     "A. R. Rahman",
      "Tippu",
      "STR"
     ],
     [
+     "A. R. Rahman",
      "Clinton",
      "Mano"
     ]
@@ -6235,8 +7400,10 @@
     "Mano",
     "Swarnalatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Suresh Peters",
      "Shahul Hameed"
     ],
@@ -6306,6 +7473,7 @@
     "Narayanan Ravishankar",
     "K.J Iyenar"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Aravind Srinivas",
@@ -6351,6 +7519,15 @@
     "Kavita Krishnamurthy",
     "Vairamuthu"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Unnikrishnan",
+     "Kavita Krishnamurthy",
+     "A. R. Rahman",
+     "Vairamuthu"
+    ]
+   ],
    "trackIds": [
     "1694885769"
    ],
@@ -6369,29 +7546,37 @@
     "Vani Jayaram",
     "Bela Shende"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Haricharan",
      "Dr Narayan"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "Shweta Mohan",
      "Srinivas"
     ],
     [
+     "A. R. Rahman",
      "Mukesh"
     ],
     [
+     "A. R. Rahman",
      "Vani Jayaram"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Bela Shende"
     ]
@@ -6417,6 +7602,7 @@
   },
   "https://music.apple.com/in/album/kabhi-na-kabhi-original-motion-picture-soundtrack/1668744438": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -6433,25 +7619,34 @@
     "Chinmayi Sripada",
     "Tanvi Shah"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vijay Yesudas"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram"
     ],
     [
+     "A. R. Rahman",
      "Abhay Jodhpurkar",
      "Harini"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Shakthisree Gopalan"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "Aaryan Dinesh Kanagaratnam",
      "Chinmayi Sripada",
      "Tanvi Shah"
@@ -6487,24 +7682,33 @@
     "Chinmayi Sripada",
     "Tanvi Shah"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vijay Yesudas"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram"
     ],
     [
+     "A. R. Rahman",
      "Abhay Jodhpurkar"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Shakthisree Gopalan"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "Aaryan Dinesh Kanagaratnam",
      "Chinmayi Sripada",
      "Tanvi Shah"
@@ -6534,6 +7738,14 @@
     "S.P. Charan",
     "Vairamuthu"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "S.P. Charan",
+     "A. R. Rahman",
+     "Vairamuthu"
+    ]
+   ],
    "trackIds": [
     "1687939750"
    ],
@@ -6555,23 +7767,28 @@
     "Devan Ekambaram",
     "P. Unnikrishnan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Unni Menon",
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "Swarnalatha",
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "Unni Menon",
      "Sreekumar",
      "Kavita Krishnamurthy",
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "Sreekumar",
      "Srinivasan",
      "Ganga",
@@ -6579,10 +7796,12 @@
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "Devan Ekambaram",
      "Vaali"
     ],
     [
+     "A. R. Rahman",
      "P. Unnikrishnan",
      "Vaali"
     ]
@@ -6612,19 +7831,26 @@
     "Shreya Ghoshal",
     "Shruti Haasan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Dhee"
     ],
     [
+     "A. R. Rahman",
      "Adithya RK",
      "Alexandra Joy"
     ],
-    [],
     [
-     "Shreya Ghoshal"
+     "A. R. Rahman"
     ],
     [
+     "Shreya Ghoshal",
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Shruti Haasan",
      "Adithya RK"
     ]
@@ -6654,8 +7880,10 @@
     "Suba",
     "Sireesha Bhagavatula"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Dhee"
     ],
     [
@@ -6699,24 +7927,30 @@
     "Suba",
     "Deepthi Suresh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "A.R. Ameen",
      "Pooja Venkat"
     ],
     [
+     "A. R. Rahman",
      "Adithya RK",
      "Alexandra Joy"
     ],
     [
+     "A. R. Rahman",
      "Adithya RK",
      "Priya Jerson"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen",
      "Suba"
     ],
     [
+     "A. R. Rahman",
      "Deepthi Suresh"
     ]
    ],
@@ -6745,6 +7979,7 @@
     "Suba",
     "Sireesha Bhagavatula"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "A.R. Ameen",
@@ -6783,19 +8018,44 @@
   },
   "https://music.apple.com/in/album/kadhalikka-neramillai-ost-original-motion-picture-soundtrack/1828930313": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1828930314",
@@ -6832,6 +8092,15 @@
     "Anuradha Paudwal",
     "Shaan"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Javed Akhtar",
+     "Anuradha Paudwal",
+     "Shaan"
+    ]
+   ],
    "trackIds": [
     "6793186515"
    ],
@@ -6854,6 +8123,7 @@
     "Srinivas",
     "Sreenivos"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Hariharan",
@@ -6935,26 +8205,32 @@
     "Harini",
     "Mukesh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Hariharan"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Chitra Iyer",
      "Kadhir",
      "Murtuza Khan"
     ],
     [
+     "A. R. Rahman",
      "Mathangi Jagdish",
      "A.R. Reihana",
      "Blaaze"
     ],
     [
+     "A. R. Rahman",
      "Unni Menon",
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "Johnson",
      "Harini",
      "Mukesh"
@@ -6994,22 +8270,27 @@
     "Febi",
     "Manicka Vinayagam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "Chinmayi Sripada",
      "P. Jayachandran"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "P. Jayachandran",
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "Minmini"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "Rafique",
      "Noel James",
@@ -7017,6 +8298,7 @@
      "Swarnalatha"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "Hariharan",
      "Tippu",
@@ -7024,9 +8306,11 @@
      "Karthik"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "M. S. Viswanathan",
      "Balram",
@@ -7063,6 +8347,31 @@
     "Vidyasagar",
     "Arjun"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Mano",
+     "Sindhu"
+    ],
+    [
+     "Mano",
+     "Swarnalatha"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "S. Janaki"
+    ],
+    [
+     "Vidyasagar"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "S. Janaki"
+    ],
+    [
+     "Arjun"
+    ]
+   ],
    "trackIds": [
     "603998123",
     "603998125",
@@ -7093,6 +8402,7 @@
     "Malaysia Vasudevan",
     "Swarnalatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Unni Menon",
@@ -7139,6 +8449,14 @@
     "Shankar Mahadevan",
     "Kavita Krishnamurthy"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Shankar Mahadevan",
+     "Kavita Krishnamurthy",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6771803593"
    ],
@@ -7150,6 +8468,14 @@
    "artists": [
     "Hannah V",
     "Vedam"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Hannah V",
+     "Vedam"
+    ]
    ],
    "trackIds": [
     "6808570431"
@@ -7171,6 +8497,7 @@
     "Asha Bhosle",
     "Kavita Krishnamurthy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -7191,6 +8518,7 @@
     ],
     [
      "S.P. Balasubrahmanyam",
+     "A. R. Rahman",
      "Kavita Krishnamurthy"
     ]
    ],
@@ -7212,6 +8540,12 @@
   "https://music.apple.com/in/album/khoj-single/1743718518": {
    "artists": [
     "Anisur Rahman Rana"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Anisur Rahman Rana"
+    ]
    ],
    "trackIds": [
     "1743718519"
@@ -7237,6 +8571,7 @@
     "Sunitha Sarathy",
     "Mohd.Salamat"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Alka Yagnik",
@@ -7253,7 +8588,9 @@
     [
      "Rashid Khan"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Ismail Darbar"
     ],
@@ -7350,6 +8687,7 @@
     "T. K. Kala",
     "Sunandha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mano",
@@ -7399,30 +8737,42 @@
     "Karthik",
     "Raghav Mathur"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Raihanna"
     ],
     [
+     "A. R. Rahman",
      "Arijit Singh",
      "Jonita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Javed Ali"
     ],
     [
+     "A. R. Rahman",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Javed Ali"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Karthik"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Raghav Mathur"
     ]
    ],
@@ -7463,36 +8813,46 @@
     "London Sessions Orchestra",
     "A. R. Raihanah"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "Sadhana Sargam"
     ],
     [
+     "A. R. Rahman",
      "Rajinikanth",
      "Haricharan",
      "V. Uma Shankar"
     ],
     [
+     "A. R. Rahman",
      "Latha Rajinikanth"
     ],
     [
+     "A. R. Rahman",
      "Srinivas",
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "Kochadaiiyaan Ensemble"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "London Sessions Orchestra"
     ],
     [
+     "A. R. Rahman",
      "A. R. Raihanah"
     ]
    ],
@@ -7534,26 +8894,34 @@
     "Madhushree",
     "Harini"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Tanvi Shah"
     ],
     [
+     "A. R. Rahman",
      "Naresh Iyer",
      "Swetha Mohan"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Javed Ali",
      "Suchitra",
      "Mili Nair"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Lady Kash N Krissy"
     ],
     [
+     "A. R. Rahman",
      "K.S. Chithra",
      "Madhushree",
      "Harini"
@@ -7591,8 +8959,10 @@
     "Lata Mangeshkar",
     "Anuradha Sriram"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Alka Yagnik",
      "Sehar",
      "Shaan",
@@ -7601,30 +8971,38 @@
      "Udit Narayan"
     ],
     [
+     "A. R. Rahman",
      "Alka Yagnik",
      "Srinivas",
      "Sukhwinder Singh",
      "Udit Narayan"
     ],
     [
+     "A. R. Rahman",
      "Asha Bhosle",
      "Udit Narayan",
      "Vaishali Samant"
     ],
     [
+     "A. R. Rahman",
      "Alka Yagnik",
      "Udit Narayan",
      "Vasundhara Das"
     ],
     [
+     "A. R. Rahman",
      "Srinivas"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Lata Mangeshkar",
      "Udit Narayan"
     ],
     [
+     "A. R. Rahman",
      "Anuradha Sriram"
     ]
    ],
@@ -7662,6 +9040,7 @@
     "Asha Bhosle",
     "Viva"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Daler Mehndi",
@@ -7721,8 +9100,10 @@
     "Mashook Rahman",
     "Sarath Santhosh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Raqueeb Alam",
      "Shankar Mahadevan",
      "A.R. Reihana",
@@ -7730,15 +9111,18 @@
      "Santhosh Hariharan"
     ],
     [
+     "A. R. Rahman",
      "Raqueeb Alam",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "Navneet Virk",
      "Vijay Yesudas",
      "Deepthi Suresh"
     ],
     [
+     "A. R. Rahman",
      "MC Heam",
      "Shahul Hameed",
      "Bamba Bakya",
@@ -7746,6 +9130,7 @@
      "Akshaya Shivkumar"
     ],
     [
+     "A. R. Rahman",
      "MC Heam",
      "Mashook Rahman",
      "Sarath Santhosh"
@@ -7779,27 +9164,33 @@
     "Akshaya Shivkumar",
     "Sarath Santhosh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shankar Mahadevan",
      "A. R. Raihanah",
      "Deepthi Suresh",
      "Bharath K Rajesh"
     ],
     [
+     "A. R. Rahman",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "Vijay Yesudas",
      "Deepthi Suresh"
     ],
     [
+     "A. R. Rahman",
      "Bamba Bakya",
      "Shahul Hameed",
      "Deepthi Suresh",
      "Akshaya Shivkumar"
     ],
     [
+     "A. R. Rahman",
      "Sarath Santhosh"
     ]
    ],
@@ -7820,6 +9211,45 @@
   },
   "https://music.apple.com/in/album/le-musk-original-soundtrack/1762627690": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1762627695",
     "1762628036",
@@ -7860,32 +9290,39 @@
     "Shiraz Uppal",
     "Shweta Pandit"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Nakash Aziz",
      "Hriday Gattani",
      "Amitabh Bhattacharya"
     ],
     [
+     "A. R. Rahman",
      "Raghav Mathur",
      "Tanvi Shah",
      "Amitabh Bhattacharya"
     ],
     [
+     "A. R. Rahman",
      "Hriday Gattani",
      "Jonita Gandhi",
      "Amitabh Bhattacharya"
     ],
     [
+     "A. R. Rahman",
      "Shiraz Uppal",
      "Amitabh Bhattacharya"
     ],
     [
+     "A. R. Rahman",
      "Nakash Aziz",
      "Shweta Pandit",
      "Amitabh Bhattacharya"
     ],
     [
+     "A. R. Rahman",
      "Amitabh Bhattacharya"
     ]
    ],
@@ -7910,6 +9347,13 @@
    "artists": [
     "Sami Yusuf"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Sami Yusuf"
+    ]
+   ],
    "trackIds": [
     "1487391872"
    ],
@@ -7928,23 +9372,29 @@
     "Neeti Mohan",
     "Haricharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "Jaspreet Jasz"
     ],
     [
+     "A. R. Rahman",
      "Aditi Paul",
      "Srinivas"
     ],
     [
+     "A. R. Rahman",
      "Javed Ali"
     ],
     [
+     "A. R. Rahman",
      "Mano",
      "Neeti Mohan"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ]
    ],
@@ -7976,27 +9426,33 @@
     "Aaryan Dinesh Kanagaratnam",
     "Haricharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Mano",
      "Neeti Mohan",
      "Tanvi Shah",
      "Madhan Karky"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Srinivas",
      "Aditi Paul",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "Aaryan Dinesh Kanagaratnam",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Vairamuthu"
     ]
@@ -8025,21 +9481,27 @@
     "Neeti Mohan",
     "Mano"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Srinivas",
      "Adhithi"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "Neeti Mohan",
      "Mano"
     ]
@@ -8068,11 +9530,14 @@
     "Unni Krishnan",
     "Sujatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Aslam Mustafa"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "K.S. Chithra",
      "Hariharan"
@@ -8105,6 +9570,14 @@
     "VDJ Fly",
     "Lata Mangeshkar"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "VDJ Fly",
+     "A. R. Rahman",
+     "Lata Mangeshkar"
+    ]
+   ],
    "trackIds": [
     "6764877693"
    ],
@@ -8126,32 +9599,41 @@
     "A.R. Ameen",
     "Vadivelu"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Kalpana Raghavendar",
      "Rakshita Suresh",
      "Deepthi Suresh",
      "Aparna Harikumar"
     ],
     [
+     "A. R. Rahman",
      "Vijay Yesudas",
      "Shakthisree Gopalan"
     ],
     [
+     "A. R. Rahman",
      "Deepthi Suresh",
      "Sireesha Bhagavatula",
      "Pavithra Chari"
     ],
     [
+     "A. R. Rahman",
      "Arivu"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen"
     ],
     [
+     "A. R. Rahman",
      "Vadivelu"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1690586449",
@@ -8184,6 +9666,7 @@
     "Saindhavi",
     "Benny Dayal"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Roshini",
@@ -8237,6 +9720,7 @@
     "Allahrakka Ameen",
     "Khatija Rahman"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Narayanan Ravishankar",
@@ -8291,29 +9775,35 @@
     "Vipin Aneja",
     "Romy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Diljit Dosanjh",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Vedang Raina",
      "Nilanjana Ghosh",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Irshad Kamil",
      "Mohit Chauhan",
      "Nargis",
      "Pooja Tiwari"
     ],
     [
+     "A. R. Rahman",
      "Irshad Kamil",
      "Adithya RK",
      "Armaan Khan",
      "Sameer Khan"
     ],
     [
+     "A. R. Rahman",
      "Irshad Kamil",
      "Faheem Abdullah",
      "Shilpa Rao",
@@ -8321,14 +9811,17 @@
      "Heer"
     ],
     [
+     "A. R. Rahman",
      "Irshad Kamil",
      "Deepali Sahay"
     ],
     [
+     "A. R. Rahman",
      "Irshad Kamil",
      "Vipin Aneja"
     ],
     [
+     "A. R. Rahman",
      "Irshad Kamil",
      "Armaan Khan",
      "Romy"
@@ -8361,6 +9854,15 @@
     "Irshad Kamil",
     "Imtiaz Ali"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Diljit Dosanjh",
+     "Irshad Kamil",
+     "Imtiaz Ali"
+    ]
+   ],
    "trackIds": [
     "1886701897"
    ],
@@ -8375,16 +9877,20 @@
     "Swetha Mohan",
     "K.S. Chithra"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vijay Yesudas",
      "Vinayak Sasikumar"
     ],
     [
+     "A. R. Rahman",
      "Swetha Mohan",
      "Vinayak Sasikumar"
     ],
     [
+     "A. R. Rahman",
      "K.S. Chithra",
      "Vinayak Sasikumar"
     ]
@@ -8408,6 +9914,7 @@
     "Swaralatha",
     "Sujatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mano",
@@ -8466,29 +9973,38 @@
     "Blaaze",
     "Syed Subhan"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Sunitha Upadrashta"
     ],
     [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Sathya Prakash",
      "Nakash Aziz",
      "Sunitha Upadrashta"
     ],
     [
+     "A. R. Rahman",
      "Shakthisree Gopalan"
     ],
     [
+     "A. R. Rahman",
      "Blaaze"
     ],
     [
+     "A. R. Rahman",
      "Syed Subhan"
     ]
    ],
@@ -8523,28 +10039,37 @@
     "Blaaze",
     "Yuvan Shankar Raja"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Shweta Mohan"
     ],
     [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "Javed Ali",
      "Haricharan",
      "Nakash Aziz"
     ],
     [
+     "A. R. Rahman",
      "Shakthisree Gopalan"
     ],
     [
+     "A. R. Rahman",
      "Blaaze"
     ],
     [
+     "A. R. Rahman",
      "Yuvan Shankar Raja"
     ]
    ],
@@ -8580,6 +10105,7 @@
     "S.P. Balasubrahmanyam",
     "Noell"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Shahul Hameed",
@@ -8632,28 +10158,39 @@
     "Murtuza Khan",
     "Qadir Khan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Reena Bhardwaj"
     ],
     [
+     "A. R. Rahman",
      "Sukhwinder Singh"
     ],
     [
+     "A. R. Rahman",
      "Sonu Nigam"
     ],
     [
+     "A. R. Rahman",
      "Asha Bhosle"
     ],
     [
+     "A. R. Rahman",
      "Alka Yagnik"
     ],
     [
+     "A. R. Rahman",
      "Murtuza Khan",
      "Qadir Khan"
     ],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "302391748",
@@ -8687,6 +10224,20 @@
     "Armaan Malik",
     "Asees Kaur"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Gulzar",
+     "A. R. Rahman",
+     "Alka Yagnik",
+     "Shreya Ghoshal",
+     "K.S. Chithra",
+     "Sadhana Sargam",
+     "Shashaa Tirupati",
+     "Armaan Malik",
+     "Asees Kaur"
+    ]
+   ],
    "trackIds": [
     "1572815496"
    ],
@@ -8708,21 +10259,26 @@
     "Deepak",
     "Pooja AV"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Sid Sriram",
      "Shweta Mohan"
     ],
     [
+     "A. R. Rahman",
      "G.V. Prakash Kumar",
      "Naresh Iyer",
      "Sharanya Srinivas",
      "Vishwaprasadh"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Kailash Kher",
      "Sathya Prakash",
      "Deepak",
@@ -8756,6 +10312,7 @@
     "Hariharan",
     "Sadhana Sargam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sujatha",
@@ -8802,6 +10359,12 @@
    "artists": [
     "Mostafijur Rahman"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Mostafijur Rahman"
+    ]
+   ],
    "trackIds": [
     "1816635943"
    ],
@@ -8816,20 +10379,26 @@
     "Abhilasha Sinha",
     "Khatija Rahman"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Vishal Mishra"
     ],
     [
+     "A. R. Rahman",
      "Abhilasha Sinha"
     ],
     [
+     "A. R. Rahman",
      "Vishal Mishra"
     ],
     [
+     "A. R. Rahman",
      "Khatija Rahman"
     ]
    ],
@@ -8852,6 +10421,59 @@
    "artists": [
     "Vairamuthu",
     "KT Tunstall"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
+     "Vairamuthu"
+    ],
+    [
+     "A. R. Rahman",
+     "KT Tunstall"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1442837294",
@@ -8900,24 +10522,33 @@
     "Julia Gartha",
     "Khatija Rahman"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shreya Ghoshal"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Rakshita Suresh"
     ],
     [
+     "A. R. Rahman",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Shilpa Rao"
     ],
     [
+     "A. R. Rahman",
      "Kailash Kher"
     ],
     [
+     "A. R. Rahman",
      "Julia Gartha",
      "Khatija Rahman"
     ]
@@ -8955,6 +10586,7 @@
     "Hariharan",
     "Sadana Sargam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "M. Vasudevan",
@@ -9005,13 +10637,16 @@
     "Shashwat Singh",
     "Shashaa Tirupati"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Arijit Singh",
      "Bela Shende",
      "Sanah Moidutty"
     ],
     [
+     "A. R. Rahman",
      "Sanah Moidutty"
     ],
     [
@@ -9019,12 +10654,21 @@
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Sanah Moidutty"
     ],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1159724664",
@@ -9059,27 +10703,34 @@
     "Darshana KT",
     "Sudeep Jaipurwale"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Sukhwinder Singh",
      "Blaaze"
     ],
     [
+     "A. R. Rahman",
      "Jonita Gandhi",
      "Rianjali"
     ],
     [
+     "A. R. Rahman",
      "Rianjali",
      "Raja Kumari",
      "Suzanne D'Mello"
     ],
     [
+     "A. R. Rahman",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Darshana KT"
     ],
     [
@@ -9114,6 +10765,7 @@
     "Mano",
     "Krishnaraja"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Prabhakar"
@@ -9159,14 +10811,24 @@
     "Double J The Rapper",
     "Arivu"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Double J The Rapper"
     ],
-    [],
-    [],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Arivu"
     ]
@@ -9203,6 +10865,7 @@
     "Ila Arun",
     "Hariharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Noel James",
@@ -9261,33 +10924,40 @@
     "Srinivas",
     "Kavita Krishnamurthy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "Harini",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Hariharan",
      "Mahalakshmi Iyer",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "S. Janaki",
      "Shankar Mahadevan",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Vasundhara Das",
      "Pravin Mani",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Swarnalatha",
      "Srinivas",
      "Vairamuthu"
     ],
     [
+     "A. R. Rahman",
      "Shankar Mahadevan",
      "Kavita Krishnamurthy",
      "Vairamuthu"
@@ -9312,6 +10982,8 @@
   },
   "https://music.apple.com/in/album/muharram-tajiya-jharni-marsiya-dhun-muharram-dhun-single/1700412701": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [],
    "trackIds": [],
    "tracks": []
   },
@@ -9326,6 +10998,7 @@
     "Sujatha",
     "Hariharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Udit Narayan",
@@ -9370,6 +11043,37 @@
     "Venugopal",
     "Chandru Obaiah"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Daniel Kumar",
+     "Poojya Mohan",
+     "Harish"
+    ],
+    [
+     "A. R. Rahman",
+     "Daniel Kumar",
+     "Poojya Mohan",
+     "Venugopal"
+    ],
+    [
+     "A. R. Rahman",
+     "Daniel Kumar",
+     "Venugopal"
+    ],
+    [
+     "A. R. Rahman",
+     "Daniel Kumar",
+     "Chandru Obaiah"
+    ],
+    [
+     "A. R. Rahman",
+     "Daniel Kumar",
+     "Poojya Mohan",
+     "Harish"
+    ]
+   ],
    "trackIds": [
     "1881535166",
     "1881535323",
@@ -9398,6 +11102,7 @@
     "Mano",
     "Sujatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -9412,7 +11117,9 @@
     [
      "Hariharan"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "S.P. Balasubrahmanyam",
      "Theni Kunjaramma"
@@ -9441,6 +11148,12 @@
   },
   "https://music.apple.com/in/album/nahin-saamne-tu-instrumental-single/1883974613": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1883974614"
    ],
@@ -9463,6 +11176,7 @@
     "P. B. Sreenivas",
     "Nithyasree Mahadevan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam"
@@ -9572,6 +11286,51 @@
    "artists": [
     "Purandara Dasara Bhakta Bandugalu"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ],
+    [
+     "Purandara Dasara Bhakta Bandugalu"
+    ]
+   ],
    "trackIds": [
     "1508286510",
     "1508286846",
@@ -9619,32 +11378,40 @@
     "Aparna Narayanan",
     "Sid Sriram"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shakthisree Gopalan"
     ],
     [
+     "A. R. Rahman",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "Sunitha Sarathy",
      "Nakul Abhyankar",
      "Sathya Prakash"
     ],
     [
+     "A. R. Rahman",
      "Shakthisree Gopalan",
      "Lady Kash"
     ],
     [
+     "A. R. Rahman",
      "Mayssa Karaa",
      "thoughtsfornow"
     ],
     [
+     "A. R. Rahman",
      "Anuradha Sriram",
      "Pooja AV",
      "Aparna Narayanan"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram"
     ]
    ],
@@ -9682,6 +11449,7 @@
     "Sanjeevani",
     "Hariharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Udit Narayan",
@@ -9746,32 +11514,41 @@
     "A.R. Ameen",
     "Kailash Kher"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Kalpana Raghavendar",
      "Rakshita Suresh",
      "Deepthi Suresh",
      "Aparna Harikumar"
     ],
     [
+     "A. R. Rahman",
      "Vijay Yesudas",
      "Khatija Rahman"
     ],
     [
+     "A. R. Rahman",
      "Deepthi Suresh",
      "Sireesha Bhagavatula",
      "Pavithra Chari"
     ],
     [
+     "A. R. Rahman",
      "Arivu"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen"
     ],
     [
+     "A. R. Rahman",
      "Kailash Kher"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1697345038",
@@ -9809,6 +11586,7 @@
     "Sreya",
     "Unni Menon"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Anupama",
@@ -9860,6 +11638,12 @@
    "artists": [
     "RAM"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "RAM"
+    ]
+   ],
    "trackIds": [
     "1886720120"
    ],
@@ -9869,6 +11653,12 @@
   },
   "https://music.apple.com/in/album/netru-illatha-maatram-rendition-single/1895378208": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6763567235"
    ],
@@ -9896,6 +11686,7 @@
     "Hariharan",
     "Harini"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Aparna",
@@ -9954,6 +11745,7 @@
     "K.S. Chithra",
     "Chorus"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -10002,6 +11794,18 @@
     "Chandralekha Annupamaa",
     "M S Balasubramaniam"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Chandralekha Annupamaa",
+     "A. R. Rahman",
+     "M S Balasubramaniam"
+    ],
+    [
+     "Chandralekha Annupamaa",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1876146888",
     "1876146893"
@@ -10025,8 +11829,11 @@
     "Gomathi",
     "Tanvi"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "S.P. Charan",
      "Shreya Ghoshal"
@@ -10084,37 +11891,47 @@
     "K.S. Chithra",
     "A.R. Ameen"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Aaryan Dinesh Kanagaratnam",
      "Darshana KT",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Karthik"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Jonita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Shashaa Tirupati",
      "Sathya Prakash"
     ],
     [
+     "A. R. Rahman",
      "Darshana KT",
      "Nikhita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Jonita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen"
     ]
    ],
@@ -10155,40 +11972,50 @@
     "Dr Narayan",
     "A.R. Ameen"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Aaryan Dinesh Kanagaratnam",
      "Darshana KT",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Karthik"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "K. Krishna Chaitanya",
      "Jonita Gandhi"
     ],
     [
+     "A. R. Rahman",
      "Shashaa Tirupati",
      "Sathya Prakash"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Darshana KT",
      "Maria Roe Vincent"
     ],
     [
+     "A. R. Rahman",
      "Darshana KT"
     ],
     [
+     "A. R. Rahman",
      "K.S. Chithra",
      "Dr Narayan"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen"
     ]
    ],
@@ -10235,19 +12062,24 @@
     "Tanishk Bagchi",
     "Jubin Nautiyal"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Srinidhi Venkatesh"
     ],
     [
+     "A. R. Rahman",
      "Arijit Singh"
     ],
     [
+     "A. R. Rahman",
      "Arjun Chandy",
      "Neeti Mohan",
      "Savithri R Prithvi"
     ],
     [
+     "A. R. Rahman",
      "Kaly",
      "Hard Kaur",
      "ADK",
@@ -10256,16 +12088,20 @@
      "Paroma Das Gupta"
     ],
     [
+     "A. R. Rahman",
      "Jonita Gandhi",
      "Nakash Aziz"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen"
     ],
     [
+     "A. R. Rahman",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Badshah",
      "Tanishk Bagchi",
      "Shashaa Tirupati",
@@ -10308,6 +12144,7 @@
     "Unnikrishnan",
     "K.S. Chithra"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mano",
@@ -10336,7 +12173,9 @@
      "S.P. Balasubrahmanyam",
      "Asha Bhosle"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1737066337",
@@ -10359,40 +12198,107 @@
   },
   "https://music.apple.com/in/album/padaiyappa-original-background-score/1859987155": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1859987159",
@@ -10465,6 +12371,59 @@
     "Vetri Kodi Kattu"
    ]
   },
+  "https://music.apple.com/in/album/padayappa-original-motion-picture-soundtrack/1408109233": {
+   "artists": [
+    "S.P. Balasubrahmanyam",
+    "Harini",
+    "Mano",
+    "Febi",
+    "Malaysia Vasudevan",
+    "Srinivaas",
+    "Nithiyasri Mahadevan",
+    "Sriram"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "S.P. Balasubrahmanyam"
+    ],
+    [
+     "S.P. Balasubrahmanyam",
+     "Harini"
+    ],
+    [
+     "Mano",
+     "Febi"
+    ],
+    [
+     "Malaysia Vasudevan"
+    ],
+    [
+     "Srinivaas",
+     "Nithiyasri Mahadevan",
+     "Sriram"
+    ],
+    [
+     "A. R. Rahman"
+    ]
+   ],
+   "trackIds": [
+    "1408109250",
+    "1408109255",
+    "1408109839",
+    "1408109849",
+    "1408109851",
+    "1408109855"
+   ],
+   "tracks": [
+    "En pearu Padaiyappa",
+    "Suthi Suthi Vandhiga",
+    "Kikku Aerudae",
+    "Vettrikkodi Kattu",
+    "Minsara Kanna",
+    "Padayappa Theme"
+   ]
+  },
   "https://music.apple.com/in/album/palnati-pourusham/591595365": {
    "artists": [
     "S.P. Balasubrahmanyam",
@@ -10479,6 +12438,7 @@
     "Suresh Peters",
     "Srinivas"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -10590,25 +12550,31 @@
     "Nithyasree Mahadevan",
     "Mathangi Jagdish"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Hariharan",
      "Sujatha Mohan"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Sadhana Sargam"
     ],
     [
+     "A. R. Rahman",
      "Swarnalatha",
      "Arjun",
      "Sri Ram Parthasarathy"
     ],
     [
+     "A. R. Rahman",
      "Unnikrishnan",
      "Sujatha Mohan"
     ],
     [
+     "A. R. Rahman",
      "Shurjo Bhattacharya",
      "Nithyasree Mahadevan",
      "Mathangi Jagdish"
@@ -10644,6 +12610,7 @@
     "Shankar Mahadevan",
     "Nityasree"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Rehana",
@@ -10695,10 +12662,12 @@
     "Shreya Ghoshal",
     "Hariharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Shreya Ghoshal",
-     "Hariharan"
+     "Hariharan",
+     "A. R. Rahman"
     ],
     [
      "Hans Raj Hans"
@@ -10727,18 +12696,23 @@
     "Shuba",
     "Nivas"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Yogisekar"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen",
      "Shakthisree Gopalan"
     ],
     [
+     "A. R. Rahman",
      "Sid Sriram"
     ],
     [
+     "A. R. Rahman",
      "Shuba",
      "Nivas"
     ]
@@ -10765,6 +12739,7 @@
     "Swarnalatha",
     "UnniKrishnan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mano",
@@ -10809,6 +12784,7 @@
     "Janhvi Kapoor",
     "Boman Irani"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Divyenndu",
@@ -10881,20 +12857,25 @@
     "Heer",
     "Nitesh Aher"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Mohit Chauhan",
      "Raqueeb Alam"
     ],
     [
+     "A. R. Rahman",
      "Nakash Aziz",
      "Raqueeb Alam"
     ],
     [
+     "A. R. Rahman",
      "Heer",
      "Raqueeb Alam"
     ],
     [
+     "A. R. Rahman",
      "Nitesh Aher",
      "Raqueeb Alam"
     ]
@@ -10920,20 +12901,25 @@
     "Rakshita Suresh",
     "Sarath Santosh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Sanjith Hegde",
      "Varadaraj Chikkaballapura"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Varadaraj Chikkaballapura"
     ],
     [
+     "A. R. Rahman",
      "Rakshita Suresh",
      "Varadaraj Chikkaballapura"
     ],
     [
+     "A. R. Rahman",
      "Sarath Santosh",
      "Varadaraj Chikkaballapura"
     ]
@@ -10959,20 +12945,25 @@
     "Amritha Suresh",
     "Bharat K Rajesh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Benny Dayal",
      "Siju Thuravoor"
     ],
     [
+     "A. R. Rahman",
      "Jithin Raj",
      "Siju Thuravoor"
     ],
     [
+     "A. R. Rahman",
      "Amritha Suresh",
      "Siju Thuravoor"
     ],
     [
+     "A. R. Rahman",
      "Bharat K Rajesh",
      "Siju Thuravoor"
     ]
@@ -11000,21 +12991,26 @@
     "Kavinger Snekan",
     "Adithya RK"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "A.R. Ameen",
      "Vivek"
     ],
     [
+     "A. R. Rahman",
      "Yugendran Vasudevan",
      "Vivek"
     ],
     [
+     "A. R. Rahman",
      "Andrea Jeremiah",
      "Rakshita Suresh",
      "Kavinger Snekan"
     ],
     [
+     "A. R. Rahman",
      "Adithya RK",
      "Vivek"
     ]
@@ -11040,19 +13036,24 @@
     "Rakshita Suresh",
     "Vishal Mishra"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Mohit Chauhan",
      "Balaji"
     ],
     [
+     "A. R. Rahman",
      "Anantha Sriram"
     ],
     [
+     "A. R. Rahman",
      "Rakshita Suresh",
      "Anantha Sriram"
     ],
     [
+     "A. R. Rahman",
      "Vishal Mishra",
      "Anantha Sriram"
     ]
@@ -11089,22 +13090,27 @@
     "Vishal Mishra",
     "Suzanne D'Mello"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "MC Heam",
      "Krystal"
     ],
     [
+     "A. R. Rahman",
      "Arijit Singh",
      "Pooja Tiwari",
      "Nisa Shetty",
      "Rakshita Suresh"
     ],
     [
+     "A. R. Rahman",
      "Jubin Nautiyal",
      "Shilpa Rao"
     ],
     [
+     "A. R. Rahman",
      "Rahul Dutta",
      "Tirtha Bhattacharjee",
      "Pijush Das",
@@ -11113,6 +13119,7 @@
      "Dilasa Chowdhury"
     ],
     [
+     "A. R. Rahman",
      "Vishal Mishra",
      "Suzanne D'Mello"
     ]
@@ -11137,6 +13144,14 @@
     "Abhimanyu-Pragya",
     "Sukhwinder Singh"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Abhimanyu-Pragya",
+     "A. R. Rahman",
+     "Sukhwinder Singh"
+    ]
+   ],
    "trackIds": [
     "6797981731"
    ],
@@ -11146,6 +13161,7 @@
   },
   "https://music.apple.com/in/album/ponniyin-selvan/1689558578": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -11161,29 +13177,37 @@
     "Vani Jayaram",
     "K.S. Chithra"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Haricharan",
      "Dr Narayan"
     ],
     [
+     "A. R. Rahman",
      "Parvathy",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "Bela Shende",
      "Srinivas"
     ],
     [
+     "A. R. Rahman",
      "Vishnu. Raj"
     ],
     [
+     "A. R. Rahman",
      "Vani Jayaram"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "K.S. Chithra"
     ]
@@ -11209,6 +13233,15 @@
   },
   "https://music.apple.com/in/album/pray-for-me-brother-single/1444055097": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1444055238",
     "1444055254"
@@ -11229,8 +13262,11 @@
     "Srinivas",
     "Noel James"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Mano",
      "P. Unnikrishnan"
@@ -11280,29 +13316,37 @@
     "Vani Jayaram",
     "Maalavika Sundar"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Haricharan",
      "Dr Narayan"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "Haricharan"
     ],
     [
+     "A. R. Rahman",
      "Bela Shende",
      "Srinivas"
     ],
     [
+     "A. R. Rahman",
      "Hemachandra"
     ],
     [
+     "A. R. Rahman",
      "Vani Jayaram"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Shashaa Tirupati",
      "Maalavika Sundar"
@@ -11338,8 +13382,10 @@
     "Mano",
     "Swarna Latha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Suresh Peters",
      "Shaul Hamid"
     ],
@@ -11395,11 +13441,13 @@
     "P. Unnikrishnan",
     "Srinivas"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Unni Menon",
      "M. G. Sreekumar",
      "Sivaganesh",
+     "A. R. Rahman",
      "A. M. Ratnam",
      "Kavita Krishnamurthy"
     ],
@@ -11407,6 +13455,7 @@
      "Sivaganesh",
      "Yogindran",
      "A. M. Ratnam",
+     "A. R. Rahman",
      "Devan Ekambaram",
      "Febi Mani"
     ],
@@ -11414,22 +13463,26 @@
      "Swarnalatha",
      "A. M. Ratnam",
      "S.P Balasubramnyam",
+     "A. R. Rahman",
      "Sivaganesh"
     ],
     [
      "P. Unnikrishnan",
+     "A. R. Rahman",
      "A. M. Ratnam",
      "Sivaganesh"
     ],
     [
      "Unni Menon",
      "Sivaganesh",
-     "A. M. Ratnam"
+     "A. M. Ratnam",
+     "A. R. Rahman"
     ],
     [
      "M. G. Sreekumar",
      "Srinivas",
      "Sivaganesh",
+     "A. R. Rahman",
      "A. M. Ratnam"
     ]
    ],
@@ -11465,6 +13518,7 @@
     "Shradha",
     "Aditya Narayan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "MAÑO",
@@ -11535,32 +13589,39 @@
     "Mahesh Vinayakram",
     "Sireesha Bhagavatula"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Antara Nandy",
      "Anantha Sriram"
     ],
     [
+     "A. R. Rahman",
      "Mano",
      "Anurag Kulkarni",
      "Anantha Sriram"
     ],
     [
+     "A. R. Rahman",
      "Sarath Santhosh",
      "Anantha Sriram"
     ],
     [
+     "A. R. Rahman",
      "A. R. Reihana",
      "Bamba Bakya",
      "Anantha Sriram"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Shankar Mahadevan",
      "Mahesh Vinayakram",
      "Anantha Sriram"
     ],
     [
+     "A. R. Rahman",
      "Sireesha Bhagavatula",
      "Anantha Sriram"
     ]
@@ -11601,8 +13662,10 @@
     "Shankar Mahadevan",
     "Chinmayi Sriprada"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Anantha Sriram",
      "Shakthisree Gopalan"
     ],
@@ -11664,28 +13727,35 @@
     "S.P. Balasubrahmanyam",
     "Anupama"
    ],
+   "schema": 2,
    "trackArtists": [
     [
-     "Sujatha"
+     "Sujatha",
+     "A. R. Rahman"
     ],
     [
      "Sujatha",
      "Malgudi Shubha",
+     "A. R. Rahman",
      "Minmini",
      "Revathi"
     ],
     [
-     "Unni Menon"
+     "Unni Menon",
+     "A. R. Rahman"
     ],
     [
      "Unni Menon",
-     "Sujatha"
+     "Sujatha",
+     "A. R. Rahman"
     ],
     [
-     "P. Susheela"
+     "P. Susheela",
+     "A. R. Rahman"
     ],
     [
      "S.P. Balasubrahmanyam",
+     "A. R. Rahman",
      "Anupama"
     ]
    ],
@@ -11719,6 +13789,7 @@
     "Lata Mangeshkar",
     "Kids"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Shankar Mahadevan",
@@ -11780,34 +13851,46 @@
     "Kirti Sagathia",
     "Pooja AV"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Jaswinder Singh",
      "Shiraz Uppal"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Sukhwinder Singh",
      "KMMC Sufi Ensemble"
     ],
     [
+     "A. R. Rahman",
      "Madhushree",
      "Chinmayi Sripada",
      "Vaishali",
      "Aanchal Sethi"
     ],
     [
+     "A. R. Rahman",
      "Rashid Ali",
      "Neeti Mohan"
     ],
     [
+     "A. R. Rahman",
      "Rabbi"
     ],
-    [],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Javed Ali",
      "Kirti Sagathia",
      "Pooja AV"
@@ -11850,6 +13933,7 @@
     "Sapna Awasthi",
     "Kunal Ganjawala"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Vijay Prakash",
@@ -11912,45 +13996,57 @@
     "Sangeetha",
     "The Chennai Strings Orchestra"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Vijay Prakash",
      "Mustafa Kutoane",
+     "A. R. Rahman",
      "Keerthi Sagathia"
     ],
     [
-     "Karthik"
+     "Karthik",
+     "A. R. Rahman"
     ],
     [
-     "Benny Dayal"
+     "Benny Dayal",
+     "A. R. Rahman"
     ],
     [
      "Shankar Mahadevan",
-     "Anuradha Sriram"
+     "Anuradha Sriram",
+     "A. R. Rahman"
     ],
     [
-     "Shreya Ghoshal"
+     "Shreya Ghoshal",
+     "A. R. Rahman"
     ],
     [
      "Benny Dayal",
      "Bhagyaraj",
      "Tanvi Shah",
+     "A. R. Rahman",
      "A. R. Raihanah"
     ],
     [
-     "Jali Fily Cissokho"
+     "Jali Fily Cissokho",
+     "A. R. Rahman"
     ],
     [
-     "Bruno Coon"
+     "Bruno Coon",
+     "A. R. Rahman"
     ],
     [
-     "Seenu"
+     "Seenu",
+     "A. R. Rahman"
     ],
     [
      "Chinnaponnu",
-     "Sangeetha"
+     "Sangeetha",
+     "A. R. Rahman"
     ],
     [
+     "A. R. Rahman",
      "The Chennai Strings Orchestra"
     ]
    ],
@@ -11991,22 +14087,28 @@
     "ADK",
     "Ganavya Doraiswamy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Dhanush"
     ],
     [
+     "A. R. Rahman",
      "Shweta Mohan",
      "Gana Kadhar",
      "Santhosh Narayanan"
     ],
     [
+     "A. R. Rahman",
      "Arivu"
     ],
     [
+     "A. R. Rahman",
      "ADK"
     ],
     [
+     "A. R. Rahman",
      "Ganavya Doraiswamy",
      "Dhanush"
     ]
@@ -12039,6 +14141,7 @@
     "Ganavya Doraiswamy",
     "Kalpradah"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Hemachandra",
@@ -12094,6 +14197,7 @@
     "Kavitha Paudwal",
     "Sukhvindera Singh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "P. Unnikrishnan",
@@ -12151,6 +14255,8 @@
   },
   "https://music.apple.com/in/album/rama-theme-from-ramayana-original-motion-picture-soundtrack/1889942914": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [],
    "trackIds": [],
    "tracks": []
   },
@@ -12166,17 +14272,21 @@
     "Rakshita Suresh",
     "Antra Nandy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Arijit Singh",
      "Kumar Vishwas"
     ],
     [
+     "A. R. Rahman",
      "Vishal Dadlani",
      "Kumar Vishwas"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen",
      "Vaishali Samant",
      "Rakshita Suresh",
@@ -12184,10 +14294,12 @@
      "Kumar Vishwas"
     ],
     [
-     "Hans Zimmer"
+     "Hans Zimmer",
+     "A. R. Rahman"
     ],
     [
-     "Hans Zimmer"
+     "Hans Zimmer",
+     "A. R. Rahman"
     ]
    ],
    "trackIds": [
@@ -12218,6 +14330,36 @@
     "Antra Nandy",
     "Kumar Vishwas"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Raghav Kaushik",
+     "Rakshita Suresh",
+     "Varadaraj Chikkaballapura"
+    ],
+    [
+     "A. R. Rahman",
+     "Ravi Basrur",
+     "Karthik Saragur"
+    ],
+    [
+     "A. R. Rahman",
+     "A.R. Ameen",
+     "Vaishali Samant",
+     "Rakshita Suresh",
+     "Antra Nandy",
+     "Kumar Vishwas"
+    ],
+    [
+     "Hans Zimmer",
+     "A. R. Rahman"
+    ],
+    [
+     "Hans Zimmer",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6825355062",
     "6825355063",
@@ -12245,6 +14387,36 @@
     "Rakshita Suresh",
     "Antra Nandy",
     "Kumar Vishwas"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Haricharan",
+     "Amritha Rajan",
+     "Vinayak Sasikumar"
+    ],
+    [
+     "A. R. Rahman",
+     "Yadu Krishnan K",
+     "Vinayak Sasikumar"
+    ],
+    [
+     "A. R. Rahman",
+     "A.R. Ameen",
+     "Vaishali Samant",
+     "Rakshita Suresh",
+     "Antra Nandy",
+     "Kumar Vishwas"
+    ],
+    [
+     "Hans Zimmer",
+     "A. R. Rahman"
+    ],
+    [
+     "Hans Zimmer",
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "6825354772",
@@ -12276,6 +14448,37 @@
     "Antra Nandy",
     "Kumar Vishwas"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Chinmayi Sripada",
+     "Haricharan",
+     "Karthik Netha"
+    ],
+    [
+     "A. R. Rahman",
+     "G.V. Prakash Kumar",
+     "Anirudh Ravichander",
+     "Ilango Krishnan"
+    ],
+    [
+     "A. R. Rahman",
+     "A.R. Ameen",
+     "Vaishali Samant",
+     "Rakshita Suresh",
+     "Antra Nandy",
+     "Kumar Vishwas"
+    ],
+    [
+     "Hans Zimmer",
+     "A. R. Rahman"
+    ],
+    [
+     "Hans Zimmer",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6825356119",
     "6825356120",
@@ -12304,6 +14507,36 @@
     "Antra Nandy",
     "Kumar Vishwas"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Deepali Sahay",
+     "Raghav Kaushik",
+     "Rakendu Mouli"
+    ],
+    [
+     "A. R. Rahman",
+     "Devi Sri Prasad",
+     "Rakendu Mouli"
+    ],
+    [
+     "A. R. Rahman",
+     "A.R. Ameen",
+     "Vaishali Samant",
+     "Rakshita Suresh",
+     "Antra Nandy",
+     "Kumar Vishwas"
+    ],
+    [
+     "Hans Zimmer",
+     "A. R. Rahman"
+    ],
+    [
+     "Hans Zimmer",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6825356574",
     "6825356577",
@@ -12321,6 +14554,7 @@
   },
   "https://music.apple.com/in/album/ramayana-the-introduction-theme-single/1824259377": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -12329,6 +14563,14 @@
    "artists": [
     "Hans Zimmer",
     "Kumar Vishwas"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Hans Zimmer",
+     "A. R. Rahman",
+     "Kumar Vishwas"
+    ]
    ],
    "trackIds": [
     "6796798791"
@@ -12340,6 +14582,13 @@
   "https://music.apple.com/in/album/ramayana-trailer-theme-from-ramayana-single/6797398143": {
    "artists": [
     "Hans Zimmer"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Hans Zimmer",
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "6797398144"
@@ -12362,41 +14611,52 @@
     "Lata Mangeshkar",
     "Aamir Khan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Harshdeep Kaur"
     ],
     [
+     "A. R. Rahman",
      "Daler Mehndi",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "Naresh Iyer",
      "Mohammed Aslam"
     ],
     [
+     "A. R. Rahman",
      "Madhushree",
      "Naresh Iyer"
     ],
     [
+     "A. R. Rahman",
      "Nacim",
      "Mohammed Aslam"
     ],
     [
+     "A. R. Rahman",
      "Mohit Chauhan"
     ],
     [
+     "A. R. Rahman",
      "Blaaze",
      "Naresh Iyer",
      "Mohammed Aslam"
     ],
     [
+     "A. R. Rahman",
      "Lata Mangeshkar"
     ],
     [
+     "A. R. Rahman",
      "Aamir Khan"
     ],
     [
+     "A. R. Rahman",
      "Naresh Iyer"
     ]
    ],
@@ -12437,6 +14697,7 @@
     "Aditya Narayan",
     "Chitra"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Hariharan",
@@ -12446,6 +14707,7 @@
      "Udit Narayan"
     ],
     [
+     "A. R. Rahman",
      "Shwetha Shetty"
     ],
     [
@@ -12456,7 +14718,9 @@
      "Asha Bhosle",
      "Aditya Narayan"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Asha Bhosle"
     ],
@@ -12501,8 +14765,10 @@
     "Kavita Krishnamurthy",
     "Swarnalatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Annupamaa"
     ],
     [
@@ -12549,6 +14815,37 @@
    "artists": [
     "Kapil Sibal"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Kapil Sibal"
+    ],
+    [
+     "A. R. Rahman",
+     "Kapil Sibal"
+    ],
+    [
+     "A. R. Rahman",
+     "Kapil Sibal"
+    ],
+    [
+     "A. R. Rahman",
+     "Kapil Sibal"
+    ],
+    [
+     "A. R. Rahman",
+     "Kapil Sibal"
+    ],
+    [
+     "A. R. Rahman",
+     "Kapil Sibal"
+    ],
+    [
+     "A. R. Rahman",
+     "Kapil Sibal"
+    ]
+   ],
    "trackIds": [
     "921556824",
     "921556826",
@@ -12578,6 +14875,7 @@
     "Vasundhara Das",
     "Udit Narayan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Unni Menon"
@@ -12632,8 +14930,10 @@
     "Srinivas D.",
     "Khatija Rahman"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Suzanne",
      "Kash n' Krissy"
     ],
@@ -12707,6 +15007,7 @@
     "Swetha Mohan",
     "Tanvi Shah"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -12718,6 +15019,7 @@
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Suzanne",
      "Kash n' Krissy"
     ],
@@ -12773,6 +15075,7 @@
     "Suzanne D'Mello",
     "Ranbir Kapoor"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mohit Chauhan"
@@ -12784,6 +15087,7 @@
      "Harshdeep Kaur"
     ],
     [
+     "A. R. Rahman",
      "Javed Ali",
      "Mohit Chauhan"
     ],
@@ -12798,12 +15102,17 @@
      "Mohit Chauhan",
      "Alma Ferovic"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Kavita Subrahmanyam"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Mohit Chauhan"
     ],
     [
@@ -12855,6 +15164,14 @@
     "SarpDansh",
     "K.S. Chithra"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "SarpDansh",
+     "K.S. Chithra",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1878089751"
    ],
@@ -12870,6 +15187,7 @@
     "Biju Narayanan",
     "G. Venugopal"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Unni Menon",
@@ -12919,30 +15237,38 @@
     "Anupama Deshpande",
     "Ravindra Sathe"
    ],
+   "schema": 2,
    "trackArtists": [
     [
-     "Uttara Kelkar"
+     "Uttara Kelkar",
+     "A. R. Rahman"
     ],
     [
      "Sudesh Bhosle",
+     "A. R. Rahman",
      "Shweta Shetty"
     ],
     [
      "Suresh Wadkar",
+     "A. R. Rahman",
      "K.S. Chithra"
     ],
     [
      "Suresh Wadkar",
-     "Anupama Deshpande"
+     "Anupama Deshpande",
+     "A. R. Rahman"
     ],
     [
-     "Suresh Wadkar"
+     "Suresh Wadkar",
+     "A. R. Rahman"
     ],
     [
-     "Uttara Kelkar"
+     "Uttara Kelkar",
+     "A. R. Rahman"
     ],
     [
-     "Ravindra Sathe"
+     "Ravindra Sathe",
+     "A. R. Rahman"
     ]
    ],
    "trackIds": [
@@ -12972,6 +15298,7 @@
     "CHITRA",
     "Mano"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Minmini"
@@ -13021,6 +15348,7 @@
     "Unni Menon",
     "Hariharan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Minmini"
@@ -13070,6 +15398,7 @@
     "Baba Sehgal",
     "Shweta Shetty"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Minmini"
@@ -13156,6 +15485,7 @@
     "Vijay Prakash",
     "Sid Sriram"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Aditya Rao",
@@ -13213,6 +15543,7 @@
     "Asha Bhosle",
     "Karthik"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sonu Nigam"
@@ -13237,7 +15568,9 @@
      "Shaan",
      "Pravin Mani"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Madhushree",
      "Sadhana Sargam"
@@ -13282,8 +15615,11 @@
     "A.R. Ameen",
     "Anjali Gaikwad"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Sukhwinder Singh"
     ],
@@ -13322,6 +15658,7 @@
     "Subha",
     "Richa Sharma"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Naveen",
@@ -13387,30 +15724,37 @@
     "Naresh Iyer",
     "Reena Bhardwaj"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Benny Dayal",
      "Blaaze",
      "Javed Ali",
      "Viviane Chaix"
     ],
     [
+     "A. R. Rahman",
      "Madhushree",
      "Henry"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada",
      "Indai Haza"
     ],
     [
+     "A. R. Rahman",
      "Benny Dayal",
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "Krish",
      "Naresh Iyer"
     ],
     [
+     "A. R. Rahman",
      "Reena Bhardwaj"
     ]
    ],
@@ -13433,19 +15777,44 @@
   },
   "https://music.apple.com/in/album/sangamam-original-soundtrack/1720720094": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1720720309",
@@ -13490,6 +15859,7 @@
     "Nakash Aziz",
     "Nikhita Gandhi"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sonu Nigam",
@@ -13548,6 +15918,7 @@
     "Sadhana Sargam",
     "Abhijeet"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Malaysia Vasudevan",
@@ -13609,6 +15980,7 @@
     "Nakul Abhyankar",
     "Blaaze"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Bamba Bakya",
@@ -13616,6 +15988,7 @@
      "Aparna Narayanan"
     ],
     [
+     "A. R. Rahman",
      "Srinidhi Venkatesh"
     ],
     [
@@ -13657,6 +16030,7 @@
     "Nakul Abhyankar",
     "Blaaze"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Bamba Bakya",
@@ -13706,6 +16080,7 @@
     "Anthony Daasan",
     "Bombay Jayashri"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Haricharan",
@@ -13759,6 +16134,7 @@
     "Anthony Daasan",
     "Bombay Jayashri"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Haricharan",
@@ -13816,6 +16192,58 @@
     "Ashley",
     "Kanchana"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Shubhaa",
+     "Noel",
+     "Ashley",
+     "Kanchana"
+    ],
+    [
+     "A. R. Rahman",
+     "Shubhaa",
+     "Noel",
+     "Ashley",
+     "Kanchana"
+    ],
+    [
+     "A. R. Rahman",
+     "Shubhaa",
+     "Noel",
+     "Ashley",
+     "Kanchana"
+    ],
+    [
+     "A. R. Rahman",
+     "Shubhaa",
+     "Noel",
+     "Ashley",
+     "Kanchana"
+    ],
+    [
+     "A. R. Rahman",
+     "Shubhaa",
+     "Noel",
+     "Ashley",
+     "Kanchana"
+    ],
+    [
+     "A. R. Rahman",
+     "Shubhaa",
+     "Noel",
+     "Ashley",
+     "Kanchana"
+    ],
+    [
+     "A. R. Rahman",
+     "Shubhaa",
+     "Noel",
+     "Ashley",
+     "Kanchana"
+    ]
+   ],
    "trackIds": [
     "586957311",
     "586957321",
@@ -13863,6 +16291,15 @@
     "Sujatha",
     "P. Bhaskaran"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Kalyani Menon",
+     "Sujatha",
+     "P. Bhaskaran"
+    ]
+   ],
    "trackIds": [
     "1883050158"
    ],
@@ -13887,6 +16324,7 @@
     "Naresh Iyer",
     "Raqueeb Alam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -13904,6 +16342,7 @@
      "Madhushree"
     ],
     [
+     "A. R. Rahman",
      "Sayonara"
     ],
     [
@@ -13915,7 +16354,9 @@
      "Blaaze",
      "Raqueeb Alam"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1619047420",
@@ -13952,33 +16393,41 @@
     "Naresh",
     "Raqueeb Aalam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Javed Ali",
      "Raihanah"
     ],
     [
+     "A. R. Rahman",
      "Ravi 'Rags' Khote",
      "Tanvi",
      "Suresh Peters"
     ],
     [
+     "A. R. Rahman",
      "Hariharan",
      "Madhushree"
     ],
     [
+     "A. R. Rahman",
      "Udit Narayan",
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "Sayonara"
     ],
     [
+     "A. R. Rahman",
      "Blaaze",
      "Naresh",
      "Raqueeb Aalam"
     ],
     [
+     "A. R. Rahman",
      "Udit Narayan",
      "Chinmayi Sripada"
     ]
@@ -14022,6 +16471,7 @@
     "Vijay Yesudas",
     "Gomathi Sree"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Spbalasubramaniam",
@@ -14041,6 +16491,7 @@
      "Chorus"
     ],
     [
+     "A. R. Rahman",
      "Sayanora"
     ],
     [
@@ -14095,6 +16546,7 @@
     "Palakkad Sriram",
     "Blaaze"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Alka Yagnik",
@@ -14107,6 +16559,7 @@
      "Vijay Prakash"
     ],
     [
+     "A. R. Rahman",
      "M.I.A."
     ],
     [
@@ -14170,6 +16623,7 @@
     "Unni Menon",
     "Shankar Mahadevan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Karthik",
@@ -14215,24 +16669,30 @@
     "Sujatha",
     "Janaki"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Suresh Peters",
      "Anupama"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "Mano",
      "Sujatha"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "Janaki"
     ],
     [
+     "A. R. Rahman",
      "Mano",
      "K.S. Chithra"
     ]
@@ -14264,29 +16724,35 @@
     "Sujatha",
     "S. Janaki"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "Swarnalatha",
      "Anupama",
      "Suresh Peters"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "S.P. Balasubrahmanyam",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "Mano",
      "Sujatha"
     ],
     [
+     "A. R. Rahman",
      "Vairamuthu",
      "S.P. Balasubrahmanyam",
      "S. Janaki"
     ],
     [
+     "A. R. Rahman",
      "Mano",
      "Vairamuthu",
      "K.S. Chithra"
@@ -14320,6 +16786,7 @@
     "Vijay Prakash",
     "Ashutosh Gowariker"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Udit Narayan",
@@ -14338,7 +16805,9 @@
      "Udit Narayan",
      "Sadhana Sargam"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Madhushree",
      "Vijay Prakash",
@@ -14348,8 +16817,12 @@
      "Alka Yagnik",
      "Udit Narayan"
     ],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1120951283",
@@ -14390,11 +16863,15 @@
     "Hariharan",
     "Udit Narayan"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Anuradha Sriram",
      "Sujatha",
+     "A. R. Rahman",
      "Sonu Nigam"
     ],
     [
@@ -14422,7 +16899,9 @@
      "Richa Sharma",
      "Sukhwinder Singh"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Sukhwinder Singh",
      "Alka Yagnik"
@@ -14470,6 +16949,15 @@
     "Sonu Nigam",
     "Heer"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Javed Akhtar",
+     "Sonu Nigam",
+     "Heer"
+    ]
+   ],
    "trackIds": [
     "6798680359"
    ],
@@ -14493,6 +16981,7 @@
     "Sree Ram",
     "Kalpana"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Febi",
@@ -14567,6 +17056,7 @@
     "Alma Ferovic",
     "Arjun Chandy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mohit Chauhan"
@@ -14590,12 +17080,15 @@
     [
      "Lucky Ali"
     ],
-    [],
+    [
+     "A. R. Rahman"
+    ],
     [
      "Shashwat Singh",
      "Pravin Mani"
     ],
     [
+     "A. R. Rahman",
      "Alma Ferovic",
      "Arjun Chandy"
     ]
@@ -14633,6 +17126,7 @@
     "Mathangi",
     "Vijaya"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Shaan"
@@ -14686,6 +17180,7 @@
     "Harihara Sudhan",
     "Mukesh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "D. Imman",
@@ -14755,40 +17250,50 @@
     "Dhanush",
     "Amina Rafiq"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Adithya RK",
      "Mashook Rahman"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen",
      "Jonita Gandhi",
      "Mashook Rahman"
     ],
     [
+     "A. R. Rahman",
      "Soubhagya Mohapatra",
      "Snehan"
     ],
     [
+     "A. R. Rahman",
      "Mashook Rahman"
     ],
     [
+     "A. R. Rahman",
      "Khatija Rahman",
      "Mashook Rahman"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "Pa Vijay"
     ],
     [
+     "A. R. Rahman",
      "Palakad Sriram",
      "Vivek"
     ],
     [
+     "A. R. Rahman",
      "Shankar Mahadevan",
      "Dhanush"
     ],
     [
+     "A. R. Rahman",
      "Khatija Rahman",
      "Amina Rafiq",
      "Adithya RK",
@@ -14836,41 +17341,51 @@
     "Guru Priya",
     "Amina Rafiq"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Nitesh Aher",
      "Kalpradha Rajitha"
     ],
     [
+     "A. R. Rahman",
      "Nitesh Aher",
      "Sanjana Kalmanje",
      "Samrat"
     ],
     [
+     "A. R. Rahman",
      "Suryansh",
      "Samrat"
     ],
     [
+     "A. R. Rahman",
      "Sarthak Kalyani",
      "Samrat"
     ],
     [
+     "A. R. Rahman",
      "Khatija Rahman",
      "Samrat"
     ],
     [
+     "A. R. Rahman",
      "Anurag Kulkarni",
      "Samrat"
     ],
     [
+     "A. R. Rahman",
      "Sarath Santosh",
      "Samrat"
     ],
     [
+     "A. R. Rahman",
      "Shankar Mahadevan",
      "Dhanush"
     ],
     [
+     "A. R. Rahman",
      "Adithya RK",
      "Pa Vijay",
      "Guru Priya",
@@ -14913,40 +17428,50 @@
     "Shankar Mahadevan",
     "Dhanush"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Arijit Singh",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Nitesh Aher",
      "Jonita Gandhi",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Faheem Abdullah",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Shilpa Rao",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Darshan Raval",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Sukhwinder Singh",
      "Irshad Kamil"
     ],
     [
+     "A. R. Rahman",
      "Shankar Mahadevan",
      "Dhanush"
     ],
     [
+     "A. R. Rahman",
      "Shilpa Rao",
      "Irshad Kamil"
     ]
@@ -14985,6 +17510,7 @@
     "Alisha Chinai",
     "Shankar Mahadevan"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Hema Sardesai"
@@ -15040,12 +17566,23 @@
   },
   "https://music.apple.com/in/album/the-beloved/1741012990": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1741013377",
@@ -15064,17 +17601,38 @@
   },
   "https://music.apple.com/in/album/the-fakir-of-venice/1779340115": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1779340116",
@@ -15105,6 +17663,54 @@
    "artists": [
     "Seattle Symphony",
     "Ricardo Averbach"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Seattle Symphony",
+     "Ricardo Averbach"
+    ],
+    [
+     "A. R. Rahman",
+     "Seattle Symphony",
+     "Ricardo Averbach"
+    ],
+    [
+     "A. R. Rahman",
+     "Seattle Symphony",
+     "Ricardo Averbach"
+    ],
+    [
+     "A. R. Rahman",
+     "Seattle Symphony",
+     "Ricardo Averbach"
+    ],
+    [
+     "A. R. Rahman",
+     "Seattle Symphony",
+     "Ricardo Averbach"
+    ],
+    [
+     "A. R. Rahman",
+     "Seattle Symphony",
+     "Ricardo Averbach"
+    ],
+    [
+     "A. R. Rahman",
+     "Seattle Symphony",
+     "Ricardo Averbach"
+    ],
+    [
+     "A. R. Rahman",
+     "Seattle Symphony",
+     "Ricardo Averbach"
+    ],
+    [
+     "A. R. Rahman",
+     "Seattle Symphony",
+     "Ricardo Averbach"
+    ]
    ],
    "trackIds": [
     "1442877641",
@@ -15139,6 +17745,7 @@
     "Raja Hasan",
     "Faiz Mustafa"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Jithin Raj"
@@ -15148,6 +17755,7 @@
      "Chinmayi Sripada"
     ],
     [
+     "A. R. Rahman",
      "Navin Chander"
     ],
     [
@@ -15184,6 +17792,7 @@
     "Raja Hasan",
     "Fiaz Mustafa"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Vijay Yesudas",
@@ -15194,6 +17803,7 @@
      "Jithin Raj"
     ],
     [
+     "A. R. Rahman",
      "Navin Chander"
     ],
     [
@@ -15224,6 +17834,60 @@
     "Solange Merdinian",
     "Nakash Aziz",
     "KM Sufi Ensemble"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
+     "Solange Merdinian"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
+     "Nakash Aziz",
+     "KM Sufi Ensemble"
+    ]
    ],
    "trackIds": [
     "1443769200",
@@ -15273,8 +17937,10 @@
     "Karthik",
     "Raquib"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Sukhwinder Singh"
     ],
     [
@@ -15344,16 +18010,22 @@
     "Chinmayi Sripada",
     "Sarthak Kalyani"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Sam Vishal",
      "Rakshita Suresh"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Pooja AV"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada",
      "Sarthak Kalyani"
     ]
@@ -15403,6 +18075,89 @@
     "Sreekanth Hariharan",
     "Madhan Karky"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Vijay Prakash",
+     "Shweta Mohan",
+     "Kabilan"
+    ],
+    [
+     "A. R. Rahman",
+     "Vijay Prakash",
+     "Suzanne Dmello",
+     "Blaaze",
+     "Thamarai"
+    ],
+    [
+     "A. R. Rahman",
+     "Sid Sriram",
+     "Vivek"
+    ],
+    [
+     "A. R. Rahman",
+     "Adnan Sami",
+     "Sujatha",
+     "Vairamuthu"
+    ],
+    [
+     "A. R. Rahman",
+     "Chinmayi Sripada",
+     "Devan Ekambaram",
+     "Thamarai"
+    ],
+    [
+     "A. R. Rahman",
+     "Madhushree",
+     "Hentry Kuruvila",
+     "Vaalee"
+    ],
+    [
+     "A. R. Rahman",
+     "Sujatha"
+    ],
+    [
+     "A. R. Rahman",
+     "Karthik",
+     "Vairamuthu"
+    ],
+    [
+     "A. R. Rahman",
+     "Sid Sriram",
+     "Sunitha Sarathy",
+     "Kabilan"
+    ],
+    [
+     "A. R. Rahman",
+     "Unni Menon",
+     "Mano",
+     "K.S. Chithra"
+    ],
+    [
+     "A. R. Rahman",
+     "Sarthak Kalyani",
+     "Mira Sengupta"
+    ],
+    [
+     "A. R. Rahman",
+     "Johnson",
+     "Harini"
+    ],
+    [
+     "A. R. Rahman",
+     "Chinnaponnu",
+     "Sangeetha"
+    ],
+    [
+     "A. R. Rahman",
+     "Sreekanth Hariharan",
+     "Madhan Karky"
+    ],
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6787035325",
     "6787035420",
@@ -15447,26 +18202,33 @@
     "Unni Menon",
     "Carolene"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Mano"
     ],
     [
+     "A. R. Rahman",
      "Shahul Hameed"
     ],
     [
+     "A. R. Rahman",
      "Anupama"
     ],
     [
+     "A. R. Rahman",
      "Unni Menon",
      "Mano",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "Mano",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "Carolene"
     ]
    ],
@@ -15507,48 +18269,58 @@
     "Thoughtsfornow",
     "Vijay Yesudas"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mangli",
      "Srikrishna",
      "Aashima Mahajan",
      "Vaishali Samant",
-     "Anantha Sriram"
+     "Anantha Sriram",
+     "A. R. Rahman"
     ],
     [
      "Alexandra Joy",
      "Shuba",
      "Nakul Abhyankar",
-     "Anantha Sriram"
+     "Anantha Sriram",
+     "A. R. Rahman"
     ],
     [
      "Chinmayi Sripada",
-     "Anantha Sriram"
+     "Anantha Sriram",
+     "A. R. Rahman"
     ],
     [
      "Alexandra Joy",
      "A.R. Ameen",
      "Anantha Sriram",
-     "Prashanth Venkat"
+     "Prashanth Venkat",
+     "A. R. Rahman"
     ],
     [
      "Charulatha Mani",
-     "Anantha Sriram"
+     "Anantha Sriram",
+     "A. R. Rahman"
     ],
     [
      "Adithya RK",
-     "Rakendu Mouli"
+     "Rakendu Mouli",
+     "A. R. Rahman"
     ],
     [
      "Rakshita Suresh",
-     "Anantha Sriram"
+     "Anantha Sriram",
+     "A. R. Rahman"
     ],
     [
-     "Thoughtsfornow"
+     "Thoughtsfornow",
+     "A. R. Rahman"
     ],
     [
      "Vijay Yesudas",
-     "Anantha Sriram"
+     "Anantha Sriram",
+     "A. R. Rahman"
     ]
    ],
    "trackIds": [
@@ -15595,49 +18367,60 @@
     "Thoughtsfornow",
     "Chinmayi Sripada"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Vaishali Samant",
      "Shakthisree Gopalan",
      "Adithya RK",
-     "Kamal Haasan"
+     "Kamal Haasan",
+     "A. R. Rahman"
     ],
     [
      "Alexandra Joy",
      "Shuba",
      "Sarath Santosh",
-     "Siva Ananth"
+     "Siva Ananth",
+     "A. R. Rahman"
     ],
     [
      "Dhee",
-     "Siva Ananth"
+     "Siva Ananth",
+     "A. R. Rahman"
     ],
     [
      "Shruti Haasan",
      "A.R. Ameen",
      "Karthik Netha",
-     "Prashanth Venkat"
+     "Prashanth Venkat",
+     "A. R. Rahman"
     ],
     [
      "Charulatha Mani",
-     "Karthik Netha"
+     "Karthik Netha",
+     "A. R. Rahman"
     ],
     [
-     "Paal Dabba"
+     "Paal Dabba",
+     "A. R. Rahman"
     ],
     [
      "Rakshita Suresh",
-     "Siva Ananth"
+     "Siva Ananth",
+     "A. R. Rahman"
     ],
     [
-     "Thoughtsfornow"
+     "Thoughtsfornow",
+     "A. R. Rahman"
     ],
     [
+     "A. R. Rahman",
      "Karthik Netha"
     ],
     [
      "Chinmayi Sripada",
-     "Siva Ananth"
+     "Siva Ananth",
+     "A. R. Rahman"
     ]
    ],
    "trackIds": [
@@ -15667,6 +18450,12 @@
   },
   "https://music.apple.com/in/album/title-teaser-from-inji-vellam-single/6808661764": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "6808661916"
    ],
@@ -15682,6 +18471,7 @@
     "K.S. Chithra",
     "P. Susheela"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sujata"
@@ -15728,6 +18518,15 @@
     "Hariharan",
     "Kavita Krishnamurthy"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "VIBIE",
+     "A. R. Rahman",
+     "Hariharan",
+     "Kavita Krishnamurthy"
+    ]
+   ],
    "trackIds": [
     "6797503542"
    ],
@@ -15739,6 +18538,14 @@
    "artists": [
     "Ishaan Nigam",
     "Aabhinav"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Ishaan Nigam",
+     "Aabhinav",
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "6795541920"
@@ -15758,6 +18565,7 @@
     "S.P. Balasubrahmanyam",
     "S. Janaki"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Hariharan"
@@ -15804,24 +18612,30 @@
     "Benny Dayal",
     "Nomi Gene"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Kumaar"
     ],
     [
+     "A. R. Rahman",
      "Sunidhi Chauhan",
      "Amitabh Bhattacharya"
     ],
     [
+     "A. R. Rahman",
      "Kumaar",
      "Mallika Barot",
      "Iykki Berry"
     ],
     [
+     "A. R. Rahman",
      "Kumaar",
      "Benny Dayal"
     ],
     [
+     "A. R. Rahman",
      "Kumaar",
      "Nomi Gene"
     ]
@@ -15845,6 +18659,12 @@
    "artists": [
     "Adnan Pratapgarhi"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Adnan Pratapgarhi"
+    ]
+   ],
    "trackIds": [
     "1772610405"
    ],
@@ -15857,8 +18677,10 @@
     "Shankar Mahadevan",
     "A.M. Ratnam"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shankar Mahadevan",
      "A.M. Ratnam"
     ]
@@ -15872,12 +18694,23 @@
   },
   "https://music.apple.com/in/album/uyire-instrumental-original-motion-picture-soundtrack/1533352262": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1533352264",
@@ -15906,6 +18739,7 @@
     "Hariharan",
     "Sukhwinder Singh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Srinivas",
@@ -15959,33 +18793,40 @@
     "Sujatha",
     "Swarnalatha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vaali",
      "S.P. Balasubrahmanyam"
     ],
     [
+     "A. R. Rahman",
      "Kathir",
      "Shahul Hameed",
      "G.V. Prakash Kumar",
      "Sujatha"
     ],
     [
+     "A. R. Rahman",
      "Vaali",
      "K.S. Chithra",
      "G.V. Prakash Kumar"
     ],
     [
+     "A. R. Rahman",
      "Vaali",
      "K.S. Chithra",
      "S.P. Balasubrahmanyam"
     ],
     [
+     "A. R. Rahman",
      "Vaali",
      "K. J. Yesudas",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "Vaali",
      "K. J. Yesudas",
      "Swarnalatha"
@@ -16010,6 +18851,7 @@
   },
   "https://music.apple.com/in/album/vaishnav-jan-to-from-gandhi-godse-ek-yudh-single/1735117868": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -16017,6 +18859,31 @@
   "https://music.apple.com/in/album/vande-mataram/274118901": {
    "artists": [
     "Nusrat Fateh Ali Khan"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
+     "Nusrat Fateh Ali Khan"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "274118911",
@@ -16047,6 +18914,7 @@
     "Jayachandran",
     "Minmini"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Shaghulhameeth"
@@ -16090,18 +18958,26 @@
     "Sarthak Kalyani",
     "Madhushree"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Silambarasan TR",
      "Rakshita Suresh"
     ],
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Shreya Ghoshal",
      "Sarthak Kalyani"
     ],
     [
+     "A. R. Rahman",
      "Madhushree"
     ]
    ],
@@ -16122,20 +18998,47 @@
   },
   "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-score/1670414172": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1670414421",
@@ -16181,35 +19084,45 @@
     "London Sessions Orchestra",
     "A. R. Raihanah"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam"
     ],
     [
+     "A. R. Rahman",
      "S.P. Balasubrahmanyam",
      "Sadhana Sargam"
     ],
     [
+     "A. R. Rahman",
      "Hemachandra",
      "Mano"
     ],
     [
+     "A. R. Rahman",
      "Latha Rajinikanth"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada",
      "Mano"
     ],
     [
+     "A. R. Rahman",
      "Vikramasimha Ensemble"
     ],
     [
+     "A. R. Rahman",
      "P. Unnikrishnan"
     ],
     [
+     "A. R. Rahman",
      "London Sessions Orchestra"
     ],
     [
+     "A. R. Rahman",
      "A. R. Raihanah"
     ]
    ],
@@ -16241,6 +19154,14 @@
     "Nitesh Aher",
     "Team A R R"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Nitesh Aher",
+     "Team A R R"
+    ]
+   ],
    "trackIds": [
     "6783857451"
    ],
@@ -16265,27 +19186,34 @@
     "Suvi Suresh",
     "Sangeetha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Keerthi Sagathia",
      "Mustafa Kutoane"
     ],
     [
+     "A. R. Rahman",
      "Karthik"
     ],
     [
+     "A. R. Rahman",
      "Devi Sri Prasad",
      "Benny Dayal"
     ],
     [
+     "A. R. Rahman",
      "Anuradha Sriram",
      "Naresh Iyer"
     ],
     [
+     "A. R. Rahman",
      "Ankitha"
     ],
     [
+     "A. R. Rahman",
      "Bhagyaraj",
      "Tanvi Shah",
      "Subha",
@@ -16326,31 +19254,39 @@
     "Shreya Ghoshal",
     "Alphons Joseph"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Benny Dayal",
      "Kalyani Menon"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada",
      "Devan Ekambaram"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Vivek Agrawal"
     ],
     [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Blaaze",
      "Suzanne D'Mello"
     ],
     [
+     "A. R. Rahman",
      "Naresh Iyer"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Alphons Joseph"
     ]
    ],
@@ -16375,6 +19311,7 @@
   },
   "https://music.apple.com/in/album/vishwa-vidhaata-original-motion-picture-soundtrack/1668793398": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -16390,6 +19327,7 @@
     "Ajay Chakraborthy",
     "Kaushiki Chakraborthy"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mychael Danna"
@@ -16401,6 +19339,7 @@
      "Mychael Danna"
     ],
     [
+     "A. R. Rahman",
      "Sadhana Sargam",
      "Sukhwinder Singh"
     ],
@@ -16411,6 +19350,7 @@
      "Mychael Danna"
     ],
     [
+     "A. R. Rahman",
      "Sadhana Sargam"
     ],
     [
@@ -16426,12 +19366,14 @@
      "Mychael Danna"
     ],
     [
+     "A. R. Rahman",
      "Sadhana Sargam"
     ],
     [
      "Mychael Danna"
     ],
     [
+     "A. R. Rahman",
      "Raquib Alam",
      "Richa Sharma",
      "Surjo Battachariya"
@@ -16446,6 +19388,7 @@
      "Mychael Danna"
     ],
     [
+     "A. R. Rahman",
      "Ajay Chakraborthy",
      "Kaushiki Chakraborthy"
     ],
@@ -16511,24 +19454,31 @@
     "Chinmayi Sripada",
     "Sireesha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Shashaa Tirupati",
      "Sarath Santhosh"
     ],
     [
+     "A. R. Rahman",
      "Revanth"
     ],
     [
+     "A. R. Rahman",
      "Anurag Kulkarni",
      "Madhura Dhara Talluri"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada",
      "Madhura Dhara Talluri",
      "Sireesha"
     ],
-    []
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1484937310",
@@ -16553,6 +19503,17 @@
     "Richa Sharma",
     "Veturi Sundararama Murthy"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Sujatha",
+     "Vaishali",
+     "Subha",
+     "Richa Sharma",
+     "A. R. Rahman",
+     "Veturi Sundararama Murthy"
+    ]
+   ],
    "trackIds": [
     "1878358170"
    ],
@@ -16575,32 +19536,40 @@
     "Shreya Ghoshal",
     "Alphons Joseph"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Benny Dayal",
      "Kalyani Menon"
     ],
     [
+     "A. R. Rahman",
      "Chinmayi Sripada",
      "Devan Ekambaram"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Vivek Agrawal"
     ],
     [
+     "A. R. Rahman",
      "Vijay Prakash",
      "Blaaze",
      "Suzanne D'Mello"
     ],
     [
+     "A. R. Rahman",
      "Naresh Iyer"
     ],
     [
+     "A. R. Rahman",
      "Karthik",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Alphons Joseph"
     ]
    ],
@@ -16629,6 +19598,15 @@
     "Srinivas",
     "Vairamuthu"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "K.S. Chithra",
+     "Srinivas",
+     "A. R. Rahman",
+     "Vairamuthu"
+    ]
+   ],
    "trackIds": [
     "1882628562"
    ],
@@ -16643,6 +19621,7 @@
     "M. G. Sreekumar",
     "Malgudi Subha"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "K. J. Yesudas",
@@ -16686,8 +19665,10 @@
     "Sunitha",
     "Tanvi"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Karthik",
      "Mehboob"
     ],
@@ -16697,7 +19678,8 @@
      "Karthik"
     ],
     [
-     "Madhushree"
+     "Madhushree",
+     "A. R. Rahman"
     ],
     [
      "Shaheen"
@@ -16707,6 +19689,7 @@
      "Alka Yagnik"
     ],
     [
+     "A. R. Rahman",
      "Sunitha",
      "Tanvi"
     ]
@@ -16747,6 +19730,7 @@
     "Javed Ali",
     "Srinivas"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sonu Nigam",
@@ -16819,31 +19803,40 @@
     "Udit Narayan",
     "Richa Sharma"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Kavita Krishnamurthy"
     ],
     [
+     "A. R. Rahman",
      "Kavita Krishnamurthy",
      "Sukhwinder Singh"
     ],
     [
+     "A. R. Rahman",
      "Alka Yagnik"
     ],
     [
+     "A. R. Rahman",
      "Lata Mangeshkar"
     ],
     [
+     "A. R. Rahman",
      "Udit Narayan",
      "Alka Yagnik"
     ],
     [
+     "A. R. Rahman",
      "Lata Mangeshkar"
     ],
     [
+     "A. R. Rahman",
      "Lata Mangeshkar"
     ],
     [
+     "A. R. Rahman",
      "Richa Sharma"
     ]
    ],
@@ -16872,6 +19865,13 @@
    "artists": [
     "Firdaus Orchestra"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Firdaus Orchestra",
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1736084125"
    ],
@@ -16881,22 +19881,53 @@
   },
   "https://music.apple.com/us/album/2-0-original-sound-track/1702863121": {
    "artists": [],
+   "schema": 2,
    "trackArtists": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
    ],
    "trackIds": [
     "1702863382",
@@ -16940,6 +19971,16 @@
     "Ilango Krishnan",
     "Vinayak Sasikumar"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Vaishali Samant",
+     "Sharanya Srinivas",
+     "Ilango Krishnan",
+     "Vinayak Sasikumar"
+    ]
+   ],
    "trackIds": [
     "6839100950"
    ],
@@ -16952,6 +19993,33 @@
     "Sujatha",
     "Sagul Hameed",
     "Mano"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Mano"
+    ],
+    [
+     "Sujatha"
+    ],
+    [
+     "Sagul Hameed"
+    ],
+    [
+     "Mano"
+    ],
+    [
+     "Sujatha"
+    ],
+    [
+     "Sagul Hameed"
+    ],
+    [
+     "Sujatha"
+    ],
+    [
+     "Sagul Hameed"
+    ]
    ],
    "trackIds": [
     "1836804342",
@@ -16984,20 +20052,27 @@
     "Sanjith Hegde",
     "Shashaa Tirupati"
    ],
+   "schema": 2,
    "trackArtists": [
-    [],
     [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman",
      "Hriday Gattani",
      "Naresh Iyer"
     ],
     [
+     "A. R. Rahman",
      "Mohit Chauhan",
      "Nakul Abhyankar"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen"
     ],
     [
+     "A. R. Rahman",
      "Sanjith Hegde",
      "Shashaa Tirupati"
     ]
@@ -17027,6 +20102,18 @@
     "Olena Ponpon",
     "Lidia Stankulova"
    ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Firdaus Orchestra",
+     "Yasmina Sabbah",
+     "Kseniia Baknina",
+     "Tamara Tomanovic",
+     "Vesislava Todorova",
+     "Olena Ponpon",
+     "Lidia Stankulova"
+    ]
+   ],
    "trackIds": [
     "1603660425"
    ],
@@ -17047,29 +20134,37 @@
     "Shashaa Tirupati",
     "A.R. Ameen"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Mano"
     ],
     [
+     "A. R. Rahman",
      "Shreya Ghoshal"
     ],
     [
+     "A. R. Rahman",
      "Haricharan",
      "K.S. Chithra"
     ],
     [
+     "A. R. Rahman",
      "Dhanush",
      "Sharanya Srinivas"
     ],
     [
+     "A. R. Rahman",
      "Srinivas"
     ],
     [
+     "A. R. Rahman",
      "Yazin Nizar",
      "Shashaa Tirupati"
     ],
     [
+     "A. R. Rahman",
      "A.R. Ameen"
     ]
    ],
@@ -17105,27 +20200,33 @@
     "Sreekanth Hariharan",
     "Madrashe"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Mohammad Aslam",
+     "A. R. Rahman",
      "krithika Nelson"
     ],
     [
      "Khatija Rahman",
+     "A. R. Rahman",
      "Pa. Vijay"
     ],
     [
      "Amina Rafiq",
      "Shridhar Ramesh",
+     "A. R. Rahman",
      "Pa. Vijay"
     ],
     [
      "KJ Iyenar Anbugurudass",
+     "A. R. Rahman",
      "K J Ayyanar"
     ],
     [
      "Sreekanth Hariharan",
      "Khatija Rahman",
+     "A. R. Rahman",
      "Madrashe"
     ]
    ],
@@ -17155,27 +20256,33 @@
     "Jithin Raj",
     "Khatija Rahman"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Abhilash Venkitachalam",
+     "A. R. Rahman",
      "Vinayak Sasikumar"
     ],
     [
      "Sruthy Sivadas",
+     "A. R. Rahman",
      "Vinayak Sasikumar"
     ],
     [
      "Yadu Krishnan K",
      "Sivaangi Krishnakumar",
+     "A. R. Rahman",
      "Vinayak Sasikumar"
     ],
     [
      "Bharath K Rajesh",
+     "A. R. Rahman",
      "Vinayak Sasikumar"
     ],
     [
      "Jithin Raj",
      "Khatija Rahman",
+     "A. R. Rahman",
      "Vinayak Sasikumar"
     ]
    ],
@@ -17207,26 +20314,32 @@
     "Srisha Vijayasekar",
     "Poorna Chary"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Nivas",
+     "A. R. Rahman",
      "Ram Babu Gosala (lyricist)"
     ],
     [
      "Pavithra Chari",
+     "A. R. Rahman",
      "Rakendu Mouli"
     ],
     [
      "Nayansee Sharma",
      "Shibi Srinivasan",
+     "A. R. Rahman",
      "Sri Harsha Emani"
     ],
     [
-     "Rakendu Mouli"
+     "Rakendu Mouli",
+     "A. R. Rahman"
     ],
     [
      "Sarath Santosh",
      "Srisha Vijayasekar",
+     "A. R. Rahman",
      "Poorna Chary"
     ]
    ],
@@ -17245,6 +20358,57 @@
     "Nidhuromani"
    ]
   },
+  "https://music.apple.com/us/album/jeans-original-motion-picture-soundtrack/933551408": {
+   "artists": [
+    "P. Unnikrishnan",
+    "Sujatha",
+    "Nityasree",
+    "S P Pallavi",
+    "Sonu Nigam",
+    "Harini",
+    "Srinivas"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "P. Unnikrishnan",
+     "Sujatha"
+    ],
+    [
+     "Nityasree"
+    ],
+    [
+     "P. Unnikrishnan",
+     "S P Pallavi"
+    ],
+    [
+     "Sonu Nigam",
+     "Harini"
+    ],
+    [
+     "Srinivas"
+    ]
+   ],
+   "trackIds": [
+    "933551409",
+    "933551410",
+    "933551411",
+    "933551412",
+    "933551413",
+    "933551414"
+   ],
+   "tracks": [
+    "Columbus",
+    "Poovullo Daagunna",
+    "Kannulatho Choseve",
+    "Hayirabba",
+    "Raave Naa Chaliyaa",
+    "Priya"
+   ]
+  },
   "https://music.apple.com/us/album/maidaan-original-motion-picture-soundtrack/1751289424": {
    "artists": [
     "Snekan",
@@ -17255,6 +20419,7 @@
     "Allahrakka Ameen",
     "Khatija Rahman"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Narayanan Ravishankar",
@@ -17293,6 +20458,63 @@
    "artists": [
     "Michael 'Nomad' Ripoll",
     "Liz Phair"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "Michael 'Nomad' Ripoll"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "Liz Phair"
+    ]
    ],
    "trackIds": [
     "527424156",
@@ -17347,6 +20569,7 @@
     "Runaa Rizvii Shivamani",
     "Nirmika Singh"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Sukhwinder Singh",
@@ -17433,16 +20656,20 @@
     "Raja Hasan",
     "Faiz Mustafa"
    ],
+   "schema": 2,
    "trackArtists": [
     [
+     "A. R. Rahman",
      "Jithin Raj"
     ],
     [
+     "A. R. Rahman",
      "Armaan Malik",
      "Chinmayi Sripada",
      "Rakshita Suresh"
     ],
     [
+     "A. R. Rahman",
      "Navin Chander"
     ],
     [
@@ -17468,8 +20695,115 @@
     "Istigfar"
    ]
   },
+  "https://music.apple.com/us/album/vanitha-original-motion-picture-soundtrack/1424284993": {
+   "artists": [
+    "T. K. Kala",
+    "K.S. Chithra",
+    "P. Unnikrishnan",
+    "Mano",
+    "Rajagopal",
+    "Swarnalatha",
+    "Kovai Sarala",
+    "P. Jayachandran",
+    "Sujatha",
+    "Shahul Hameed"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "K.S. Chithra",
+     "P. Unnikrishnan"
+    ],
+    [
+     "Mano",
+     "Rajagopal",
+     "T. K. Kala"
+    ],
+    [
+     "Swarnalatha"
+    ],
+    [
+     "Kovai Sarala",
+     "T. K. Kala"
+    ],
+    [
+     "P. Jayachandran"
+    ],
+    [
+     "Sujatha",
+     "Shahul Hameed"
+    ]
+   ],
+   "trackIds": [
+    "1424285393",
+    "1424285507",
+    "1424285513",
+    "1424285524",
+    "1424286069",
+    "1424286294"
+   ],
+   "tracks": [
+    "Sirimalle Moggameeda",
+    "Koodu Pette Bhoomi",
+    "Poodota Poochindanta",
+    "Jo Laali Jo Laali",
+    "Ye Thalli Kannadani",
+    "Padaalenno Paade Vooru"
+   ]
+  },
   "https://music.apple.com/us/album/viceroys-house-original-motion-picture-soundtrack/1210498605": {
    "artists": [],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
+    ]
+   ],
    "trackIds": [
     "1210498869",
     "1210498881",
@@ -17520,15 +20854,18 @@
     "Shankar Mahadevan",
     "Lucky Ali"
    ],
+   "schema": 2,
    "trackArtists": [
     [
      "Blazee",
      "Shaheen"
     ],
     [
+     "A. R. Rahman",
      "Karthik"
     ],
     [
+     "A. R. Rahman",
      "Sunitha Sarathy",
      "Tanvi"
     ],
@@ -17537,7 +20874,8 @@
      "Sujatha"
     ],
     [
-     "Madhusri"
+     "Madhusri",
+     "A. R. Rahman"
     ],
     [
      "Sunitha Sarathy",

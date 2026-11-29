@@ -1,0 +1,8188 @@
+{
+ "byArticle": {
+  "2.0_(film)": {
+   "languages": {
+    "": [
+     "Madhan Karky"
+    ],
+    "Hindi": [
+     "Amitabh Bhattacharya",
+     "Abbas Tyrewala"
+    ],
+    "Tamil": [
+     "Madhan Karky",
+     "Na. Muthukumar"
+    ],
+    "Telugu": [
+     "Anantha Sreeram",
+     "Bhaskarabhatla Ravi Kumar"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Endhira Logathu Sundariye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Raajali"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Na. Muthukumar"
+     ],
+     "title": "Pullinangal"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Yanthara Lokapu Sundarive"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhaskarabhatla Ravi Kumar"
+     ],
+     "title": "Randali"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Bulliguvaa"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Amitabh Bhattacharya"
+     ],
+     "title": "Mechanical Sundariye"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abbas Tyrewala"
+     ],
+     "title": "Rakshassi"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abbas Tyrewala"
+     ],
+     "title": "Nanhi Si Jaan"
+    }
+   ]
+  },
+  "2.0_(soundtrack)": {
+   "languages": {
+    "": [
+     "Madhan Karky"
+    ],
+    "Hindi": [
+     "Amitabh Bhattacharya",
+     "Abbas Tyrewala"
+    ],
+    "Tamil": [
+     "Madhan Karky",
+     "Na. Muthukumar"
+    ],
+    "Telugu": [
+     "Anantha Sreeram",
+     "Bhaskarabhatla Ravi Kumar"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Endhira Logathu Sundariye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Raajali"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Na. Muthukumar"
+     ],
+     "title": "Pullinangal"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Yanthara Lokapu Sundarive"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhaskarabhatla Ravi Kumar"
+     ],
+     "title": "Randali"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Bulliguvaa"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Amitabh Bhattacharya"
+     ],
+     "title": "Mechanical Sundariye"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abbas Tyrewala"
+     ],
+     "title": "Rakshassi"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abbas Tyrewala"
+     ],
+     "title": "Nanhi Si Jaan"
+    }
+   ]
+  },
+  "24_(2016_film)": {
+   "languages": {
+    "": [
+     "Vairamuthu",
+     "Madhan Karky",
+     "Vikram Kumar"
+    ],
+    "Tamil": [
+     "Madhan Karky",
+     "Vairamuthu",
+     "Vikram Kumar"
+    ],
+    "Telugu": [
+     "Chandrabose",
+     "Madhan Karky"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Naan Un"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Mei Nigara"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Punnagaye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Aararoo"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vikram Kumar"
+     ],
+     "title": "My Twin Brother"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kaalam Yen Kadhali"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "24 Carat"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "24 Carat"
+    }
+   ]
+  },
+  "24_(soundtrack)": {
+   "languages": {
+    "": [
+     "Vairamuthu",
+     "Madhan Karky",
+     "Vikram Kumar"
+    ],
+    "Tamil": [
+     "Madhan Karky",
+     "Vairamuthu",
+     "Vikram Kumar"
+    ],
+    "Telugu": [
+     "Chandrabose",
+     "Madhan Karky"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Naan Un"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Mei Nigara"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Punnagaye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Aararoo"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vikram Kumar"
+     ],
+     "title": "My Twin Brother"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kaalam Yen Kadhali"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "24 Carat"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "24 Carat"
+    }
+   ]
+  },
+  "99_Songs": {
+   "languages": {
+    "Hindi": [
+     "Navneet Virk",
+     "Raftaar",
+     "Abhay Jodhpurkar",
+     "Munna Shaukat",
+     "Dilshaad Shabbir Shaikh",
+     "Shiv"
+    ],
+    "Tamil": [
+     "Vivek",
+     "Madhan Karky",
+     "Thamarai",
+     "Kabilan",
+     "Pa. Vijay",
+     "Kutti Revathi",
+     "Mashook Rahman",
+     "Navneet Virk"
+    ],
+    "Telugu": [
+     "Rakendu Mouli",
+     "Shiv",
+     "Kalapradah",
+     "Sirivennela Seetharama Sastry",
+     "Navneet Virk"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "O Aashiqa"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "Sofia"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Raftaar"
+     ],
+     "title": "Nayi Nayi"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abhay Jodhpurkar"
+     ],
+     "title": "Humnawaa"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "Jwalamukhi"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "Soja Soja"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Munna Shaukat",
+      "Navneet Virk"
+     ],
+     "title": "Sai Shirdi Sai"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Dilshaad Shabbir Shaikh",
+      "Navneet Virk"
+     ],
+     "title": "Teri Nazar"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "Jwalamukhi"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "Gori Godh Bhari"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "O Mera Chand"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Navneet Virk",
+      "Shiv"
+     ],
+     "title": "Veere Kadh De"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "The Voice Without Words"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Oor Aayiram Vaanavil"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Naalai Naalai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Sofia"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Poyisonna Posikiduven"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Jwalamukhi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Thamarai",
+      "Kabilan"
+     ],
+     "title": "Punnagai Maayai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Nee Illa Naanum"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Vaa Vengaiye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Jwalamukhi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Kutti Revathi"
+     ],
+     "title": "Seemanthapoo"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Thamarai"
+     ],
+     "title": "Aagaaya Neelangalil"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Sai Shirdi Sai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "The Voice Without Words"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "O Maanavaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Navi Naveename"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Sofia"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Jola Jola"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Jwalamukhi"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Choose Maaye Ilaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Nee Choope Naaku"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli",
+      "Shiv"
+     ],
+     "title": "Chal Hat Be"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Jwalamukhi"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kalapradah"
+     ],
+     "title": "Poova Malle Pooseva"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kalapradah"
+     ],
+     "title": "Aakasha Thaaralatho"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Sai Shirdi Sai"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Navneet Virk"
+     ],
+     "title": "The Voice Without Words"
+    }
+   ]
+  },
+  "Aadujeevitham_(film)": {
+   "languages": {
+    "": [
+     "Rafeeq Ahamed",
+     "Prasoon Joshi",
+     "Vivek",
+     "Ramajogayya Sastry",
+     "Jayanth Kaikini"
+    ],
+    "Hindi": [
+     "Prasoon Joshi"
+    ],
+    "Kannada": [
+     "Pavan K. B"
+    ],
+    "Malayalam": [
+     "Rafeeq Ahamed"
+    ],
+    "Tamil": [
+     "Snehan",
+     "Mashook Rahman"
+    ],
+    "Telugu": [
+     "Rakendu Mouli"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Rafeeq Ahamed",
+      "Prasoon Joshi",
+      "Vivek",
+      "Ramajogayya Sastry",
+      "Jayanth Kaikini"
+     ],
+     "title": "Hope Song"
+    },
+    {
+     "language": "Malayalam",
+     "lyricists": [
+      "Rafeeq Ahamed"
+     ],
+     "title": "Omane"
+    },
+    {
+     "language": "Malayalam",
+     "lyricists": [
+      "Rafeeq Ahamed"
+     ],
+     "title": "Periyone"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Prasoon Joshi"
+     ],
+     "title": "Khatti Si Woh Imli"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Prasoon Joshi"
+     ],
+     "title": "Meherbaan O Rahman"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Snehan"
+     ],
+     "title": "Pathikatha Thee"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Periyone"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Sarasa Raaga Kilikinchita"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Tejame Rahmaaney"
+    },
+    {
+     "language": "Kannada",
+     "lyricists": [
+      "Pavan K. B"
+     ],
+     "title": "Mandada Tumba"
+    },
+    {
+     "language": "Kannada",
+     "lyricists": [
+      "Pavan K. B"
+     ],
+     "title": "Belake Nee Rahmaaney"
+    }
+   ]
+  },
+  "Aaytha_Ezhuthu": {
+   "languages": {
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": []
+  },
+  "Aayutha_Ezhuthu": {
+   "languages": {
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": []
+  },
+  "Achcham_Yenbadhu_Madamaiyada": {
+   "languages": {
+    "": [
+     "Dinesh Kanagaratnam",
+     "Vignesh Shivan",
+     "Madhan Karky",
+     "Thamarai",
+     "Bharathidasan"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Dinesh Kanagaratnam",
+      "Vignesh Shivan"
+     ],
+     "title": "Showkali"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Idhu Naal"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Thamarai"
+     ],
+     "title": "Rasaali"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Bharathidasan"
+     ],
+     "title": "Avalum Naanum"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Thamarai",
+      "Dinesh Kanagaratnam"
+     ],
+     "title": "Thalli Pogathey"
+    }
+   ]
+  },
+  "Ada..._A_Way_of_Life": {
+   "languages": {
+    "": [
+     "Raqeeb Alam"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Raqeeb Alam"
+     ],
+     "title": "Ishq Ada"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Raqeeb Alam"
+     ],
+     "title": "Ishq Ada"
+    }
+   ]
+  },
+  "Alaipayuthey": {
+   "languages": {
+    "": [
+     "Vairamuthu",
+     "Veturi"
+    ]
+   },
+   "songs": []
+  },
+  "Amar_Singh_Chamkila_(film)": {
+   "languages": {
+    "": [
+     "Amar Singh Chamkila",
+     "Swaran Sivia"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Ni Mai Diggi Tilak Ke"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Pat Doon Chugti Ni"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Baapu Saada Ghum Ho Gaya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Kurti Sat Rang Di"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Mitra Mai Khand Ban Gayi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Bahan Which Bhabhi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Lak Mera Kach Wargha"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Kurti Satrang Di - Wedding Version"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Mera Jee Karde"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Swaran Sivia"
+     ],
+     "title": "Baba Nankana"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Shikhar Dopeheri"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Kan Kar Gal Sun Makhna"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Bhul Gayi Mai Khund Kadna"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amar Singh Chamkila"
+     ],
+     "title": "Do Ko Ti Purja"
+    }
+   ]
+  },
+  "Anbe_Aaruyire_(2005_film)": {
+   "languages": {
+    "": [
+     "Vaali"
+    ]
+   },
+   "songs": []
+  },
+  "Animal_(2023_Indian_film)": {
+   "languages": {
+    "": [
+     "Manoj Muntashir",
+     "Bhupinder Babbal",
+     "Siddharth–Garima",
+     "Raj Shekhar",
+     "Manan Bhardwaj",
+     "Jaani",
+     "Ashim Kemson"
+    ],
+    "Kannada": [
+     "Varadaraj Chikkaballapura"
+    ],
+    "Malayalam": [
+     "Mankombu Gopalakrishnan"
+    ],
+    "Tamil": [
+     "Mohan Rajan"
+    ],
+    "Telugu": [
+     "Anantha Sreeram"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Manoj Muntashir"
+     ],
+     "title": "Hua Main"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Bhupinder Babbal"
+     ],
+     "title": "Arjan Vailly"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Siddharth–Garima"
+     ],
+     "title": "Satranga"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Raj Shekhar"
+     ],
+     "title": "Papa Meri Jaan"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Raj Shekhar"
+     ],
+     "title": "Pehle Bhi Main"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Manan Bhardwaj"
+     ],
+     "title": "Kashmir"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Jaani"
+     ],
+     "title": "Saari Duniya Jalaa Denge"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Ashim Kemson"
+     ],
+     "title": "Haiwaan"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Raj Shekhar"
+     ],
+     "title": "Papa Meri Jaan"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Bhupinder Babbal"
+     ],
+     "title": "Bhaavein Jaane Ya Na Jaane"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Raj Shekhar"
+     ],
+     "title": "Marham"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Siddharth–Garima"
+     ],
+     "title": "Satranga"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Manan Bhardwaj"
+     ],
+     "title": "Urdu Ke Jaisa Ishq"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Jaani"
+     ],
+     "title": "Saari Duniya Jalaa Denge"
+    }
+   ]
+  },
+  "Anthimanthaarai": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Atrangi_Re": {
+   "languages": {
+    "": [
+     "Irshad Kamil",
+     "Madhan Karky",
+     "Yugabharathi",
+     "Rohini",
+     "Kabilan",
+     "Vivek"
+    ],
+    "Hindi": [
+     "Irshad Kamil"
+    ],
+    "Tamil": [
+     "Madhan Karky",
+     "Yugabharathi",
+     "Rohini",
+     "Dhanush",
+     "Kabilan",
+     "Vivek"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Mannaarkudi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Yugabharathi"
+     ],
+     "title": "Chaka Chakalathi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Rohini"
+     ],
+     "title": "Murali Mogha"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Dhanush"
+     ],
+     "title": "Little Little"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Idhudhaan En Kadhai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Kaadhalai Solla Mudiyatha"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Sooraavali Ponnu"
+    }
+   ]
+  },
+  "Ayalaan": {
+   "languages": {
+    "": [
+     "Vivek",
+     "Madhan Karky",
+     "Sivakarthikeyan",
+     "Krithika Nelson"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Vera Level Sago"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Ayalaa Ayalaa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Suro Suro"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sivakarthikeyan"
+     ],
+     "title": "Maanja Nee"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Krithika Nelson"
+     ],
+     "title": "Chella Rangi"
+    }
+   ]
+  },
+  "Batwara_1947": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "Bigil": {
+   "languages": {
+    "": [
+     "Vivek"
+    ],
+    "Tamil": [
+     "Vivek"
+    ],
+    "Telugu": [
+     "Rakendu Mouli"
+    ]
+   },
+   "songs": []
+  },
+  "Blue_(2009_film)": {
+   "languages": {
+    "": [
+     "Abbas Tyrewala",
+     "Mayur Puri",
+     "Sukhwinder Singh"
+    ],
+    "Hindi": [
+     "Abbas Tyrewala",
+     "Mayur Puri",
+     "Rajat Arora",
+     "Sukhwinder Singh"
+    ],
+    "Telugu": [
+     "Rajashri Sudhakar"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abbas Tyrewala"
+     ],
+     "title": "Chiggy Wiggy"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mayur Puri"
+     ],
+     "title": "Aaj Dil Gustakh Hai"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Rajat Arora"
+     ],
+     "title": "Fiqrana"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abbas Tyrewala"
+     ],
+     "title": "Bhoola Tujhe"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Blue Theme"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abbas Tyrewala"
+     ],
+     "title": "Rehnuma"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abbas Tyrewala"
+     ],
+     "title": "Yaar Mila Tha"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mayur Puri"
+     ],
+     "title": "Aaj Dil Gustakh Hai (Remix by Dj A-Myth)"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Rajat Arora"
+     ],
+     "title": "Fiqrana (Remix by Dj A-Myth)"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Blue Theme (Remix by Dj A-Myth)"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Abbas Tyrewala"
+     ],
+     "title": "Chiggy Wiggy (Remix by Dj A-Myth)"
+    }
+   ]
+  },
+  "Bombay_(1995_film)": {
+   "languages": {
+    "Hindi": [
+     "Mehboob Kotwal"
+    ],
+    "Tamil": [
+     "Vaali",
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Antha Arabic Kadaloram (Humma Humma)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kannalanae"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Uyire Uyire (Raga Charukeshi)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kuchi Kuchi Rakamma"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Poovukkenna Poottu (Halla Gulla)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Malarodu Malaringu"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Idhu Annai Bhoomi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Antha Arabic Kadaloram (Hamma Hamma)"
+    }
+   ]
+  },
+  "Boys_(2003_film)": {
+   "languages": {
+    "Hindi": [
+     "Abbas Tyrewala"
+    ],
+    "Tamil": [
+     "Pa. Vijay",
+     "Kabilan",
+     "Vaali",
+     "Blaaze"
+    ],
+    "Telugu": [
+     "A. M. Ratnam"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Girlfriend"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Dating"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Ale Ale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali",
+      "Blaaze"
+     ],
+     "title": "Secret of Success"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Boom Boom"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Maro Maro (\"Break The Rules\")"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Please Sir"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Ayyappo"
+    }
+   ]
+  },
+  "Chekka_Chivantha_Vaanam": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Lady Kash",
+     "Shiv"
+    ],
+    "Telugu": [
+     "Rakendu Mouli",
+     "Sirivennela Seetharama Sastry",
+     "Shiv"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Mazhai Kuruvi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Bhoomi Bhoomi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Sevandhu Pochu Nenju"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Lady Kash"
+     ],
+     "title": "Kalla Kalavaani"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Shiv"
+     ],
+     "title": "Hayati"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Praaptham"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Bhaga Bhaga"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Neeli Kanumallo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Segalu Chimmuthondhi"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Nannu Nammanee"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Shiv"
+     ],
+     "title": "Hayati"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Manasaa Nannu Vadhili"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Praaptham"
+    }
+   ]
+  },
+  "Chhaava": {
+   "languages": {
+    "": [
+     "Irshad Kamil",
+     "Kshitij Patwardhan"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Jaane Tu"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kshitij Patwardhan"
+     ],
+     "title": "Aaya Re Toofan"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Zinda Rahey"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Teri Chaahat"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "The Roar"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kshitij Patwardhan"
+     ],
+     "title": "Rudra"
+    }
+   ]
+  },
+  "Cobra_(2022_film)": {
+   "languages": {
+    "": [
+     "Vivek",
+     "Jithin Raj",
+     "Pa. Vijay",
+     "Thamarai"
+    ],
+    "Kannada": [
+     "Pavan Bhat"
+    ],
+    "Malayalam": [
+     "Vinayak Sasikumar"
+    ],
+    "Telugu": [
+     "Rakendu Mouli"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Vivek",
+      "Jithin Raj"
+     ],
+     "title": "Thumbi Thullal"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Adheeraa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Thamarai"
+     ],
+     "title": "Uyir Urugudhey"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Thamarai"
+     ],
+     "title": "Tharangini"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Yele Ilanchingamey"
+    }
+   ]
+  },
+  "Daud_(film)": {
+   "languages": {
+    "": [
+     "Mehboob Kotwal"
+    ],
+    "Hindi": [
+     "Mehboob Kotwal"
+    ]
+   },
+   "songs": []
+  },
+  "Delhi-6": {
+   "languages": {
+    "": [
+     "Prasoon Joshi"
+    ]
+   },
+   "songs": []
+  },
+  "Dil_Bechara": {
+   "languages": {
+    "": [
+     "Amitabh Bhattacharya"
+    ]
+   },
+   "songs": []
+  },
+  "Dil_Bechara_(soundtrack)": {
+   "languages": {
+    "": [
+     "Amitabh Bhattacharya"
+    ]
+   },
+   "songs": []
+  },
+  "Dil_Se..": {
+   "languages": {
+    "Hindi": [
+     "Gulzar"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Sirivennela Seetharama Sastry"
+    ]
+   },
+   "songs": []
+  },
+  "Dil_Se_Re": {
+   "languages": {
+    "": [
+     "Gulzar"
+    ]
+   },
+   "songs": []
+  },
+  "Doli_Saja_Ke_Rakhna": {
+   "languages": {
+    "": [
+     "Mehboob Kotwal"
+    ]
+   },
+   "songs": []
+  },
+  "Duet_(1994_film)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "P. K. Mishra"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Anjali Anjali"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Vennilavin Theril"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Mettuppodu Mettuppodu"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kathirikka Kathirikka"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "En Kadhale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kulicha Kuthalam"
+    }
+   ]
+  },
+  "Earth_(1998_film)": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "Ekk_Deewana_Tha_(soundtrack)": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "En_Swasa_Kaatre": {
+   "languages": {
+    "": [
+     "Vaali"
+    ]
+   },
+   "songs": []
+  },
+  "Endhiran_(soundtrack)": {
+   "languages": {
+    "Hindi": [
+     "Swanand Kirkire"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Madhan Karky",
+     "Pa. Vijay"
+    ],
+    "Telugu": [
+     "Suddala Ashok Teja",
+     "Vanamali",
+     "Bhuvanachandra"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Puthiya Manidha"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kadhal Anukkal"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Boom Boom Robot Da"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Irumbile Oru Idhaiyam"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Kilimanjaro"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Arima Arima"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "O Maramanishi"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Neelo Valapu"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Boom Boom Robo Ra"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "Inumulo O Hridhayam"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "Kilimanjaro Bhala"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Harima Harima"
+    }
+   ]
+  },
+  "Enthiran": {
+   "languages": {
+    "": [
+     "Madhan Karky"
+    ],
+    "Hindi": [
+     "Swanand Kirkire"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Madhan Karky",
+     "Pa. Vijay"
+    ],
+    "Telugu": [
+     "Suddala Ashok Teja",
+     "Vanamali",
+     "Bhuvanachandra"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Puthiya Manidha"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kadhal Anukkal"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Boom Boom Robot Da"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Irumbile Oru Idhaiyam"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Kilimanjaro"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Arima Arima"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "O Maramanishi"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Neelo Valapu"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Boom Boom Robo Ra"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "Inumulo O Hridhayam"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "Kilimanjaro Bhala"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Harima Harima"
+    }
+   ]
+  },
+  "Gandhi_Godse_-_Ek_Yudh": {
+   "languages": {
+    "": [
+     "Late Lakshmanacharya",
+     "Narsinh Mehta"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Late Lakshmanacharya"
+     ],
+     "title": "Raghupati Raghav Raja Ram"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Narsinh Mehta"
+     ],
+     "title": "Vaishnav Jan To"
+    }
+   ]
+  },
+  "Gandhi_Godse_–_Ek_Yudh": {
+   "languages": {
+    "": [
+     "Late Lakshmanacharya",
+     "Narsinh Mehta"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Late Lakshmanacharya"
+     ],
+     "title": "Raghupati Raghav Raja Ram"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Narsinh Mehta"
+     ],
+     "title": "Vaishnav Jan To"
+    }
+   ]
+  },
+  "Gandhi_Talks": {
+   "languages": {
+    "Hindi": [
+     "Sameer Samant",
+     "Kumaar",
+     "Nirmika Singh",
+     "Vishwadeep Zeest"
+    ],
+    "Malayalam": [
+     "Vinayak Sasikumar"
+    ],
+    "Marathi": [
+     "Sameer Samant"
+    ],
+    "Tamil": [
+     "Madrashe",
+     "Pa. Vijay",
+     "K. J. Ayyanar Anbugurudass"
+    ],
+    "Telugu": [
+     "Ram Babu Gosala",
+     "Rakendu Mouli",
+     "Sri Harsha Emani",
+     "Poorna Chary"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Marathi",
+     "lyricists": [
+      "Sameer Samant"
+     ],
+     "title": "Soneri Kirane"
+    },
+    {
+     "language": "Marathi",
+     "lyricists": [
+      "Sameer Samant"
+     ],
+     "title": "Hi Jawani Kacchi"
+    },
+    {
+     "language": "Marathi",
+     "lyricists": [
+      "Sameer Samant"
+     ],
+     "title": "Jara Jara Man Khulavte"
+    },
+    {
+     "language": "Marathi",
+     "lyricists": [
+      "Sameer Samant"
+     ],
+     "title": "Angai"
+    },
+    {
+     "language": "Marathi",
+     "lyricists": [
+      "Sameer Samant"
+     ],
+     "title": "Gandhi Rap"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Sameer Samant"
+     ],
+     "title": "Sunhari Kirne"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Kumaar"
+     ],
+     "title": "Inqalabi Ziddi"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Nirmika Singh"
+     ],
+     "title": "Zara Zara"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Vishwadeep Zeest"
+     ],
+     "title": "Nindiya Pari"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Sameer Samant"
+     ],
+     "title": "Gandhi Rap"
+    },
+    {
+     "language": "Malayalam",
+     "lyricists": [
+      "Vinayak Sasikumar"
+     ],
+     "title": "Kiranam"
+    },
+    {
+     "language": "Malayalam",
+     "lyricists": [
+      "Vinayak Sasikumar"
+     ],
+     "title": "Kallam Kallam"
+    },
+    {
+     "language": "Malayalam",
+     "lyricists": [
+      "Vinayak Sasikumar"
+     ],
+     "title": "Orey Nila"
+    },
+    {
+     "language": "Malayalam",
+     "lyricists": [
+      "Vinayak Sasikumar"
+     ],
+     "title": "Shubharatri Than Maalakhaye"
+    },
+    {
+     "language": "Malayalam",
+     "lyricists": [
+      "Vinayak Sasikumar"
+     ],
+     "title": "Gandhi Rap"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madrashe"
+     ],
+     "title": "Milirum Oliye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Rummy Rummy"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Yetho Yetho"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Kalangaamale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "K. J. Ayyanar Anbugurudass"
+     ],
+     "title": "Gandhi Rap"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Ram Babu Gosala"
+     ],
+     "title": "Kanthi Kiranam"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Saddha Saddha"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sri Harsha Emani"
+     ],
+     "title": "Padhe Padhe"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Poorna Chary"
+     ],
+     "title": "Nidhuromani"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Gandhi Rap"
+    }
+   ]
+  },
+  "Gangmaster_(film)": {
+   "languages": {
+    "": [
+     "Veturi"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Gentleman_(1993_film)": {
+   "languages": {
+    "": [
+     "Vaali",
+     "Rajasri"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Vaali"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "En Veetu Thotathil"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Usalampatti Penkutti"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Chikku Bukku Rayile"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Parkathey"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Ottagathai Kattiko"
+    }
+   ]
+  },
+  "Ghajini_(2008_film)": {
+   "languages": {
+    "": [
+     "Prasoon Joshi"
+    ]
+   },
+   "songs": []
+  },
+  "Guru_(2007_film)": {
+   "languages": {
+    "": [
+     "Gulzar"
+    ],
+    "Hindi": [
+     "Gulzar"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Veturi Sundararama Murthy"
+    ]
+   },
+   "songs": []
+  },
+  "Heropanti_2": {
+   "languages": {
+    "": [
+     "Mehboob Kotwal"
+    ]
+   },
+   "songs": []
+  },
+  "Humma_Humma": {
+   "languages": {
+    "Hindi": [
+     "Mehboob Kotwal"
+    ],
+    "Tamil": [
+     "Vaali",
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Antha Arabic Kadaloram (Humma Humma)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kannalanae"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Uyire Uyire (Raga Charukeshi)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kuchi Kuchi Rakamma"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Poovukkenna Poottu (Halla Gulla)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Malarodu Malaringu"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Idhu Annai Bhoomi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Antha Arabic Kadaloram (Hamma Hamma)"
+    }
+   ]
+  },
+  "I_(soundtrack)": {
+   "languages": {
+    "": [
+     "Kabilan",
+     "Madhan Karky"
+    ],
+    "Hindi": [
+     "Irshad Kamil"
+    ],
+    "Telugu": [
+     "Suddala Ashok Teja",
+     "Ramajogayya Sastry",
+     "Anantha Sreeram",
+     "Chandrabose"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Mersalaayitten"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Ennodu Nee Irundhaal"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Ladio"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Pookkalae Sattru Oyivedungal"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Aila Aila"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Ennodu Nee Irundhaal"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Mersalaayiten"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "Pareshanayya"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Ramajogayya Sastry"
+     ],
+     "title": "Nuvvunte Naa Jathagaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Ladiyo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Poolane Kunukeyamantaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Chandrabose"
+     ],
+     "title": "Ayila Ayila"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Ramajogayya Sastry"
+     ],
+     "title": "Nuvvunte Naa Jathagaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "Pareshanayya"
+    }
+   ]
+  },
+  "Indian_(1996_film)": {
+   "languages": {
+    "": [
+     "Vaali",
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "Mehboob Kotwal"
+    ],
+    "Tamil": [
+     "Vaali"
+    ],
+    "Telugu": [
+     "Bhuvanachandra"
+    ]
+   },
+   "songs": []
+  },
+  "Indira_(1995_film)": {
+   "languages": {
+    "Hindi": [
+     "P. K. Mishra"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Inji_Vellam": {
+   "languages": {
+    "": [
+     "Ilango Krishnan",
+     "Vinayak Sasikumar"
+    ],
+    "Malayalam": [
+     "Vinayak Sasikumar"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Ilango Krishnan",
+      "Vinayak Sasikumar"
+     ],
+     "title": "Aachi Aachi"
+    }
+   ]
+  },
+  "Iravin_Nizhal": {
+   "languages": {
+    "": [
+     "Madhan Karky",
+     "R. Parthiban",
+     "Kaduveli Siddhar"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Maayava Thooyava (Tamil, not in movie)"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "R. Parthiban"
+     ],
+     "title": "Kaayam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "R. Parthiban"
+     ],
+     "title": "Bejara"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kaduveli Siddhar"
+     ],
+     "title": "Paapam Seyathiru"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "R. Parthiban"
+     ],
+     "title": "Kannethire"
+    }
+   ]
+  },
+  "Iruvar": {
+   "languages": {
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": []
+  },
+  "Jaane_Tu..._Ya_Jaane_Na": {
+   "languages": {
+    "": [
+     "Abbas Tyrewala"
+    ]
+   },
+   "songs": []
+  },
+  "Jab_Tak_Hai_Jaan_(soundtrack)": {
+   "languages": {
+    "": [
+     "Gulzar",
+     "Aditya Chopra",
+     "Lady Kash and Krissy"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Challa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Saans"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Ishq Shava"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Heer"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Jiya Re"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Jab Tak Hai Jaan"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Saans"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Aditya Chopra"
+     ],
+     "title": "Jab Tak Hai Jaan"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Lady Kash and Krissy"
+     ],
+     "title": "Tonight I'm Gonna Dance{{cite web|url=https://www.youtube.com/watch?v=OyXdXs0tZwQ|title=Deleted Scene:4 &#124; Samar Learns English... Meera Learns Punjabi|publisher=YRF Music |via=YouTube|date=10 December 2012|access-date=4 January 2013}}"
+    }
+   ]
+  },
+  "Jeans_(film)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Jhootha_Hi_Sahi": {
+   "languages": {
+    "": [
+     "Abbas Tyrewala"
+    ]
+   },
+   "songs": []
+  },
+  "Jhootha_Hi_Sahi_(soundtrack)": {
+   "languages": {
+    "": [
+     "Abbas Tyrewala"
+    ]
+   },
+   "songs": []
+  },
+  "Jodhaa_Akbar": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ],
+    "Hindi": [
+     "Javed Akhtar"
+    ],
+    "Tamil": [
+     "Na. Muthukumar"
+    ],
+    "Telugu": [
+     "Rajashri Sudhakar"
+    ]
+   },
+   "songs": []
+  },
+  "Jodi_(1999_film)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Kaadhalan": {
+   "languages": {
+    "": [
+     "Vaali",
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "P. K. Mishra"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Vaali",
+     "S. Shankar",
+     "Thirikudarasappa Kavirayar"
+    ],
+    "Telugu": [
+     "Rajasri"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Ennavale Adi Ennavale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Mukkala Mukkabla"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Erani Kuradhani"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kadhalikkum Pennin"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Urvashi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu",
+      "S. Shankar"
+     ],
+     "title": "Pettai Rap"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Kollayile Thennai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kaatru Kuthirayile"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Thirikudarasappa Kavirayar"
+     ],
+     "title": "Indiraiyo Ival Sundariyo"
+    }
+   ]
+  },
+  "Kaatru_Veliyidai_(soundtrack)": {
+   "languages": {
+    "": [
+     "Madhan Karky"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Madhan Karky",
+     "Shellee"
+    ],
+    "Telugu": [
+     "Sirivennela Seetharama Sastry",
+     "Shellee"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Azhagiye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Shellee"
+     ],
+     "title": "Jugni"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Shellee"
+     ],
+     "title": "Jugni"
+    }
+   ]
+  },
+  "Kaaviya_Thalaivan_(soundtrack)": {
+   "languages": {
+    "Malayalam": [
+     "Rafeeq Ahamed"
+    ],
+    "Tamil": [
+     "Na. Muthukumar",
+     "Pa. Vijay",
+     "Arunagirinathar",
+     "Vaali"
+    ],
+    "Telugu": [
+     "Vanamali",
+     "Kandhikonda"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Na. Muthukumar"
+     ],
+     "title": "Vaanga Makka Vaanga"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Aye Mr. Minor!"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Yaarumilla"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Sandi Kuthirai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Sollividu Sollividu"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Arunagirinathar"
+     ],
+     "title": "Thiruppugazh{{ref|c|[c]}}"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Alli Arjuna{{ref|a|[a]}}"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Randi Babu Randi"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kandhikonda"
+     ],
+     "title": "Hey Hey Mister"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Aye Kanya Gurram"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kandhikonda"
+     ],
+     "title": "Chalunaya"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Arjunuda"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kandhikonda"
+     ],
+     "title": "Devagananvitha"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Vandhanam"
+    }
+   ]
+  },
+  "Kabhi_Na_Kabhi": {
+   "languages": {
+    "": [
+     "Javed Akhtar",
+     "Palani Bharathi"
+    ]
+   },
+   "songs": []
+  },
+  "Kadal_(soundtrack)": {
+   "languages": {
+    "": [
+     "Madhan Karky",
+     "Vairamuthu",
+     "Aaryan Dinesh Kanagaratnam"
+    ],
+    "Telugu": [
+     "Vanamali"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Elay Keechaan"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Adiye"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Moongil Thottam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Anbin Vaasale"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Aaryan Dinesh Kanagaratnam"
+     ],
+     "title": "Magudi Magudi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Nenjukkule"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Chithirai Nela"
+    }
+   ]
+  },
+  "Kadhal_Desam": {
+   "languages": {
+    "": [
+     "Vaali"
+    ],
+    "Telugu": [
+     "Mehboob Kotwal"
+    ]
+   },
+   "songs": []
+  },
+  "Kadhalar_Dhinam": {
+   "languages": {
+    "Hindi": [
+     "Mehboob Kotwal"
+    ],
+    "Tamil": [
+     "Vaali"
+    ],
+    "Telugu": [
+     "A. M. Ratnam",
+     "Siva Ganesh"
+    ]
+   },
+   "songs": []
+  },
+  "Kadhalikka_Neramillai_(2025_film)": {
+   "languages": {
+    "": [
+     "Vivek",
+     "Mashook Rahman",
+     "Snehan",
+     "Krithika Nelson"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Yennai Izhukkuthadi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Lavender Neramae"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Snehan"
+     ],
+     "title": "It's A Break Up Da"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Muevelo"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Krithika Nelson"
+     ],
+     "title": "Baby Chiki Chiki"
+    }
+   ]
+  },
+  "Kandukondain_Kandukondain": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Subramanya Bharathi"
+    ],
+    "Telugu": [
+     "Siva Ganesh"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Enna Solla Pogirai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kandukondain Kandukondain"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kannamoochi Yenada"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Subramanya Bharathi"
+     ],
+     "title": "Suttum Vizhi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Konjum Mainakkale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kannamoochi Yenada"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Yengae Enathu Kavithai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Smayiyai"
+    }
+   ]
+  },
+  "Kannathil_Muthamittal": {
+   "languages": {
+    "": [
+     "Vairamuthu",
+     "B. H. Abdul Hameed"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": []
+  },
+  "Karuththamma": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Kizhakku_Cheemayile": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Kochadaiiyaan_(soundtrack)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "Raqueeb Alam",
+     "Irshad Kamil",
+     "Mehboob Kotwal"
+    ],
+    "Telugu": [
+     "Chandrabose",
+     "Vanamali",
+     "Anantha Sreeram"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Raqueeb Alam"
+     ],
+     "title": "Aaya Khwaab Ka Mausam"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Dil Chaspiya"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Bol De"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Vaada Vaada – Female"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Mera Gham"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Raqueeb Alam"
+     ],
+     "title": "Thandav"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Vaada Vaada – Male"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Aye Jawaan"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Chandrabose"
+     ],
+     "title": "Choodham Aakasam Antham"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Manasaayera"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Chandrabose"
+     ],
+     "title": "Yentho Nijame"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Yedemaina Sakha"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Hridhayam"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Chandrabose"
+     ],
+     "title": "Vikramasimhudive"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Yedemaina Sakhi"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Karma Veerudu"
+    }
+   ]
+  },
+  "Komaram_Puli_(soundtrack)": {
+   "languages": {
+    "": [
+     "Chandrabose"
+    ]
+   },
+   "songs": []
+  },
+  "Lagaan": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "Lakeer_–_Forbidden_Lines": {
+   "languages": {
+    "": [
+     "Mehboob Kotwal"
+    ]
+   },
+   "songs": []
+  },
+  "Lal_Salaam_(2024_film)": {
+   "languages": {
+    "": [
+     "Vivek",
+     "Kabilan",
+     "Yugabharathi",
+     "Snehan"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Ther Thiruvizha"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Ae Pulla"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Yugabharathi"
+     ],
+     "title": "Anbalane"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Snehan"
+     ],
+     "title": "Thimiri Yezhuda"
+    }
+   ]
+  },
+  "Lekar_Hum_Deewana_Dil_(soundtrack)": {
+   "languages": {
+    "": [
+     "Amitabh Bhattacharya"
+    ]
+   },
+   "songs": []
+  },
+  "Lingaa_(soundtrack)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "Gulzar"
+    ],
+    "Telugu": [
+     "Chandrabose",
+     "Anantha Sreeram",
+     "Vanamali",
+     "Kandhikonda",
+     "Suddala Ashok Teja"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Chandrabose"
+     ],
+     "title": "Vo Rabba Rabba"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Vo Manmadhaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vanamali"
+     ],
+     "title": "Indian Ni Raa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kandhikonda"
+     ],
+     "title": "Monaa Monaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "Sathyam Shivamu"
+    }
+   ]
+  },
+  "Love_Birds_(1996_film)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "P. K. Mishra",
+     "Mehboob Kotwal"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Sirivennela Seetharama Sastry"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Come On Come On"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Milgaye Milgaye"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Na Ho Kal Jab"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "No Problem"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Samba Samba"
+    }
+   ]
+  },
+  "Love_You_Hamesha": {
+   "languages": {
+    "": [
+     "Anand Bakshi"
+    ]
+   },
+   "songs": []
+  },
+  "Maamannan": {
+   "languages": {
+    "": [
+     "Yugabharathi",
+     "Arivu"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Yugabharathi"
+     ],
+     "title": "Kodi Parakura Kaalam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Yugabharathi"
+     ],
+     "title": "Nenjame Nenjame"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Yugabharathi"
+     ],
+     "title": "Utchanthala"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Arivu"
+     ],
+     "title": "Manna Maamanna"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Yugabharathi"
+     ],
+     "title": "Veerane"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Yugabharathi"
+     ],
+     "title": "Raasa Kannu"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Yugabharathi"
+     ],
+     "title": "Jigu Jigu Rail"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Yugabharathi"
+     ],
+     "title": "Nenjame Nenjame"
+    }
+   ]
+  },
+  "Maidaan": {
+   "languages": {
+    "": [
+     "Manoj Muntashir",
+     "MC Heam",
+     "Ramajogayya Sastry",
+     "Davinder Singh",
+     "SlowCheeta"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Manoj Muntashir"
+     ],
+     "title": "Mirza"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "MC Heam",
+      "Ramajogayya Sastry"
+     ],
+     "title": "Ranga Ranga"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Manoj Muntashir"
+     ],
+     "title": "Dil Nahi Todenge"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Manoj Muntashir",
+      "Davinder Singh",
+      "SlowCheeta"
+     ],
+     "title": "Team India Hai Hum"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Manoj Muntashir"
+     ],
+     "title": "Jaane Do"
+    }
+   ]
+  },
+  "Main_Vaapas_Aaunga": {
+   "languages": {
+    "": [
+     "Irshad Kamil"
+    ]
+   },
+   "songs": []
+  },
+  "Malayankunju": {
+   "languages": {
+    "": [
+     "Vinayak Sasikumar"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Vinayak Sasikumar"
+     ],
+     "title": "Cholappenne"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vinayak Sasikumar"
+     ],
+     "title": "Mannum Niranje"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vinayak Sasikumar"
+     ],
+     "title": "Ponni Makale"
+    }
+   ]
+  },
+  "Maryan_(soundtrack)": {
+   "languages": {
+    "": [
+     "Kabilan",
+     "Kutti Revathi",
+     "Vaali",
+     "Sofia Ashraf",
+     "Blaaze",
+     "Dhanush"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Kabilan",
+      "Kutti Revathi"
+     ],
+     "title": "Nenjae Yezhu"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Innum Konjam Naeram"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Naetru Aval Irundhal"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali",
+      "Sofia Ashraf"
+     ],
+     "title": "Sonapareeya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kutti Revathi"
+     ],
+     "title": "Yenga Pona Raasaa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Blaaze"
+     ],
+     "title": "I Love My Africa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali",
+      "Dhanush"
+     ],
+     "title": "Kadal Raasa Naan"
+    }
+   ]
+  },
+  "May_Maadham": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Vennelakanti",
+     "Ghantasala Ratnakumar",
+     "Sirivennela Seetharama Sastry",
+     "Bhuvanachandra"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vennelakanti"
+     ],
+     "title": "Achampeta Mangatha"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Ghantasala Ratnakumar"
+     ],
+     "title": "Madarasu Chuttivaste"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Maanasa Veena"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Edapai Jarina"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Palakollu Mavayya"
+    }
+   ]
+  },
+  "May_Madham": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Vennelakanti",
+     "Ghantasala Ratnakumar",
+     "Sirivennela Seetharama Sastry",
+     "Bhuvanachandra"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Vennelakanti"
+     ],
+     "title": "Achampeta Mangatha"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Ghantasala Ratnakumar"
+     ],
+     "title": "Madarasu Chuttivaste"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Maanasa Veena"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Edapai Jarina"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Palakollu Mavayya"
+    }
+   ]
+  },
+  "Mersal_(film)": {
+   "languages": {
+    "": [
+     "Vivek"
+    ],
+    "Tamil": [
+     "Vivek"
+    ]
+   },
+   "songs": []
+  },
+  "Mili_(2022_film)": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "Million_Dollar_Arm_(soundtrack)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Unborn Children"
+    }
+   ]
+  },
+  "Mimi_(2021_Hindi_film)": {
+   "languages": {
+    "": [
+     "Amitabh Bhattacharya"
+    ]
+   },
+   "songs": []
+  },
+  "Minsara_Kanavu": {
+   "languages": {
+    "": [
+     "Vairamuthu",
+     "Javed Akhtar"
+    ],
+    "Hindi": [
+     "Javed Akhtar"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": []
+  },
+  "Mohenjo_Daro_(film)": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "Mom_(film)": {
+   "languages": {
+    "Hindi": [
+     "Irshad Kamil",
+     "Rianjali"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "O Sona Tere Liye"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Kooke Kawn"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil",
+      "Rianjali"
+     ],
+     "title": "Raakh Baaki"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil",
+      "Rianjali"
+     ],
+     "title": "Freaking Life"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Chal Kahin Door"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Muafi Mushkil"
+    }
+   ]
+  },
+  "Mr._Romeo": {
+   "languages": {
+    "": [
+     "Vaali",
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "Mehboob Kotwal"
+    ]
+   },
+   "songs": []
+  },
+  "Mudhalvan": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "A. M. Ratnam"
+    ]
+   },
+   "songs": []
+  },
+  "Muthu_(film)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Bhuvanachandra"
+    ]
+   },
+   "songs": []
+  },
+  "Naani": {
+   "languages": {
+    "": [
+     "Veturi Sundararama Murthy",
+     "Blaaze",
+     "Sirivennela Seetharama Sastry",
+     "Chandrabose"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Veturi Sundararama Murthy",
+      "Blaaze"
+     ],
+     "title": "Naani Vayase"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Chakkera"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Vasta Nee Venuka"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Chandrabose"
+     ],
+     "title": "Pedave Palikina"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Spiderman"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Veturi Sundararama Murthy"
+     ],
+     "title": "Markandeya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry",
+      "Blaaze"
+     ],
+     "title": "Naaku Nuvvu"
+    }
+   ]
+  },
+  "Navarasa_(TV_series)": {
+   "languages": {
+    "": [
+     "Madhan Karky",
+     "Soundararajan",
+     "Uma Devi"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Thooriga"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Soundararajan"
+     ],
+     "title": "The Bleeding Heart – Osara Parandhu Vaa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Yaadho"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Uma Devi"
+     ],
+     "title": "Kannunjal"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Alai Alayaaga"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Soundararajan"
+     ],
+     "title": "The Comrade Theme – Dhooramai Kanaa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Naanum"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Adhirudha"
+    }
+   ]
+  },
+  "New_(film)": {
+   "languages": {
+    "": [
+     "Vaali",
+     "Vairamuthu"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "New New"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "If You Wanna"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Thottal Poo Malarum"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Kalayil Dhinamum"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Sakkara Innikara"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Spiderman"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Markandeya"
+    }
+   ]
+  },
+  "Nippu_Ravva": {
+   "languages": {
+    "": [
+     "Sirivennela Seetharama Sastry",
+     "Veturi"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Time Enta"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Kamuni Patnam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Hai Shabba"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Raavayya Raavayya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Gulebakavali Kavalikato"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Veturi"
+     ],
+     "title": "Randi Kadili Randi"
+    }
+   ]
+  },
+  "OK_Jaanu": {
+   "languages": {
+    "": [
+     "Gulzar",
+     "Mehboob Kotwal",
+     "Badshah",
+     "Navneet Virk",
+     "Kaly",
+     "Hard Kaur",
+     "ADK"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "OK Jaanu"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mehboob Kotwal",
+      "Badshah"
+     ],
+     "title": "The Humma Song"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Enna Sona"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Jee Lein"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Navneet Virk",
+      "Kaly",
+      "Hard Kaur",
+      "ADK"
+     ],
+     "title": "Kaara Fankaara"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Saajan Aayo Re"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Sunn Bhavara"
+    }
+   ]
+  },
+  "O_Kadhal_Kanmani": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Aaryan Dinesh Kanagaratnam",
+     "Mani Ratnam",
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Aaryan Dinesh Kanagaratnam",
+     "Sirivennela Seetharama Sastry"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Aaryan Dinesh Kanagaratnam",
+      "Mani Ratnam"
+     ],
+     "title": "Kaara Attakkaaraa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Aye Sinamika"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Paranthu Sella Vaa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mani Ratnam"
+     ],
+     "title": "Mental Manadhil"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Naane Varugiren"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Theera Ulaa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mani Ratnam"
+     ],
+     "title": "Mental Manadhil"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Malargal Kaettaen"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Aaryan Dinesh Kanagaratnam",
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Raara Aatagaada"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Aye Amayika"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Maayedho Cheyyava"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Mental Madhilo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Yedho Adaganaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Neetho Alaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Mental Madhilo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Manase Theeyaga"
+    }
+   ]
+  },
+  "O_Kadhal_Kanmani_(soundtrack)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Aaryan Dinesh Kanagaratnam",
+     "Mani Ratnam",
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Aaryan Dinesh Kanagaratnam",
+     "Sirivennela Seetharama Sastry"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Aaryan Dinesh Kanagaratnam",
+      "Mani Ratnam"
+     ],
+     "title": "Kaara Attakkaaraa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Aye Sinamika"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Paranthu Sella Vaa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mani Ratnam"
+     ],
+     "title": "Mental Manadhil"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Naane Varugiren"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Theera Ulaa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mani Ratnam"
+     ],
+     "title": "Mental Manadhil"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Malargal Kaettaen"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Aaryan Dinesh Kanagaratnam",
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Raara Aatagaada"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Aye Amayika"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Maayedho Cheyyava"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Mental Madhilo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Yedho Adaganaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Neetho Alaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Mental Madhilo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Sirivennela Seetharama Sastry"
+     ],
+     "title": "Manase Theeyaga"
+    }
+   ]
+  },
+  "Ok_Jaanu": {
+   "languages": {
+    "": [
+     "Gulzar",
+     "Mehboob Kotwal",
+     "Badshah",
+     "Navneet Virk",
+     "Kaly",
+     "Hard Kaur",
+     "ADK"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "OK Jaanu"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mehboob Kotwal",
+      "Badshah"
+     ],
+     "title": "The Humma Song"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Enna Sona"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Jee Lein"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Navneet Virk",
+      "Kaly",
+      "Hard Kaur",
+      "ADK"
+     ],
+     "title": "Kaara Fankaara"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Saajan Aayo Re"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Sunn Bhavara"
+    }
+   ]
+  },
+  "One_2_Ka_4": {
+   "languages": {
+    "": [
+     "Mehboob Kotwal"
+    ]
+   },
+   "songs": []
+  },
+  "Padayappa": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "A. M. Ratnam"
+    ]
+   },
+   "songs": []
+  },
+  "Pathu_Thala": {
+   "languages": {
+    "Tamil": [
+     "Vivek",
+     "Kabilan",
+     "Snehan",
+     "Naattu Raja Durai"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Namma Satham"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Kabilan"
+     ],
+     "title": "Ninaivirukka"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Nee Singam Dhan"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Snehan"
+     ],
+     "title": "Raawadi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Naattu Raja Durai"
+     ],
+     "title": "Osarattum Pathu Thala"
+    }
+   ]
+  },
+  "Pavithra_(film)": {
+   "languages": {
+    "": [
+     "Vairamuthu",
+     "Palani Bharathi"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Sevvaanam Chinna Pen"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Palani Bharathi"
+     ],
+     "title": "Eechambazham"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Uyirum Neeyae"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Mottu Vitadha"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Azhagu Nilave"
+    }
+   ]
+  },
+  "Peddi": {
+   "languages": {
+    "": [
+     "Ganesh Saladi",
+     "Mittapalli Surender"
+    ],
+    "Hindi": [
+     "Raqueeb Alam"
+    ],
+    "Tamil": [
+     "Vivek",
+     "Snehan"
+    ],
+    "Telugu": [
+     "Balaji",
+     "Anantha Sreeram"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Balaji"
+     ],
+     "title": "Chikiri Chikiri"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Rai Rai Raa Raa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Hellallallo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Massa Massa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Chikiri Chikiri"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Rai Rai Raa Raa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Snehan"
+     ],
+     "title": "Hellallallo"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Massa Massa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Ganesh Saladi"
+     ],
+     "title": "Suri's Lament"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mittapalli Surender"
+     ],
+     "title": "Delhi Song"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mittapalli Surender"
+     ],
+     "title": "Peddi's Lullaby"
+    }
+   ]
+  },
+  "Peddi_(soundtrack)": {
+   "languages": {
+    "": [
+     "Ganesh Saladi",
+     "Mittapalli Surender"
+    ],
+    "Hindi": [
+     "Raqueeb Alam"
+    ],
+    "Tamil": [
+     "Vivek",
+     "Snehan"
+    ],
+    "Telugu": [
+     "Balaji",
+     "Anantha Sreeram"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Balaji"
+     ],
+     "title": "Chikiri Chikiri"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Rai Rai Raa Raa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Hellallallo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Massa Massa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Chikiri Chikiri"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Rai Rai Raa Raa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Snehan"
+     ],
+     "title": "Hellallallo"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Massa Massa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Ganesh Saladi"
+     ],
+     "title": "Suri's Lament"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mittapalli Surender"
+     ],
+     "title": "Delhi Song"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mittapalli Surender"
+     ],
+     "title": "Peddi's Lullaby"
+    }
+   ]
+  },
+  "Pippa_(film)": {
+   "languages": {
+    "": [
+     "MC Heam",
+     "Shellee",
+     "Kazi Nazrul Islam"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "MC Heam"
+     ],
+     "title": "Rampage"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Shellee"
+     ],
+     "title": "Main Parwaana"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Shellee"
+     ],
+     "title": "Jazbaat"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kazi Nazrul Islam"
+     ],
+     "title": "Karar Oi Louho Kapat"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Shellee"
+     ],
+     "title": "Mohabbatein Shukriya"
+    }
+   ]
+  },
+  "Pray_for_Me_Brother": {
+   "languages": {
+    "": [
+     "Sukhwinder Singh"
+    ]
+   },
+   "songs": []
+  },
+  "Pudhiya_Mannargal": {
+   "languages": {
+    "": [
+     "Palani Bharathi",
+     "Kalidasan"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Palani Bharathi"
+     ],
+     "title": "Eduda Antha Sooriya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Palani Bharathi"
+     ],
+     "title": "Vaanil Yeni"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Palani Bharathi"
+     ],
+     "title": "Nee Kattum Selai"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kalidasan"
+     ],
+     "title": "Onnu Rendu Moonuda"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Palani Bharathi"
+     ],
+     "title": "Vaadi Saathukodi"
+    }
+   ]
+  },
+  "Pudhiya_Mugam": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Raanjhanaa": {
+   "languages": {
+    "": [
+     "Irshad Kamil",
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Raanjhanaa_(soundtrack)": {
+   "languages": {
+    "": [
+     "Irshad Kamil",
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Raavan_(soundtrack)": {
+   "languages": {
+    "": [
+     "Gulzar"
+    ],
+    "Hindi": [
+     "Gulzar"
+    ]
+   },
+   "songs": []
+  },
+  "Raavanan_(soundtrack)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "Gulzar",
+     "Veturi"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": []
+  },
+  "Raayan": {
+   "languages": {
+    "Hindi": [
+     "Kumaar",
+     "MC Heam",
+     "Nirmika Singh"
+    ],
+    "Tamil": [
+     "Dhanush",
+     "Gana Kadhar",
+     "Arivu",
+     "Dinesh Kanagaratnam"
+    ],
+    "Telugu": [
+     "Chandrabose",
+     "Ramajogayya Sastry",
+     "Rakendu Mouli",
+     "Kalpradah"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Dhanush"
+     ],
+     "title": "Adangaatha Asuran"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Gana Kadhar"
+     ],
+     "title": "Water Packet"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Arivu"
+     ],
+     "title": "Raayan Rumble"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Dinesh Kanagaratnam"
+     ],
+     "title": "Odatha Da Odatha Da"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Dhanush"
+     ],
+     "title": "Oh Raaya"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Chandrabose"
+     ],
+     "title": "Thala Vanchi Eragade"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Ramajogayya Sastry"
+     ],
+     "title": "Peechu Mithay"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Raayan Rumble"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Urakara Urakara"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kalpradah"
+     ],
+     "title": "Oh Raaya"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Kumaar"
+     ],
+     "title": "Koi Tod Na Iska"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Kumaar"
+     ],
+     "title": "Mood Kirkira"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "MC Heam"
+     ],
+     "title": "Raayan Rumble"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "MC Heam"
+     ],
+     "title": "Sarvsresth"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Nirmika Singh"
+     ],
+     "title": "Oh Raaya"
+    }
+   ]
+  },
+  "Raayan_(soundtrack)": {
+   "languages": {
+    "Hindi": [
+     "Kumaar",
+     "MC Heam",
+     "Nirmika Singh"
+    ],
+    "Tamil": [
+     "Dhanush",
+     "Gana Kadhar",
+     "Arivu",
+     "Dinesh Kanagaratnam"
+    ],
+    "Telugu": [
+     "Chandrabose",
+     "Ramajogayya Sastry",
+     "Rakendu Mouli",
+     "Kalpradah"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Dhanush"
+     ],
+     "title": "Adangaatha Asuran"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Gana Kadhar"
+     ],
+     "title": "Water Packet"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Arivu"
+     ],
+     "title": "Raayan Rumble"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Dinesh Kanagaratnam"
+     ],
+     "title": "Odatha Da Odatha Da"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Dhanush"
+     ],
+     "title": "Oh Raaya"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Chandrabose"
+     ],
+     "title": "Thala Vanchi Eragade"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Ramajogayya Sastry"
+     ],
+     "title": "Peechu Mithay"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Raayan Rumble"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Urakara Urakara"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kalpradah"
+     ],
+     "title": "Oh Raaya"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Kumaar"
+     ],
+     "title": "Koi Tod Na Iska"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Kumaar"
+     ],
+     "title": "Mood Kirkira"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "MC Heam"
+     ],
+     "title": "Raayan Rumble"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "MC Heam"
+     ],
+     "title": "Sarvsresth"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Nirmika Singh"
+     ],
+     "title": "Oh Raaya"
+    }
+   ]
+  },
+  "Rang_De_Basanti": {
+   "languages": {
+    "": [
+     "Prasoon Joshi",
+     "Blaaze"
+    ]
+   },
+   "songs": []
+  },
+  "Rangeela_(1995_film)": {
+   "languages": {
+    "": [
+     "Mehboob Kotwal"
+    ],
+    "Hindi": [
+     "Mehboob Kotwal"
+    ],
+    "Tamil": [
+     "Palani Bharathi",
+     "Vairamuthu"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Palani Bharathi"
+     ],
+     "title": "Rangeela Rangeela"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Aiyayo Kanava"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Taniye Taniye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Hai Raama"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kadhali Nee Enna Seivai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Palani Bharathi"
+     ],
+     "title": "Kamban Shelly"
+    }
+   ]
+  },
+  "Ratchagan": {
+   "languages": {
+    "Tamil": [
+     "Vairamuthu",
+     "Vaali"
+    ],
+    "Telugu": [
+     "Bhuvanachandra"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Soniya Soniya"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Love Attack"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Chandiranai Thottathu Yaar"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Pogum Vazhiyellam"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Lucky Lucky"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Nenje Nenje"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kanava Illai Kaatra"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Mercury Pookkal"
+    }
+   ]
+  },
+  "Raunaq_(album)": {
+   "languages": {
+    "": [
+     "Kapil Sibal"
+    ]
+   },
+   "songs": []
+  },
+  "Rhythm_(2000_film)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": []
+  },
+  "Rockstar_(2011_film)": {
+   "languages": {
+    "": [
+     "Irshad Kamil"
+    ]
+   },
+   "songs": []
+  },
+  "Rockstar_(soundtrack)": {
+   "languages": {
+    "": [
+     "Irshad Kamil"
+    ]
+   },
+   "songs": []
+  },
+  "Roja_(film)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "P. K. Mishra"
+    ],
+    "Malayalam": [
+     "Mankombu Gopalakrishnan"
+    ],
+    "Marathi": [
+     "Jagadish Khebudkar"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Subramanya Bharathi"
+    ],
+    "Telugu": [
+     "Rajasri"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Chinna Chinna Asai (Version 1)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kaadhal Rojave"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Pudhu Vellai Mazhai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Rukkumani Rukkumani"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Chinna Chinna Asai (Version 2- Bit)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Subramanya Bharathi"
+     ],
+     "title": "Thamizha Thamizha"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kaadhal Rojave"
+    }
+   ]
+  },
+  "Roja_(soundtrack)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "P. K. Mishra"
+    ],
+    "Malayalam": [
+     "Mankombu Gopalakrishnan"
+    ],
+    "Marathi": [
+     "Jagadish Khebudkar"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Subramanya Bharathi"
+    ],
+    "Telugu": [
+     "Rajasri"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Chinna Chinna Asai (Version 1)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kaadhal Rojave"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Pudhu Vellai Mazhai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Rukkumani Rukkumani"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Chinna Chinna Asai (Version 2- Bit)"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Subramanya Bharathi"
+     ],
+     "title": "Thamizha Thamizha"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kaadhal Rojave"
+    }
+   ]
+  },
+  "Saathiya_(2002_film)": {
+   "languages": {
+    "": [
+     "Gulzar"
+    ]
+   },
+   "songs": []
+  },
+  "Saathiya_(film)": {
+   "languages": {
+    "": [
+     "Gulzar"
+    ]
+   },
+   "songs": []
+  },
+  "Sahasam_Swasaga_Sagipo": {
+   "languages": {
+    "Telugu": [
+     "Anantha Sreeram",
+     "Rakendu Mouli"
+    ]
+   },
+   "songs": []
+  },
+  "Sajni_(film)": {
+   "languages": {
+    "": [
+     "Kaviraj",
+     "Belluru Ramamoorthy",
+     "J.M. Prahlad",
+     "V. Manohar"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Kaviraj"
+     ],
+     "title": "Chandramukhiye"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Belluru Ramamoorthy"
+     ],
+     "title": "Lovely London"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kaviraj"
+     ],
+     "title": "Turu Tunthuru"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "J.M. Prahlad"
+     ],
+     "title": "Ondu Sulladaru"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "V. Manohar"
+     ],
+     "title": "Jaana O Jaana"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "J.M. Prahlad"
+     ],
+     "title": "Ondu Sulladaru"
+    }
+   ]
+  },
+  "Sakkarakatti": {
+   "languages": {
+    "": [
+     "Na. Muthukumar",
+     "Blaaze",
+     "Vaali",
+     "Pa. Vijay"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Na. Muthukumar",
+      "Blaaze"
+     ],
+     "title": "Taxi Taxi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Marudaani"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "I Miss You Da"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Chinnamma Chilakamma"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Na. Muthukumar"
+     ],
+     "title": "Elay"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Naan Epoudhu"
+    }
+   ]
+  },
+  "Sangamam_(1999_film)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Sanju": {
+   "languages": {
+    "": [
+     "Puneet Sharma",
+     "Shekhar Astiwa",
+     "Irshad Kamil",
+     "Abhijat Joshi",
+     "Shekhar Astitwa",
+     "Rohan Gokhale"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Puneet Sharma"
+     ],
+     "title": "Main Badhiya Tu Bhi Badhiya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Shekhar Astiwa"
+     ],
+     "title": "Kar Har Maidaan Fateh"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Ruby Ruby"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Abhijat Joshi"
+     ],
+     "title": "Baba Bola Hain Bas Ho Gaya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Shekhar Astitwa",
+      "Rohan Gokhale"
+     ],
+     "title": "Bhopu Baj Raha Hain"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Mujhe Chaand Pe Le Chalo"
+    }
+   ]
+  },
+  "Sarkar_(2018_film)": {
+   "languages": {
+    "": [
+     "Vivek"
+    ]
+   },
+   "songs": []
+  },
+  "Sarvam_Thaala_Mayam": {
+   "languages": {
+    "": [
+     "Madhan Karky",
+     "Na. Muthukumar",
+     "Arunraja Kamaraj",
+     "Thiyagaraja"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Sarvam Thaala Mayam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Na. Muthukumar"
+     ],
+     "title": "Maya Maya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Arunraja Kamaraj"
+     ],
+     "title": "Peter Beatu Yethu"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Madhan Karky"
+     ],
+     "title": "Varalaama"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Arunraja Kamaraj"
+     ],
+     "title": "Dingu Dongu"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Thiyagaraja"
+     ],
+     "title": "Maakelara Vichaaramu"
+    }
+   ]
+  },
+  "Shakalaka_Baby": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "A. M. Ratnam"
+    ]
+   },
+   "songs": []
+  },
+  "Shikara_(2020_film)": {
+   "languages": {
+    "": [
+     "Irshad Kamil",
+     "Bashir Arif",
+     "Raqueeb Alam"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Mar Jaayein Hum"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Ghar Bhara Sa Lage"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Bashir Arif"
+     ],
+     "title": "Shukrana Gul Khile"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Raqueeb Alam"
+     ],
+     "title": "Chattar Pattar"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Teri Arzoo Mein"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Ae Wadi Shehzadi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Irshad Kamil"
+     ],
+     "title": "Umr Guzri"
+    }
+   ]
+  },
+  "Sillunu_Oru_Kaadhal": {
+   "languages": {
+    "": [
+     "Vaali"
+    ],
+    "Telugu": [
+     "Veturi"
+    ]
+   },
+   "songs": []
+  },
+  "Singappenney_(song)": {
+   "languages": {
+    "": [
+     "Vivek"
+    ]
+   },
+   "songs": []
+  },
+  "Sivaji_(film)": {
+   "languages": {
+    "": [
+     "Vaali",
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "P. K. Mishra",
+     "Tanvi Shah",
+     "Blaaze",
+     "Raqeeb Alam",
+     "Iqbal Pathni"
+    ],
+    "Tamil": [
+     "Na. Muthukumar",
+     "Pa. Vijay",
+     "Blaaze",
+     "Vairamuthu",
+     "Vaali"
+    ],
+    "Telugu": [
+     "Bhuvanachandra",
+     "Kulasekhar",
+     "Suddala Ashok Teja"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Na. Muthukumar"
+     ],
+     "title": "Balleilakka"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay",
+      "Blaaze"
+     ],
+     "title": "Style"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Vaaji Vaaji"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Athiradee"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Sahana"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Na. Muthukumar",
+      "Blaaze"
+     ],
+     "title": "The Boss"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Sahara Pookal"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Balleilakka"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kulasekhar"
+     ],
+     "title": "Style"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "Vaaji Vaaji"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kulasekhar"
+     ],
+     "title": "Adharanee"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Sahana"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "The Boss"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Sahara"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Suraj Hai Chanda Hai (Balleilakka)"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Tanvi Shah",
+      "Blaaze"
+     ],
+     "title": "Style"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Wahji Wahji"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Raqeeb Alam"
+     ],
+     "title": "Aandhi Ki Tarah (Athiradee)"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Iqbal Pathni"
+     ],
+     "title": "Suhana Sama (Sahana)"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Raqeeb Alam"
+     ],
+     "title": "The Boss"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Iqbal Pathni"
+     ],
+     "title": "Suhana Sama - Version 2 (Sahara)"
+    }
+   ]
+  },
+  "Sivaji_(soundtrack)": {
+   "languages": {
+    "": [
+     "Vaali",
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "P. K. Mishra",
+     "Tanvi Shah",
+     "Blaaze",
+     "Raqeeb Alam",
+     "Iqbal Pathni"
+    ],
+    "Tamil": [
+     "Na. Muthukumar",
+     "Pa. Vijay",
+     "Blaaze",
+     "Vairamuthu",
+     "Vaali"
+    ],
+    "Telugu": [
+     "Bhuvanachandra",
+     "Kulasekhar",
+     "Suddala Ashok Teja"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Na. Muthukumar"
+     ],
+     "title": "Balleilakka"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay",
+      "Blaaze"
+     ],
+     "title": "Style"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Vaaji Vaaji"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Athiradee"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Sahana"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Na. Muthukumar",
+      "Blaaze"
+     ],
+     "title": "The Boss"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Sahara Pookal"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Balleilakka"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kulasekhar"
+     ],
+     "title": "Style"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "Vaaji Vaaji"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kulasekhar"
+     ],
+     "title": "Adharanee"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Sahana"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Suddala Ashok Teja"
+     ],
+     "title": "The Boss"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Bhuvanachandra"
+     ],
+     "title": "Sahara"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Suraj Hai Chanda Hai (Balleilakka)"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Tanvi Shah",
+      "Blaaze"
+     ],
+     "title": "Style"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Wahji Wahji"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Raqeeb Alam"
+     ],
+     "title": "Aandhi Ki Tarah (Athiradee)"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Iqbal Pathni"
+     ],
+     "title": "Suhana Sama (Sahana)"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Raqeeb Alam"
+     ],
+     "title": "The Boss"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Iqbal Pathni"
+     ],
+     "title": "Suhana Sama - Version 2 (Sahara)"
+    }
+   ]
+  },
+  "Super_Police": {
+   "languages": {
+    "": [
+     "Vairamuthu",
+     "Mehboob Kotwal"
+    ],
+    "Telugu": [
+     "Veturi",
+     "Sahiti"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Veturi"
+     ],
+     "title": "Super Police"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Veturi"
+     ],
+     "title": "Baboo Love Cheyyara"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Veturi"
+     ],
+     "title": "Telu Kuttina Thenalilo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Veturi"
+     ],
+     "title": "Pakka Gentleman Ni"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Veturi",
+      "Sahiti"
+     ],
+     "title": "Mukkambe Mukkambe"
+    }
+   ]
+  },
+  "Swades": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "Swades_(2004_film)": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "Taal_(film)": {
+   "languages": {
+    "": [
+     "Anand Bakshi"
+    ],
+    "Hindi": [
+     "Anand Bakshi"
+    ]
+   },
+   "songs": []
+  },
+  "Taj_Mahal_(1999_film)": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Tamasha_(soundtrack)": {
+   "languages": {
+    "": [
+     "Irshad Kamil"
+    ]
+   },
+   "songs": []
+  },
+  "Tehzeeb_(2003_film)": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "Tere_Ishk_Mein": {
+   "languages": {
+    "": [
+     "Irshad Kamil"
+    ],
+    "Tamil": [
+     "Mashook Rahman",
+     "Snehan",
+     "Pa. Vijay",
+     "Vivek",
+     "Dhanush"
+    ],
+    "Telugu": [
+     "Kalprada",
+     "Samrat",
+     "Dhanush"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "O Kadhale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Avalidam Sol"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Snehan"
+     ],
+     "title": "Uyiraare Uyiraare"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Kannae Kanmaniye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Yaavum Neeye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Jigar Thandhaale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Maayakkaari"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Dhanush"
+     ],
+     "title": "Chinnaware"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Jigar Thanda"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kalprada"
+     ],
+     "title": "Prema Maayalo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Vinagalava"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Naa Pranam"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Preme Ninu"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Chere Premaga"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Jigar Thanda"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Deen Thassadiya"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Dhanush"
+     ],
+     "title": "Chinnaware"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Jigar Thanda"
+    }
+   ]
+  },
+  "Tere_Ishk_Mein_(soundtrack)": {
+   "languages": {
+    "": [
+     "Irshad Kamil"
+    ],
+    "Tamil": [
+     "Mashook Rahman",
+     "Snehan",
+     "Pa. Vijay",
+     "Vivek",
+     "Dhanush"
+    ],
+    "Telugu": [
+     "Kalprada",
+     "Samrat",
+     "Dhanush"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "O Kadhale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Avalidam Sol"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Snehan"
+     ],
+     "title": "Uyiraare Uyiraare"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Kannae Kanmaniye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Yaavum Neeye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Jigar Thandhaale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vivek"
+     ],
+     "title": "Maayakkaari"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Dhanush"
+     ],
+     "title": "Chinnaware"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Jigar Thanda"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Kalprada"
+     ],
+     "title": "Prema Maayalo"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Vinagalava"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Naa Pranam"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Preme Ninu"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Chere Premaga"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Jigar Thanda"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Deen Thassadiya"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Dhanush"
+     ],
+     "title": "Chinnaware"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Samrat"
+     ],
+     "title": "Jigar Thanda"
+    }
+   ]
+  },
+  "Thakshak": {
+   "languages": {
+    "": [
+     "Mehboob Kotwal",
+     "Sukhwinder Singh"
+    ]
+   },
+   "songs": []
+  },
+  "The_Fakir_Of_Venice": {
+   "languages": {
+    "": [
+     "Sant Kabir"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Sant Kabir"
+     ],
+     "title": "Wako Naam Fakir"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sant Kabir"
+     ],
+     "title": "Fakir"
+    }
+   ]
+  },
+  "The_Fakir_of_Venice": {
+   "languages": {
+    "": [
+     "Sant Kabir"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Sant Kabir"
+     ],
+     "title": "Wako Naam Fakir"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sant Kabir"
+     ],
+     "title": "Fakir"
+    }
+   ]
+  },
+  "The_Goat_Life": {
+   "languages": {
+    "": [
+     "Rafeeq Ahamed",
+     "Prasoon Joshi",
+     "Vivek",
+     "Ramajogayya Sastry",
+     "Jayanth Kaikini"
+    ],
+    "Hindi": [
+     "Prasoon Joshi"
+    ],
+    "Kannada": [
+     "Pavan K. B"
+    ],
+    "Malayalam": [
+     "Rafeeq Ahamed"
+    ],
+    "Tamil": [
+     "Snehan",
+     "Mashook Rahman"
+    ],
+    "Telugu": [
+     "Rakendu Mouli"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Rafeeq Ahamed",
+      "Prasoon Joshi",
+      "Vivek",
+      "Ramajogayya Sastry",
+      "Jayanth Kaikini"
+     ],
+     "title": "Hope Song"
+    },
+    {
+     "language": "Malayalam",
+     "lyricists": [
+      "Rafeeq Ahamed"
+     ],
+     "title": "Omane"
+    },
+    {
+     "language": "Malayalam",
+     "lyricists": [
+      "Rafeeq Ahamed"
+     ],
+     "title": "Periyone"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Prasoon Joshi"
+     ],
+     "title": "Khatti Si Woh Imli"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Prasoon Joshi"
+     ],
+     "title": "Meherbaan O Rahman"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Snehan"
+     ],
+     "title": "Pathikatha Thee"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Mashook Rahman"
+     ],
+     "title": "Periyone"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Sarasa Raaga Kilikinchita"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "Tejame Rahmaaney"
+    },
+    {
+     "language": "Kannada",
+     "lyricists": [
+      "Pavan K. B"
+     ],
+     "title": "Mandada Tumba"
+    },
+    {
+     "language": "Kannada",
+     "lyricists": [
+      "Pavan K. B"
+     ],
+     "title": "Belake Nee Rahmaaney"
+    }
+   ]
+  },
+  "The_Legend_of_Bhagat_Singh": {
+   "languages": {
+    "": [
+     "Sameer",
+     "Bismil Azimabadi"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Sameer"
+     ],
+     "title": "Jogiya Jogiya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sameer"
+     ],
+     "title": "Mera Rang De Basanti"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sameer"
+     ],
+     "title": "Pagdi Sambhal Jatta"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sameer"
+     ],
+     "title": "Sarfaroshi Ki Tamanna"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sameer"
+     ],
+     "title": "Mahive Mahive"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sameer"
+     ],
+     "title": "Des Mere Des"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sameer"
+     ],
+     "title": "Kasam Tumko Watan"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sameer"
+     ],
+     "title": "Dil Se Niklegi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sameer"
+     ],
+     "title": "Shora So Pehchaniye"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Bismil Azimabadi"
+     ],
+     "title": "Sarfaroshi Ki Tamanna"
+    }
+   ]
+  },
+  "Thenali": {
+   "languages": {
+    "": [
+     "Kalaikumar",
+     "Arivumathi",
+     "Thamarai",
+     "Piraisoodan",
+     "Pa. Vijay",
+     "Ilayakamban"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Kalaikumar"
+     ],
+     "title": "Alangatti Mazhai"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Arivumathi"
+     ],
+     "title": "Athini Sithini"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Thamarai"
+     ],
+     "title": "Injerungo"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Piraisoodan"
+     ],
+     "title": "Porkalam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Pa. Vijay"
+     ],
+     "title": "Swasame"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Ilayakamban"
+     ],
+     "title": "Thenali"
+    }
+   ]
+  },
+  "Thiruda_Thiruda": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Thug_Life_(2025_film)": {
+   "languages": {
+    "": [
+     "Karthik Netha"
+    ],
+    "Hindi": [
+     "Mehboob Kotwal",
+     "Shuba",
+     "MC Heam",
+     "Thoughtsfornow"
+    ],
+    "Tamil": [
+     "Kamal Haasan",
+     "Siva Ananth",
+     "Karthik Netha",
+     "Paal Dabba",
+     "Thoughtsfornow"
+    ],
+    "Telugu": [
+     "Anantha Sreeram",
+     "Shuba",
+     "Rakendu Mouli",
+     "Thoughtsfornow"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Kamal Haasan"
+     ],
+     "title": "Jinguchaa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Siva Ananth"
+     ],
+     "title": "Sugar Baby"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Siva Ananth"
+     ],
+     "title": "Muththa Mazhai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Karthik Netha"
+     ],
+     "title": "Vinveli Nayaga"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Karthik Netha"
+     ],
+     "title": "Anju Vanna Poove"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Paal Dabba"
+     ],
+     "title": "O Maara"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Siva Ananth"
+     ],
+     "title": "Engeyo"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Thoughtsfornow"
+     ],
+     "title": "Let's Play"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Karthik Netha"
+     ],
+     "title": "Anju Vanna Poove"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Siva Ananth"
+     ],
+     "title": "Muththa Mazhai"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Jinguchaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Shuba",
+      "Anantha Sreeram"
+     ],
+     "title": "Sugar Baby"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Muddu Vaana"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Visvada Naayakaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Achcha Vanne Poovvaa"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Rakendu Mouli"
+     ],
+     "title": "O Maara"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Andaala Musuru"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Thoughtsfornow"
+     ],
+     "title": "Let's Play"
+    },
+    {
+     "language": "Telugu",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Achcha Vanne Poovvaa"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Jinguchaa"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Shuba",
+      "Mehboob Kotwal"
+     ],
+     "title": "Sugar Baby"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Ang Ang Morey"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Veer E Kainaat"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Chand Ke Tukdey"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "MC Heam"
+     ],
+     "title": "O Maara"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Ek Chehra"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Thoughtsfornow"
+     ],
+     "title": "Let's Play"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Chand Ke Tukdey"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Karthik Netha"
+     ],
+     "title": "The OG Thug"
+    }
+   ]
+  },
+  "Tu_Hai": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  },
+  "Udhaya_(film)": {
+   "languages": {
+    "": [
+     "Palani Bharathi",
+     "Arivumathi",
+     "Gangai Amaran",
+     "Ilayakamban",
+     "A. M. Ratnam"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Palani Bharathi"
+     ],
+     "title": "Pookum Malarai"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Arivumathi"
+     ],
+     "title": "Udhaya Udhaya"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gangai Amaran"
+     ],
+     "title": "Thiruvallikeni Rani"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Ilayakamban"
+     ],
+     "title": "Enna Enna"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Palani Bharathi",
+      "A. M. Ratnam"
+     ],
+     "title": "Anjanam"
+    }
+   ]
+  },
+  "Ufff_Yeh_Siyapaa": {
+   "languages": {
+    "": [
+     "Kumaar",
+     "Amitabh Bhattacharya"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Kumaar"
+     ],
+     "title": "Dil Parinda"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amitabh Bhattacharya"
+     ],
+     "title": "Tamancha"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Amitabh Bhattacharya"
+     ],
+     "title": "Naazuka"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kumaar"
+     ],
+     "title": "Darr Ke Aage Dance"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kumaar"
+     ],
+     "title": "Darr Ke Aage Dance - Female"
+    }
+   ]
+  },
+  "Urvasi_Urvasi": {
+   "languages": {
+    "": [
+     "Vaali",
+     "Vairamuthu"
+    ],
+    "Hindi": [
+     "P. K. Mishra"
+    ],
+    "Tamil": [
+     "Vairamuthu",
+     "Vaali",
+     "S. Shankar",
+     "Thirikudarasappa Kavirayar"
+    ],
+    "Telugu": [
+     "Rajasri"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Ennavale Adi Ennavale"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Mukkala Mukkabla"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Erani Kuradhani"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kadhalikkum Pennin"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Urvashi"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu",
+      "S. Shankar"
+     ],
+     "title": "Pettai Rap"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vaali"
+     ],
+     "title": "Kollayile Thennai"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Kaatru Kuthirayile"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Thirikudarasappa Kavirayar"
+     ],
+     "title": "Indiraiyo Ival Sundariyo"
+    }
+   ]
+  },
+  "Uyire..": {
+   "languages": {
+    "Hindi": [
+     "Gulzar"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ],
+    "Telugu": [
+     "Sirivennela Seetharama Sastry"
+    ]
+   },
+   "songs": []
+  },
+  "Uzhavan": {
+   "languages": {
+    "": [
+     "Vaali"
+    ]
+   },
+   "songs": []
+  },
+  "Vande_Mataram_(album)": {
+   "languages": {
+    "": [
+     "Mehboob Kotwal",
+     "Bankim Chandra Chatterjee",
+     "Tim Cody",
+     "Dinesh Kapoor",
+     "Vairamuthu",
+     "Gulzar",
+     "Tim Kody",
+     "Kanika Myer Bharat"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Maa Tujhe Salaam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Bankim Chandra Chatterjee"
+     ],
+     "title": "Revival"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mehboob Kotwal",
+      "Tim Cody",
+      "Dinesh Kapoor"
+     ],
+     "title": "Gurus of Peace"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Tauba Tauba"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Mehboob Kotwal"
+     ],
+     "title": "Only You"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Thai Manne Vanakkam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Gulzar"
+     ],
+     "title": "Masoom"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Tim Kody",
+      "Kanika Myer Bharat"
+     ],
+     "title": "Musafir"
+    }
+   ]
+  },
+  "Vandicholai_Chinraasu": {
+   "languages": {
+    "Tamil": [
+     "Vairamuthu",
+     "Pulamaipithan",
+     "Na. Kamarasan"
+    ],
+    "Telugu": [
+     "Vennelakanti"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Senthamizh Naatu Thamizhachiye"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Chitthirai Nilavu"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Vairamuthu"
+     ],
+     "title": "Ye Muthu Pappa"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Pulamaipithan"
+     ],
+     "title": "Edhu Sugam Sugam Adhu Veendum Veendum"
+    },
+    {
+     "language": "Tamil",
+     "lyricists": [
+      "Na. Kamarasan"
+     ],
+     "title": "Barota Barota"
+    }
+   ]
+  },
+  "Varalaru": {
+   "languages": {
+    "": [
+     "Vairamuthu"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": []
+  },
+  "Vendhu_Thanindhathu_Kaadu": {
+   "languages": {
+    "": [
+     "Neeraj Madhav"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Neeraj Madhav"
+     ],
+     "title": "Porattam"
+    }
+   ]
+  },
+  "Vinnaithaandi_Varuvaayaa_(soundtrack)": {
+   "languages": {
+    "": [
+     "Anantha Sreeram",
+     "Kaithapram Damodaran Namboothiri"
+    ],
+    "Tamil": [
+     "Thamarai"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Kundanapu Bomma"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Manasaa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Swaasye"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Ee Hrudayam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Aakaasam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Vintunnaava"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kaithapram Damodaran Namboothiri"
+     ],
+     "title": "Aaromale"
+    }
+   ]
+  },
+  "Water_(2005_film)": {
+   "languages": {
+    "": [
+     "Sukhwinder Singh",
+     "Raqeeb Alam",
+     "Narsinh Mehta"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Aayo Re Sakhi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Piya Ho"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Naina Neer Bahaye"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Raqeeb Alam"
+     ],
+     "title": "Sham Rang Bhar Do"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Narsinh Mehta"
+     ],
+     "title": "Vaishnava Janatho"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Bhangari Marori"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Aayo Re Sakhi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Piya Ho"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Naina Neer Bahaye"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Raqeeb Alam"
+     ],
+     "title": "Sham Rang Bhar Do"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Narsinh Mehta"
+     ],
+     "title": "Vaishnava Janatho"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Sukhwinder Singh"
+     ],
+     "title": "Bhangari Marori"
+    }
+   ]
+  },
+  "Ye_Maaya_Chesave": {
+   "languages": {
+    "": [
+     "Anantha Sreeram",
+     "Kaithapram Damodaran Namboothiri"
+    ],
+    "Telugu": [
+     "Anantha Sreeram"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Kundanapu Bomma"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Manasaa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Swaasye"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Ee Hrudayam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Aakaasam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Vintunnaava"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kaithapram Damodaran Namboothiri"
+     ],
+     "title": "Aaromale"
+    }
+   ]
+  },
+  "Ye_Maaya_Chesave_(soundtrack)": {
+   "languages": {
+    "": [
+     "Anantha Sreeram",
+     "Kaithapram Damodaran Namboothiri"
+    ],
+    "Tamil": [
+     "Thamarai"
+    ]
+   },
+   "songs": [
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Kundanapu Bomma"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Manasaa"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Swaasye"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Ee Hrudayam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Aakaasam"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Anantha Sreeram"
+     ],
+     "title": "Vintunnaava"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Kaithapram Damodaran Namboothiri"
+     ],
+     "title": "Aaromale"
+    }
+   ]
+  },
+  "Yoddha_(1992_film)": {
+   "languages": {
+    "": [
+     "Bichu Thirumala"
+    ],
+    "Hindi": [
+     "P. K. Mishra",
+     "Shyam Anuragi"
+    ],
+    "Tamil": [
+     "Vairamuthu"
+    ]
+   },
+   "songs": [
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra",
+      "Shyam Anuragi"
+     ],
+     "title": "Me Delhi Ka Sahjada"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra",
+      "Shyam Anuragi"
+     ],
+     "title": "Muzko Lagta Hai"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra",
+      "Shyam Anuragi"
+     ],
+     "title": "Chori Se Chupke"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Ek Do Teen Char"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Kal Raat Muzse Tu"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Kangana Kalai Mein"
+    },
+    {
+     "language": "Hindi",
+     "lyricists": [
+      "P. K. Mishra"
+     ],
+     "title": "Ye Resham Ki Saari"
+    }
+   ]
+  },
+  "Yuva": {
+   "languages": {
+    "": [
+     "Mehboob Kotwal",
+     "Blaaze"
+    ]
+   },
+   "songs": []
+  },
+  "Yuvvraaj": {
+   "languages": {
+    "": [
+     "Gulzar"
+    ]
+   },
+   "songs": []
+  },
+  "Zubeidaa": {
+   "languages": {
+    "": [
+     "Javed Akhtar"
+    ]
+   },
+   "songs": []
+  }
+ },
+ "schemaVersion": 1,
+ "source": "https://en.wikipedia.org/"
+}

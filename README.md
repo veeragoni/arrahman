@@ -118,7 +118,7 @@ Pushing to `main` rebuilds and publishes the site automatically.
 | Path | What it is | Who changes it |
 |---|---|---|
 | `data/source/` | **The data.** Every entry and its links. | You, and the weekly bot |
-| `data/cache/` | Lookups fetched from providers and Wikipedia: album covers, singers and song titles, the Wikipedia discography extract. Kept so they are not downloaded again. | Scripts only |
+| `data/cache/` | Lookups fetched from providers and Wikipedia: album covers, singers and song titles, lyricists, the Wikipedia discography extract. Kept so they are not downloaded again. | Scripts only |
 | `data/state/` | The weekly bot's bookkeeping (Spotify albums it has already handled). | Scripts only |
 | `data/reference/` | The original PDF tables the archive started from. | Nobody |
 | `dist/` | **Build output**, not in git: `discography.json` (what the site loads) and a single-file copy of the page. | `scripts/build.py` |

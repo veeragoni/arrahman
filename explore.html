@@ -36,6 +36,7 @@
     --c-album: #ecead7;
     --c-person: #f0c24a;
     --c-director: #ff6f5c;
+    --c-lyricist: #d8b4fe;
     --c-song: #4da3ff;
     --c-year: #e06ad0;
     --c-language: #2fd0a0;
@@ -107,6 +108,29 @@
   .bar a:hover { color: var(--ink); background: rgba(236, 234, 215, 0.08); }
   .bar a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .bar .marker { color: var(--accent); margin-right: 8px; }
+  .bar .crumbs { display: flex; align-items: center; gap: 12px; pointer-events: auto; }
+  .bar .crumbs a { margin: -8px -8px; padding: 8px; }
+  .bar .sep { color: var(--ink-faint); }
+  .bar #explore-home { color: var(--accent-bright); }
+  .bar .views {
+    display: inline-flex;
+    margin-left: 6px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    overflow: hidden;
+    background: rgba(22, 24, 31, 0.9);
+  }
+  .bar .views button {
+    padding: 6px 12px;
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    color: var(--ink-dim);
+  }
+  .bar .views button:hover { color: var(--ink); }
+  .bar .views button[aria-pressed="true"] { background: rgba(212, 165, 116, 0.2); color: var(--accent-bright); }
+  /* The timeline has no songs or people on it. */
+  body.timeline .legend .k-person, body.timeline .legend .k-lyricist, body.timeline .legend .k-director, body.timeline .legend .k-song, body.timeline .legend .k-language { display: none; }
 
   /* ---------- Search: centred with a headline, docks to the top once used ---------- */
   .finder {
@@ -387,17 +411,31 @@
   .chips button:hover { color: var(--ink); border-color: var(--accent); }
 
   .albums { list-style: none; display: grid; }
+  .albums li { display: flex; align-items: center; gap: 6px; margin: 0 -10px; }
   .albums button {
     display: flex;
-    width: 100%;
+    flex: 1;
+    min-width: 0;
     align-items: baseline;
     gap: 10px;
     padding: 8px 10px;
-    margin: 0 -10px;
-    width: calc(100% + 20px);
     border-radius: 8px;
     text-align: left;
   }
+  /* Streaming platform marks beside an album. */
+  .icons { display: inline-flex; flex: none; gap: 2px; padding-right: 6px; }
+  .icon-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    transition: background 0.2s ease;
+  }
+  .icon-link:hover { background: rgba(236, 234, 215, 0.12); }
+  .icon-link svg { width: 16px; height: 16px; }
+  .pill svg { width: 14px; height: 14px; margin-right: 6px; flex: none; }
   .albums button:hover { background: rgba(212, 165, 116, 0.13); }
   .albums .year { margin-left: auto; flex: none; font-family: var(--mono); font-size: 11px; color: var(--ink-faint); }
 
@@ -422,8 +460,10 @@
   }
   .legend i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
   .legend .k-album i { background: var(--c-album); }
+  .legend .k-other i { background: none; border: 1.5px solid var(--c-album); opacity: 0.7; }
   .legend .k-person i { background: var(--c-person); }
   .legend .k-director i { background: var(--c-director); }
+  .legend .k-lyricist i { background: var(--c-lyricist); }
   .legend .k-song i { background: var(--c-song); }
   .legend .k-year i { background: var(--c-year); }
   .legend .k-language i { background: var(--c-language); }
@@ -432,10 +472,13 @@
   .t-album { color: var(--c-album); }
   .t-person { color: var(--c-person); }
   .t-director { color: var(--c-director); }
+  .t-lyricist { color: var(--c-lyricist); }
+  .chips button.t-lyricist { color: var(--c-lyricist); }
+  .panel .kind.t-lyricist { color: var(--c-lyricist); }
   .t-song { color: var(--c-song); }
   .t-year { color: var(--c-year); }
   .t-language { color: var(--c-language); }
-  .node-link.t-person, .node-link.t-director { text-decoration-color: currentColor; }
+  .node-link.t-person, .node-link.t-director, .node-link.t-lyricist { text-decoration-color: currentColor; }
   .results .option .name mark { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
   .facts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
   .facts button {
@@ -506,6 +549,9 @@
   @media (max-width: 760px) {
     .bar { padding-left: 16px; padding-right: 16px; }
     .bar .long { display: none; }
+    .bar .marker { display: none; }
+    .bar .crumbs { gap: 8px; }
+    .bar .views button { padding: 6px 9px; }
     .panel {
       top: auto;
       left: 8px; right: 8px;
@@ -529,18 +575,26 @@
 </head>
 <body>
 
-<canvas id="graph" role="img" aria-label="Graph of A. R. Rahman's albums, songs, singers, directors, years and languages. Use the search field to find an album, song or person."></canvas>
+<canvas id="graph" role="img" aria-label="Graph of A. R. Rahman's albums, songs, singers, lyricists, directors, years and languages. Use the search field to find an album, song or person."></canvas>
 
 <header class="bar">
-  <a href="./" aria-label="Back to the discography"><span class="marker">●</span>← Discography</a>
-  <span class="long">A. R. Rahman / Explore</span>
+  <nav class="crumbs" aria-label="Site">
+    <a href="./" title="Back to the discography"><span class="marker">●</span>← Discography</a>
+    <span class="sep" aria-hidden="true">/</span>
+    <a href="./explore.html" id="explore-home" title="Back to the start of the graph">Explore</a>
+    <span class="views" role="group" aria-label="View">
+      <button type="button" data-view="graph" aria-pressed="true">Graph</button>
+      <button type="button" data-view="timeline" aria-pressed="false">Timeline</button>
+    </span>
+  </nav>
+  <span class="long">A. R. Rahman</span>
 </header>
 
 <div class="finder" id="finder">
   <h1>Find a <em>song</em>, a film, a voice</h1>
   <div class="field">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input type="search" id="search" placeholder="Search songs, films, singers — combine with commas" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" aria-label="Search albums, songs, singers, directors, years and languages. Separate several filters with commas." />
+    <input type="search" id="search" placeholder="Search songs, films, singers, lyricists — combine with commas" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" aria-label="Search albums, songs, singers, directors, years and languages. Separate several filters with commas." />
     <button type="button" class="clear" id="search-clear" aria-label="Clear search" hidden>&times;</button>
   </div>
   <ul class="results" id="results" role="listbox" aria-label="Search results" hidden></ul>
@@ -556,8 +610,10 @@
 </aside>
 
 <div class="legend" aria-hidden="true">
-  <span class="k-album"><i></i>Film / album</span>
+  <span class="k-album"><i></i>Film</span>
+  <span class="k-other"><i></i>Album / single</span>
   <span class="k-person"><i></i>Singer</span>
+  <span class="k-lyricist"><i></i>Lyricist</span>
   <span class="k-director"><i></i>Director</span>
   <span class="k-song"><i></i>Song</span>
   <span class="k-year"><i></i>Year</span>

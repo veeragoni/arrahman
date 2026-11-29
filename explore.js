@@ -21,6 +21,13 @@
     ['youtubeMusic', 'YouTube Music'],
     ['youtube', 'YouTube'],
   ];
+  // The same marks the archive uses for each streaming platform.
+  const PROVIDER_ICONS = {
+    spotify: `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11.4" fill="#1DB954"/><path d="M17.82 9.98c-3.13-1.86-7.58-2.03-10.58-1.12-.5.15-1.03-.13-1.18-.63s.13-1.02.63-1.18c3.45-1.05 8.45-.84 12.09 1.32.45.27.6.85.33 1.3-.27.44-.85.58-1.29.31zm-.56 3.02c-.23.38-.72.5-1.1.27-2.61-1.6-6.58-2.07-9.66-1.13-.43.13-.87-.11-1-.53-.13-.42.11-.87.53-1 3.55-1.08 7.94-.56 10.96 1.29.38.23.5.72.27 1.1zm-1.31 2.83c-.18.3-.57.39-.87.21-2.28-1.39-5.16-1.7-8.55-.93-.34.08-.68-.13-.76-.47-.08-.34.13-.68.47-.76 3.73-.85 6.92-.49 9.51 1.09.3.18.39.57.2.86z" fill="#000000"/></svg>`,
+    appleMusic: `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="5" fill="#fa2d55"/><path d="M16.8 5.1v9.8c0 1.55-1.31 2.72-3.02 2.72-1.43 0-2.48-.82-2.48-1.96 0-1.19 1.08-2.05 2.55-2.05.54 0 1.02.12 1.39.33V8.72l-5.35 1.05v6.13c0 1.55-1.31 2.72-3.02 2.72-1.43 0-2.48-.82-2.48-1.96 0-1.19 1.08-2.05 2.55-2.05.54 0 1.02.12 1.39.33V7.95l8.47-1.68z" fill="#ffffff"/></svg>`,
+    youtubeMusic: `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11.4" fill="#ff0033"/><circle cx="12" cy="12" r="8.1" fill="#ff1744"/><circle cx="12" cy="12" r="5.45" fill="none" stroke="#ffffff" stroke-width="1.4"/><path d="M10.2 8.85v6.3L15.65 12z" fill="#ffffff"/></svg>`,
+    youtube: `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5" width="21" height="14" rx="3.2" fill="#FF0000"/><path d="M10 8.65v6.7L15.8 12z" fill="#FFFFFF"/></svg>`,
+  };
   const PROVIDER_NAMES = { spotify: 'Spotify', appleMusic: 'Apple Music', youtubeMusic: 'YouTube Music', youtube: 'YouTube' };
   // A person is always on the graph once they are on this many albums;
   // everyone else appears when one of their albums is opened.
@@ -32,6 +39,10 @@
   const GRAPH_MATCHES_NARROW = 12;
   const COMBINED_RESULTS = 40;
   const EXPAND_MATCHES = 4;
+  // How many shared singers and directors a year or language view draws.
+  const HUB_PEOPLE = 36;
+  const PERSON_SONGS_SHOWN = 120;
+  const COMPOSER_ID = 'p:arrahman';
 
   // One colour per kind of thing, used for its label on the graph, in the
   // legend and in the panel. Checked for colour-blind separation on the page
@@ -41,12 +52,19 @@
     album: '236, 234, 215',
     person: '240, 194, 74',
     director: '255, 111, 92',
+    lyricist: '216, 180, 254',
     song: '77, 163, 255',
     year: '224, 106, 208',
     language: '47, 208, 160',
     link: '212, 165, 116',
   };
   const HUBS = new Set(['year', 'language']);
+
+  // The kind a node is coloured and named as: a person is a singer, a
+  // lyricist or a director.
+  function kindOf(node) {
+    return node.type === 'person' ? node.kind : node.type;
+  }
   const BODY_FONT = "'Manrope', -apple-system, BlinkMacSystemFont, system-ui, sans-serif";
   const MONO_FONT = "'JetBrains Mono', ui-monospace, monospace";
   const DISPLAY_FONT = "'Fraunces', Georgia, serif";
@@ -166,6 +184,36 @@
       || source.plays.find(play => play.direct) || source.plays[0] || null;
   }
 
+  // People who are lyricists rather than voices. Providers list some
+  // lyricists among a track's artists; for these people that is a lyrics
+  // credit. Someone who writes and sings (provider-credited on many albums
+  // they did not write for) is left as a singer who is also a lyricist.
+  const establishedLyricists = new Set();
+  const ESTABLISHED_LYRICIST_ALBUMS = 3;
+
+  function noteLyricists(data) {
+    const wrote = new Map();
+    const elsewhere = new Map();
+    const bump = (map, key) => map.set(key, (map.get(key) || 0) + 1);
+    (data.categories || []).forEach(category => (category.subsections || []).forEach(subsection => {
+      (subsection.items || []).forEach(item => {
+        const writers = new Set();
+        const voices = new Set();
+        (item.versions || [item]).forEach(version => {
+          (version.lyricists || []).forEach(name => writers.add(personKey(name)));
+          (version.artists || []).forEach(name => voices.add(personKey(name)));
+        });
+        writers.forEach(key => bump(wrote, key));
+        voices.forEach(key => { if (!writers.has(key)) bump(elsewhere, key); });
+      });
+    }));
+    wrote.forEach((count, key) => {
+      if (key && count >= ESTABLISHED_LYRICIST_ALBUMS && (elsewhere.get(key) || 0) <= count / 3 && 'p:' + key !== COMPOSER_ID) {
+        establishedLyricists.add(key);
+      }
+    });
+  }
+
   function addAlbum(item, category) {
     const versions = Array.isArray(item.versions) && item.versions.length ? item.versions : [item];
     const primary = versions.find(version => !EXTRA_TITLE_PATTERN.test(version.title || '')) || versions[0];
@@ -180,8 +228,8 @@
     if (!album) {
       album = makeNode(id, 'album', title);
       Object.assign(album, {
-        year, kind: category.id === 'films' ? 'Film' : 'Album', versions: [], songs: new Map(),
-        people: new Map(), languages: new Set(), director: '', art: '',
+        year, kind: category.id === 'films' ? 'Film' : category.id === 'new-releases' ? 'Release' : 'Album', versions: [], songs: new Map(),
+        people: new Map(), lyricists: new Map(), languages: new Set(), director: '', art: '',
       });
       albums.push(album);
     }
@@ -194,19 +242,36 @@
       album.versions.push({ label, language, title: baseTitle(version.title || ''), extra: Boolean(extra), links: version.links || {} });
       if (language && !/^(other|version)$/i.test(language)) album.languages.add(language);
       if (!album.art && version.art) album.art = version.art;
+      (version.lyricists || []).forEach(name => {
+        const key = personKey(name);
+        if (key && !album.lyricists.has(key)) album.lyricists.set(key, name);
+      });
       (version.artists || []).forEach(name => {
         const key = personKey(name);
-        if (key && !album.people.has(key)) album.people.set(key, name);
+        if (!key) return;
+        // Providers list some lyricists among a track's artists.
+        if (establishedLyricists.has(key)) { if (!album.lyricists.has(key)) album.lyricists.set(key, name); return; }
+        if (!album.people.has(key)) album.people.set(key, name);
       });
       (version.tracks || []).forEach((name, index) => {
         const key = fold(name);
-        if (!album.songs.has(key)) album.songs.set(key, { name, key, sources: [], singers: new Map() });
+        if (!album.songs.has(key)) album.songs.set(key, { name, key, sources: [], singers: new Map(), lyricists: new Map() });
+        const song = album.songs.get(key);
         ((version.trackArtists || [])[index] || []).forEach(singer => {
           const id = personKey(singer);
           if (!id) return;
-          album.songs.get(key).singers.set(id, singer);
+          if (establishedLyricists.has(id)) {
+            song.lyricists.set(id, singer);
+            if (!album.lyricists.has(id)) album.lyricists.set(id, singer);
+            return;
+          }
+          song.singers.set(id, singer);
           if (!album.people.has(id)) album.people.set(id, singer);
         });
+        // Who wrote this song: named for it, or the album's only lyricist.
+        const written = (version.trackLyricists || [])[index] || [];
+        const writers = written.length ? written : ((version.lyricists || []).length === 1 ? version.lyricists : []);
+        writers.forEach(writer => { const id = personKey(writer); if (id) song.lyricists.set(id, writer); });
         album.songs.get(key).sources.push({ label, language, plays: songPlays(name, version, index) });
       });
     });
@@ -240,6 +305,7 @@
   }
 
   function buildGraph(data) {
+    noteLyricists(data);
     (data.categories || []).forEach(category => {
       if (!ALBUM_CATEGORIES.has(category.id)) return;
       (category.subsections || []).forEach(subsection => {
@@ -249,6 +315,7 @@
 
     albums.forEach(album => {
       album.people.forEach(name => addPerson(name, 'Singer', album));
+      album.lyricists.forEach(name => addPerson(name, 'Lyricist', album));
       if (album.director) addPerson(album.director, 'Director', album);
     });
 
@@ -279,8 +346,11 @@
     languages.forEach(language => { language.size = Math.min(22, 13 + Math.sqrt(language.albums.length) * 0.7); });
 
     people.forEach(person => {
-      person.director = person.roles.has('Director') && !person.roles.has('Singer');
-      person.base = person.albums.length >= BASE_PERSON_ALBUMS;
+      person.kind = person.roles.has('Singer') ? 'person' : person.roles.has('Lyricist') ? 'lyricist' : 'director';
+      person.director = person.kind === 'director';
+      // The composer is on nearly everything, so in the full graph he would
+      // only be a knot of lines; he appears when searched for or opened.
+      person.base = person.albums.length >= BASE_PERSON_ALBUMS && person.id !== COMPOSER_ID;
       person.albums.sort((a, b) => (a.year || 9999) - (b.year || 9999));
       person.albums.forEach(album => link(person, album, 95));
       person.size = Math.min(22, 10.5 + Math.sqrt(person.albums.length) * 1.9);
@@ -299,7 +369,7 @@
         link(node, album, 78);
         song.node = node;
         album.songNodes.push(node);
-        song.singers.forEach((name, key) => {
+        new Set(Array.from(song.singers.keys()).concat(Array.from(song.lyricists.keys()))).forEach(key => {
           const person = nodesById.get('p:' + key);
           if (!person) return;
           link(node, person, 110);
@@ -389,9 +459,12 @@
     const shown = new Set();
     const around = centre => {
       shown.add(centre);
+      // Someone on hundreds of songs is drawn with their albums only; the
+      // panel lists the songs.
+      const crowded = centre.type === 'person' && centre.songs.length > PERSON_SONGS_SHOWN;
       centre.links.forEach(edge => {
         const other = neighbour(centre, edge);
-        shown.add(other);
+        if (!(crowded && other.type === 'song')) shown.add(other);
       });
     };
     if (state.combo) {
@@ -408,6 +481,30 @@
         if (node.type === 'song') shown.add(node.album);
         if (expand) around(node.type === 'song' ? node.album : node);
       });
+    }
+    // Every film or album on show is joined to its year, so a singer's or a
+    // language's albums fall into place along time.
+    const onShow = Array.from(shown).filter(node => node.type === 'album');
+    onShow.forEach(album => { if (album.yearNode) shown.add(album.yearNode); });
+    // ...and to its languages.
+    onShow.forEach(album => album.languages.forEach(language => {
+      const node = nodesById.get('l:' + slug(language));
+      if (node) shown.add(node);
+    }));
+    // A year or a language on its own is a crowd of albums; the singers and
+    // directors most of them share are drawn in too, which shows who that
+    // year or language belonged to.
+    if (state.focus && HUBS.has(state.focus.type)) {
+      const counts = new Map();
+      onShow.forEach(album => album.links.forEach(edge => {
+        const other = neighbour(album, edge);
+        if (other.type === 'person' && other.id !== COMPOSER_ID) counts.set(other, (counts.get(other) || 0) + 1);
+      }));
+      Array.from(counts.entries())
+        .filter(([person, count]) => count >= 2 || person.director)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, HUB_PEOPLE)
+        .forEach(([person]) => shown.add(person));
     }
     return shown;
   }
@@ -527,6 +624,9 @@
   const HOME_ZOOM = 0.9;
   const camera = { x: 0, y: 0, k: HOME_ZOOM };
   let cameraTarget = null;
+  // 'graph' is the constellation; 'timeline' lays the same albums out by
+  // year and language.
+  let view = 'graph';
   let viewWidth = 0, viewHeight = 0, pixelRatio = 1;
   // follow: what the camera keeps framed while the layout settles — a node
   // ({ node, k }) or everything on the graph ({ fit: maxZoom }).
@@ -586,6 +686,7 @@
   }
 
   function fitAll(maxZoom) {
+    if (view === 'timeline') { timelineFocus(); return; }
     // The whole constellation is too big to fit with readable labels;
     // "all of it" there means back to the middle at a comfortable zoom.
     if (!local) { moveCamera(0, 0, HOME_ZOOM); return; }
@@ -615,7 +716,9 @@
     if (node.type === 'year') return `300 ${node.size}px ${DISPLAY_FONT}`;
     if (node.type === 'language') return `500 ${node.size}px ${MONO_FONT}`;
     if (node.type === 'song') return `italic 400 ${node.size}px ${BODY_FONT}`;
-    return `${node.type === 'album' ? 500 : 400} ${node.size}px ${BODY_FONT}`;
+    // Films are set heavier than other albums and singles.
+    if (node.type === 'album') return `${node.kind === 'Film' ? 600 : 400} ${node.size}px ${BODY_FONT}`;
+    return `400 ${node.size}px ${BODY_FONT}`;
   }
 
   function labelText(node) {
@@ -671,7 +774,7 @@
   let lastFrame = 0;
 
   function swaying() {
-    return !reducedMotion && !document.hidden && active.length > 0;
+    return view === 'graph' && !reducedMotion && !document.hidden && active.length > 0;
   }
 
   function frame(now) {
@@ -680,7 +783,7 @@
     const elapsed = lastFrame ? Math.min(now - lastFrame, 100) : 16;
     lastFrame = now;
     if (!state.hover && !drag.node && !pointers.size) swayClock += elapsed;
-    if (alpha > 0.004) {
+    if (view === 'graph' && alpha > 0.004) {
       tick();
       moving = true;
       if (state.follow && !drag.node) {
@@ -705,26 +808,38 @@
       node.px = node.x + (still ? 0 : Math.sin(swayClock * 0.0011 + node.phase) * sway);
       node.py = node.y + (still ? 0 : Math.cos(swayClock * 0.0009 + node.phase * 1.7) * sway);
     }
-    draw();
+    if (view === 'timeline') drawTimeline(); else draw();
     if (moving || swaying()) requestDraw();
   }
 
+  // Where the graph is drawn relative to its own coordinates: nowhere in
+  // the graph view; on the timeline, moved so the open album's graph sits
+  // on that album's place on the line.
+  const layer = { x: 0, y: 0, scale: 1, skip: null };
+
   function draw() {
-    const lit = litNodes();
     ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
     ctx.clearRect(0, 0, viewWidth, viewHeight);
     ctx.translate(viewWidth / 2, viewHeight / 2);
     ctx.scale(camera.k, camera.k);
     ctx.translate(-camera.x, -camera.y);
+    layer.x = 0; layer.y = 0; layer.scale = 1; layer.skip = null;
+    drawGraphLayer();
+  }
 
+  // Lines and labels of the nodes on show, in world coordinates.
+  function drawGraphLayer() {
+    const lit = litNodes();
     const halfW = viewWidth / 2 / camera.k + 200, halfH = viewHeight / 2 / camera.k + 60;
-    const onScreen = node => Math.abs(node.px - camera.x) < halfW && Math.abs(node.py - camera.y) < halfH;
+    const onScreen = node => node.type !== layer.skip
+      && Math.abs(node.px * layer.scale + layer.x - camera.x) < halfW && Math.abs(node.py * layer.scale + layer.y - camera.y) < halfH;
 
-    ctx.lineWidth = 1 / camera.k;
+    ctx.lineWidth = 1 / camera.k / layer.scale;
     ctx.beginPath();
     for (const edge of activeEdges) {
       if (state.hover && (edge.a === state.hover || edge.b === state.hover)) continue;
       if (!onScreen(edge.a) && !onScreen(edge.b)) continue;
+      if (edge.a.type === layer.skip || edge.b.type === layer.skip) continue;
       ctx.moveTo(edge.a.px, edge.a.py);
       ctx.lineTo(edge.b.px, edge.b.py);
     }
@@ -751,8 +866,8 @@
       for (const node of active) {
         const bright = !lit || lit.has(node);
         if (bright !== pass || !onScreen(node) || !labelVisible(node, lit)) continue;
-        const color = node.type === 'person' && node.director ? COLORS.director : COLORS[node.type];
-        let opacity = node.type === 'year' && !local ? 0.6 : 0.92;
+        const color = COLORS[kindOf(node)];
+        let opacity = node.type === 'year' && !local ? 0.6 : node.type === 'album' && node.kind !== 'Film' ? 0.7 : 0.95;
         if (!bright) opacity = dimLevel();
         ctx.font = nodeFont(node);
         const current = state.filters.includes(node);
@@ -781,11 +896,13 @@
 
   function nodeAt(screenX, screenY) {
     const point = toWorld(screenX, screenY);
+    point.x = (point.x - layer.x) / layer.scale;
+    point.y = (point.y - layer.y) / layer.scale;
     const lit = litNodes();
-    const slack = 9 / camera.k;
+    const slack = 9 / camera.k / layer.scale;
     let found = null;
     for (const node of active) {
-      if (!labelVisible(node, lit)) continue;
+      if (!labelVisible(node, lit) || node.type === layer.skip) continue;
       if (Math.abs(point.x - node.px) <= node.width / 2 + slack && Math.abs(point.y - node.py) <= node.size / 2 + slack) {
         // A bright label wins over a dim one beneath it.
         if (!found || (lit && lit.has(node) && !lit.has(found))) found = node;
@@ -805,7 +922,8 @@
       drag.node = null; drag.panning = false;
       return;
     }
-    drag.node = nodeAt(event.clientX, event.clientY);
+    // The timeline is a fixed layout: dragging always moves the view.
+    drag.node = view === 'timeline' ? null : nodeAt(event.clientX, event.clientY);
     drag.panning = !drag.node;
     drag.moved = false;
     drag.startX = drag.lastX = event.clientX;
@@ -826,6 +944,7 @@
     }
     if (!pointers.size) {
       if (event.pointerType !== 'mouse') return;
+      if (view === 'timeline') { canvas.classList.toggle('pointing', Boolean(timelineTarget(event.clientX, event.clientY))); return; }
       const hover = nodeAt(event.clientX, event.clientY);
       if (hover !== state.hover) {
         state.hover = hover;
@@ -859,6 +978,7 @@
     if (wasPinch || event.type === 'pointercancel') { drag.node = null; drag.panning = false; return; }
     const node = drag.node;
     drag.node = null; drag.panning = false;
+    if (view === 'timeline') { if (!drag.moved) timelineClick(event.clientX, event.clientY); return; }
     if (drag.moved || !node) return;
     // A second click on the open song plays it.
     if (node === state.focus && node.type === 'song') {
@@ -876,6 +996,14 @@
 
   canvas.addEventListener('wheel', event => {
     event.preventDefault();
+    // On the timeline a scroll moves along the years and lanes; pinch zooms.
+    if (view === 'timeline' && !event.ctrlKey) {
+      camera.x += event.deltaX / camera.k;
+      camera.y += event.deltaY / camera.k;
+      cameraTarget = null;
+      requestDraw();
+      return;
+    }
     const amount = event.ctrlKey ? event.deltaY * 0.012 : event.deltaY * 0.0022;
     zoomBy(Math.exp(-amount), event.clientX, event.clientY);
     dock();
@@ -883,7 +1011,7 @@
 
   document.getElementById('zoom-in').addEventListener('click', () => { zoomBy(1.35, viewCentre().x, viewCentre().y); dock(); });
   document.getElementById('zoom-out').addEventListener('click', () => { zoomBy(1 / 1.35, viewCentre().x, viewCentre().y); dock(); });
-  document.getElementById('zoom-reset').addEventListener('click', () => { fitAll(); dock(); });
+  document.getElementById('zoom-reset').addEventListener('click', () => { if (view === 'timeline') timelineHome(); else fitAll(); dock(); });
 
   // Keep the whole graph framed while a change settles.
   function fitSoon(maxZoom) {
@@ -894,6 +1022,275 @@
   function dock() {
     document.body.classList.add('docked');
   }
+
+  // ---------- Timeline view ----------
+  // The same films and albums along one line of years, like a history
+  // chart: films stand above the line, other albums and singles hang below
+  // it. Search and filters light up what matches instead of rearranging.
+  const TIMELINE = { column: 230, line: 21, rows: 9, gap: 34, yearGap: 46, labelMax: 30, graphScale: 0.62 };
+  const timeline = { items: [], years: [], width: 0, built: false };
+  const cameras = { graph: null, timeline: null };
+
+  function buildTimeline() {
+    timeline.built = true;
+    let x = 0;
+    years.forEach(yearNode => {
+      const list = yearNode.albums.slice().sort((a, b) => a.label.localeCompare(b.label));
+      const above = list.filter(album => album.kind === 'Film');
+      const below = list.filter(album => album.kind !== 'Film');
+      // A busy year spreads sideways into more columns rather than upwards.
+      const columns = Math.max(1, Math.ceil(above.length / TIMELINE.rows), Math.ceil(below.length / TIMELINE.rows));
+      const place = (group, direction) => group.forEach((album, index) => {
+        timeline.items.push({
+          album,
+          x: x + Math.floor(index / TIMELINE.rows) * TIMELINE.column,
+          y: direction * (TIMELINE.gap + (index % TIMELINE.rows) * TIMELINE.line),
+          width: 0, text: '',
+        });
+      });
+      place(above, -1);
+      place(below, 1);
+      timeline.years.push({ node: yearNode, x, width: columns * TIMELINE.column, count: list.length });
+      x += columns * TIMELINE.column + TIMELINE.yearGap;
+    });
+    timeline.width = x;
+  }
+
+  function timelineHome() {
+    // Start at the first year with the line across the middle.
+    const area = freeArea();
+    Object.assign(camera, { k: 1, x: viewWidth / 2 - 40, y: viewHeight / 2 - (area.top + area.bottom) / 2 });
+    cameraTarget = null;
+    requestDraw();
+  }
+
+  // What the search and filters pick out on the timeline: the albums to keep
+  // bright, and the languages they are restricted to. null means everything.
+  function timelineLit() {
+    if (state.combo) return { albums: new Set(state.combo.albums), languages: state.combo.languages };
+    const focus = state.focus;
+    if (focus) {
+      if (focus.type === 'album') return { albums: new Set([focus]), languages: [] };
+      if (focus.type === 'song') return { albums: new Set([focus.album]), languages: [] };
+      return { albums: new Set(focus.albums), languages: focus.type === 'language' ? [focus.name] : [] };
+    }
+    if (state.matches) {
+      const set = new Set();
+      state.matches.forEach(node => albumsOf(node).forEach(album => set.add(album)));
+      return { albums: set, languages: [] };
+    }
+    return null;
+  }
+
+  // Bring the first thing the filters pick out into view.
+  function timelineFocus() {
+    const anchor = timelineAnchor();
+    if (anchor) { moveCamera(anchor.item.x + (anchor.item.width || 60) / 2, anchor.item.y, Math.max(camera.k, 1.3)); return; }
+    const lit = timelineLit();
+    if (!lit) return;
+    const first = timeline.items.filter(item => lit.albums.has(item.album)).sort((a, b) => a.x - b.x || a.y - b.y)[0];
+    if (!first) return;
+    const onScreenX = (first.x - camera.x) * camera.k + viewWidth / 2;
+    const onScreenY = (first.y - camera.y) * camera.k + viewHeight / 2;
+    const area = freeArea();
+    if (onScreenX > area.left + 30 && onScreenX < area.right - 200 && onScreenY > area.top + 30 && onScreenY < area.bottom - 30) { requestDraw(); return; }
+    moveCamera(first.x + 90, 0, camera.k);
+  }
+
+  // The album whose own graph is drawn on the timeline: the one that is
+  // open, the one an open song belongs to, or the only one the filters leave.
+  function timelineAnchor() {
+    let album = null;
+    if (state.focus && state.focus.type === 'album') album = state.focus;
+    else if (state.focus && state.focus.type === 'song') album = state.focus.album;
+    else if (state.combo && state.combo.albums.length === 1) album = state.combo.albums[0];
+    if (!album) return null;
+    const item = timeline.items.find(candidate => candidate.album === album);
+    return item ? { album, item } : null;
+  }
+
+  function drawTimeline() {
+    if (!timeline.built) buildTimeline();
+    const anchor = timelineAnchor();
+    const lit = timelineLit();
+    const selected = new Set(state.filters);
+    // The line never scrolls off: not past its ends, not off the top or bottom.
+    const reach = (TIMELINE.gap + TIMELINE.rows * TIMELINE.line);
+    const clamp = point => {
+      point.x = Math.min(Math.max(point.x, viewWidth / 2 / camera.k - 80), timeline.width - viewWidth / 2 / camera.k + 80);
+      point.y = Math.min(Math.max(point.y, -reach - 320), reach + 320);
+    };
+    clamp(camera);
+    if (cameraTarget) clamp(cameraTarget);
+
+    ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+    ctx.clearRect(0, 0, viewWidth, viewHeight);
+    const toX = x => (x - camera.x) * camera.k + viewWidth / 2;
+    const toY = y => (y - camera.y) * camera.k + viewHeight / 2;
+    const size = Math.max(7, 12.5 * camera.k);
+    const lineY = Math.round(toY(0)) + 0.5;
+
+    // The line, with a tick and a label for each year.
+    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = `rgba(${COLORS.year}, 0.55)`;
+    ctx.beginPath();
+    ctx.moveTo(Math.max(0, toX(-40)), lineY);
+    ctx.lineTo(Math.min(viewWidth, toX(timeline.width)), lineY);
+    ctx.stroke();
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'middle';
+    const yearSize = Math.max(12, Math.min(26, 22 * camera.k));
+    timeline.years.forEach(year => {
+      const x = toX(year.x);
+      if (x < -year.width * camera.k - 80 || x > viewWidth) return;
+      const chosen = selected.has(year.node);
+      // A stem from the line to the far end of the year's albums.
+      ctx.strokeStyle = `rgba(${COLORS.link}, 0.16)`;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(Math.round(x - 9 * camera.k) + 0.5, toY(-reach + TIMELINE.line / 2));
+      ctx.lineTo(Math.round(x - 9 * camera.k) + 0.5, toY(reach - TIMELINE.line / 2));
+      ctx.stroke();
+      ctx.fillStyle = `rgba(${COLORS.year}, 1)`;
+      ctx.beginPath();
+      ctx.arc(x - 9 * camera.k, lineY, chosen ? 5 : 3.5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.font = `${chosen ? 500 : 300} ${yearSize}px ${DISPLAY_FONT}`;
+      const label = year.node.label;
+      const width = ctx.measureText(label).width;
+      // The year sits on the line, on a patch of background so the line breaks around it.
+      ctx.fillStyle = 'rgb(15, 16, 20)';
+      ctx.fillRect(x - 2, lineY - yearSize / 2 - 2, width + 10, yearSize + 4);
+      ctx.fillStyle = `rgba(${COLORS.year}, ${chosen ? 1 : 0.9})`;
+      ctx.fillText(label, x + 2, lineY);
+      year.labelWidth = width / camera.k;
+    });
+
+    // Albums: films above the line, the rest below.
+    for (const item of timeline.items) {
+      const x = toX(item.x), y = toY(item.y);
+      if (x < -TIMELINE.column * camera.k || x > viewWidth || y < -10 || y > viewHeight + 10) continue;
+      if (anchor && anchor.item === item) continue; // drawn as the centre of its graph below
+      const film = item.album.kind === 'Film';
+      const bright = !lit || lit.albums.has(item.album);
+      // Under a language filter a film goes by its title in that language.
+      const title = lit && lit.languages.length && bright ? titleIn(item.album, lit.languages) : item.album.label;
+      if (item.text !== title) {
+        item.text = title;
+        item.label = title.length > TIMELINE.labelMax ? title.slice(0, TIMELINE.labelMax - 1).trimEnd() + '…' : title;
+        item.width = 0;
+      }
+      ctx.font = `${film ? 600 : 400} ${size}px ${BODY_FONT}`;
+      if (!item.width) item.width = ctx.measureText(item.label).width / camera.k;
+      if (selected.has(item.album)) {
+        ctx.fillStyle = `rgba(${COLORS.album}, 0.16)`;
+        roundRect(x - 6, y - size / 2 - 4, item.width * camera.k + 12, size + 8, 6);
+        ctx.fill();
+      }
+      ctx.fillStyle = `rgba(${COLORS.album}, ${!bright ? 0.14 : film ? 0.95 : 0.66})`;
+      ctx.fillText(item.label, x, y);
+    }
+
+    // The open album's own graph, around its place on the line: its songs,
+    // singers, lyricists and languages, as in the graph view.
+    layer.x = 0; layer.y = 0; layer.scale = 1; layer.skip = null;
+    if (anchor) {
+      if (!anchor.item.width) anchor.item.width = anchor.album.width;
+      // Drawn smaller than in the graph view, so the line stays in sight.
+      layer.scale = TIMELINE.graphScale;
+      const centreX = anchor.item.x + anchor.item.width / 2, centreY = anchor.item.y;
+      layer.x = centreX - anchor.album.px * layer.scale;
+      layer.y = centreY - anchor.album.py * layer.scale;
+      layer.skip = 'year';
+      let reachOut = 120;
+      active.forEach(node => { if (node.type !== 'year') reachOut = Math.max(reachOut, Math.hypot(node.px - anchor.album.px, node.py - anchor.album.py)); });
+      const cx = toX(centreX), cy = toY(centreY);
+      const radius = (reachOut * layer.scale + 70) * camera.k;
+      const shade = ctx.createRadialGradient(cx, cy, radius * 0.6, cx, cy, radius);
+      shade.addColorStop(0, 'rgba(15, 16, 20, 0.88)');
+      shade.addColorStop(1, 'rgba(15, 16, 20, 0)');
+      ctx.fillStyle = shade;
+      ctx.fillRect(cx - radius, cy - radius, radius * 2, radius * 2);
+      ctx.save();
+      ctx.translate(viewWidth / 2, viewHeight / 2);
+      ctx.scale(camera.k, camera.k);
+      ctx.translate(-camera.x + layer.x, -camera.y + layer.y);
+      ctx.scale(layer.scale, layer.scale);
+      drawGraphLayer();
+      ctx.restore();
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'middle';
+    }
+
+    // Which side is which, pinned at the left edge.
+    const area = freeArea();
+    ctx.font = `500 10px ${MONO_FONT}`;
+    ctx.fillStyle = `rgba(${COLORS.album}, 0.5)`;
+    const edge = (area.left || 0) + 20;
+    if (lineY - 16 > area.top + 20) ctx.fillText('↑ FILMS', edge, lineY - 16);
+    if (lineY + 16 < viewHeight - 40) ctx.fillText('↓ ALBUMS & SINGLES', edge, lineY + 16);
+  }
+
+  // What is under a point on the timeline: a year or an album.
+  function timelineTarget(screenX, screenY) {
+    if (!timeline.built) return null;
+    if (timelineAnchor()) {
+      const node = nodeAt(screenX, screenY);
+      if (node) return { node };
+    }
+    const point = toWorld(screenX, screenY);
+    if (Math.abs(point.y) < 16 / camera.k) {
+      const year = timeline.years.find(candidate => point.x >= candidate.x - 16 && point.x <= candidate.x + (candidate.labelWidth || 50) + 12);
+      return year ? { node: year.node } : null;
+    }
+    const half = TIMELINE.line / 2;
+    const item = timeline.items.find(candidate => (
+      Math.abs(point.y - candidate.y) <= half && point.x >= candidate.x - 6 && point.x <= candidate.x + Math.max(candidate.width, 40) + 6
+    ));
+    return item ? { item } : null;
+  }
+
+  function timelineClick(screenX, screenY) {
+    const target = timelineTarget(screenX, screenY);
+    if (!target) return;
+    if (target.node) {
+      // A year on the line opens that year; a node of the open album's
+      // graph narrows or opens as it does in the graph view.
+      if (target.node.type === 'year') select(target.node, { mirror: true }); else if (!state.filters.includes(target.node)) pick(target.node);
+    } else select(target.item.album, { mirror: true });
+  }
+
+  function setView(name) {
+    if (name === view) return;
+    cameras[view] = { x: camera.x, y: camera.y, k: camera.k };
+    view = name;
+    document.body.classList.toggle('timeline', view === 'timeline');
+    document.querySelectorAll('[data-view]').forEach(button => {
+      button.setAttribute('aria-pressed', button.getAttribute('data-view') === view ? 'true' : 'false');
+    });
+    cameraTarget = null;
+    state.follow = null;
+    state.hover = null;
+    if (view === 'timeline') {
+      dock();
+      if (!timeline.built) buildTimeline();
+      if (cameras.timeline) Object.assign(camera, cameras.timeline); else timelineHome();
+      timelineFocus();
+    } else if (cameras.graph) {
+      Object.assign(camera, cameras.graph);
+      if (local) fitSoon(1.5);
+    }
+    try {
+      const url = new URL(location.href);
+      if (view === 'timeline') url.searchParams.set('view', 'timeline'); else url.searchParams.delete('view');
+      history.replaceState(null, '', url);
+    } catch (error) { /* file: pages */ }
+    requestDraw();
+  }
+
+  document.querySelectorAll('[data-view]').forEach(button => {
+    button.addEventListener('click', () => setView(button.getAttribute('data-view')));
+  });
 
   // ---------- Selection and the detail panel ----------
   const panel = document.getElementById('panel');
@@ -925,16 +1322,24 @@
     });
     const list = Array.from(common || []).sort(byYear);
     const languages = filters.filter(filter => filter.type === 'language').map(filter => filter.name);
-    const singers = filters.filter(filter => filter.type === 'person' && filter.roles.has('Singer'));
+    const credited = filters.filter(filter => filter.type === 'person' && (filter.roles.has('Singer') || filter.roles.has('Lyricist')));
     const wanted = filters.filter(filter => filter.type === 'song');
     const songs = new Map();
     list.forEach(album => {
-      // Without per-song singers for an album a singer cannot narrow its songs.
+      // A singer or lyricist narrows an album's songs only where the album
+      // says who is on which song; otherwise all its songs stay.
       const singersKnown = album.songNodes.some(node => node.song.singers.size);
+      const lyricsKnown = album.songNodes.some(node => node.song.lyricists.size);
+      const onSong = (person, song) => {
+        const key = person.id.slice(2);
+        if (song.singers.has(key) || song.lyricists.has(key)) return true;
+        if (album.lyricists.has(key) && !lyricsKnown) return true;
+        return album.people.has(key) && !singersKnown;
+      };
       songs.set(album, Array.from(album.songs.values()).filter(song => (
         (!wanted.length || wanted.some(node => node.song === song))
         && (!languages.length || song.sources.some(source => languages.includes(source.language)))
-        && (!singersKnown || singers.every(person => song.singers.has(person.id.slice(2))))
+        && credited.every(person => onSong(person, song))
       )));
     });
     return { albums: list, songs, languages };
@@ -946,7 +1351,7 @@
     if (combo.albums.length <= EXPAND_MATCHES) {
       combo.albums.forEach(album => combo.songs.get(album).forEach(song => {
         shown.add(song.node);
-        if (combo.albums.length === 1) song.singers.forEach((name, key) => { const person = nodesById.get('p:' + key); if (person) shown.add(person); });
+        if (combo.albums.length === 1) song.node.links.forEach(edge => { const other = neighbour(song.node, edge); if (other.type === 'person') shown.add(other); });
       }));
     }
     return shown;
@@ -1011,7 +1416,7 @@
   }
 
   function nodeButton(node, text) {
-    return `<button type="button" class="node-link t-${node.type === 'person' && node.director ? 'director' : node.type}" data-node="${escapeHtml(node.id)}">${escapeHtml(text || node.label)}</button>`;
+    return `<button type="button" class="node-link t-${kindOf(node)}" data-node="${escapeHtml(node.id)}">${escapeHtml(text || node.label)}</button>`;
   }
 
   function playTitle(song, source, play) {
@@ -1030,16 +1435,30 @@
       + (context ? `<span class="from">${escapeHtml(context)}</span>` : '') + plays + '</li>';
   }
 
-  function albumList(list) {
+  // The platforms an album can be played on, as icon links: one per
+  // platform, from the version in the given languages when there is one.
+  function albumIcons(album, languages) {
+    const wanted = languages && languages.length ? album.versions.filter(version => languages.includes(version.language)) : [];
+    const versions = wanted.length ? wanted : album.versions;
+    const icons = PROVIDERS.map(([key, name]) => {
+      const version = versions.find(candidate => candidate.links[key]);
+      if (!version) return '';
+      const where = [name, version.label].filter(Boolean).join(', ');
+      return `<a class="icon-link" href="${escapeHtml(version.links[key])}" target="_blank" rel="noopener" title="${escapeHtml(`${album.label} on ${where}`)}" aria-label="${escapeHtml(`${album.label} on ${where}`)}">${PROVIDER_ICONS[key]}</a>`;
+    }).join('');
+    return icons ? `<span class="icons">${icons}</span>` : '';
+  }
+
+  function albumList(list, languages) {
     return '<ul class="albums">' + list.map(album => (
-      `<li><button type="button" data-node="${escapeHtml(album.id)}"><span>${escapeHtml(album.alias || album.label)}</span><span class="year">${album.year || ''}</span></button></li>`
+      `<li><button type="button" data-node="${escapeHtml(album.id)}"><span>${escapeHtml(album.alias || album.label)}</span><span class="year">${album.year || ''}</span></button>${albumIcons(album, languages)}</li>`
     )).join('') + '</ul>';
   }
 
   function listenRows(album, languages) {
     return album.versions.filter(version => !languages || !languages.length || languages.includes(version.language)).map(version => {
       const pills = PROVIDERS.filter(([key]) => version.links[key]).map(([key, name]) => (
-        `<a class="pill" href="${escapeHtml(version.links[key])}" target="_blank" rel="noopener">${name}</a>`
+        `<a class="pill" href="${escapeHtml(version.links[key])}" target="_blank" rel="noopener">${PROVIDER_ICONS[key]}${name}</a>`
       )).join('');
       const named = version.title && version.title !== album.label ? `<span class="version-title">${escapeHtml(version.title)}</span>` : '';
       return pills ? `<div class="row">${version.label ? `<span class="lang">${escapeHtml(version.label)}</span>` : ''}${named}${pills}</div>` : '';
@@ -1050,7 +1469,7 @@
   function renderCombo() {
     const combo = state.combo;
     const chips = state.filters.map(filter => (
-      `<button type="button" class="t-${filter.type === 'person' && filter.director ? 'director' : filter.type}" data-remove="${escapeHtml(filter.id)}" title="Remove this filter">${escapeHtml(filter.name || filter.label)} ×</button>`
+      `<button type="button" class="t-${kindOf(filter)}" data-remove="${escapeHtml(filter.id)}" title="Remove this filter">${escapeHtml(filter.name || filter.label)} ×</button>`
     )).join('');
     const only = combo.albums.length === 1 ? combo.albums[0] : null;
     const heading = only ? titleIn(only, combo.languages) : `${combo.albums.length} films and albums`;
@@ -1066,7 +1485,7 @@
         ? `<section><h3>Songs · ${songs.length}</h3><ul class="songs">${songs.map(song => songRow(song, '', combo.languages)).join('')}</ul></section>`
         : '<section><p class="by">No songs on this album match all of these.</p></section>';
     } else {
-      body += `<section><h3>Films &amp; albums</h3>${albumList(combo.albums)}</section>`;
+      body += `<section><h3>Films &amp; albums</h3>${albumList(combo.albums, combo.languages)}</section>`;
       if (combo.albums.length <= EXPAND_MATCHES) {
         combo.albums.forEach(album => {
           const songs = combo.songs.get(album);
@@ -1105,7 +1524,13 @@
           `<button type="button" data-node="${escapeHtml(person.id)}">${escapeHtml(person.label)}</button>`
         )).join('')}</div></section>`;
       }
-      if (!rows && !node.songs.size && !singers.length) body = '<section><p class="by">No links or song list for this one yet.</p></section>';
+      const writers = Array.from(node.lyricists.keys()).map(key => nodesById.get('p:' + key)).filter(Boolean);
+      if (writers.length) {
+        body += `<section><h3>Lyrics · ${writers.length}</h3><div class="chips">${writers.map(person => (
+          `<button type="button" class="t-lyricist" data-node="${escapeHtml(person.id)}">${escapeHtml(person.label)}</button>`
+        )).join('')}</div></section>`;
+      }
+      if (!rows && !node.songs.size && !singers.length && !writers.length) body = '<section><p class="by">No links or song list for this one yet.</p></section>';
     } else if (node.type === 'song') {
       const song = node.song;
       const album = node.album;
@@ -1115,7 +1540,7 @@
       const plays = song.sources.filter(source => source.plays.length).map(source => (
         `<div class="row">${source.label ? `<span class="lang">${escapeHtml(source.label)}</span>` : ''}`
         + source.plays.map(play => (
-          `<a class="pill ${play.direct ? 'play-pill' : 'find-pill'}" href="${escapeHtml(play.url)}" target="_blank" rel="noopener" data-provider="${play.provider}" title="${playTitle(song, source, play)}">${play.direct ? '▶ ' : 'Album on '}${PROVIDER_NAMES[play.provider]}</a>`
+          `<a class="pill ${play.direct ? 'play-pill' : 'find-pill'}" href="${escapeHtml(play.url)}" target="_blank" rel="noopener" data-provider="${play.provider}" title="${playTitle(song, source, play)}">${PROVIDER_ICONS[play.provider]}${play.direct ? '▶ ' : 'Album on '}${PROVIDER_NAMES[play.provider]}</a>`
         )).join('') + '</div>'
       )).join('');
       const searched = song.sources.some(source => source.plays.some(play => !play.direct));
@@ -1123,16 +1548,22 @@
         : '<section><p class="by">No link to play this one yet.</p></section>';
       const singers = Array.from(song.singers.keys()).map(key => nodesById.get('p:' + key)).filter(Boolean);
       body += singers.length
-        ? `<section><h3>Sung by</h3><div class="chips">${singers.map(person => (
+        ? `<section><h3>Credited on this song</h3><div class="chips">${singers.map(person => (
           `<button type="button" data-node="${escapeHtml(person.id)}">${escapeHtml(person.label)}</button>`
         )).join('')}</div></section>`
         : '<section><h3>Sung by</h3><p class="by">The singers of this song are not listed separately yet; the album page shows everyone on it.</p></section>';
+      const writers = Array.from(song.lyricists.keys()).map(key => nodesById.get('p:' + key)).filter(Boolean);
+      if (writers.length) {
+        body += `<section><h3>Lyrics by</h3><div class="chips">${writers.map(person => (
+          `<button type="button" class="t-lyricist" data-node="${escapeHtml(person.id)}">${escapeHtml(person.label)}</button>`
+        )).join('')}</div></section>`;
+      }
       const others = Array.from(album.songs.values()).filter(other => other !== song);
       if (others.length) body += `<section><h3>More from ${escapeHtml(album.label)}</h3><ul class="songs">${others.map(other => songRow(other)).join('')}</ul></section>`;
     } else if (node.type === 'person') {
       const roles = Array.from(node.roles).join(' · ');
-      titles = `<p class="kind t-${node.director ? 'director' : 'person'}">${escapeHtml(roles)}</p><h2>${escapeHtml(node.label)}</h2>`
-        + `<p class="by">${node.albums.length} ${node.albums.length === 1 ? 'album' : 'albums'} with A. R. Rahman</p>`;
+      titles = `<p class="kind t-${node.kind}">${escapeHtml(roles)}</p><h2>${escapeHtml(node.label)}</h2>`
+        + `<p class="by">${node.albums.length} ${node.albums.length === 1 ? 'album' : 'albums'}${node.id === COMPOSER_ID ? ' he is credited on as a performer or director' : ' with A. R. Rahman'}</p>`;
       body = `<section><h3>Albums</h3>${albumList(node.albums)}</section>`;
       if (node.songs.length) {
         body += `<section><h3>Songs · ${node.songs.length}</h3><ul class="songs">${node.songs.map(item => songRow(item.song, item.album.label)).join('')}</ul></section>`;
@@ -1298,7 +1729,7 @@
     let firstOption = 0;
     const addOption = (node, words, narrows, name) => {
       html += `<li class="option" role="option" id="option-${options.length}" aria-selected="false" data-index="${options.length}">`
-        + `<span class="name t-${node.type === 'person' && node.director ? 'director' : node.type}">${node.type === 'song' ? '♪ ' : ''}${markTerms(name || node.name || node.label, words)}</span>`
+        + `<span class="name t-${kindOf(node)}">${node.type === 'song' ? '♪ ' : ''}${markTerms(name || node.name || node.label, words)}</span>`
         + `<span class="meta">${escapeHtml((name && name !== node.label ? node.label + ' · ' : '') + resultMeta(node))}</span></li>`;
       options.push(node);
       optionNarrows.push(Boolean(narrows));
@@ -1408,6 +1839,25 @@
       && !/^(INPUT|BUTTON|A)$/.test((document.activeElement || document.body).tagName)) input.focus();
   });
 
+  // "Explore" in the top bar goes back to the start: nothing searched,
+  // nothing open, the whole graph and the headline.
+  document.getElementById('explore-home').addEventListener('click', event => {
+    event.preventDefault();
+    clearSelection(true);
+    input.value = '';
+    clearButton.hidden = true;
+    state.mirrored = false;
+    state.matches = null;
+    state.preview = false;
+    state.hover = null;
+    closeResults();
+    document.body.classList.remove('docked');
+    refreshActive();
+    state.follow = null;
+    if (view === 'timeline') timelineHome(); else moveCamera(0, 0, HOME_ZOOM);
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (error) { /* file: pages */ }
+  });
+
   // ---------- Analytics notice (same wording and memory as the archive) ----------
   function initAnalyticsNotice() {
     const notice = document.getElementById('analytics-notice');
@@ -1456,6 +1906,7 @@
     window.addEventListener('hashchange', selectFromHash);
     document.addEventListener('visibilitychange', () => { lastFrame = 0; requestDraw(); });
     if (!selectFromHash()) requestDraw();
+    if (new URLSearchParams(location.search).get('view') === 'timeline') setView('timeline');
     if (window.matchMedia('(pointer: fine)').matches && !location.hash) input.focus({ preventScroll: true });
   }
 

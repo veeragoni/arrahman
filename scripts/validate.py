@@ -134,6 +134,26 @@ def validate_wikipedia_snapshot() -> None:
             require(entry.get("title"), f"wikipedia section {section['id']} has an entry without a title")
 
 
+def validate_lyricists_cache() -> None:
+    path = CACHE_DIR / "lyricists.json"
+    if not path.exists():
+        return
+    by_article = json.loads(path.read_text(encoding="utf-8")).get("byArticle")
+    require(isinstance(by_article, dict), "lyricists.json must contain a byArticle object")
+    for article, credits in by_article.items():
+        languages = credits.get("languages")
+        require(
+            isinstance(languages, dict)
+            and all(isinstance(names, list) and all(isinstance(name, str) and name for name in names) for names in languages.values()),
+            f"lyricists.json {article} must list lyricist names per language",
+        )
+        for song in credits.get("songs", []):
+            require(
+                isinstance(song.get("title"), str) and isinstance(song.get("lyricists"), list),
+                f"lyricists.json {article} songs need a title and lyricists",
+            )
+
+
 def validate_credits_cache() -> None:
     if not CREDITS_CACHE.exists():
         return
@@ -321,6 +341,7 @@ def main() -> None:
     validate_link_cache()
     validate_wikipedia_snapshot()
     validate_credits_cache()
+    validate_lyricists_cache()
     source_files = sorted(SOURCE_DIR.glob("*.json"))
     require(source_files, "data/source must contain category JSON files")
     source_ids = set()

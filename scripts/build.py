@@ -13,6 +13,7 @@ import sys
 import argparse
 import base64
 from dataclasses import dataclass
+from difflib import SequenceMatcher
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 import json
@@ -733,6 +734,169 @@ def apply_directors(categories, path=WIKIPEDIA_SNAPSHOT):
                         break
 
 
+LYRICISTS_CACHE = CACHE_DIR / "lyricists.json"
+COMPOSER_SINGER_NAME = "A. R. Rahman"
+SONG_TITLE_MATCH_RATIO = 0.82
+
+
+def song_title_key(title):
+    """A song title reduced to how it sounds, so transliterations of the same
+    title compare equal: "Chinna Chinna Aasai" and "Chinna Chinna Asai"."""
+    text = re.sub(r"[(\[].*?[)\]]", " ", unicodedata.normalize("NFKD", title or "").lower())
+    text = re.sub(r"\s+-\s+.*$", "", text)  # " - Bit", " - Reprise"
+    text = re.sub(r"[^a-z0-9]+", "", text)
+    for old, new in (("ph", "f"), ("w", "v"), ("z", "s"), ("ck", "k"), ("q", "k"), ("oo", "u"), ("ou", "u"),
+                     ("ee", "i"), ("ie", "i"), ("ae", "e"), ("ai", "e"), ("ay", "e"), ("y", "i")):
+        text = text.replace(old, new)
+    text = re.sub(r"([bcdgjkpst])h", r"\1", text)
+    return re.sub(r"(.)\1+", r"\1", text)
+
+
+def song_titles_match(left, right):
+    left, right = song_title_key(left), song_title_key(right)
+    if not left or not right:
+        return 0.0
+    if left == right:
+        return 1.0
+    ratio = SequenceMatcher(None, left, right).ratio()
+    return ratio if ratio >= SONG_TITLE_MATCH_RATIO else 0.0
+
+
+def apply_lyricists(categories, path=LYRICISTS_CACHE, snapshot_path=WIKIPEDIA_SNAPSHOT):
+    """Attach who wrote the lyrics to each film's albums.
+
+    The names come from data/cache/lyricists.json (Wikipedia film and
+    soundtrack articles, see scripts/wikipedia_lyricists.py), found through
+    the article the Wikipedia discography extract gives for the film. A
+    version gets the lyricists named for its language; names given without a
+    language belong to the film's original language. Where the article says
+    who wrote a particular song, "trackLyricists" lines up with "tracks".
+    Returns how many albums were credited."""
+    if not path.exists() or not snapshot_path.exists():
+        return 0
+    # Imported here: wikipedia_discography itself imports this module.
+    import wikipedia_discography as wikipedia
+
+    by_article = json.loads(path.read_text(encoding="utf-8")).get("byArticle", {})
+    snapshot = json.loads(snapshot_path.read_text(encoding="utf-8"))
+    films = []
+    for section in snapshot.get("sections", []):
+        if section.get("kind") not in {"film", "film-upcoming", "film-versions"}:
+            continue
+        for entry in section.get("entries", []):
+            articles = [entry.get("article")] + [version.get("article") for version in entry.get("versions", [])]
+            articles = [article for article in articles if article in by_article]
+            if articles:
+                films.append((entry, list(dict.fromkeys(articles))))
+    credited = 0
+    for category in categories:
+        if category.get("id") != "films":
+            continue
+        for subsection in category.get("subsections", []):
+            for item in subsection.get("items", []):
+                versions = item.get("versions") or [item]
+                titles = [version.get("title", "") for version in versions if version.get("title")]
+                year = item.get("year")
+                languages = {}
+                songs = []
+                original = ""
+                for entry, articles in films:
+                    if year and entry.get("year") and abs(int(year) - int(entry["year"])) > 2:
+                        continue
+                    if not any(wikipedia.titles_match(name, title) for name in wikipedia.entry_names(entry) for title in titles):
+                        continue
+                    original = original or entry.get("language", "")
+                    for article in articles:
+                        for language, names in by_article[article]["languages"].items():
+                            bucket = languages.setdefault(language, [])
+                            bucket.extend(name for name in names if name not in bucket)
+                        songs.extend(by_article[article]["songs"])
+                if not languages:
+                    continue
+                original = original or versions[0].get("language", "")
+                for version in versions:
+                    language = version.get("language", "")
+                    is_original = language == original or len(versions) == 1 or language in ("", "Other")
+                    names = list(languages.get(language, []))
+                    if is_original:
+                        names.extend(name for name in languages.get("", []) if name not in names)
+                    if not names:
+                        continue
+                    version["lyricists"] = names
+                    credited += 1
+                    tracks = version.get("tracks") or []
+                    by_track = [[] for _ in tracks]
+                    for song in songs:
+                        if song["language"] != language and not (is_original and not song["language"]):
+                            continue
+                        scores = [song_titles_match(song["title"], track) for track in tracks]
+                        best = max(scores, default=0.0)
+                        for index, score in enumerate(scores):
+                            if best and score == best:
+                                by_track[index] = [name for name in song["lyricists"]]
+                    if any(by_track):
+                        version["trackLyricists"] = by_track
+    return credited
+
+
+def apply_composer_vocals(categories, path=WIKIPEDIA_SNAPSHOT):
+    """Credit A. R. Rahman as a singer on the songs he sings.
+
+    Providers name him on nearly every track because he composed it, so the
+    credits cache leaves him out of the singer lists altogether. The songs he
+    actually sings come from the "As playback singer" table of the Wikipedia
+    discography extract, matched to an album by film title, year and language
+    and to a track by song title. Returns how many table rows found a song."""
+    if not path.exists():
+        return 0
+    # Imported here: wikipedia_discography itself imports this module.
+    import wikipedia_discography as wikipedia
+
+    snapshot = json.loads(path.read_text(encoding="utf-8"))
+    songs = [
+        entry
+        for section in snapshot.get("sections", [])
+        if section.get("id") == "as-playback-singer"
+        for entry in section.get("entries", [])
+        if entry.get("title") and entry.get("work")
+    ]
+    matched = 0
+    for entry in songs:
+        found = False
+        for category in categories:
+            for subsection in category.get("subsections", []):
+                for item in subsection.get("items", []):
+                    versions = item.get("versions") or [item]
+                    year = item.get("year")
+                    if year and entry.get("year") and abs(int(year) - int(entry["year"])) > 2:
+                        continue
+                    if not any(
+                        wikipedia.titles_match(entry["work"], version.get("title", ""))
+                        for version in versions if version.get("title")
+                    ):
+                        continue
+                    # The table names one language; a dub's own title for the
+                    # song differs, so only that language's album is credited.
+                    in_language = [version for version in versions if version.get("language") == entry.get("language")]
+                    unlabelled = [version for version in versions if version.get("language") in (None, "", "Other")]
+                    for version in in_language or unlabelled:
+                        tracks = version.get("tracks") or []
+                        scores = [song_titles_match(entry["title"], track) for track in tracks]
+                        best = max(scores, default=0.0)
+                        if not best:
+                            continue
+                        singers = version.setdefault("trackArtists", [[] for _ in tracks])
+                        for index, score in enumerate(scores):
+                            if score == best and COMPOSER_SINGER_NAME not in singers[index]:
+                                singers[index] = [COMPOSER_SINGER_NAME] + list(singers[index])
+                        artists = version.setdefault("artists", [])
+                        if COMPOSER_SINGER_NAME not in artists:
+                            artists.append(COMPOSER_SINGER_NAME)
+                        found = True
+        matched += found
+    return matched
+
+
 def provider_search_query(provider, subject):
     if provider == "web":
         parts = [
@@ -1285,6 +1449,8 @@ def build_discography(
     apply_artwork(categories)
     apply_credits(categories)
     apply_directors(categories)
+    apply_composer_vocals(categories)
+    apply_lyricists(categories)
     if resolve_links:
         resolved = resolve_missing_links(
             categories,

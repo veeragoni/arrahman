@@ -361,7 +361,7 @@
   const creditsStore = [];
 
   function creditText(target) {
-    return [].concat(target.artists || [], target.tracks || []).join(' ');
+    return [].concat(target.artists || [], target.tracks || [], target.lyricists || []).join(' ');
   }
 
   // The address of one song on the album a track list came from.
@@ -381,8 +381,8 @@
   // version) and the song's own link there, so a search hit can say which
   // language a song belongs to and open it directly.
   function mergeCredits(targets) {
-    const merged = { artists: [], tracks: [], sources: {} };
-    ['artists', 'tracks'].forEach(key => {
+    const merged = { artists: [], tracks: [], lyricists: [], sources: {} };
+    ['artists', 'tracks', 'lyricists'].forEach(key => {
       const seen = new Set();
       targets.forEach(target => (target[key] || []).forEach((value, index) => {
         const id = value.toLowerCase();
@@ -1131,6 +1131,7 @@
         const matches = value => words.some(word => value.toLowerCase().indexOf(word) !== -1);
         credits.tracks.filter(matches).forEach(track => hits.push(renderTrackHit(track, credits.sources[track.toLowerCase()] || [])));
         credits.artists.slice(CREDITS_SHOWN).filter(matches).forEach(artist => hits.push(escapeHtml(artist)));
+        credits.lyricists.filter(matches).forEach(name => hits.push('Lyrics: ' + escapeHtml(name)));
       }
       box.hidden = hits.length === 0;
       const more = hits.length - MATCHES_SHOWN;

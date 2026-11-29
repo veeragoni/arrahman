@@ -1171,20 +1171,30 @@ def backfill_artwork(spotify, itunes, dry_run=False):
 # ---------------------------------------------------------------------------
 
 ARTIST_SPLIT_PATTERN = re.compile(r"\s*(?:,|&|\bfeat\.?|\bfeaturing\b|\bwith\b|/|;)\s*", re.IGNORECASE)
-# The composer is on every album, so listing him adds nothing to search.
+# The composer is on every album, so listing him among an album's performers
+# adds nothing to search. A song's own credits do keep him, under one
+# spelling, wherever the provider names him on that song.
 COMPOSER_NAME_KEYS = {"a r rahman", "ar rahman", "a r rahman", "rahman"}
+COMPOSER_DISPLAY_NAME = "A. R. Rahman"
+# Bumped when what a cached listing holds changes, so older ones are fetched again.
+CREDITS_ENTRY_SCHEMA = 2
 CREDITS_MAX_ARTISTS = 40
 CREDITS_MAX_TRACKS = 60
 
 
-def split_artist_names(text):
+def split_artist_names(text, keep_composer=False):
     """Individual names from a combined credit such as
     "A.R. Rahman, Shreya Ghoshal & Arijit Singh"."""
     names = []
     for part in ARTIST_SPLIT_PATTERN.split(text or ""):
         name = " ".join(part.split())
-        if name and normalize_search_text(name) not in COMPOSER_NAME_KEYS:
-            names.append(name)
+        if not name:
+            continue
+        if normalize_search_text(name) in COMPOSER_NAME_KEYS:
+            if keep_composer and COMPOSER_DISPLAY_NAME not in names:
+                names.append(COMPOSER_DISPLAY_NAME)
+            continue
+        names.append(name)
     return names
 
 
@@ -1218,7 +1228,7 @@ def build_credits(track_rows):
             seen_tracks.add(key)
             tracks.append(name)
             track_ids.append(str(track_id or ""))
-            track_artists.append(split_artist_names(artist_text))
+            track_artists.append(split_artist_names(artist_text, keep_composer=True))
         for artist in split_artist_names(artist_text):
             artist_key = slugify(artist)
             if not artist_key:
@@ -1232,6 +1242,7 @@ def build_credits(track_rows):
         "tracks": tracks[:CREDITS_MAX_TRACKS],
         "trackIds": track_ids[:CREDITS_MAX_TRACKS],
         "trackArtists": track_artists[:CREDITS_MAX_TRACKS],
+        "schema": CREDITS_ENTRY_SCHEMA,
     }
 
 
@@ -1290,7 +1301,7 @@ def backfill_credits(spotify, itunes, limit=0, dry_run=False, path=CREDITS_PATH)
         # before per-song details were kept is fetched again.
         def missing(url):
             cached = by_url.get(url)
-            return bool(url) and not (isinstance(cached, dict) and "trackIds" in cached and "trackArtists" in cached)
+            return bool(url) and not (isinstance(cached, dict) and cached.get("schema") == CREDITS_ENTRY_SCHEMA)
 
         if spotify and spotify.available and album_id and missing(spotify_url):
             spotify_urls_by_id[album_id] = spotify_url
@@ -1862,6 +1873,9 @@ def main():
                         help="Cache album cover URLs for linked albums into data/cache/artwork.json")
     parser.add_argument("--backfill-credits", action="store_true",
                         help="Cache performers and track names for linked albums into data/cache/credits.json")
+    parser.add_argument("--credits-only", action="store_true",
+                        help="Only cache performers and track names for linked albums that lack them, then exit. "
+                             "Works without Spotify credentials (Apple Music albums only in that case).")
     parser.add_argument("--backfill-limit", type=int, default=25,
                         help="Maximum existing entries to backfill per run; 0 for no limit")
     parser.add_argument("--relocate-forthcoming", action="store_true",
@@ -1875,6 +1889,9 @@ def main():
     args = parser.parse_args()
 
     spotify = SpotifyCatalogClient()
+    if args.credits_only:
+        backfill_credits(spotify, ItunesClient(delay=args.itunes_delay), limit=args.backfill_limit, dry_run=args.dry_run)
+        return 0
     if not spotify.available:
         print("ERROR: SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET are required.", file=sys.stderr)
         return 1

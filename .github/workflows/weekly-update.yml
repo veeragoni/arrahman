@@ -37,6 +37,11 @@ jobs:
         continue-on-error: true
         run: python3 scripts/wikipedia_discography.py
 
+      # Who wrote each film's lyrics, read from the film articles found above.
+      - name: Collect lyricists from Wikipedia
+        continue-on-error: true
+        run: python3 scripts/wikipedia_lyricists.py
+
       - name: Discover new releases and resolve Apple Music links
         run: >
           python3 scripts/discover_albums.py
