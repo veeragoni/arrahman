@@ -2999,7 +2999,13 @@
             {
               "language": "Tamil",
               "title": "2.0 (Background Score)",
-              "date": "29-06-2019"
+              "date": "29-06-2019",
+              "links": {
+                "spotify": "https://open.spotify.com/album/50CnjrIP43au3WYC8ufkur",
+                "appleMusic": "https://music.apple.com/us/album/2-0-original-sound-track/1702863121",
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lzfHXvbVLBtUVk3GZY39mUXGIPVL3gfEw",
+                "youtube": "https://www.youtube.com/watch?v=bydd_q1SIQ4"
+              }
             }
           ]
         },
