@@ -750,7 +750,13 @@
           "type": "work",
           "title": "Moonlight Sonata",
           "year": 2022,
-          "note": "Cover"
+          "note": "Cover",
+          "links": {
+            "spotify": "https://open.spotify.com/album/2xTMYiNCLuboN1Q8aag6w9",
+            "appleMusic": "https://music.apple.com/us/album/beethoven-moonlight-sonata-i-adagio-sostenuto-arr-a/1603660422",
+            "youtubeMusic": "https://music.youtube.com/watch?v=v9lNu-jgUfs&drli=1",
+            "youtube": "https://www.youtube.com/watch?v=TEUZDxiMvCU"
+          }
         },
         {
           "type": "work",
