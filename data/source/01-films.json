@@ -3333,7 +3333,13 @@
             {
               "language": "Tamil",
               "title": "Galatta Kalyanam",
-              "date": "2021"
+              "date": "2021",
+              "links": {
+                "spotify": "https://open.spotify.com/album/4gAUrEjPH7kC6Hwtnx5uhj",
+                "appleMusic": "https://music.apple.com/us/album/galatta-kalyaanam-original-motion-picture-soundtrack/1600031056",
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_l3P-n9wnUULU_lKKkDv0FDRUP3xbD_RSQ",
+                "youtube": "https://youtu.be/PRw4XPKoaDE"
+              }
             },
             {
               "language": "Hindi",
