@@ -1697,7 +1697,10 @@
               "title": "Yuvaa",
               "date": "2004",
               "links": {
-                "spotify": "https://open.spotify.com/album/6VmMe4ZYI8RFAPZd8e47U7"
+                "spotify": "https://open.spotify.com/album/6VmMe4ZYI8RFAPZd8e47U7",
+                "appleMusic": "https://music.apple.com/us/album/yuva-original-motion-picture-soundtrack/931702206",
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_npVUs8VPmDF_L02w5YaP8s3yboT4zotgs",
+                "youtube": "https://www.youtube.com/watch?v=JOAD_JiEa2c"
               }
             },
             {
