@@ -1239,7 +1239,8 @@
               "date": "07-11-1999",
               "links": {
                 "spotify": "https://open.spotify.com/album/5DcUVMWoylf2fKpVsqKWpA",
-                "appleMusic": "https://music.apple.com/in/album/taj-mahal-original-motion-picture-soundtrack/686306802"
+                "appleMusic": "https://music.apple.com/in/album/taj-mahal-original-motion-picture-soundtrack/686306802",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_tAZHqBKRY3i"
               }
             }
           ]
@@ -2769,7 +2770,8 @@
               "date": "27-11-2015",
               "links": {
                 "spotify": "https://open.spotify.com/album/2CUXo26JAWIbQx0EVMnjpA",
-                "appleMusic": "https://music.apple.com/in/album/tamasha-original-motion-picture-soundtrack/1071074537"
+                "appleMusic": "https://music.apple.com/in/album/tamasha-original-motion-picture-soundtrack/1071074537",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_ppzycyJ77pl"
               }
             }
           ]
@@ -3481,7 +3483,8 @@
               "title": "Ponniyin Selvan Part 1 (Background Score)",
               "links": {
                 "spotify": "https://open.spotify.com/album/23HAmfHXpbuaGW2PRgHUu1"
-              }
+              },
+              "date": "06-01-2024"
             }
           ]
         },
@@ -4753,7 +4756,8 @@
           ],
           "links": {
             "spotify": "https://open.spotify.com/album/2WSfhVd261luZu0mvkAM14"
-          }
+          },
+          "date": "03-01-2009"
         }
       ]
     },

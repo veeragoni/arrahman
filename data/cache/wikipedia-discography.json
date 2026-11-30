@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://en.wikipedia.org/wiki/A._R._Rahman_discography",
-  "revisionId": 1388294100,
+  "revisionId": 1388863588,
   "sections": [
     {
       "id": "original-scores/1990s",
@@ -1352,12 +1352,20 @@
       "kind": "film-upcoming",
       "entries": [
         {
+          "year": 2026,
+          "title": "Moon Walk",
+          "article": "Prabhu_Deva",
+          "director": "Manoj N. S",
+          "language": "Tamil",
+          "notes": "Releasing on 24 December 2026"
+        },
+        {
           "year": 2027,
           "title": "Inji Vellam",
           "article": "Inji_Vellam",
           "director": "Mani Ratnam",
           "language": "Tamil",
-          "notes": "Post-Production"
+          "notes": "Releasing on 29 January 2027"
         },
         {
           "year": 2028,
@@ -1365,14 +1373,6 @@
           "director": "Nitesh Tiwari",
           "language": "Hindi",
           "notes": "Filming"
-        },
-        {
-          "yearText": "TBA",
-          "title": "Moon Walk",
-          "article": "Prabhu_Deva",
-          "director": "Manoj N. S",
-          "language": "Tamil",
-          "notes": "Completed"
         },
         {
           "yearText": "TBA",
