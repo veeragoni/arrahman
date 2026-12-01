@@ -4544,7 +4544,13 @@
           "type": "work",
           "title": "Pele: Birth of a Legend",
           "year": 2016,
-          "date": "06-05-2016"
+          "date": "06-05-2016",
+          "links": {
+            "spotify": "https://open.spotify.com/album/4PETB3ci600AorYW0v06BU",
+            "appleMusic": "https://music.apple.com/in/album/pel%C3%A9-original-motion-picture-soundtrack/1120563055",
+            "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_l8vq2Faep1RJcAXDzw9EtGceQHi3cYaoE",
+            "youtube": "https://youtube.com/playlist?list=PLRW80bBvVD3VShncKKj82-UIqKlpRTnY9"
+          }
         },
         {
           "type": "work",
