@@ -734,7 +734,13 @@
             {
               "language": "Tamil",
               "title": "Kaadhal Desam",
-              "date": "23-08-1996"
+              "date": "23-08-1996",
+              "links": {
+                "spotify": "https://open.spotify.com/album/3MOXQSSemPiNO1nAG4f3MW",
+                "appleMusic": "https://music.apple.com/us/album/kadhal-desam-original-motion-picture-soundtrack/1561221918",
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_nNxjYGkwZQUOsZcvf_OjkBHp06qVdl6GA",
+                "youtube": "https://www.youtube.com/watch?v=5cV92S1Y91Q"
+              }
             },
             {
               "language": "Telugu",
