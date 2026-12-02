@@ -18,6 +18,20 @@
       "items": [
         {
           "type": "work",
+          "title": "Ravana Tandavam (From \"Ramayana\") [MALAYALAM]",
+          "note": "Malayalam · Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/37pzhEpb3eUvVhC5bgEfZ0",
+            "appleMusic": "https://music.apple.com/in/album/ravana-tandavam-from-ramayana-malayalam-single/6825086455"
+          },
+          "sources": [
+            "https://open.spotify.com/album/37pzhEpb3eUvVhC5bgEfZ0"
+          ],
+          "year": 2026,
+          "date": "20-10-2026"
+        },
+        {
+          "type": "work",
           "title": "Jai Jai Rama (From \"Ramayana\") [MALAYALAM]",
           "note": "Malayalam · Single · Auto-added via weekly Spotify discovery",
           "links": {
@@ -554,6 +568,20 @@
       "title": "Remixes, Instrumentals & Alternate Versions",
       "type": "list",
       "items": [
+        {
+          "type": "work",
+          "title": "Pachai Nirame – Chill Mix",
+          "note": "Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/0yG9cw7U66yBILasaJmFKn",
+            "appleMusic": "https://music.apple.com/in/album/pachai-nirame-chill-house-single/1768050519"
+          },
+          "sources": [
+            "https://open.spotify.com/album/0yG9cw7U66yBILasaJmFKn"
+          ],
+          "year": 2026,
+          "date": "02-10-2026"
+        },
         {
           "type": "work",
           "title": "Kailove Chedugudu - Synthwave Mix",
