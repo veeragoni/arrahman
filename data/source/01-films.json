@@ -749,7 +749,12 @@
             {
               "language": "Hindi",
               "title": "Duniya Dil Waalon ki",
-              "date": "1997"
+              "date": "1997",
+              "links": {
+                "spotify": "https://open.spotify.com/album/1fiMTKdUFK2Nmys8hgkuOL",
+                "youtubeMusic": "https://music.youtube.com/watch?v=RqT7h7yVO_M",
+                "youtube": "https://youtu.be/RqT7h7yVO_M"
+              }
             }
           ]
         },
