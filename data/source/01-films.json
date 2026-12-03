@@ -54,8 +54,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Roja (Marathi)",
+              "language": "Marathi",
+              "title": "Roja",
               "date": "1996",
               "links": {
                 "spotify": "https://open.spotify.com/album/1qvrzUMYf0axJOJ8FZRDny",
@@ -63,15 +63,6 @@
               }
             },
             {
-              "language": "Tamil",
-              "title": "Roja (Instrumental)"
-            },
-            {
-              "language": "Telugu",
-              "title": "Roja (Instrumental)"
-            },
-            {
-              "language": "Hindi",
               "title": "Roja (Instrumental)"
             }
           ]
@@ -272,11 +263,6 @@
               }
             },
             {
-              "language": "Tamil",
-              "title": "Gentleman (Instrumental)"
-            },
-            {
-              "language": "Telugu",
               "title": "Gentleman (Instrumental)"
             }
           ]
@@ -366,7 +352,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "May Madham (Instrumental)"
             }
           ]
@@ -658,6 +643,18 @@
                 "appleMusic": "https://music.apple.com/in/album/muthu-maharaja-original-motion-picture-soundtrack/1344830825",
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_pqI3KUy7ghy"
               }
+            },
+            {
+              "language": "Kannada",
+              "title": "Muthu",
+              "date": "02-03-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/7mQu2nULXVI7I39gy7OVnq",
+                "appleMusic": "https://music.apple.com/in/album/muthu-original-motion-picture-soundtrack-ep/1881535158"
+              },
+              "sources": [
+                "https://open.spotify.com/album/7mQu2nULXVI7I39gy7OVnq"
+              ]
             }
           ]
         },
@@ -1021,7 +1018,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "Uyire (Instrumental)",
               "links": {
                 "spotify": "https://open.spotify.com/album/0k86Kvn1tWnPdBucZEfRhW",
@@ -1080,8 +1076,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Sajni (Kannada)",
+              "language": "Kannada",
+              "title": "Sajni",
               "date": "2007"
             }
           ]
@@ -1131,7 +1127,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "Padaiyappa (Background Score)",
               "links": {
                 "spotify": "https://open.spotify.com/album/6o4v88RU1YBb0mjjQPt83k",
@@ -2002,8 +1997,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "God Father (Kannada)",
+              "language": "Kannada",
+              "title": "God Father",
               "date": "2012",
               "links": {
                 "spotify": "https://open.spotify.com/album/5WHTiib38X6k5SaPGUKO69",
@@ -2068,8 +2063,8 @@
           "year": 2007,
           "versions": [
             {
-              "language": "Other",
-              "title": "Provoked (English)",
+              "language": "English",
+              "title": "Provoked",
               "date": "06-04-2007"
             }
           ]
@@ -2150,8 +2145,8 @@
               "date": "2007"
             },
             {
-              "language": "Other",
-              "title": "Love (Kannada)",
+              "language": "Kannada",
+              "title": "Love",
               "date": "2007"
             }
           ]
@@ -2207,7 +2202,7 @@
               "date": "2008"
             },
             {
-              "language": "Other",
+              "language": "English",
               "title": "Slumdog Millionaire - OST",
               "date": "25-12-2008",
               "links": {
@@ -2396,7 +2391,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "Enthiran (Background Score)",
               "date": "28-11-2018",
               "links": {
@@ -2920,8 +2914,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Sachin - A Billion Dreams (Marathi)",
+              "language": "Marathi",
+              "title": "Sachin - A Billion Dreams",
               "date": "2017",
               "links": {
                 "spotify": "https://open.spotify.com/album/6ppvLftZIWFQMlVTT6zpHA",
@@ -3033,7 +3027,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "2.0 (Background Score)",
               "date": "29-06-2019",
               "links": {
@@ -3059,8 +3052,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Viceroy's House English OST",
+              "language": "English",
+              "title": "Viceroy's House",
               "date": "2017"
             }
           ]
@@ -3180,8 +3173,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Bigil (Kannada)",
+              "language": "Kannada",
+              "title": "Bigil",
               "date": "2019",
               "links": {
                 "spotify": "https://open.spotify.com/album/2G7JyChJHrZYCBb0jL2N5t",
@@ -3271,7 +3264,6 @@
           "year": 2020,
           "versions": [
             {
-              "language": "Hindi",
               "title": "Shikara (Background Score)",
               "date": "07-02-2020",
               "links": {
@@ -3315,7 +3307,6 @@
               }
             },
             {
-              "language": "Hindi",
               "title": "99 Songs (Background Score)",
               "date": "23-12-2022",
               "links": {
@@ -3395,7 +3386,7 @@
           "note": "Listed as released on Wikipedia",
           "versions": [
             {
-              "language": "Other",
+              "language": "English",
               "title": "No Land's Man",
               "sources": [
                 "https://en.wikipedia.org/wiki/No_Land%27s_Man"
@@ -3439,8 +3430,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Cobra (Kannada)",
+              "language": "Kannada",
+              "title": "Cobra",
               "date": "2022",
               "links": {
                 "spotify": "https://open.spotify.com/album/1qSwn3PO718zhJ7UhYBO0K",
@@ -3494,8 +3485,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Ponniyin Selvan Part 1 (Kannada)",
+              "language": "Kannada",
+              "title": "Ponniyin Selvan Part 1",
               "date": "2022",
               "links": {
                 "spotify": "https://open.spotify.com/album/49suOMXRb3AJIseI97Qu1J",
@@ -3504,7 +3495,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "Ponniyin Selvan Part 1 (Background Score)",
               "links": {
                 "spotify": "https://open.spotify.com/album/23HAmfHXpbuaGW2PRgHUu1"
@@ -3538,7 +3528,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "Vendhu Thanindhathu Kaadu (Background Score)",
               "date": "12-02-2023",
               "links": {
@@ -3657,8 +3646,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Ponniyin Selvan Part 2 (Kannada)",
+              "language": "Kannada",
+              "title": "Ponniyin Selvan Part 2",
               "date": "2023",
               "links": {
                 "spotify": "https://open.spotify.com/album/49suOMXRb3AJIseI97Qu1J",
@@ -3785,7 +3774,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "Ayalaan (Background Score)"
             }
           ]
@@ -3854,12 +3842,16 @@
               "title": "Aadujeevitham-The Goat Life",
               "date": "14-03-2024",
               "links": {
-                "youtubeMusic": "https://music.youtube.com/browse/MPREb_6leUs5T7vLo"
-              }
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_6leUs5T7vLo",
+                "spotify": "https://open.spotify.com/playlist/2uSDHkWZoP59mtmcgrwoXk"
+              },
+              "linkOverrides": [
+                "spotify"
+              ]
             },
             {
-              "language": "Other",
-              "title": "Aadujeevitham-The Goat Life (Kannada)",
+              "language": "Kannada",
+              "title": "Aadujeevitham-The Goat Life",
               "date": "18-03-2024",
               "links": {
                 "spotify": "https://open.spotify.com/album/4xh8b46TsysD9SK9QtD29k",
@@ -3868,7 +3860,6 @@
               }
             },
             {
-              "language": "Malayalam",
               "title": "Aadujeevitham-The Goat Life (Background Score)",
               "date": "12-04-2024",
               "links": {
@@ -3973,8 +3964,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Kaathavaraayan (Kannada)",
+              "language": "Kannada",
+              "title": "Kaathavaraayan",
               "date": "27-08-2024",
               "links": {
                 "spotify": "https://open.spotify.com/album/48IEuVs0O4o365vyd2q1vz",
@@ -4044,7 +4035,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "Kadhalikka Neramillai (Background Score)",
               "date": "19-06-2025",
               "links": {
@@ -4179,21 +4169,6 @@
           "versions": [
             {
               "language": "Hindi",
-              "title": "Ramayana (Introduction)",
-              "date": "04-07-2025",
-              "links": {
-                "spotify": "https://open.spotify.com/album/2WyIux6Vy5Skz7xC68rzSQ",
-                "appleMusic": "https://music.apple.com/in/album/ramayana-the-introduction-theme-single/1824259377"
-              }
-            }
-          ]
-        },
-        {
-          "type": "film",
-          "year": 2025,
-          "versions": [
-            {
-              "language": "Hindi",
               "title": "Uff Yeh Siyapaa",
               "date": "12-09-2025",
               "links": {
@@ -4241,8 +4216,8 @@
               }
             },
             {
-              "language": "Other",
-              "title": "Gandhi Talks (Marathi)",
+              "language": "Marathi",
+              "title": "Gandhi Talks",
               "date": "26-01-2026",
               "links": {
                 "spotify": "https://open.spotify.com/album/67pKrNVAVEnHdY6pRauBeD",
@@ -4251,7 +4226,6 @@
               }
             },
             {
-              "language": "Tamil",
               "title": "Gandhi Talks (Background Score)",
               "date": "30-01-2026",
               "links": {
@@ -4341,6 +4315,20 @@
                 "appleMusic": "https://music.apple.com/in/album/peddi-dialogues-original-motion-picture-soundtrack/6801460459"
               }
             }
+          ],
+          "singles": [
+            {
+              "title": "Village Rocker (From \"Peddi\")",
+              "language": "Telugu",
+              "date": "24-06-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/7FrPq7FDPvx5zVKTIURMqt",
+                "appleMusic": "https://music.apple.com/in/album/village-rocker-from-peddi-single/6783857449"
+              },
+              "sources": [
+                "https://open.spotify.com/album/7FrPq7FDPvx5zVKTIURMqt"
+              ]
+            }
           ]
         },
         {
@@ -4356,6 +4344,31 @@
                 "appleMusic": "https://music.apple.com/in/album/moonwalk-original-motion-picture-soundtrack-ep/1868441975",
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_whSUOYTX18a"
               }
+            }
+          ],
+          "singles": [
+            {
+              "title": "Jee Ley (From \"Moonwalk\")",
+              "language": "Telugu",
+              "date": "02-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/63eooiYwuxmCtwZL1rsltN",
+                "appleMusic": "https://music.apple.com/in/album/jee-ley-from-moonwalk-single/6841922415"
+              },
+              "sources": [
+                "https://open.spotify.com/album/63eooiYwuxmCtwZL1rsltN"
+              ]
+            },
+            {
+              "title": "Baliye (From \"Moonwalk\")",
+              "language": "Hindi",
+              "date": "02-12-2026",
+              "links": {
+                "appleMusic": "https://music.apple.com/in/album/baliye-from-moonwalk-single/6841922654"
+              },
+              "sources": [
+                "https://music.apple.com/in/album/baliye-from-moonwalk-single/6841922654"
+              ]
             }
           ]
         },
@@ -4378,6 +4391,19 @@
               ],
               "date": "10-06-2026"
             }
+          ],
+          "singles": [
+            {
+              "title": "Main Vaapas Aaunga Teaser Theme",
+              "date": "20-03-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/1UuOJhe5Y943sE3LCHvUXq",
+                "appleMusic": "https://music.apple.com/in/album/main-vaapas-aaunga-teaser-theme-single/1886701896"
+              },
+              "sources": [
+                "https://open.spotify.com/album/1UuOJhe5Y943sE3LCHvUXq"
+              ]
+            }
           ]
         },
         {
@@ -4399,6 +4425,32 @@
                 "youtube": "https://www.youtube.com/watch?v=9-0l8PFBePQ"
               },
               "date": "14-08-2026"
+            }
+          ],
+          "singles": [
+            {
+              "title": "Tabassum (From \"Batwara 1947\")",
+              "language": "Hindi",
+              "date": "07-08-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/6xYYlhqRtQKkxMLUaLZysw",
+                "appleMusic": "https://music.apple.com/in/album/tabassum-from-batwara-1947-single/6798680358"
+              },
+              "sources": [
+                "https://open.spotify.com/album/6xYYlhqRtQKkxMLUaLZysw"
+              ]
+            },
+            {
+              "title": "Kahaan Chale Gaye Ho Ram (From \"Batwara 1947\")",
+              "language": "Hindi",
+              "date": "22-07-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna",
+                "appleMusic": "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514"
+              },
+              "sources": [
+                "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna"
+              ]
             }
           ]
         },
@@ -4456,6 +4508,103 @@
                 "youtubeMusic": "https://music.youtube.com/browse/MPREb_ygdeanYGOPd",
                 "appleMusic": "https://music.apple.com/in/album/ramayana-original-motion-picture-soundtrack-malayalam/6825354771"
               }
+            }
+          ],
+          "singles": [
+            {
+              "title": "Ravana Tandavam (From \"Ramayana\") [MALAYALAM]",
+              "language": "Malayalam",
+              "date": "20-10-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/37pzhEpb3eUvVhC5bgEfZ0",
+                "appleMusic": "https://music.apple.com/in/album/ravana-tandavam-from-ramayana-malayalam-single/6825086455"
+              },
+              "sources": [
+                "https://open.spotify.com/album/37pzhEpb3eUvVhC5bgEfZ0"
+              ]
+            },
+            {
+              "title": "Jai Jai Rama (From \"Ramayana\") [MALAYALAM]",
+              "language": "Malayalam",
+              "date": "25-09-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/4Fd75458DvNuOS4xTd2qPf",
+                "appleMusic": "https://music.apple.com/in/album/jai-jai-rama-from-ramayana-malayalam-single/6816113218"
+              },
+              "sources": [
+                "https://open.spotify.com/album/4Fd75458DvNuOS4xTd2qPf"
+              ]
+            },
+            {
+              "title": "Jai Jai Rama (From \"Ramayana\") [KANNADA]",
+              "language": "Kannada",
+              "date": "25-09-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/0Q42eGU6PhUVnGiNc2b5ZT",
+                "appleMusic": "https://music.apple.com/in/album/jai-jai-rama-from-ramayana-kannada-single/6816109776"
+              },
+              "sources": [
+                "https://open.spotify.com/album/0Q42eGU6PhUVnGiNc2b5ZT"
+              ]
+            },
+            {
+              "title": "Jai Jai Ram (From \"Ramayana\")",
+              "language": "Hindi",
+              "date": "14-09-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/1vgA0OMWlZrFsnza2ql0IZ",
+                "appleMusic": "https://music.apple.com/in/album/jai-jai-ram-from-ramayana-single/6811746467"
+              },
+              "sources": [
+                "https://open.spotify.com/album/1vgA0OMWlZrFsnza2ql0IZ"
+              ]
+            },
+            {
+              "title": "Ramayana Trailer Theme",
+              "language": "Hindi",
+              "date": "02-08-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/4fSTozHnzO9gKmxtoVNayc",
+                "appleMusic": "https://music.apple.com/in/album/ramayana-trailer-theme-from-ramayana-single/6797398143"
+              },
+              "sources": [
+                "https://open.spotify.com/album/4fSTozHnzO9gKmxtoVNayc"
+              ]
+            },
+            {
+              "title": "Ramayana (The Introduction Theme)",
+              "language": "Hindi",
+              "date": "31-07-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/1gPQt7tuC3OCboIv1oxWLj",
+                "appleMusic": "https://music.apple.com/in/album/ramayana-the-introduction-theme-single/6796798789"
+              },
+              "sources": [
+                "https://open.spotify.com/album/1gPQt7tuC3OCboIv1oxWLj"
+              ]
+            },
+            {
+              "title": "Rama Theme (From \"Ramayana\")",
+              "date": "02-04-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/6bHGa8TfrkyTkTc07Mjymw",
+                "appleMusic": "https://music.apple.com/in/album/rama-theme-from-ramayana-original-motion-picture-soundtrack/1889942914"
+              },
+              "sources": [
+                "https://open.spotify.com/album/6bHGa8TfrkyTkTc07Mjymw"
+              ]
+            },
+            {
+              "title": "Ramayana (The Introduction Theme)",
+              "language": "Hindi",
+              "date": "04-07-2025",
+              "links": {
+                "spotify": "https://open.spotify.com/album/2WyIux6Vy5Skz7xC68rzSQ",
+                "appleMusic": "https://music.apple.com/in/album/ramayana-the-introduction-theme-single/1824259377"
+              },
+              "sources": [
+                "https://open.spotify.com/album/2WyIux6Vy5Skz7xC68rzSQ"
+              ]
             }
           ]
         }
