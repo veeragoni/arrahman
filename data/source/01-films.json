@@ -1098,7 +1098,13 @@
             {
               "language": "Telugu",
               "title": "Premante Pranamistha",
-              "date": "1999"
+              "date": "1999",
+              "links": {
+                "spotify": "https://open.spotify.com/album/6gxU4jf09uHgtvmJSAa09G",
+                "appleMusic": "https://music.apple.com/us/album/premante-pranamista-original-motion-picture-soundtrack/1041882958",
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kSu-bNN4PR81sXWw-HF-Kqxc2zIsRNHwQ",
+                "youtube": "https://www.youtube.com/watch?v=HFETY5b7stE"
+              }
             }
           ]
         },
