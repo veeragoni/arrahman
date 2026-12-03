@@ -1333,7 +1333,13 @@
             {
               "language": "Telugu",
               "title": "Priyuralu Pilichindhi",
-              "date": "2000"
+              "date": "2000",
+              "links": {
+                "spotify": "https://open.spotify.com/album/06ZpiZ28CpnSRitF4srJFc",
+                "appleMusic": "https://music.apple.com/us/album/priyuraalu-pilichindi-original-motion-picture-soundtrack/1281286905",
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kUPefwwo04Xnm7fXvVqfMjcsSfqvpCBus",
+                "youtube": "https://www.youtube.com/watch?v=Or5jvy9029g"
+              }
             }
           ]
         },

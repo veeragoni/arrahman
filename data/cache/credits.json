@@ -20825,6 +20825,60 @@
     "Dotted Line"
    ]
   },
+  "https://music.apple.com/us/album/priyuraalu-pilichindi-original-motion-picture-soundtrack/1281286905": {
+   "artists": [
+    "K.S. Chithra",
+    "Shankar Mahadevan",
+    "Devanand Sharma",
+    "Clinton Cerejo",
+    "Dominique Cerejo",
+    "Sadhana Sargam",
+    "Hariharan",
+    "Mahalakshmi Iyer",
+    "Srinivas"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Shankar Mahadevan"
+    ],
+    [
+     "Devanand Sharma",
+     "Clinton Cerejo",
+     "Dominique Cerejo"
+    ],
+    [
+     "K.S. Chithra"
+    ],
+    [
+     "Sadhana Sargam"
+    ],
+    [
+     "Hariharan",
+     "Mahalakshmi Iyer"
+    ],
+    [
+     "K.S. Chithra",
+     "Srinivas"
+    ]
+   ],
+   "trackIds": [
+    "1281286906",
+    "1281286907",
+    "1281286910",
+    "1281286911",
+    "1281286912",
+    "1281286913"
+   ],
+   "tracks": [
+    "Yemi Cheyamanduve",
+    "Smaiyai",
+    "Doboochulaatelara",
+    "Palike Gorinka",
+    "Thongi Choose",
+    "Yemaaye Naa Kavitna"
+   ]
+  },
   "https://music.apple.com/us/album/ps-2-hindi-original-motion-picture-soundtrack/1679993401": {
    "artists": [
     "Gulzar",
