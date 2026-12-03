@@ -20825,6 +20825,95 @@
     "Dotted Line"
    ]
   },
+  "https://music.apple.com/us/album/ps-2-hindi-original-motion-picture-soundtrack/1679993401": {
+   "artists": [
+    "Gulzar",
+    "Shilpa Rao",
+    "Kavita Krishnamurthy",
+    "Shreya Ghoshal",
+    "Arman Dehlvi",
+    "Arijit Singh",
+    "Jonita Gandhi",
+    "Antara Nandy",
+    "Pooja Tiwari",
+    "Dilshaad Shabbir Shaikh",
+    "Sathyaprakash",
+    "Dr. Narayanan",
+    "Sreekanth Hariharan",
+    "Nivas",
+    "Aravind Srinivas",
+    "Shenbagaraj G",
+    "TS Aiyappan",
+    "Adi Shankara",
+    "Khatija Rahman"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Shilpa Rao",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Kavita Krishnamurthy",
+     "Shreya Ghoshal",
+     "Arman Dehlvi",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Arijit Singh",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Jonita Gandhi",
+     "Antara Nandy",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Pooja Tiwari",
+     "Dilshaad Shabbir Shaikh",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Sathyaprakash",
+     "Dr. Narayanan",
+     "Sreekanth Hariharan",
+     "Nivas",
+     "Aravind Srinivas",
+     "Shenbagaraj G",
+     "TS Aiyappan",
+     "Adi Shankara"
+    ],
+    [
+     "A. R. Rahman",
+     "Khatija Rahman",
+     "Gulzar"
+    ]
+   ],
+   "trackIds": [
+    "1679993414",
+    "1679994025",
+    "1679994031",
+    "1679994039",
+    "1679994043",
+    "1679994407",
+    "1679994413"
+   ],
+   "tracks": [
+    "Ruaa Ruaa (Hindi)",
+    "Veera Raja Veera",
+    "Mera Aasmaan Jal Gaya",
+    "Megha Re Megha",
+    "Mukti Do",
+    "Shivoham",
+    "Mera Aasmaan Jal Gaya (Reprise)"
+   ]
+  },
   "https://music.apple.com/us/album/raayan-original-motion-picture-soundtrack-ep/1758384414": {
    "artists": [
     "Kumaar",
