@@ -54,23 +54,9 @@ jobs:
           ISSUE_BODY: ${{ github.event.issue.body }}
         run: printf '%s' "$ISSUE_BODY" > "$RUNNER_TEMP/issue.md"
 
-      - name: Apply links to the source data
-        id: apply
-        run: |
-          set +e
-          python3 scripts/apply_link_issue.py \
-            --body-file "$RUNNER_TEMP/issue.md" \
-            --summary-file "$RUNNER_TEMP/summary.md" \
-            --result-file "$RUNNER_TEMP/result.json"
-          status=$?
-          set -e
-          if [ "$status" -ne 0 ] && [ "$status" -ne 2 ]; then exit "$status"; fi
-          applied=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['applied'])" "$RUNNER_TEMP/result.json")
-          verified=$(python3 -c "import json,sys; print(str(json.load(open(sys.argv[1]))['verified']).lower())" "$RUNNER_TEMP/result.json")
-          echo "applied=$applied" >> "$GITHUB_OUTPUT"
-          echo "verified=$verified" >> "$GITHUB_OUTPUT"
-
-      # A maintainer opening or editing the issue has already reviewed it.
+      # A maintainer opening or editing the issue has already reviewed it,
+      # and may override an entry's usual link rule (a playlist for a film
+      # whose soundtrack has no album); the override is recorded on the row.
       - name: Check whether a maintainer submitted it
         id: trust
         env:
@@ -81,6 +67,27 @@ jobs:
             admin|maintain|write) echo "trusted=true" >> "$GITHUB_OUTPUT" ;;
             *) echo "trusted=false" >> "$GITHUB_OUTPUT" ;;
           esac
+
+      - name: Apply links to the source data
+        id: apply
+        env:
+          TRUSTED: ${{ steps.trust.outputs.trusted }}
+        run: |
+          set +e
+          trusted_flag=""
+          if [ "$TRUSTED" = "true" ]; then trusted_flag="--trusted"; fi
+          python3 scripts/apply_link_issue.py \
+            --body-file "$RUNNER_TEMP/issue.md" \
+            --summary-file "$RUNNER_TEMP/summary.md" \
+            --result-file "$RUNNER_TEMP/result.json" \
+            $trusted_flag
+          status=$?
+          set -e
+          if [ "$status" -ne 0 ] && [ "$status" -ne 2 ]; then exit "$status"; fi
+          applied=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['applied'])" "$RUNNER_TEMP/result.json")
+          verified=$(python3 -c "import json,sys; print(str(json.load(open(sys.argv[1]))['verified']).lower())" "$RUNNER_TEMP/result.json")
+          echo "applied=$applied" >> "$GITHUB_OUTPUT"
+          echo "verified=$verified" >> "$GITHUB_OUTPUT"
 
       - name: Explain why nothing was added
         if: steps.apply.outputs.applied == '0'

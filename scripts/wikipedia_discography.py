@@ -87,15 +87,18 @@ HEADER_FIELDS = {
 }
 
 # Wikipedia language cell -> the language label used by film versions in the
-# source JSON. "Sound" marks a dialogue-free film (the article links it to
+# source JSON. Every real language keeps its own name ("Marathi", not
+# "Other"). "Sound" marks a dialogue-free film (the article links it to
 # "Sound film"); the curated data files those under whichever language the
-# album shipped in, so it maps to "Other".
+# album shipped in, so it, and anything unrecognised, maps to "Other".
 LANGUAGE_LABELS = {
-    "tamil": "Tamil",
-    "telugu": "Telugu",
-    "hindi": "Hindi",
-    "malayalam": "Malayalam",
-    "kannada": "Kannada",
+    name.lower(): name
+    for name in (
+        "Tamil", "Telugu", "Hindi", "Malayalam", "Kannada", "Marathi",
+        "Bengali", "Punjabi", "Gujarati", "Urdu", "Odia", "Assamese",
+        "Bhojpuri", "Konkani", "Tulu", "Sanskrit", "Sinhala", "English",
+        "Mandarin", "Japanese", "Arabic", "Persian", "French", "Korean",
+    )
 }
 LANGUAGE_SPLIT_PATTERN = re.compile(r"\s*(?:/|,|;|&|\band\b|\n)\s*", re.IGNORECASE)
 
@@ -670,7 +673,8 @@ def curated_titles(categories):
     titles = []
     for subject, _target in build.iter_link_targets(categories):
         label = subject.get("label", "")
-        if label:
+        # A film's single is not a title of its own.
+        if label and subject.get("type") != "filmSingle":
             titles.append((
                 label,
                 subject.get("versionYear") or subject.get("year"),

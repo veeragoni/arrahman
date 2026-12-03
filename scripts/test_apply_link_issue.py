@@ -197,6 +197,35 @@ class ApplyTests(unittest.TestCase):
         self.assertEqual(applied, [])
         self.assertTrue(any("album link, not a song" in note for note in notes))
 
+    PLAYLIST = "https://open.spotify.com/playlist/2uSDHkWZoP59mtmcgrwoXk"
+
+    def test_a_visitor_playlist_for_a_film_is_refused(self) -> None:
+        applied, notes = self.apply(**{"spotify link": self.PLAYLIST, "youtube link": ""})
+        self.assertEqual(applied, [])
+        self.assertTrue(any("maintainer can override" in note for note in notes))
+        self.assertNotIn("linkOverrides", self.films()["subsections"][0]["items"][0]["versions"][1])
+
+    def test_a_maintainer_can_override_the_film_album_rule(self) -> None:
+        fields = apply_link_issue.parse_issue_form(ISSUE_BODY)
+        fields.update({"spotify link": self.PLAYLIST, "youtube link": ""})
+        applied, notes = apply_link_issue.apply_suggestion(fields, source_dir=self.source_dir, trusted=True)
+        self.assertEqual(applied, [("spotify", self.PLAYLIST, False)])
+        self.assertTrue(any("maintainer's override" in note for note in notes))
+        telugu = self.films()["subsections"][0]["items"][0]["versions"][1]
+        self.assertEqual(telugu["links"], {"spotify": self.PLAYLIST})
+        self.assertEqual(telugu["linkOverrides"], ["spotify"])
+        # A later album link that follows the rule clears the override.
+        fields["spotify link"] = "https://open.spotify.com/album/4EwNouPLy2CIcrDovEsoBx"
+        apply_link_issue.apply_suggestion(fields, source_dir=self.source_dir)
+        telugu = self.films()["subsections"][0]["items"][0]["versions"][1]
+        self.assertNotIn("linkOverrides", telugu)
+
+    def test_an_override_still_needs_the_right_site(self) -> None:
+        fields = apply_link_issue.parse_issue_form(ISSUE_BODY)
+        fields.update({"spotify link": "https://evil.example/playlist/x", "youtube link": ""})
+        applied, _ = apply_link_issue.apply_suggestion(fields, source_dir=self.source_dir, trusted=True)
+        self.assertEqual(applied, [])
+
     def test_accepts_a_youtube_music_video_for_a_film(self) -> None:
         url = "https://music.youtube.com/watch?v=zyZ3Lmvkl_A"
         applied, notes = self.apply(**{

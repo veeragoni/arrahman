@@ -263,7 +263,13 @@
           if (item.type !== 'film' && subsection.type !== 'films') return;
           const versions = Array.isArray(item.versions) ? item.versions : legacyVersions(item);
           versions.forEach(version => {
+            if (!version.language && isLanguageless(version.title)) return;
             const key = languageKey(version.language || 'Version');
+            if (!labels.has(key)) labels.set(key, languageLabel(key));
+          });
+          (item.singles || []).forEach(single => {
+            if (!single.language) return;
+            const key = languageKey(single.language);
             if (!labels.has(key)) labels.set(key, languageLabel(key));
           });
         });
@@ -311,7 +317,7 @@
         (subsection.items || []).forEach(item => {
           if (item.type === 'film' || subsection.type === 'films') {
             const versions = Array.isArray(item.versions) ? item.versions : legacyVersions(item);
-            versions.forEach(version => {
+            versions.concat(item.singles || []).forEach(version => {
               const year = releaseYear(version.date, item.year || item.y);
               if (year) years.add(year);
             });
@@ -336,6 +342,12 @@
     instrumental: { label: 'Instrumental', name: 'Instrumental album', search: 'instrumental' },
     dialogues: { label: 'Dialogues', name: 'Dialogues album', search: 'dialogues' },
   };
+
+  // A background score or instrumental album has no words, so no language.
+  function isLanguageless(title) {
+    const kind = versionKind(title);
+    return kind === 'score' || kind === 'instrumental';
+  }
 
   function versionKind(title) {
     const match = EXTRA_TITLE_PATTERN.exec(title || '');
@@ -424,8 +436,51 @@
     const kind = versionKind(title);
     if (!kind) return `<span class="lang ${escapeHtml(langClass(language))}">${escapeHtml(language)}</span>`;
     const info = EXTRA_KINDS[kind];
-    const text = kindCounts[kind] > 1 ? `${language} · ${info.label}` : info.label;
-    return `<span class="lang lang-extra" title="${escapeHtml(info.name + ' · ' + language)}">${escapeHtml(text)}</span>`;
+    const text = kindCounts[kind] > 1 && language ? `${language} · ${info.label}` : info.label;
+    return `<span class="lang lang-extra" title="${escapeHtml(language ? info.name + ' · ' + language : info.name)}">${escapeHtml(text)}</span>`;
+  }
+
+  // ---------- Singles ----------
+  // Songs a label puts out on their own ("Jee Ley (From \"Moonwalk\")") are
+  // linked to their film instead of standing alone in the archive. The card
+  // carries one row for all of them; the row opens a sheet that lists each
+  // single with its links.
+  const singlesStore = [];
+
+  function singleTitle(title) {
+    return (title || '')
+      .replace(/\s*[(\[]\s*from\s+[^)\]]*[)\]]/ig, '')
+      .replace(/\s*\[[^\]]*\]/g, '')
+      .trim() || title || '';
+  }
+
+  function renderSinglesRow(filmTitle, singles, providerIds) {
+    if (!Array.isArray(singles) || !singles.length) return '';
+    const languages = Array.from(new Set(singles.map(single => single.language).filter(Boolean)));
+    // Rendered now, while the card's section is the render context.
+    singlesStore.push({ filmTitle, html: singles.map(single => renderSingleRow(single, providerIds)).join('') });
+    const count = `${singles.length} ${singles.length === 1 ? 'single' : 'singles'}`;
+    const keys = Array.from(new Set(singles.filter(single => single.language).map(single => languageKey(single.language))));
+    const years = Array.from(new Set(singles.map(single => releaseYear(single.date || '', '')).filter(Boolean)));
+    const search = singles.map(single => [single.language, single.title, single.date, formatDisplayDate(single.date || ''), creditText(single)].join(' ')).join(' ').toLowerCase();
+    return `<button class="entry-version singles-row" type="button" data-singles="${singlesStore.length - 1}" data-single-languages="${escapeHtml(keys.join(' '))}" data-single-years="${escapeHtml(years.join(' '))}" data-search="${escapeHtml(search)}" aria-haspopup="dialog" aria-label="${escapeHtml(`${count} from ${filmTitle}`)}">
+      <span class="lang lang-extra">Singles</span>
+      <span class="version-title singles-summary">${escapeHtml(count)}${languages.length ? `<span class="singles-langs"> · ${escapeHtml(languages.join(', '))}</span>` : ''}</span>
+      <span class="singles-open" aria-hidden="true">›</span>
+    </button>`;
+  }
+
+  function renderSingleRow(single, providerIds) {
+    const title = singleTitle(single.title);
+    const language = single.language || '';
+    const date = single.date ? formatDisplayDate(single.date) : '';
+    return `<li class="single-item">
+      <div class="single-main">
+        <span class="single-title">${escapeHtml(title)}</span>
+        <span class="single-meta">${language ? `<span class="lang ${escapeHtml(langClass(language))}">${escapeHtml(language)}</span>` : ''}${date ? `<span class="single-date">${escapeHtml(date)}</span>` : ''}</span>
+      </div>
+      <div class="single-actions">${renderProviderLinks(filmProviderQuery(title, language), single.links, single.providers || providerIds)}${renderSuggestEdit(single.title || title, language, single)}</div>
+    </li>`;
   }
 
   function renderFilmEntry(film, idx, subsectionProviders) {
@@ -442,7 +497,9 @@
       const kind = versionKind(version.title);
       if (kind) kindCounts[kind] = (kindCounts[kind] || 0) + 1;
     });
-    const languageKeys = versions.map(version => languageKey(version.language || 'Version'));
+    const languageKeys = versions.filter(version => version.language || !isLanguageless(version.title))
+      .map(version => languageKey(version.language || 'Version'))
+      .concat((film.singles || []).filter(single => single.language).map(single => languageKey(single.language)));
     const uniqueLanguageKeys = Array.from(new Set(languageKeys));
 
     // searchable text (used for filter): titles, languages, dates, notes,
@@ -450,6 +507,7 @@
     const director = film.director || '';
     const searchText = (
       versions.map(v => [v.language, v.title, v.date, formatDisplayDate(v.date), creditText(v)].join(' ')).join(' ')
+      + ' ' + (film.singles || []).map(single => [single.language, single.title, creditText(single)].join(' ')).join(' ')
       + ' ' + (film.note || '') + ' ' + (film.year || film.y || '') + ' ' + director
     ).toLowerCase();
     const entryMeta = ((film.note || '') + ' ' + (film.year || film.y || '') + ' ' + director).toLowerCase();
@@ -462,10 +520,11 @@
       const title = version.title || '';
       const date = version.date || '';
       const versionLanguage = version.language || 'Version';
+      const rowLanguage = !version.language && isLanguageless(title) ? '' : languageKey(versionLanguage);
       const versionSearch = [versionLanguage, title, date, formatDisplayDate(date), creditText(version)].join(' ').toLowerCase();
       const versionYear = releaseYear(date, film.year || film.y);
-      return `<div class="entry-version" data-language="${escapeHtml(languageKey(versionLanguage))}" data-year="${escapeHtml(versionYear)}" data-search="${escapeHtml(versionSearch)}">
-        ${renderVersionBadge(title, versionLanguage, kindCounts)}
+      return `<div class="entry-version" data-language="${escapeHtml(rowLanguage)}" data-year="${escapeHtml(versionYear)}" data-search="${escapeHtml(versionSearch)}">
+        ${renderVersionBadge(title, rowLanguage === '' ? '' : versionLanguage, kindCounts)}
         <span class="version-title${baseTitle(title) === primaryTitle ? ' same-title' : ''}">${highlight(title)}</span>
         <span class="version-actions">${renderProviderLinks(filmProviderQuery(title, version.language), version.links, version.providers || film.providers || subsectionProviders)}${renderSuggestEdit(title, version.language || '', version)}</span>
       </div>`;
@@ -481,6 +540,7 @@
         </div>
         <div class="entry-versions">
           ${versionsHtml}
+          ${renderSinglesRow(primaryTitle, film.singles, film.providers || subsectionProviders)}
         </div>
         ${renderCredits(director, credits)}
         ${noteHtml}
@@ -673,13 +733,74 @@
     const subsection = section && (section.subsections || []).find(candidate => candidate.id === item.subsectionId);
     const entry = subsection && (subsection.items || [])[(item.entryIndex || 0) - 1];
     if (!entry) return null;
-    const target = item.versionIndex ? (entry.versions || [])[item.versionIndex - 1] : entry;
+    const target = item.versionIndex
+      ? (entry.versions || [])[item.versionIndex - 1]
+      : item.singleIndex ? (entry.singles || [])[item.singleIndex - 1] : entry;
     if (!target || (target.title || '') !== (item.label || '')) return null;
     return {
       links: target.links || {},
       date: target.date || '',
       providers: target.providers || entry.providers || subsection.providers || section.providers || providerOrder,
     };
+  }
+
+  // ---------- Missing Links filters ----------
+  // The report can be narrowed by what is missing (a provider, or a source
+  // citation), by language and by archive section. Several values in one
+  // group widen it (Spotify or Apple Music); groups combine (Tamil and
+  // Spotify), so one language's or one provider's gaps can be worked through.
+  const QA_SOURCE = 'source';
+  const QA_NO_LANGUAGE = 'none';
+  const QA_LANGUAGE_ORDER = ['tamil', 'hindi', 'telugu', 'malayalam', 'kannada', 'other'];
+
+  function qualityMissingKeys(item, kind) {
+    return kind === 'links' ? (item.missing || []) : [QA_SOURCE];
+  }
+
+  function qualityLanguageKey(item) {
+    return item.language ? languageKey(item.language) : QA_NO_LANGUAGE;
+  }
+
+  function renderQualityFilters(missingLinks, missingSources, sectionTitles) {
+    const all = missingLinks.map(item => ({ item, kind: 'links' }))
+      .concat(missingSources.map(item => ({ item, kind: 'sources' })));
+
+    const missingValues = providerOrder
+      .filter(id => missingLinks.some(item => (item.missing || []).indexOf(id) !== -1))
+      .map(id => ({ value: id, label: providers[id].label }));
+    if (missingSources.length) missingValues.push({ value: QA_SOURCE, label: 'Source citation' });
+
+    const languageKeys = Array.from(new Set(all.map(({ item }) => qualityLanguageKey(item))));
+    const rank = key => {
+      const index = QA_LANGUAGE_ORDER.indexOf(key);
+      return key === QA_NO_LANGUAGE ? 1000 : (index === -1 ? 500 : index);
+    };
+    languageKeys.sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
+    const languageValues = languageKeys.map(key => ({
+      value: key,
+      label: key === QA_NO_LANGUAGE ? 'No language' : languageLabel(key),
+    }));
+
+    const sectionValues = Array.from(new Set(all.map(({ item }) => item.categoryId).filter(Boolean)))
+      .map(id => ({ value: id, label: sectionTitles.get(id) || id }));
+
+    const group = (dimension, title, values) => values.length < 2 ? '' : `
+      <div class="qa-filter-group" role="group" aria-label="Filter by ${escapeHtml(title.toLowerCase())}">
+        <span class="qa-filter-label">${escapeHtml(title)}</span>
+        ${values.map(({ value, label }) =>
+          `<button class="qa-chip" type="button" data-qa-dim="${dimension}" data-qa-value="${escapeHtml(value)}" aria-pressed="false">${escapeHtml(label)}<span class="qa-chip-count"></span></button>`
+        ).join('')}
+      </div>`;
+
+    return `<div class="qa-filters" id="qa-filters">
+      ${group('missing', 'Missing', missingValues)}
+      ${group('language', 'Language', languageValues)}
+      ${group('section', 'Section', sectionValues)}
+      <div class="qa-filter-status">
+        <span class="qa-filter-summary" aria-live="polite"></span>
+        <button class="qa-clear" type="button" hidden>Clear filters</button>
+      </div>
+    </div>`;
   }
 
   function renderQualityItem(item, kind) {
@@ -697,7 +818,9 @@
       : `${icons}<div class="missing-list source-missing">Missing: a source citation</div>`;
     item = Object.assign({}, item, { links: target.links, date: target.date });
     const searchText = [label, language, year, context, (item.missing || []).join(' '), kind].join(' ').toLowerCase();
-    return `<div class="entry quality-entry" data-search="${escapeHtml(searchText)}">
+    // What the report's own filters (and the language / year menus) match on.
+    const facets = `data-qa-missing="${escapeHtml(qualityMissingKeys(item, kind).join(' '))}" data-qa-language="${escapeHtml(qualityLanguageKey(item))}" data-qa-section="${escapeHtml(item.categoryId || '')}" data-year="${escapeHtml(String(item.year || ''))}"`;
+    return `<div class="entry quality-entry" data-search="${escapeHtml(searchText)}" ${facets}>
       <div class="entry-top">
         <div class="entry-title">${highlight(label)}${language ? `<em>${highlight(language)}</em>` : ''}</div>
         <div class="entry-year">${year}</div>
@@ -713,7 +836,7 @@
       <div class="sub-head">
         <span class="sub-num">QA</span>
         <span class="sub-title">${escapeHtml(title)}</span>
-        <span class="sub-count">${items.length} entries</span>
+        <span class="sub-count" data-total="${items.length}">${items.length} entries</span>
       </div>
       <div class="grid">
         ${items.map(item => renderQualityItem(item, kind)).join('')}
@@ -721,9 +844,10 @@
     </div>`;
   }
 
-  function renderQualitySection(quality) {
+  function renderQualitySection(quality, sections) {
     const missingLinks = quality.missingLinks || [];
     const missingSources = quality.missingSources || [];
+    const sectionTitles = new Map(sections.map(section => [section.id, section.title]));
     return `<section class="section data-quality hidden" id="section-data-quality" data-section-id="data-quality">
       <div class="section-head">
         <div class="section-num">QA</div>
@@ -734,6 +858,7 @@
         Know one of these? Tap <strong>Suggest a link</strong> on an entry, paste the Spotify, Apple Music or YouTube link, and submit — no coding needed, just a free GitHub account. A link that checks out is published automatically. The pencil on any card in the archive does the same for corrections and release dates.
         Comfortable with JSON? <a href="${REPO_URL}#contributing" target="_blank" rel="noopener">Edit the data directly</a>.
       </p>
+      ${renderQualityFilters(missingLinks, missingSources, sectionTitles)}
       ${renderQualitySubsection('missing-links', 'Missing album / release direct links', missingLinks, 'links')}
       ${renderQualitySubsection('missing-sources', 'Missing source citations', missingSources, 'sources')}
     </section>`;
@@ -750,7 +875,7 @@
   if (dataUpdated && discography.generatedAt) {
     dataUpdated.textContent = `Data current as of ${formatDisplayDate(discography.generatedAt)}.`;
   }
-  const sectionsHtml = sections.map(renderSection).join('') + renderQualitySection(quality);
+  const sectionsHtml = sections.map(renderSection).join('') + renderQualitySection(quality, sections);
   // Insert before empty state
   main.insertAdjacentHTML('afterbegin', sectionsHtml);
 
@@ -919,27 +1044,124 @@
   const allSubsections = Array.from(document.querySelectorAll('.subsection'));
   const allSections = Array.from(document.querySelectorAll('.section'));
 
+  // Missing Links filters: a set of chosen values per group.
+  const qaFilters = { missing: new Set(), language: new Set(), section: new Set() };
+  const qaPanel = document.getElementById('qa-filters');
+  const qaEntries = allEntries.filter(el => el.classList.contains('quality-entry'));
+  const qaEntryValues = new Map(qaEntries.map(el => [el, {
+    missing: (el.getAttribute('data-qa-missing') || '').split(' ').filter(Boolean),
+    language: [el.getAttribute('data-qa-language') || ''],
+    section: [el.getAttribute('data-qa-section') || ''],
+  }]));
+  const qaActive = () => Object.values(qaFilters).some(set => set.size > 0);
+
+  // A gap matches when, in every group with a choice made, it has one of
+  // the chosen values. The language and year menus above apply here too.
+  // `skipGroup` leaves one group out, to count what each of its chips
+  // would show.
+  function qaMatches(el, skipGroup) {
+    const values = qaEntryValues.get(el);
+    if (!values) return false;
+    if (activeLang !== 'all' && values.language[0] !== activeLang) return false;
+    if (activeYear !== 'all' && (el.getAttribute('data-year') || '') !== activeYear) return false;
+    return Object.keys(qaFilters).every(group => {
+      const chosen = qaFilters[group];
+      return group === skipGroup || chosen.size === 0 || values[group].some(value => chosen.has(value));
+    });
+  }
+
+  function syncQaFilters() {
+    if (!qaPanel) return;
+    qaPanel.querySelectorAll('.qa-chip').forEach(chip => {
+      const group = chip.getAttribute('data-qa-dim');
+      const value = chip.getAttribute('data-qa-value');
+      const pressed = qaFilters[group].has(value);
+      const count = qaEntries.filter(el => qaEntryValues.get(el)[group].indexOf(value) !== -1 && qaMatches(el, group)).length;
+      chip.classList.toggle('active', pressed);
+      chip.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+      chip.disabled = count === 0 && !pressed;
+      chip.querySelector('.qa-chip-count').textContent = count;
+    });
+    const shown = qaEntries.filter(el => !el.classList.contains('hidden')).length;
+    const narrowed = shown !== qaEntries.length;
+    qaPanel.querySelector('.qa-filter-summary').textContent = narrowed ? `Showing ${shown} of ${qaEntries.length} gaps` : '';
+    qaPanel.querySelector('.qa-clear').hidden = !qaActive();
+    document.querySelectorAll('#section-data-quality .sub-count').forEach(countEl => {
+      const total = Number(countEl.getAttribute('data-total')) || 0;
+      const visible = countEl.closest('.subsection').querySelectorAll('.entry:not(.hidden)').length;
+      countEl.textContent = narrowed ? `${visible} of ${total} entries` : `${total} entries`;
+    });
+  }
+
+  function toggleQaFilter(group, value) {
+    const chosen = qaFilters[group];
+    if (!chosen) return;
+    if (chosen.has(value)) chosen.delete(value);
+    else chosen.add(value);
+    applyFilter();
+  }
+
+  function clearQaFilters() {
+    Object.values(qaFilters).forEach(set => set.clear());
+  }
+
+  if (qaPanel) {
+    qaPanel.addEventListener('click', (e) => {
+      const chip = e.target.closest('.qa-chip');
+      if (chip) {
+        toggleQaFilter(chip.getAttribute('data-qa-dim'), chip.getAttribute('data-qa-value'));
+        return;
+      }
+      if (e.target.closest('.qa-clear')) {
+        clearQaFilters();
+        applyFilter();
+      }
+    });
+  }
+
   function rowMatchesFilters(row) {
-    const matchesLanguage = activeLang === 'all' || row.getAttribute('data-language') === activeLang;
+    const rowLanguage = row.getAttribute('data-language');
+    const matchesLanguage = activeLang === 'all' || rowLanguage === '' || rowLanguage === activeLang;
     const matchesYear = activeYear === 'all' || row.getAttribute('data-year') === activeYear;
     return matchesLanguage && matchesYear;
   }
 
+  // The singles row matches when any single is in the chosen language and
+  // year; it stays hidden otherwise, like a version row.
+  function singlesRowMatches(row) {
+    const languages = (row.getAttribute('data-single-languages') || '').split(' ');
+    const years = (row.getAttribute('data-single-years') || '').split(' ');
+    return (activeLang === 'all' || languages.indexOf(activeLang) !== -1)
+      && (activeYear === 'all' || years.indexOf(activeYear) !== -1);
+  }
+
   function syncVersionRows(el) {
     const versionRows = Array.from(el.querySelectorAll('.entry-version[data-language]'));
+    const singlesRow = el.querySelector('.singles-row');
+    let singlesVisible = false;
+    if (singlesRow) {
+      singlesVisible = singlesRowMatches(singlesRow);
+      singlesRow.classList.toggle('hidden', !singlesVisible);
+    }
     if (!versionRows.length) {
       if (activeLang !== 'all') return false;
       return activeYear === 'all' || (el.getAttribute('data-year') || '') === activeYear;
     }
 
+    // A score or instrumental row (no language) is shown with its card but
+    // does not by itself make the card match a language.
     let visibleRows = 0;
     versionRows.forEach(row => {
       const matches = rowMatchesFilters(row);
       row.classList.toggle('hidden', !matches);
-      if (matches) visibleRows++;
+      if (matches && (activeLang === 'all' || row.getAttribute('data-language') !== '')) visibleRows++;
     });
 
-    return (activeLang === 'all' && activeYear === 'all') || visibleRows > 0;
+    if (activeLang === 'all' && activeYear === 'all') {
+      if (singlesRow) singlesRow.classList.remove('hidden');
+      return true;
+    }
+    return visibleRows > 0 || singlesVisible;
   }
 
   function entrySearchText(el) {
@@ -948,6 +1170,8 @@
     const versionRows = Array.from(el.querySelectorAll('.entry-version[data-language]'));
     if (!versionRows.length) return el.getAttribute('data-search') || '';
     const matchingRows = versionRows.filter(rowMatchesFilters);
+    const singlesRow = el.querySelector('.singles-row');
+    if (singlesRow && singlesRowMatches(singlesRow)) matchingRows.push(singlesRow);
     if (!matchingRows.length) return '';
     return (
       matchingRows.map(row => row.getAttribute('data-search') || row.textContent || '').join(' ') +
@@ -1009,7 +1233,7 @@
 
     // First pass: entries
     allEntries.forEach(el => {
-      const matchesLanguage = syncVersionRows(el);
+      const matchesLanguage = qaEntryValues.has(el) ? qaMatches(el) : syncVersionRows(el);
       const text = entrySearchText(el);
       const matchesQuery = terms.every(term => text.indexOf(term) !== -1);
       if (matchesLanguage && matchesQuery) {
@@ -1045,7 +1269,8 @@
 
     countEl.textContent = visibleCount;
     document.getElementById('match-label').textContent = visibleCount === 1 ? 'entry' : 'entries';
-    clearBtn.hidden = (!query && activeCat === 'all' && activeLang === 'all' && activeYear === 'all');
+    clearBtn.hidden = (!query && activeCat === 'all' && activeLang === 'all' && activeYear === 'all' && !qaActive());
+    syncQaFilters();
     syncSearchField();
     syncFilterButton(visibleCount);
     visibleResults = allEntries.filter(el => {
@@ -1203,6 +1428,7 @@
     searchInput.value = '';
     activeCat = 'all';
     activeLang = 'all';
+    clearQaFilters();
     setActiveCategoryButton(activeCat);
     setActiveLanguageButton(activeLang);
     setYear('all', { apply: false });
@@ -1425,6 +1651,32 @@
     e.preventDefault();
     openSuggest(item);
   });
+
+  // ---------- Singles sheet ----------
+  const singlesSheet = document.getElementById('singles-sheet');
+  const singlesList = document.getElementById('singles-list');
+  main.addEventListener('click', (e) => {
+    const row = e.target.closest('.singles-row');
+    if (!row) return;
+    const entry = singlesStore[row.getAttribute('data-singles')];
+    if (!entry) return;
+    document.getElementById('singles-title').textContent = entry.filmTitle;
+    singlesList.innerHTML = entry.html;
+    if (typeof singlesSheet.showModal === 'function') singlesSheet.showModal();
+    else singlesSheet.setAttribute('open', '');
+  });
+  singlesSheet.addEventListener('click', (e) => {
+    if (e.target === singlesSheet) { singlesSheet.close(); return; }
+    // A suggestion for one single opens the suggest sheet in its place.
+    const trigger = e.target.closest('[data-suggest]');
+    if (!trigger || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const item = suggestStore[trigger.getAttribute('data-suggest')];
+    if (!item) return;
+    e.preventDefault();
+    singlesSheet.close();
+    openSuggest(item);
+  });
+  document.getElementById('singles-done').addEventListener('click', () => singlesSheet.close());
 
   // Drag the grabber down to dismiss.
   const sheetHandle = document.getElementById('sheet-handle');

@@ -436,7 +436,7 @@ def curated_album_ids_by_slug(categories):
     """Map slug(label) -> spotify album id for every curated entry."""
     mapping = {}
     for subject, target in iter_link_targets(categories):
-        if subject.get("categoryId") == "new-releases":
+        if subject.get("categoryId") == "new-releases" or subject.get("type") == "filmSingle":
             continue
         album_id = spotify_album_id_from_url((target.get("links") or {}).get("spotify", ""))
         slug = slugify(subject.get("label", ""))
@@ -494,7 +494,7 @@ def find_curated_match(album, link_targets, film_of_extras=False):
     best = None
     best_score = -1
     for subject, target in link_targets:
-        if subject.get("categoryId") == "new-releases":
+        if subject.get("categoryId") == "new-releases" or subject.get("type") == "filmSingle":
             continue
         if "spotify" not in subject.get("providers", []):
             continue
@@ -523,15 +523,7 @@ def locate_source_target(source_dir, subject):
     items = subsection.get("items", [])
     if not (0 <= item_index < len(items)):
         return None, None, None
-    item = items[item_index]
-    if subject.get("type") == "filmVersion":
-        version_index = int(subject.get("versionIndex") or 0) - 1
-        versions = item.get("versions", [])
-        if not (0 <= version_index < len(versions)):
-            return None, None, None
-        target = versions[version_index]
-    else:
-        target = item
+    target = build.subject_target_in_item(items[item_index], subject)
     if not build.source_target_matches(target, subject):
         return None, None, None
     return path, category, target
@@ -636,18 +628,19 @@ def attach_companion_to_film(album, links, link_targets, dry_run=False):
     if not isinstance(versions, list):
         return False, subject, "matched entry has no versions array"
 
-    language = subject.get("language", "") or ""
     title = build.extra_title(subject.get("label", ""), build.album_kind(album.get("name", "")))
+    # A score or instrumental album has no language; a dialogues album does.
+    language = "" if build.is_languageless(title) else (subject.get("language", "") or "")
     spotify_url = (links or {}).get("spotify", "")
     for version in versions:
         same_link = spotify_url and (version.get("links") or {}).get("spotify", "").split("?")[0] == spotify_url
-        same_titled = version.get("title") == title and version.get("language") == language
+        same_titled = version.get("title") == title and (version.get("language") or "") == language
         if same_link or same_titled:
             return False, subject, "companion version already attached"
 
     _, release_date = spotify_release_date_parts(album)
     new_links = {k: v for k, v in (links or {}).items() if v}
-    new_version = {"language": language, "title": title}
+    new_version = {"language": language, "title": title} if language else {"title": title}
     if release_date:
         new_version["date"] = release_date
     if new_links:
@@ -900,6 +893,11 @@ class ItunesClient:
             if collections:
                 return clean_apple_url(collections[0].get("collectionViewUrl", ""))
         return ""
+
+    def lookup_collection(self, collection_id, country="IN"):
+        payload = self._get(ITUNES_LOOKUP_ENDPOINT, {"id": collection_id, "entity": "album", "country": country})
+        collections = itunes_collections(payload)
+        return collections[0] if collections else {}
 
     def search_albums(self, term, country="IN"):
         payload = self._get(ITUNES_SEARCH_ENDPOINT, {
@@ -1851,6 +1849,175 @@ def backfill_apple_links(spotify, itunes, limit, dry_run=False):
     return resolved
 
 
+# ---------------------------------------------------------------------------
+# Film singles
+# ---------------------------------------------------------------------------
+# A song a label releases on its own ("Jee Ley (From \"Moonwalk\")", "Ramayana
+# Trailer Theme") belongs with its film, not as a stand-alone entry. Such a
+# release is kept on the film's "singles" list, which the site shows as one
+# row on the film's card.
+
+# Words a promotional single adds after the film's name: "Main Vaapas Aaunga
+# Teaser Theme", "Ramayana (The Introduction Theme)".
+PROMO_SINGLE_TOKENS = {
+    "the", "teaser", "trailer", "theme", "introduction", "intro", "glimpse",
+    "promo", "motion", "poster", "first", "look", "announcement", "bgm",
+}
+PROMO_SINGLE_KINDS = {"teaser", "trailer", "theme", "introduction", "intro", "glimpse", "promo"}
+
+# Apple Music's genre for a regional release names its language.
+APPLE_GENRE_LANGUAGES = {
+    "tamil": "Tamil", "telugu": "Telugu", "bollywood": "Hindi", "hindi": "Hindi",
+    "malayalam": "Malayalam", "kannada": "Kannada", "marathi": "Marathi",
+    "bengali": "Bengali", "punjabi": "Punjabi", "gujarati": "Gujarati",
+}
+
+LANGUAGE_TAG_PATTERN = re.compile(r"\[\s*([A-Za-z]+)\s*\]")
+
+
+def compact_key(text):
+    return slugify(text or "").replace("-", "")
+
+
+def film_name_keys(item):
+    """Compact names a film is known by: each album row's title, and the
+    part before a colon ("Ramayana" for "Ramayana: Part 1")."""
+    keys = set()
+    for version in item.get("versions", []):
+        title = version.get("title", "")
+        if build.version_kind(title):
+            continue
+        for name in (build.base_title(title), title.split(":")[0]):
+            key = compact_key(name)
+            if key:
+                keys.add(key)
+    return keys
+
+
+def single_film_hints(name, extra_names=()):
+    """Compact film names a release points at: '(From "X")' in its name or
+    its songs' names, or a film name followed only by promo words."""
+    hints = set()
+    for text in [name, *extra_names]:
+        for match in FROM_HINT_PATTERN.finditer(text or ""):
+            key = compact_key(match.group(1))
+            if key:
+                hints.add(key)
+    # The shortest film name followed only by promo words, at least one of
+    # which says what it is ("Teaser Theme", not just "The").
+    tokens = normalize_search_text(re.sub(r"[()\[\]]", " ", name or "")).split()
+    for cut in range(1, len(tokens)):
+        tail = set(tokens[cut:])
+        if tail <= PROMO_SINGLE_TOKENS and tail & PROMO_SINGLE_KINDS:
+            hints.add(compact_key(" ".join(tokens[:cut])))
+            break
+    return hints
+
+
+def find_film_for_hints(categories, hints, year=None):
+    """(path, category, item) of the film a single belongs to, or Nones.
+    Several films sharing the name: the one released closest to it."""
+    best = None
+    for category in categories:
+        if category.get("id") != "films":
+            continue
+        for subsection in category.get("subsections", []):
+            for item in subsection.get("items", []):
+                if not isinstance(item.get("versions"), list) or not (film_name_keys(item) & hints):
+                    continue
+                distance = abs(int(year) - int(item.get("year") or year)) if year and item.get("year") else 0
+                rank = (distance, -(int(item.get("year") or 0)))
+                if best is None or rank < best[0]:
+                    best = (rank, item)
+    return best[1] if best else None
+
+
+def single_language(name, note="", apple_genre=""):
+    """A single's language: a "[TELUGU]" tag, the language the discovery note
+    detected, or Apple Music's genre. Empty when none says."""
+    match = LANGUAGE_TAG_PATTERN.search(name or "")
+    if match and wikipedia_discography.LANGUAGE_LABELS.get(match.group(1).lower()):
+        return wikipedia_discography.LANGUAGE_LABELS[match.group(1).lower()]
+    first = (note or "").split("·")[0].strip()
+    if "/" not in first and wikipedia_discography.LANGUAGE_LABELS.get(first.lower()):
+        return wikipedia_discography.LANGUAGE_LABELS[first.lower()]
+    return APPLE_GENRE_LANGUAGES.get(normalize_search_text(apple_genre), "")
+
+
+def apple_genre(itunes, apple_url):
+    match = re.search(r"/(\d+)(?:\?|$)", apple_url or "")
+    if not itunes or not match:
+        return ""
+    try:
+        return itunes.lookup_collection(match.group(1)).get("primaryGenreName", "")
+    except (urllib.error.URLError, OSError, ValueError) as exc:
+        print(f"      WARNING: iTunes lookup failed: {exc}", file=sys.stderr)
+        return ""
+
+
+def single_link_keys(row):
+    links = row.get("links") or {}
+    return {url.split("?")[0] for url in (links.get("spotify"), links.get("appleMusic")) if url}
+
+
+def add_single_to_film(film, entry, language):
+    """Put a release on the film's singles list. False when the film already
+    has it, as a single or as one of its albums."""
+    keys = single_link_keys(entry)
+    for row in film.get("versions", []) + film.get("singles", []):
+        if keys & single_link_keys(row):
+            return False
+    single = {"title": entry.get("title", "")}
+    if language:
+        single["language"] = language
+    for key in ("date", "links", "sources", "providers"):
+        if entry.get(key):
+            single[key] = entry[key]
+    singles = film.setdefault("singles", [])
+    singles.append(single)
+    singles.sort(key=lambda row: "-".join(reversed((row.get("date") or "00-00-0000").split("-"))), reverse=True)
+    return True
+
+
+def link_film_singles(itunes=None, dry_run=False, source_dir=None):
+    """Move singles of a catalogued film out of New Releases and onto that
+    film. Works from titles alone, so it needs no Spotify access."""
+    source_dir = Path(source_dir or SOURCE_DIR)
+    new_releases_path = source_dir / NEW_RELEASES_PATH.name
+    if not new_releases_path.exists():
+        return 0
+    films_path, films_category = build.find_source_category(source_dir, "films")
+    if not films_path:
+        return 0
+    category = load_new_releases_category(new_releases_path)
+    moved = 0
+    for subsection in category["subsections"]:
+        kept = []
+        for entry in subsection.get("items", []):
+            title = entry.get("title", "")
+            note = entry.get("note", "")
+            hints = single_film_hints(title) if "Single" in note.split(" · ") else set()
+            film = find_film_for_hints([films_category], hints, entry.get("year")) if hints else None
+            if not film:
+                kept.append(entry)
+                continue
+            language = single_language(title, note)
+            if not language:
+                language = single_language(title, apple_genre=apple_genre(itunes, (entry.get("links") or {}).get("appleMusic", "")))
+            film_title = build.base_title(film["versions"][0].get("title", ""))
+            if add_single_to_film(film, entry, language):
+                print(f"  single -> {film_title!r}: {title}" + (f" [{language}]" if language else ""), file=sys.stderr)
+            else:
+                print(f"  single already on {film_title!r}: {title}", file=sys.stderr)
+            moved += 1
+        subsection["items"] = kept
+    if moved and not dry_run:
+        films_path.write_text(json.dumps(films_category, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        save_new_releases_category(category, new_releases_path)
+    print(f"Film singles: moved {moved} from New Releases onto their films.", file=sys.stderr)
+    return moved
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--max-age-days", type=int, default=90,
@@ -1880,6 +2047,9 @@ def main():
                         help="Maximum existing entries to backfill per run; 0 for no limit")
     parser.add_argument("--relocate-forthcoming", action="store_true",
                         help="Move released forthcoming entries into their releaseTarget subsection")
+    parser.add_argument("--link-film-singles", action="store_true",
+                        help="Move singles of catalogued films out of New Releases onto the film. "
+                             "Works without Spotify credentials.")
     parser.add_argument("--graduate-forthcoming", action="store_true",
                         help="Move forthcoming films into Films once their full album is on Spotify")
     parser.add_argument("--itunes-delay", type=float, default=ITUNES_REQUEST_DELAY,
@@ -1893,6 +2063,10 @@ def main():
         backfill_credits(spotify, ItunesClient(delay=args.itunes_delay), limit=args.backfill_limit, dry_run=args.dry_run)
         return 0
     if not spotify.available:
+        if args.link_film_singles:
+            link_film_singles(ItunesClient(delay=args.itunes_delay), dry_run=args.dry_run)
+            print("Other steps skipped: SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET are required.", file=sys.stderr)
+            return 0
         print("ERROR: SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET are required.", file=sys.stderr)
         return 1
 
@@ -1904,6 +2078,8 @@ def main():
         relocate_released_forthcoming(dry_run=args.dry_run)
     if args.reaudit:
         reaudit_new_releases(spotify, min_track_share=args.min_track_share, dry_run=args.dry_run)
+    if args.link_film_singles:
+        link_film_singles(itunes, dry_run=args.dry_run)
     # After discovery and reaudit (both can link an album to a forthcoming
     # film) and before the backfills, which only search entries under Films.
     if args.graduate_forthcoming:

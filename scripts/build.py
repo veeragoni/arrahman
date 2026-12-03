@@ -114,6 +114,14 @@ def normalize_links(value):
     }
 
 
+def normalize_link_overrides(value, links):
+    """Providers a maintainer has vouched for on this row: kept only where
+    the row actually has that link."""
+    if not isinstance(value, list):
+        return []
+    return [provider for provider in value if provider in PROVIDERS and links.get(provider)]
+
+
 def normalize_search_text(value):
     text = str(value or "")
     text = text.replace("–", " ").replace("—", " ").replace("&", " and ")
@@ -190,9 +198,13 @@ def subject_cache_key(subject):
     ])
 
 
-def provider_url_allowed(provider, url, subject=None):
+def provider_url_allowed(provider, url, subject=None, override=False):
+    """Whether a link is the kind this entry takes. Films want an album; a
+    maintainer's override (``linkOverrides`` on the row) accepts any link
+    from that provider, such as a playlist for a soundtrack with no album."""
     subject = subject or {}
-    pattern = FILM_SOUNDTRACK_URL_PATTERNS.get(provider) if subject.get("categoryId") == "films" else None
+    film_rule = subject.get("categoryId") == "films" and not override
+    pattern = FILM_SOUNDTRACK_URL_PATTERNS.get(provider) if film_rule else None
     pattern = pattern or PROVIDER_URL_PATTERNS.get(provider)
     return bool(pattern and isinstance(url, str) and pattern.search(url))
 
@@ -236,6 +248,15 @@ _EXTRA_TITLE_PATTERN = re.compile(
     r"\s*[\(\[]\s*(background score|original score|score|bgm|instrumentals?|dialogues?)\s*[\)\]]\s*$",
     re.IGNORECASE,
 )
+
+
+# A background score or an instrumental album has no words, so it has no
+# language: a film carries one such row, not one per language it was dubbed in.
+LANGUAGELESS_KINDS = {"score", "instrumental"}
+
+
+def is_languageless(title):
+    return version_kind(title) in LANGUAGELESS_KINDS
 
 
 def version_kind(title):
@@ -610,6 +631,20 @@ def iter_link_targets(categories):
                             "providers": version.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
                             "languageEvidenceRequired": slugify(version.get("title", "")) in language_evidence_titles,
                         }, version
+                    # Songs released on their own, linked to the film.
+                    for single_index, single in enumerate(item.get("singles", []), start=1):
+                        yield {
+                            **base,
+                            "type": "filmSingle",
+                            "singleIndex": single_index,
+                            "label": single.get("title", ""),
+                            "language": single.get("language", ""),
+                            "year": extract_year(single.get("date", "")) or item.get("year"),
+                            "date": single.get("date", ""),
+                            "versionYear": extract_year(single.get("date", "")) or item.get("year"),
+                            "providers": single.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
+                            "languageEvidenceRequired": False,
+                        }, single
                 else:
                     yield {
                         **base,
@@ -815,6 +850,8 @@ def apply_lyricists(categories, path=LYRICISTS_CACHE, snapshot_path=WIKIPEDIA_SN
                     continue
                 original = original or versions[0].get("language", "")
                 for version in versions:
+                    if is_languageless(version.get("title", "")):
+                        continue  # no words, no lyricists
                     language = version.get("language", "")
                     is_original = language == original or len(versions) == 1 or language in ("", "Other")
                     names = list(languages.get(language, []))
@@ -1111,6 +1148,17 @@ def find_source_category(source_dir, category_id):
     return None, None
 
 
+def subject_target_in_item(item, subject):
+    """The dict inside a source item that a link subject points at: one of
+    a film's versions or singles, or the item itself."""
+    for kind, key, index_key in (("filmVersion", "versions", "versionIndex"), ("filmSingle", "singles", "singleIndex")):
+        if subject.get("type") == kind:
+            index = int(subject.get(index_key) or 0) - 1
+            rows = item.get(key, [])
+            return rows[index] if 0 <= index < len(rows) else None
+    return item
+
+
 def source_target_matches(target, subject):
     if not isinstance(target, dict):
         return False
@@ -1142,16 +1190,7 @@ def write_provider_link_to_source(source_dir, subject, provider, url):
     items = subsection.get("items", [])
     if item_index < 0 or item_index >= len(items):
         return False
-    item = items[item_index]
-
-    if subject.get("type") == "filmVersion":
-        version_index = int(subject.get("versionIndex") or 0) - 1
-        versions = item.get("versions", [])
-        if version_index < 0 or version_index >= len(versions):
-            return False
-        target = versions[version_index]
-    else:
-        target = item
+    target = subject_target_in_item(items[item_index], subject)
 
     if not source_target_matches(target, subject):
         return False
@@ -1259,20 +1298,36 @@ def normalize_item(item, subsection_type, providers=None):
         item_providers = normalize_providers(item.get("providers") or providers)
         versions = []
         for version in item.get("versions", []):
+            links = normalize_links(version.get("links"))
             versions.append(compact_empty({
                 "language": version.get("language", ""),
                 "title": version.get("title", ""),
                 "date": version.get("date", ""),
-                "links": normalize_links(version.get("links")),
+                "links": links,
+                "linkOverrides": normalize_link_overrides(version.get("linkOverrides"), links),
                 "sources": normalize_sources(version.get("sources")),
                 "providers": normalize_providers(version.get("providers") or item_providers),
             }))
+
+        singles = [
+            compact_empty({
+                "title": single.get("title", ""),
+                "language": single.get("language", ""),
+                "date": single.get("date", ""),
+                "links": normalize_links(single.get("links")),
+                "linkOverrides": normalize_link_overrides(single.get("linkOverrides"), normalize_links(single.get("links"))),
+                "sources": normalize_sources(single.get("sources")),
+                "providers": normalize_providers(single.get("providers") or item_providers),
+            })
+            for single in item.get("singles", [])
+        ]
 
         return compact_empty({
             "type": "film",
             "year": item.get("year"),
             "note": item.get("note", ""),
             "versions": versions,
+            "singles": singles,
         })
 
     return compact_empty({
@@ -1282,6 +1337,7 @@ def normalize_item(item, subsection_type, providers=None):
         "date": item.get("date", ""),
         "note": item.get("note", ""),
         "links": normalize_links(item.get("links")),
+        "linkOverrides": normalize_link_overrides(item.get("linkOverrides"), normalize_links(item.get("links"))),
         "sources": normalize_sources(item.get("sources")),
         "providers": normalize_providers(item.get("providers") or providers),
     })
@@ -1350,6 +1406,18 @@ def quality_subjects(categories):
                             "sources": version.get("sources", []),
                             "providers": version.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
                         }
+                    for single_index, single in enumerate(item.get("singles", []), start=1):
+                        yield {
+                            **base,
+                            "type": "filmSingle",
+                            "singleIndex": single_index,
+                            "label": single.get("title", ""),
+                            "language": single.get("language", ""),
+                            "year": extract_year(single.get("date", "")) or item.get("year"),
+                            "links": single.get("links", {}),
+                            "sources": single.get("sources", []),
+                            "providers": single.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
+                        }
                 else:
                     yield {
                         **base,
@@ -1375,6 +1443,7 @@ def build_quality(categories):
                 "subsection": subject["subsection"],
                 "entryIndex": subject["entryIndex"],
                 "versionIndex": subject.get("versionIndex"),
+                "singleIndex": subject.get("singleIndex"),
                 "type": subject["type"],
                 "label": subject["label"],
                 "language": subject.get("language", ""),
@@ -1389,6 +1458,7 @@ def build_quality(categories):
                 "subsection": subject["subsection"],
                 "entryIndex": subject["entryIndex"],
                 "versionIndex": subject.get("versionIndex"),
+                "singleIndex": subject.get("singleIndex"),
                 "type": subject["type"],
                 "label": subject["label"],
                 "language": subject.get("language", ""),
@@ -1420,6 +1490,7 @@ def quality_gap_sort_key(item):
         item.get("subsection", ""),
         item.get("entryIndex") or 0,
         item.get("versionIndex") or 0,
+        item.get("singleIndex") or 0,
         item.get("label", ""),
     )
 

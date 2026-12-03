@@ -205,6 +205,91 @@
   }
 
   .contribute-callout a { color: var(--accent-bright); }
+
+  /* Missing Links filters: chip groups that combine (language + provider). */
+  .qa-filters {
+    display: grid;
+    gap: 10px;
+    margin: -8px 0 32px;
+  }
+
+  .qa-filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .qa-filter-label {
+    min-width: 76px;
+    color: var(--ink-faint);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .qa-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 30px;
+    padding: 0 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: 100px;
+    background: transparent;
+    color: var(--ink-dim);
+    font-family: var(--body);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .qa-chip:hover { background: rgba(212, 165, 116, 0.1); color: var(--ink); }
+  .qa-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .qa-chip.active {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--bg);
+    font-weight: 600;
+  }
+
+  .qa-chip:disabled { opacity: 0.35; cursor: default; }
+  .qa-chip:disabled:hover { background: transparent; color: var(--ink-dim); }
+
+  .qa-chip-count {
+    font-family: var(--mono);
+    font-size: 11px;
+    opacity: 0.7;
+  }
+
+  .qa-filter-status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 24px;
+    color: var(--ink-dim);
+    font-size: 13px;
+  }
+
+  .qa-clear {
+    border: none;
+    background: none;
+    color: var(--accent-bright);
+    font-family: var(--body);
+    font-size: 13px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+
+  @media (max-width: 640px) {
+    .qa-filter-label { flex-basis: 100%; }
+  }
   .hero-top .sep { color: var(--ink-faint); margin: 0 8px; }
 
   .hero h1 {
@@ -829,6 +914,87 @@
     border-color: rgba(255, 184, 107, 0.5);
     background: rgba(255, 184, 107, 0.08);
   }
+
+  /* One row on a film card for all of its singles; opens the singles sheet. */
+  .entry-version.singles-row {
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .entry-version.singles-row { flex-wrap: nowrap; }
+  .singles-row .singles-summary {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    color: var(--ink-dim);
+    font-size: 13px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .singles-row .singles-langs { color: var(--ink-faint); }
+  .singles-row .singles-open { margin-left: auto; padding: 0 6px; color: var(--accent); font-size: 18px; line-height: 1; }
+  .singles-row:hover .singles-summary { color: var(--ink); }
+  .singles-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+
+  /* The singles list is a centered modal on every screen size, over the
+     card it belongs to. */
+  #singles-sheet {
+    inset: 0;
+    width: calc(100% - 24px);
+    height: fit-content;
+    max-height: min(80dvh, 640px);
+    margin: auto;
+    border-radius: 18px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6);
+  }
+  #singles-sheet[open] { animation: singlesPop 0.2s ease-out; }
+  #singles-sheet .sheet-head { padding-top: 8px; }
+  #singles-sheet .sheet-body { padding: 16px 20px 12px; }
+
+  @keyframes singlesPop {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #singles-sheet[open] { animation: none; }
+  }
+
+  .singles-sheet-kind {
+    margin-left: 8px;
+    color: var(--ink-faint);
+    font-weight: 400;
+  }
+
+  .singles-sheet-note {
+    margin: 4px 0 8px;
+    color: var(--ink-dim);
+    font-size: 13px;
+  }
+
+  .singles-list { list-style: none; }
+
+  .single-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .single-main { display: grid; gap: 4px; min-width: 0; }
+  .single-title { font-size: 15px; font-weight: 500; }
+  .single-meta { display: flex; align-items: center; gap: 8px; }
+  .single-date { color: var(--ink-faint); font-family: var(--mono); font-size: 11px; }
+  .single-actions { display: flex; align-items: center; gap: 4px; }
 
   /* Background score, instrumental or dialogues row of a film. */
   .lang-extra {
@@ -1855,6 +2021,19 @@
     <a class="sheet-primary suggest-go disabled" id="suggest-go" href="#" target="_blank" rel="noopener" aria-disabled="true">Continue on GitHub</a>
     <p class="suggest-foot-note">Opens a form with your changes filled in. Just press Submit there.</p>
   </footer>
+</dialog>
+
+<!-- ===== SINGLES SHEET ===== -->
+<dialog class="sheet" id="singles-sheet" aria-labelledby="singles-title">
+  <header class="sheet-head">
+    <span></span>
+    <h2 class="sheet-title"><span id="singles-title"></span><span class="singles-sheet-kind">Singles</span></h2>
+    <button class="sheet-text-btn strong" id="singles-done" type="button">Done</button>
+  </header>
+  <div class="sheet-body" tabindex="-1" autofocus>
+    <p class="singles-sheet-note">Songs released on their own, ahead of or alongside the album.</p>
+    <ul class="singles-list" id="singles-list"></ul>
+  </div>
 </dialog>
 
 <aside class="analytics-notice" id="analytics-notice" aria-label="Analytics notice" hidden>

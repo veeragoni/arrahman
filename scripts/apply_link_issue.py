@@ -189,14 +189,22 @@ def parse_release_date(text):
         return ""
 
 
-def write_field(source_dir, subject, key, value, link=False):
+def write_field(source_dir, subject, key, value, link=False, override=False):
     """Set a link or a top-level field on the source entry a subject points
-    at, replacing whatever was there."""
+    at, replacing whatever was there. With ``override`` the link's provider
+    is added to the row's "linkOverrides": a maintainer vouched for it."""
     path, category, target = discover_albums.locate_source_target(source_dir, subject)
     if not path or target is None:
         return False
     if link:
         target.setdefault("links", {})[key] = value
+        overrides = [provider for provider in target.get("linkOverrides", []) if provider != key]
+        if override:
+            overrides.append(key)
+        if overrides:
+            target["linkOverrides"] = overrides
+        else:
+            target.pop("linkOverrides", None)
     else:
         target[key] = value
     path.write_text(json.dumps(category, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -235,12 +243,15 @@ def describe(subject):
     return f"{subject.get('label', '')}{language} — {subject.get('category', '')} / {subject.get('subsection', '')}"
 
 
-def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None):
+def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None, trusted=False):
     """Apply one parsed suggestion. Returns (applied, notes): the changes
     written as [(field, value, verified)] — field is a provider key or
     "date" — and human-readable lines explaining everything that was and
     was not done. ``title_of`` looks up a provider page's title; without it
-    nothing counts as verified."""
+    nothing counts as verified. ``trusted`` means a maintainer submitted it:
+    a link of the right provider is then accepted even where the entry
+    normally wants another kind (a playlist where a film wants an album),
+    and the row records that override."""
     source_dir = source_dir or build.SOURCE_DIR
     notes = []
     entry = fields.get("entry", "")[:MAX_FIELD_LENGTH]
@@ -293,10 +304,25 @@ def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None):
         existing = (target.get("links") or {}).get(provider, "")
         if provider not in subject.get("providers", []):
             notes.append(f"- {name}: this section does not show {name} links; skipped.")
+        elif (
+            not build.provider_url_allowed(provider, url, subject)
+            and trusted
+            and build.provider_url_allowed(provider, url, subject, override=True)
+            and existing.split("?")[0] != url.split("?")[0]
+        ):
+            if dry_run or write_field(source_dir, subject, provider, url, link=True, override=True):
+                applied.append((provider, url, False))
+                replaced = f"**replaces** `{existing}` with" if existing else "added"
+                notes.append(
+                    f"- {name}: {replaced} `{url}` — accepted on a maintainer's override "
+                    f"(this entry normally takes an album link)."
+                )
+            else:
+                notes.append(f"- {name}: could not be written to the source file.")
         elif not build.provider_url_allowed(provider, url, subject):
             rule = ""
             if subject.get("categoryId") == "films" and provider in build.FILM_SOUNDTRACK_URL_PATTERNS:
-                rule = " Films need an album link, not a song."
+                rule = " Films need an album link, not a song or playlist. A maintainer can override this by opening or editing the suggestion themselves."
             notes.append(f"- {name}: `{url}` is not a direct {name} link this entry accepts.{rule}")
         elif existing.split("?")[0] == url.split("?")[0]:
             notes.append(f"- {name}: already linked to this address.")
@@ -364,11 +390,15 @@ def main():
                         help="Write {applied, verified} as JSON here, for the workflow to branch on")
     parser.add_argument("--no-verify", action="store_true", help="Skip looking up page titles (nothing is verified)")
     parser.add_argument("--dry-run", action="store_true", help="Report what would change without writing files")
+    parser.add_argument("--trusted", action="store_true",
+                        help="A maintainer submitted this: accept links the entry's usual rule would refuse "
+                             "(e.g. a playlist for a film) and record the override on the row")
     args = parser.parse_args()
 
     fields = parse_issue_form(args.body_file.read_text(encoding="utf-8"))
     applied, notes = apply_suggestion(
         fields, dry_run=args.dry_run, title_of=None if args.no_verify else provider_title,
+        trusted=args.trusted,
     )
     summary = render_summary(applied, notes, fields)
     if args.summary_file:

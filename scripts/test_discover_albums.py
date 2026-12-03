@@ -687,6 +687,34 @@ class ExtrasRowTests(unittest.TestCase):
             artists=[{"name": "A.R. Rahman"}], total_tracks=8,
         )
 
+    def attach(self, album_name):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+
+        category = {"id": "films", "num": "01", "title": "Film Compositions", "subsections": [
+            {"id": "films-main", "num": "1", "title": "Films", "type": "films", "items": [
+                {"type": "film", "year": 1999, "versions": [
+                    {"language": "Tamil", "title": "Padaiyappa",
+                     "links": {"spotify": "https://open.spotify.com/album/main"}}]},
+            ]}]}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(discover_albums, "SOURCE_DIR", Path(tmp)):
+            (Path(tmp) / "01-films.json").write_text(json.dumps(category), encoding="utf-8")
+            targets = list(discover_albums.iter_link_targets([category]))
+            attached, _, reason = discover_albums.attach_companion_to_film(
+                self.album(album_name, "x9"), {"spotify": "https://open.spotify.com/album/x9"}, targets)
+            saved = json.loads((Path(tmp) / "01-films.json").read_text(encoding="utf-8"))
+        self.assertTrue(attached, reason)
+        return saved["subsections"][0]["items"][0]["versions"][-1]
+
+    def test_attached_score_has_no_language_but_dialogues_do(self) -> None:
+        score = self.attach("Padaiyappa (Original Background Score)")
+        self.assertEqual(score["title"], "Padaiyappa (Background Score)")
+        self.assertNotIn("language", score)
+        dialogues = self.attach("Padaiyappa (Dialogues)")
+        self.assertEqual(dialogues["language"], "Tamil")
+
     def test_row_kind_comes_from_the_title_suffix(self) -> None:
         kind = discover_albums.build.version_kind
         self.assertEqual(kind("Padaiyappa (Background Score)"), "score")
@@ -758,6 +786,86 @@ class BackfillOrderTests(unittest.TestCase):
 
     def test_limit_keeps_recent_entries(self) -> None:
         self.assertEqual(self.order(limit=2), ["Peddi", "Thug Life"])
+
+
+class FilmSinglesTests(unittest.TestCase):
+    FILMS = {
+        "id": "films", "num": "01", "title": "Film Compositions",
+        "subsections": [{"id": "films-main", "num": "1", "title": "Films", "type": "films", "items": [
+            {"type": "film", "year": 2026, "versions": [
+                {"language": "Tamil", "title": "MoonWalk", "links": {"spotify": "https://open.spotify.com/album/album1"}},
+            ]},
+            {"type": "film", "year": 2026, "versions": [
+                {"language": "Hindi", "title": "Ramayana: Part 1"},
+                {"language": "Hindi", "title": "Ramayana: Part 1 (Background Score)"},
+            ]},
+            {"type": "film", "year": 1995, "versions": [{"language": "Tamil", "title": "Muthu"}]},
+        ]}],
+    }
+
+    def entry(self, title, note="Single · Auto-added via weekly Spotify discovery", spotify="s1", date="02-12-2026"):
+        return {"type": "work", "title": title, "note": note, "year": int(date[-4:]), "date": date,
+                "links": {"spotify": f"https://open.spotify.com/album/{spotify}"},
+                "sources": [f"https://open.spotify.com/album/{spotify}"]}
+
+    def test_hints_come_from_the_from_tag_or_a_promo_title(self) -> None:
+        hints = discover_albums.single_film_hints
+        self.assertEqual(hints('Jee Ley (From "Moonwalk")'), {"moonwalk"})
+        self.assertEqual(hints("Song", ['Song (From "Moon Walk")']), {"moonwalk"})
+        self.assertEqual(hints("Main Vaapas Aaunga Teaser Theme"), {"mainvaapasaaunga"})
+        self.assertEqual(hints("Ramayana (The Introduction Theme)"), {"ramayana"})
+        self.assertEqual(hints("Rama Theme"), {"rama"})
+        self.assertEqual(hints("Kuchi Kuchi Rakkamma"), set())
+        self.assertEqual(hints("Muthu (Original Motion Picture Soundtrack)"), set())
+
+    def test_film_found_by_any_album_title_or_the_name_before_a_colon(self) -> None:
+        find = discover_albums.find_film_for_hints
+        self.assertEqual(find([self.FILMS], {"moonwalk"}, 2026)["versions"][0]["title"], "MoonWalk")
+        self.assertEqual(find([self.FILMS], {"ramayana"}, 2026)["versions"][0]["title"], "Ramayana: Part 1")
+        self.assertIsNone(find([self.FILMS], {"rama"}, 2026))
+
+    def test_language_from_tag_note_or_apple_genre(self) -> None:
+        language = discover_albums.single_language
+        self.assertEqual(language('Jai Jai Rama (From "Ramayana") [MALAYALAM]'), "Malayalam")
+        self.assertEqual(language("Song", note="Kannada · Single · Auto-added"), "Kannada")
+        self.assertEqual(language("Song", note="Single · Auto-added", apple_genre="Bollywood"), "Hindi")
+        self.assertEqual(language("Song", note="Tamil/Telugu · Single"), "")
+        self.assertEqual(language("Song"), "")
+
+    def test_singles_move_onto_their_film_and_others_stay(self) -> None:
+        import copy
+        import json
+        import tempfile
+        from pathlib import Path
+
+        new_releases = {"id": "new-releases", "num": "10", "title": "Latest Releases", "subsections": [
+            {"id": "auto-discovered", "num": "1", "title": "Albums & Singles", "type": "list", "items": [
+                self.entry('Jee Ley (From "Moonwalk") [TELUGU]', spotify="s1"),
+                self.entry("Ramayana Trailer Theme", spotify="s2", date="02-08-2026"),
+                self.entry('Again (From "Moonwalk")', spotify="album1"),
+                self.entry("Kuchi Kuchi Rakkamma", spotify="s3"),
+                self.entry('Album (From "Moonwalk")', note="Auto-added via weekly Spotify discovery", spotify="s4"),
+            ]},
+        ]}
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "01-films.json").write_text(json.dumps(copy.deepcopy(self.FILMS)), encoding="utf-8")
+            (Path(tmp) / "06-new-releases.json").write_text(json.dumps(new_releases), encoding="utf-8")
+            moved = discover_albums.link_film_singles(source_dir=Path(tmp))
+            films = json.loads((Path(tmp) / "01-films.json").read_text(encoding="utf-8"))
+            left = json.loads((Path(tmp) / "06-new-releases.json").read_text(encoding="utf-8"))
+        self.assertEqual(moved, 3)
+        moonwalk, ramayana, _ = films["subsections"][0]["items"]
+        self.assertEqual(moonwalk["singles"], [{
+            "title": 'Jee Ley (From "Moonwalk") [TELUGU]', "language": "Telugu", "date": "02-12-2026",
+            "links": {"spotify": "https://open.spotify.com/album/s1"},
+            "sources": ["https://open.spotify.com/album/s1"],
+        }])
+        self.assertEqual([single["title"] for single in ramayana["singles"]], ["Ramayana Trailer Theme"])
+        self.assertNotIn("language", ramayana["singles"][0])
+        self.assertEqual(
+            [item["title"] for item in left["subsections"][0]["items"]],
+            ["Kuchi Kuchi Rakkamma", 'Album (From "Moonwalk")'],
+        )
 
 
 if __name__ == "__main__":

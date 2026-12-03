@@ -308,11 +308,18 @@ class ApplyTests(unittest.TestCase):
             [("Tamil", "Kizhakku Cheemayile"), ("Telugu", "Palnati Pourusham")],
         )
 
-    def test_non_indian_language_is_filed_as_other_and_noted(self) -> None:
+    def test_any_real_language_keeps_its_name(self) -> None:
         entry = {"year": 2026, "title": "Baab", "director": "Nayla Al Khaja", "language": "Arabic"}
         item = wiki.film_item(entry)
+        self.assertEqual(item["versions"][0]["language"], "Arabic")
+        self.assertEqual(item["note"], "Dir. Nayla Al Khaja · Auto-added from Wikipedia discography")
+        self.assertEqual(wiki.version_languages("Marathi / English"), ["Marathi", "English"])
+
+    def test_unrecognised_language_is_filed_as_other_and_noted(self) -> None:
+        entry = {"year": 1987, "title": "Pushpaka Vimana", "language": "Sound"}
+        item = wiki.film_item(entry)
         self.assertEqual(item["versions"][0]["language"], "Other")
-        self.assertEqual(item["note"], "Dir. Nayla Al Khaja · Arabic · Auto-added from Wikipedia discography")
+        self.assertEqual(item["note"], "Sound · Auto-added from Wikipedia discography")
 
 
 class ReleaseDateTests(unittest.TestCase):

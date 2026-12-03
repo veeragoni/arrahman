@@ -1183,5 +1183,77 @@ class ProviderLinkResolutionTests(unittest.TestCase):
         self.assertTrue(all(subject["languageEvidenceRequired"] for subject in subjects))
 
 
+class FilmSinglesTests(unittest.TestCase):
+    CATEGORY = {
+        "id": "films", "title": "Film Compositions",
+        "subsections": [{"id": "films-main", "title": "Films", "items": [{
+            "type": "film", "year": 2026,
+            "versions": [{"language": "Tamil", "title": "MoonWalk",
+                          "links": {"spotify": "https://open.spotify.com/album/a1"}}],
+            "singles": [{"title": 'Jee Ley (From "Moonwalk")', "language": "Telugu", "date": "02-12-2026",
+                         "links": {"spotify": "https://open.spotify.com/album/s1"}}],
+        }]}],
+    }
+
+    def test_singles_are_link_targets_of_their_own(self) -> None:
+        subjects = [subject for subject, _ in build.iter_link_targets([self.CATEGORY])]
+        single = subjects[1]
+        self.assertEqual(single["type"], "filmSingle")
+        self.assertEqual(single["singleIndex"], 1)
+        self.assertEqual(single["label"], 'Jee Ley (From "Moonwalk")')
+        self.assertEqual(single["language"], "Telugu")
+        item = self.CATEGORY["subsections"][0]["items"][0]
+        self.assertIs(build.subject_target_in_item(item, single), item["singles"][0])
+        self.assertIs(build.subject_target_in_item(item, subjects[0]), item["versions"][0])
+
+    def test_missing_links_report_names_the_single(self) -> None:
+        import copy
+        category = copy.deepcopy(self.CATEGORY)
+        for row in category["subsections"][0]["items"][0]["versions"] + category["subsections"][0]["items"][0]["singles"]:
+            row["providers"] = ["spotify", "appleMusic"]
+        gaps = build.build_quality([category])["missingLinks"]
+        single_gap = next(gap for gap in gaps if gap["type"] == "filmSingle")
+        self.assertEqual(single_gap["singleIndex"], 1)
+        self.assertEqual(single_gap["missing"], ["appleMusic"])
+        self.assertEqual(single_gap["year"], 2026)
+
+    def test_a_link_is_written_onto_the_single(self) -> None:
+        import copy
+        import json
+        import tempfile
+        from pathlib import Path
+
+        category = copy.deepcopy(self.CATEGORY)
+        category.update({"num": "01"})
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "01-films.json"
+            path.write_text(json.dumps(category), encoding="utf-8")
+            subject = [subject for subject, _ in build.iter_link_targets([category])][1]
+            url = "https://music.apple.com/in/album/jee-ley-from-moonwalk-single/6841922415"
+            self.assertTrue(build.write_provider_link_to_source(Path(tmp), subject, "appleMusic", url))
+            saved = json.loads(path.read_text(encoding="utf-8"))
+        item = saved["subsections"][0]["items"][0]
+        self.assertEqual(item["singles"][0]["links"]["appleMusic"], url)
+        self.assertNotIn("appleMusic", item["versions"][0]["links"])
+
+
+class LinkOverrideTests(unittest.TestCase):
+    PLAYLIST = "https://open.spotify.com/playlist/2uSDHkWZoP59mtmcgrwoXk"
+
+    def test_film_rule_holds_unless_overridden(self) -> None:
+        subject = {"categoryId": "films"}
+        self.assertFalse(build.provider_url_allowed("spotify", self.PLAYLIST, subject))
+        self.assertTrue(build.provider_url_allowed("spotify", self.PLAYLIST, subject, override=True))
+        self.assertFalse(build.provider_url_allowed("spotify", "https://evil.example/x", subject, override=True))
+
+    def test_overrides_survive_the_build_only_where_a_link_exists(self) -> None:
+        item = {"type": "film", "year": 2024, "versions": [
+            {"language": "Malayalam", "title": "Aadujeevitham", "links": {"spotify": self.PLAYLIST},
+             "linkOverrides": ["spotify", "appleMusic"]},
+        ]}
+        version = build.normalize_item(item, "films")["versions"][0]
+        self.assertEqual(version["linkOverrides"], ["spotify"])
+
+
 if __name__ == "__main__":
     unittest.main()
