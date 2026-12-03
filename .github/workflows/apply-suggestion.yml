@@ -122,13 +122,19 @@ jobs:
           git commit -m "data: apply suggestion #${ISSUE_NUMBER}"
 
       # Confirmed links, and anything a maintainer submitted, go straight out.
+      # The push replays this commit onto the newest main and validates the
+      # result; if another change got there first and they conflict, the
+      # suggestion is applied again on top of it, so neither is lost.
       - name: Publish
         if: >-
           steps.apply.outputs.applied != '0' &&
           (steps.apply.outputs.verified == 'true' || steps.trust.outputs.trusted == 'true')
+        env:
+          TRUSTED: ${{ steps.trust.outputs.trusted }}
         run: |
-          git pull --rebase origin main
-          git push origin HEAD:main
+          trusted_flag=""
+          if [ "$TRUSTED" = "true" ]; then trusted_flag="--trusted"; fi
+          scripts/push_latest.sh "python3 scripts/apply_link_issue.py --body-file '$RUNNER_TEMP/issue.md' --summary-file '$RUNNER_TEMP/summary.md' --result-file '$RUNNER_TEMP/result.json' $trusted_flag; python3 scripts/discover_albums.py --credits-only --backfill-limit 5 || true"
           # A push made with the workflow token does not start other
           # workflows, so start the Pages deployment explicitly.
           gh workflow run pages.yml --ref main

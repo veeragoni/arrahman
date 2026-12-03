@@ -30,48 +30,30 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      # Wikipedia is the "what exists" signal: it adds new films and moves
-      # released ones out of Forthcoming so the provider backfills below look
-      # for their albums. A Wikipedia outage must not block Spotify discovery.
-      - name: Sync film list from Wikipedia discography
-        continue-on-error: true
-        run: python3 scripts/wikipedia_discography.py
-
-      # Who wrote each film's lyrics, read from the film articles found above.
-      - name: Collect lyricists from Wikipedia
-        continue-on-error: true
-        run: python3 scripts/wikipedia_lyricists.py
-
-      - name: Discover new releases and resolve Apple Music links
-        run: >
-          python3 scripts/discover_albums.py
-          --max-age-days "${{ github.event.inputs.max_age_days || '90' }}"
-          --reaudit
-          --link-film-singles
-          --backfill-spotify
-          --backfill-apple
-          --backfill-youtube-music
-          --backfill-dates
-          --backfill-artwork
-          --backfill-credits
-          --backfill-limit "${{ github.event.inputs.backfill_limit || '25' }}"
-          --relocate-forthcoming
-          --graduate-forthcoming
+      # Every data step lives in one script so the push below can run it
+      # again on the newest main if the week's changes no longer fit.
+      - name: Update the catalog
+        run: scripts/weekly_data_update.sh
         env:
-          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
-          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
-
-      - name: Rebuild generated site data
-        run: python3 scripts/build.py --resolve-spotify-albums
-        env:
+          MAX_AGE_DAYS: ${{ github.event.inputs.max_age_days || '90' }}
+          BACKFILL_LIMIT: ${{ github.event.inputs.backfill_limit || '25' }}
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
 
       - name: Validate static site
         run: python3 scripts/validate.py
 
+      # Suggestions can land on main during the run. The push replays this
+      # week's commit onto the newest main, validates the result, and if it
+      # conflicts runs the update again on top of it, so nothing is lost
+      # either way.
       - name: Commit and push updates
         id: commit
+        env:
+          MAX_AGE_DAYS: ${{ github.event.inputs.max_age_days || '90' }}
+          BACKFILL_LIMIT: ${{ github.event.inputs.backfill_limit || '25' }}
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
         run: |
           # Only source data, caches and state are committed; dist/ is
           # build output and is rebuilt by the Pages workflow.
@@ -84,7 +66,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: weekly album discovery and provider link updates"
-          git push
+          scripts/push_latest.sh scripts/weekly_data_update.sh
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
       - name: Deploy updated site
