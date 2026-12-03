@@ -2147,7 +2147,12 @@
             {
               "language": "Kannada",
               "title": "Love",
-              "date": "2007"
+              "date": "2007",
+              "links": {
+                "spotify": "https://open.spotify.com/album/1wxcAmD6J7nFky6m9PuYTH",
+                "appleMusic": "https://music.apple.com/us/album/twinkle-twinkle/1816939981",
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lsj3wRNs1EU12mW0vr4RuDXSOAJb_R48Y"
+              }
             }
           ]
         },

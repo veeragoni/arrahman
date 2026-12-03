@@ -21264,6 +21264,100 @@
     "Istigfar"
    ]
   },
+  "https://music.apple.com/us/album/twinkle-twinkle/1816939981": {
+   "artists": [
+    "Anu Malik",
+    "K. Kalyan",
+    "LAKSHMI",
+    "Rajesh Krishnan",
+    "KK",
+    "Sonu Nigam",
+    "Sunidhi Chauhan",
+    "Shreya Ghoshal",
+    "Jali Mukharji",
+    "Kalpana",
+    "Nalini",
+    "Kaviraj",
+    "Shaan",
+    "Hamsalekha"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Rajesh Krishnan",
+     "LAKSHMI",
+     "K. Kalyan",
+     "Anu Malik"
+    ],
+    [
+     "KK",
+     "Sunidhi Chauhan",
+     "K. Kalyan",
+     "Anu Malik"
+    ],
+    [
+     "Sonu Nigam",
+     "Shreya Ghoshal",
+     "K. Kalyan",
+     "Anu Malik"
+    ],
+    [
+     "LAKSHMI",
+     "K. Kalyan",
+     "Anu Malik"
+    ],
+    [
+     "Jali Mukharji",
+     "KK",
+     "Kalpana",
+     "Nalini",
+     "Kaviraj",
+     "Anu Malik"
+    ],
+    [
+     "Rajesh Krishnan",
+     "LAKSHMI",
+     "K. Kalyan",
+     "Anu Malik"
+    ],
+    [
+     "Anu Malik",
+     "K. Kalyan"
+    ],
+    [
+     "Shaan",
+     "Hamsalekha",
+     "Anu Malik"
+    ],
+    [
+     "Sonu Nigam",
+     "K. Kalyan",
+     "Anu Malik"
+    ]
+   ],
+   "trackIds": [
+    "1816939984",
+    "1816939986",
+    "1816939988",
+    "1816939990",
+    "1816939992",
+    "1816939993",
+    "1816940326",
+    "1816940330",
+    "1816940347"
+   ],
+   "tracks": [
+    "Twinkle Twinkle",
+    "Yelu Bannada",
+    "Love Ge",
+    "Jim Jim",
+    "Margayore",
+    "Jil Jil",
+    "Love Ge (Anu Malik)",
+    "Ye Jambada Koli",
+    "Are Jaamu"
+   ]
+  },
   "https://music.apple.com/us/album/vanitha-original-motion-picture-soundtrack/1424284993": {
    "artists": [
     "T. K. Kala",
