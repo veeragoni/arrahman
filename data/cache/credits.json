@@ -20325,6 +20325,78 @@
     "Beethoven: Moonlight Sonata: I. Adagio Sostenuto (Arr. A. R. Rahman)"
    ]
   },
+  "https://music.apple.com/us/album/coke-studio-india-season-3-episode-1/688833846": {
+   "artists": [
+    "Rayhanah",
+    "Ustad Ghulam Mustafa Khan",
+    "Murtuza Mustafa",
+    "Qadir Mustafa",
+    "Rabbani Mustafa",
+    "Hasan Musta",
+    "Faiz Mustafa",
+    "Farah Siraj",
+    "Ani Choying Drolma",
+    "Issrath Quadhri",
+    "Suchi",
+    "Blaaze"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Farah Siraj",
+     "Ani Choying Drolma"
+    ],
+    [
+     "A. R. Rahman",
+     "Rayhanah"
+    ],
+    [
+     "A. R. Rahman",
+     "Ustad Ghulam Mustafa Khan",
+     "Murtuza Mustafa",
+     "Qadir Mustafa",
+     "Rabbani Mustafa",
+     "Hasan Musta",
+     "Faiz Mustafa"
+    ],
+    [
+     "A. R. Rahman",
+     "Issrath Quadhri",
+     "Rayhanah"
+    ],
+    [
+     "A. R. Rahman",
+     "Suchi",
+     "Blaaze"
+    ],
+    [
+     "A. R. Rahman",
+     "Ustad Ghulam Mustafa Khan",
+     "Murtuza Mustafa",
+     "Qadir Mustafa",
+     "Rabbani Mustafa",
+     "Hasan Musta",
+     "Faiz Mustafa"
+    ]
+   ],
+   "trackIds": [
+    "688833949",
+    "688833956",
+    "688833957",
+    "688833958",
+    "688833959",
+    "688833960"
+   ],
+   "tracks": [
+    "Zariya",
+    "Naan Yen",
+    "Aao Balma",
+    "Ennile Maha Oliyo",
+    "Jagaao Mere Des Ko",
+    "Soz O Salaam"
+   ]
+  },
   "https://music.apple.com/us/album/galatta-kalyaanam-original-motion-picture-soundtrack/1600031056": {
    "artists": [
     "Mano",

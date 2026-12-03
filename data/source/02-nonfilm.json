@@ -308,7 +308,13 @@
         {
           "type": "work",
           "title": "Coke Studio S03",
-          "year": 2013
+          "year": 2013,
+          "links": {
+            "spotify": "https://open.spotify.com/album/39LmpbWKlJzIC2cBdqVVif",
+            "appleMusic": "https://music.apple.com/us/album/coke-studio-india-season-3-episode-1/688833846",
+            "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_mWFdu5_QlEVkh-37JF_lDMKoZaISsgzNE",
+            "youtube": "https://www.youtube.com/watch?v=wlaZSx6tqRo&list=PLrrvJVo1_i-cDRy6Ss4J2SJuiZaofEeue"
+          }
         },
         {
           "type": "work",
