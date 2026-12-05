@@ -1247,7 +1247,7 @@ ARTIST_SPLIT_PATTERN = re.compile(r"\s*(?:,|&|\bfeat\.?|\bfeaturing\b|\bwith\b|/
 COMPOSER_NAME_KEYS = {"a r rahman", "ar rahman", "a r rahman", "rahman"}
 COMPOSER_DISPLAY_NAME = "A. R. Rahman"
 # Bumped when what a cached listing holds changes, so older ones are fetched again.
-CREDITS_ENTRY_SCHEMA = 2
+CREDITS_ENTRY_SCHEMA = 3
 CREDITS_MAX_ARTISTS = 40
 CREDITS_MAX_TRACKS = 60
 
@@ -1288,14 +1288,19 @@ def build_credits(track_rows):
     tracks = []
     track_ids = []
     track_artists = []
-    seen_tracks = set()
+    seen_tracks = {}
     for position, (track_name, artist_text, track_id) in enumerate(track_rows):
         name = clean_track_name(track_name)
         key = slugify(name)
-        if key in seen_tracks:
-            continue  # the same song listed twice counts once
+        # The same track listed twice (same title, and the same id or the
+        # same singers) counts once; another recording under the same title,
+        # by other singers, is a song of its own.
+        track_key, voices_key = str(track_id or ""), slugify(artist_text or "")
+        earlier = seen_tracks.get(key, [])
+        if key and any((track_key and track_key == seen_id) or voices_key == seen_voices for seen_id, seen_voices in earlier):
+            continue
         if key:
-            seen_tracks.add(key)
+            seen_tracks.setdefault(key, []).append((track_key, voices_key))
             tracks.append(name)
             track_ids.append(str(track_id or ""))
             track_artists.append(split_artist_names(artist_text, keep_composer=True))

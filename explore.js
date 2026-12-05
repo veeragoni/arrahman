@@ -233,8 +233,14 @@
         if (establishedLyricists.has(key)) { if (!album.lyricists.has(key)) album.lyricists.set(key, name); return; }
         if (!album.people.has(key)) album.people.set(key, name);
       });
+      // A second song of the same title on one listing (two "Laali Laali"s,
+      // two singers) is a song of its own.
+      const titlesSeen = new Map();
       (version.tracks || []).forEach((name, index) => {
-        const key = fold(name);
+        const base = fold(name);
+        const nth = (titlesSeen.get(base) || 0) + 1;
+        titlesSeen.set(base, nth);
+        const key = nth > 1 ? `${base}~${nth}` : base;
         if (!album.songs.has(key)) album.songs.set(key, { name, key, sources: [], singers: new Map(), lyricists: new Map() });
         const song = album.songs.get(key);
         ((version.trackArtists || [])[index] || []).forEach(singer => {
@@ -379,7 +385,8 @@
     albums.forEach(album => {
       album.songNodes = [];
       album.songs.forEach(song => {
-        const node = makeNode('s:' + album.id.slice(2) + ':' + slug(song.name), 'song', song.name);
+        const nth = /~(\d+)$/.exec(song.key);
+        const node = makeNode('s:' + album.id.slice(2) + ':' + slug(song.name) + (nth ? '-' + nth[1] : ''), 'song', song.name);
         Object.assign(node, { base: false, size: 12, album, song });
         link(node, album, 78);
         song.node = node;

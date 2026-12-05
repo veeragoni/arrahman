@@ -689,6 +689,18 @@ def apply_artwork(categories, path=ARTWORK_CACHE):
             target["art"] = art
 
 
+def title_occurrences(names):
+    """(title key, how many times that title has come up so far) for each
+    name, so two different songs that share a title stay apart."""
+    counts = {}
+    keys = []
+    for name in names:
+        key = slugify(name)
+        counts[key] = counts.get(key, 0) + 1
+        keys.append((key, counts[key]))
+    return keys
+
+
 def apply_credits(categories, path=CREDITS_CACHE):
     """Attach cached performers and track names to entries by their provider
     links, so the site can be searched by singer or song title. Where the
@@ -727,8 +739,10 @@ def apply_credits(categories, path=CREDITS_CACHE):
         other_url = links.get("appleMusic", "") if source == "spotify" else (links.get("spotify") or "").split("?")[0]
         other = by_url.get(other_url)
         if isinstance(other, dict) and "trackIds" in target:
-            ids = dict(zip((slugify(name) for name in other.get("tracks", [])), other.get("trackIds", [])))
-            matched = [ids.get(slugify(name), "") for name in target["tracks"]]
+            # Matched by title and by which of that title it is, so an album
+            # with two "Laali Laali"s pairs the first with the first.
+            ids = dict(zip(title_occurrences(other.get("tracks", [])), other.get("trackIds", [])))
+            matched = [ids.get(key, "") for key in title_occurrences(target["tracks"])]
             if any(matched):
                 target["trackIdsBy"] = {other_source: matched}
 

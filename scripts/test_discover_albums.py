@@ -690,6 +690,17 @@ class CreditsTests(unittest.TestCase):
             ["A. R. Rahman", "Guest Singer"], ["A. R. Rahman", "Lead Singer"], ["Lead Singer", "A. R. Rahman"],
         ])
 
+    def test_another_recording_under_the_same_title_is_kept(self) -> None:
+        # Indira (Telugu) has two "Laali Laali"s: Harini's and Hariharan's.
+        credits = discover_albums.build_credits([
+            ("Laali Laali", "Harini, A.R. Rahman, Vairamuthu", "id4"),
+            ("Earuvaka", "T. L. Maharajan, A.R. Rahman", "id5"),
+            ("Laali Laali", "Hariharan, A.R. Rahman, Vairamuthu", "id6"),
+            ("Laali Laali", "Hariharan, A.R. Rahman, Vairamuthu", "id6"),
+        ])
+        self.assertEqual(credits["tracks"], ["Laali Laali", "Earuvaka", "Laali Laali"])
+        self.assertEqual(credits["trackIds"], ["id4", "id5", "id6"])
+
     def test_credits_from_spotify_and_itunes_payloads(self) -> None:
         album = spotify_album(tracks={"items": [
             {"name": 'Title (From "Film")', "id": "sp1", "artists": [{"name": "A.R. Rahman"}, {"name": "Singer A"}]},
@@ -697,7 +708,7 @@ class CreditsTests(unittest.TestCase):
         self.assertEqual(
             discover_albums.spotify_album_credits(album),
             {"artists": ["Singer A"], "tracks": ["Title"], "trackIds": ["sp1"],
-             "trackArtists": [["A. R. Rahman", "Singer A"]], "schema": 2},
+             "trackArtists": [["A. R. Rahman", "Singer A"]], "schema": discover_albums.CREDITS_ENTRY_SCHEMA},
         )
         payload = {"results": [
             {"wrapperType": "collection", "artistName": "A.R. Rahman"},
@@ -706,7 +717,7 @@ class CreditsTests(unittest.TestCase):
         self.assertEqual(
             discover_albums.itunes_album_credits(payload),
             {"artists": ["Singer B"], "tracks": ["Title"], "trackIds": ["1442492183"],
-             "trackArtists": [["A. R. Rahman", "Singer B"]], "schema": 2},
+             "trackArtists": [["A. R. Rahman", "Singer B"]], "schema": discover_albums.CREDITS_ENTRY_SCHEMA},
         )
 
 

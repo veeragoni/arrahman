@@ -52,6 +52,25 @@ class CreditsTests(unittest.TestCase):
         self.assertNotIn("trackIds", hindi)
 
 
+    def test_songs_sharing_a_title_pair_up_in_order(self) -> None:
+        apple = "https://music.apple.com/in/album/indira/1"
+        spotify = "https://open.spotify.com/album/indira"
+        categories = [{"id": "films", "title": "Films", "subsections": [{"id": "films-main", "title": "Films", "items": [{
+            "type": "film", "year": 1995, "versions": [
+                {"language": "Telugu", "title": "Indira", "links": {"appleMusic": apple, "spotify": spotify}},
+            ],
+        }]}]}]
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = Path(temp_dir) / "credits.json"
+            path.write_text(json.dumps({"byUrl": {
+                spotify: {"tracks": ["Laali Laali", "Earuvaka", "Laali Laali"], "trackIds": ["s4", "s5", "s6"]},
+                apple: {"tracks": ["Laali Laali", "Laali Laali", "Earuvaka"], "trackIds": ["a4", "a6", "a5"]},
+            }}), encoding="utf-8")
+            build.apply_credits(categories, path)
+        telugu = categories[0]["subsections"][0]["items"][0]["versions"][0]
+        self.assertEqual(telugu["trackIdsBy"], {"appleMusic": ["a4", "a5", "a6"]})
+
+
     def test_rahman_is_credited_on_the_songs_he_sings(self) -> None:
         categories = [{"id": "films", "title": "Films", "subsections": [{"id": "films-main", "title": "Films", "items": [{
             "type": "film", "year": 1995, "versions": [
