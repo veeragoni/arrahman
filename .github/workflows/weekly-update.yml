@@ -39,6 +39,7 @@ jobs:
           BACKFILL_LIMIT: ${{ github.event.inputs.backfill_limit || '25' }}
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
 
       - name: Validate static site
         run: python3 scripts/validate.py
@@ -54,6 +55,7 @@ jobs:
           BACKFILL_LIMIT: ${{ github.event.inputs.backfill_limit || '25' }}
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           # Only source data, caches and state are committed; dist/ is
           # build output and is rebuilt by the Pages workflow.

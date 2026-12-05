@@ -3,7 +3,8 @@
 # and scripts/push_latest.sh runs it again on the newest main when the
 # week's changes no longer fit on top of what was pushed in the meantime.
 #
-# Reads MAX_AGE_DAYS and BACKFILL_LIMIT, and the Spotify credentials.
+# Reads MAX_AGE_DAYS and BACKFILL_LIMIT, the Spotify credentials and the
+# YouTube Data API key (YOUTUBE_API_KEY).
 set -uo pipefail
 
 MAX_AGE_DAYS="${MAX_AGE_DAYS:-90}"
@@ -35,6 +36,13 @@ python3 scripts/discover_albums.py \
   --backfill-limit "$BACKFILL_LIMIT" \
   --relocate-forthcoming \
   --graduate-forthcoming || exit 1
+echo "::endgroup::"
+
+# Each song's YouTube video, for the site's player. Official YouTube Data
+# API; skipped without the YOUTUBE_API_KEY secret. A failure here must not
+# block the rest of the update.
+echo "::group::Find songs' YouTube videos"
+python3 scripts/youtube_tracks.py || echo "::warning::YouTube song lookup failed; continuing."
 echo "::endgroup::"
 
 echo "::group::Rebuild generated site data"

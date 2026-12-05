@@ -40,6 +40,7 @@ DATA_JSON = DIST_DIR / "discography.json"
 LINK_CACHE = CACHE_DIR / "provider-links.json"
 ARTWORK_CACHE = CACHE_DIR / "artwork.json"
 CREDITS_CACHE = CACHE_DIR / "credits.json"
+YOUTUBE_TRACKS_CACHE = CACHE_DIR / "youtube-tracks.json"
 WIKIPEDIA_SNAPSHOT = CACHE_DIR / "wikipedia-discography.json"
 APP_JS = ROOT / "app.js"
 INDEX_HTML = ROOT / "index.html"
@@ -730,6 +731,51 @@ def apply_credits(categories, path=CREDITS_CACHE):
             matched = [ids.get(slugify(name), "") for name in target["tracks"]]
             if any(matched):
                 target["trackIdsBy"] = {other_source: matched}
+
+
+def youtube_song_key(title):
+    """A song title without what providers add around it: '(From "Roja")',
+    '- Remastered', 'feat. ...'. Shared with scripts/youtube_tracks.py."""
+    text = re.sub(r"\s*[\(\[][^\)\]]*(from|feat|ft\.|version|remaster|original motion picture)[^\)\]]*[\)\]]", "", str(title or ""), flags=re.I)
+    text = re.sub(r"\s+-\s+(from|remaster|feat).*$", "", text, flags=re.I)
+    return normalize_search_text(text)
+
+
+def apply_youtube_tracks(categories, path=YOUTUBE_TRACKS_CACHE):
+    """Attach each song's YouTube video ("trackIdsBy": {"youtube": [...]}),
+    found by scripts/youtube_tracks.py for the album's YouTube Music or
+    YouTube link, matched to the album's songs by title. When every title
+    but a few matches and both lists are the same length, the rest are
+    matched by position. An album with no song list of its own takes
+    YouTube's."""
+    if not path.exists():
+        return
+    cache = json.loads(path.read_text(encoding="utf-8"))
+    by_url = cache.get("byUrl", {}) if isinstance(cache, dict) else {}
+    if not by_url:
+        return
+    for _subject, target in iter_link_targets(categories):
+        links = target.get("links", {})
+        record = by_url.get(links.get("youtubeMusic", "")) or by_url.get(links.get("youtube", ""))
+        if not isinstance(record, dict) or not record.get("videoIds"):
+            continue
+        titles, ids = record.get("tracks", []), record.get("videoIds", [])
+        if len(titles) != len(ids):
+            continue
+        ours = target.get("tracks") or []
+        if not ours:
+            target["tracks"] = list(titles)
+            target.setdefault("trackIdsBy", {})["youtube"] = list(ids)
+            continue
+        by_title = {}
+        for title, vid in zip(titles, ids):
+            by_title.setdefault(youtube_song_key(title), vid)
+        matched = [by_title.get(youtube_song_key(name), "") for name in ours]
+        found = sum(1 for vid in matched if vid)
+        if len(ours) == len(ids) and found >= len(ours) / 2:
+            matched = [vid or ids[index] for index, vid in enumerate(matched)]
+        if any(matched):
+            target.setdefault("trackIdsBy", {})["youtube"] = matched
 
 
 def apply_directors(categories, path=WIKIPEDIA_SNAPSHOT):
@@ -1519,6 +1565,7 @@ def build_discography(
     apply_cached_links(categories, cache)
     apply_artwork(categories)
     apply_credits(categories)
+    apply_youtube_tracks(categories)
     apply_directors(categories)
     apply_composer_vocals(categories)
     apply_lyricists(categories)

@@ -1,0 +1,213 @@
+/* The in-page player and playlists, shared by the discography and explore
+ * pages. playlist.js builds the markup; each page sets --player-z to sit
+ * the player in its own stacking order, and reads --player-h (the
+ * player's height) to keep its own bottom-edge things clear of it. */
+.player {
+  position: fixed;
+  left: 20px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  width: 360px;
+  background: rgba(22, 24, 31, 0.97);
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  z-index: var(--player-z, 30);
+  font-family: var(--body, system-ui, sans-serif);
+  color: var(--ink, #ecead7);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.player button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+.player-head { display: flex; align-items: center; gap: 8px; padding: 8px; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.player.dragging { box-shadow: 0 28px 80px rgba(0, 0, 0, 0.7); }
+.player.dragging .player-head { cursor: grabbing; }
+/* Dragged away from its corner: placed by left/top from playlist.js. */
+.player.floating, .player.dragging { right: auto; bottom: auto; transform: none; }
+/* Its home on a desktop: the top centre, below whatever the page keeps
+ * stuck to the top (--player-top, set by the page). */
+@media (min-width: 761px) {
+  .player:not(.floating):not(.dragging) {
+    top: var(--player-top, 12px);
+    bottom: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: top 0.2s ease;
+  }
+}
+/* High on the screen, messages open below the player instead of above. */
+.player.at-top .player-toast { bottom: auto; top: calc(100% + 8px); }
+/* Large: wider, the bigger Spotify player with cover art, a longer list. */
+.player.large { width: 480px; }
+.player.large #player-spotify iframe { height: 152px !important; }
+.player.large .queue { max-height: min(46vh, 440px); }
+.player-controls .player-size { font-size: 14px; }
+.player-toggle {
+  flex: none;
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: rgba(77, 163, 255, 0.14);
+  color: var(--c-song, #4da3ff);
+  font-size: 16px;
+}
+.player-now { flex: 1; min-width: 0; display: grid; }
+.player-now .now-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.player-now button.now-title:hover { text-decoration: underline; text-underline-offset: 3px; }
+.player-now .now-meta { font-size: 11px; color: var(--ink-faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.player-controls { flex: none; display: flex; align-items: center; gap: 2px; }
+.player-controls button {
+  min-width: 30px; height: 30px;
+  border-radius: 999px;
+  color: var(--ink-dim);
+  font-size: 13px;
+}
+.player-controls button:hover:not(:disabled) { color: var(--ink); background: rgba(236, 234, 215, 0.08); }
+.player-controls button:disabled { opacity: 0.35; cursor: default; }
+.player-controls .player-list {
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-left: 4px;
+}
+.player-controls .player-list[aria-expanded="true"] { color: var(--accent-bright); border-color: var(--accent); }
+.player-body { padding: 0 10px 10px; }
+/* Folding the player away keeps the embed in the page, so music goes on. */
+.player.min .player-body { height: 0; padding: 0; overflow: hidden; }
+.player-embed iframe { display: block; width: 100%; border: 0; border-radius: 12px; }
+#player-apple iframe { height: 175px; }
+/* YouTube shows the song's video: letterboxed when compact, 16:9 when large. */
+#player-youtube { height: 150px; }
+.player.large #player-youtube { height: auto; aspect-ratio: 16 / 9; }
+#player-youtube iframe { width: 100%; height: 100%; border-radius: 12px; }
+.player-embed.empty { display: none; }
+.player-with {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px; overflow: hidden; }
+.seg button { padding: 4px 10px; font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--ink-dim); }
+.seg button[aria-pressed="true"] { background: rgba(212, 165, 116, 0.2); color: var(--accent-bright); }
+.player-queue { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
+.playlist-head { display: flex; gap: 6px; align-items: center; }
+.playlist-head + .playlist-head { margin-top: 6px; }
+.playlist-name { flex: 1; min-width: 0; position: relative; display: flex; }
+.playlist-head .playlist-name input {
+  flex: 1;
+  padding: 6px 28px 6px 8px;
+  border-color: transparent;
+  background: transparent;
+  font-family: var(--display, Georgia, serif);
+  font-size: 18px;
+}
+.playlist-head .playlist-name input:hover { border-color: var(--line-strong); }
+.playlist-head .playlist-name input:focus { outline: none; border-color: var(--accent); background: var(--bg-card); }
+.playlist-name .pen { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font-size: 12px; color: var(--ink-faint); pointer-events: none; }
+.playlist-head .strong { color: var(--accent-bright); border-color: var(--accent); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.playlist-head select, .playlist-head input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--bg-card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+}
+.playlist-head button, .playlist-tools button, .playlist-tools .import {
+  flex: none;
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 11px;
+  color: var(--ink-dim);
+  cursor: pointer;
+}
+.playlist-head button:hover, .playlist-tools button:hover, .playlist-tools .import:hover { color: var(--ink); border-color: var(--accent); }
+.queue {
+  list-style: none;
+  max-height: min(36vh, 300px);
+  overflow-y: auto;
+  margin: 8px -4px 0;
+}
+.queue li { display: flex; align-items: center; gap: 4px; border-radius: 8px; padding: 0 4px; }
+.queue li.now { background: rgba(77, 163, 255, 0.14); }
+.queue li.now .q-title { color: var(--c-song, #4da3ff); }
+.queue li.q-empty { padding: 10px 4px; font-size: 12px; color: var(--ink-faint); }
+.queue .q-play { flex: 1; min-width: 0; display: grid; text-align: left; padding: 6px 2px; }
+.queue .q-title { font-size: 13px; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.queue .q-meta { font-size: 11px; color: var(--ink-faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.queue .q-remove { flex: none; width: 26px; height: 26px; border-radius: 50%; color: var(--ink-faint); font-size: 16px; }
+.queue .q-remove:hover { color: var(--ink); background: rgba(236, 234, 215, 0.08); }
+.playlist-tools { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.player .note { margin-top: 8px; font-size: 11px; line-height: 1.45; color: var(--ink-faint); }
+.player-toast {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: calc(100% + 8px);
+  padding: 8px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  font-size: 12px;
+  color: var(--ink);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.player[hidden] { display: none; }
+/* On a phone: a slim bar along the bottom (or, dragged there, the top)
+ * edge, opened with ♪ or by playing something. */
+@media (max-width: 760px) {
+  .player, .player.large { left: 8px; right: 8px; width: auto; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); }
+  .player.edge-top:not(.dragging) { top: calc(var(--player-top, 8px) + env(safe-area-inset-top, 0px)); bottom: auto; }
+  .player.dragging { bottom: auto; }
+  .player-head { cursor: grab; }
+  .queue { max-height: 28vh; }
+}
+
+/* Playing in the pop-out window: a note and its two choices instead of the embed. */
+.player-remote { display: grid; gap: 8px; padding: 8px 2px 2px; font-size: 12px; color: var(--ink-dim); }
+.player-remote-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.player-remote button {
+  padding: 5px 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--ink-dim);
+}
+.player-remote button:first-child { color: var(--accent-bright); border-color: var(--accent); }
+.player-remote button:hover { color: var(--ink); border-color: var(--accent); }
+.player-controls .player-popout { font-size: 14px; }
+
+/* The pop-out window: the player is the whole page. */
+.player.popout {
+  position: static;
+  width: auto;
+  margin: 10px;
+  transform: none;
+  box-shadow: none;
+}
+.player.popout .player-head { cursor: default; }
+.player.popout .player-toggle, .player.popout .player-size { display: none; }
+.player.popout #player-spotify iframe { height: 152px !important; }
+.player.popout #player-youtube { height: auto; aspect-ratio: 16 / 9; }
+.player.popout .queue { max-height: none; }
+.player.popout .player-toast { position: fixed; left: 10px; right: 10px; top: auto; bottom: 10px; }

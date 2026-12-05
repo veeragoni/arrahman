@@ -170,7 +170,11 @@
       let url = '';
       if (id && provider === 'spotify') url = 'https://open.spotify.com/track/' + encodeURIComponent(id);
       if (id && provider === 'appleMusic') url = links.appleMusic.split('?')[0] + '?i=' + encodeURIComponent(id);
-      plays.push({ provider, url: url || links[provider], direct: Boolean(url) });
+      // YouTube Music and YouTube: a song's own video, where the data has it.
+      const video = (provider === 'youtubeMusic' || provider === 'youtube') && window.arrPlayer
+        ? window.arrPlayer.youtubeId(version, index, (version.tracks || []).length) : '';
+      if (video) url = (provider === 'youtube' ? 'https://www.youtube.com/watch?v=' : 'https://music.youtube.com/watch?v=') + video;
+      plays.push({ provider, url: url || links[provider], direct: Boolean(url), id: video || (url ? id : '') });
     });
     return plays;
   }
@@ -277,6 +281,40 @@
     });
   }
 
+  // What the player needs to play one song in one language: its Spotify
+  // and Apple Music ids. Songs known only by their album have none.
+  const entriesByKey = new Map();
+  function makeEntry(album, song, source) {
+    const spotify = source.plays.find(play => play.provider === 'spotify' && play.id);
+    const apple = source.plays.find(play => play.provider === 'appleMusic' && play.id);
+    const video = source.plays.find(play => (play.provider === 'youtubeMusic' || play.provider === 'youtube') && play.id);
+    if (!spotify && !apple && !video) return null;
+    const version = album.versions.find(each => each.label === source.label && each.links.appleMusic) || {};
+    const entry = {
+      k: spotify ? 's:' + spotify.id : apple ? 'a:' + apple.id : 'v:' + video.id,
+      t: song.name, al: album.label, lg: source.label || '', y: album.year || '',
+      s: spotify ? spotify.id : '', a: apple && version.links ? apple.id : '', au: apple && version.links ? version.links.appleMusic : '',
+      v: video ? video.id : '',
+      n: song.node.id,
+    };
+    if (!entry.s && !entry.a && !entry.v) return null;
+    [entry.s && 's:' + entry.s, entry.a && 'a:' + entry.a, entry.v && 'v:' + entry.v].forEach(key => { if (key && !entriesByKey.has(key)) entriesByKey.set(key, entry); });
+    return entry;
+  }
+
+  // The songs to play for a list: in the chosen languages when there are
+  // any (a film's Telugu and Tamil tracks are both kept), otherwise each
+  // song once, in the first language it can be played in.
+  function entriesFor(songs, languages) {
+    const out = [];
+    songs.forEach(song => {
+      const playable = song.sources.filter(source => source.entry);
+      const chosen = languages && languages.length ? playable.filter(source => languages.includes(source.language)) : playable.slice(0, 1);
+      chosen.forEach(source => out.push(source.entry));
+    });
+    return out;
+  }
+
   function addPerson(name, role, album) {
     const key = personKey(name);
     if (!key) return;
@@ -369,6 +407,7 @@
         link(node, album, 78);
         song.node = node;
         album.songNodes.push(node);
+        song.sources.forEach(source => { source.entry = makeEntry(album, song, source); });
         new Set(Array.from(song.singers.keys()).concat(Array.from(song.lyricists.keys()))).forEach(key => {
           const person = nodesById.get('p:' + key);
           if (!person) return;
@@ -721,8 +760,10 @@
     return `400 ${node.size}px ${BODY_FONT}`;
   }
 
+  const SONG_GLYPH = '\u25B6\uFE0E ';
   function labelText(node) {
-    return node.type === 'song' ? '♪ ' + node.label : (node.alias || node.label);
+    // A song's label starts with ▶, which plays it (see endPointer).
+    return node.type === 'song' ? SONG_GLYPH + node.label : (node.alias || node.label);
   }
 
   function measureLabels() {
@@ -980,13 +1021,30 @@
     drag.node = null; drag.panning = false;
     if (view === 'timeline') { if (!drag.moved) timelineClick(event.clientX, event.clientY); return; }
     if (drag.moved || !node) return;
-    // A second click on the open song plays it.
-    if (node === state.focus && node.type === 'song') {
-      const play = node.song.sources.map(bestPlay).find(Boolean);
-      if (play) window.open(play.url, '_blank', 'noopener');
+    // A song plays from its ▶, or from a second click once it is open.
+    if (node.type === 'song' && (node === state.focus || onSongGlyph(node, event.clientX))) {
+      playSongNode(node);
+      if (node !== state.focus) pick(node);
       return;
     }
     pick(node);
+  }
+
+  // Whether a click on a song's label landed on its ▶ (the label's start).
+  function onSongGlyph(node, screenX) {
+    const point = toWorld(screenX, 0);
+    const x = (point.x - layer.x) / layer.scale;
+    ctx.font = nodeFont(node);
+    const glyph = ctx.measureText(SONG_GLYPH).width;
+    return x <= node.px - node.width / 2 + glyph + 4 / camera.k / layer.scale;
+  }
+
+  // In the site's player when the song can play there; otherwise its link.
+  function playSongNode(node) {
+    const source = node.song.sources.find(each => each.entry);
+    if (source && window.arrPlayer) { window.arrPlayer.playNow(source.entry); return; }
+    const play = node.song.sources.map(bestPlay).find(Boolean);
+    if (play) window.open(play.url, '_blank', 'noopener');
   }
   canvas.addEventListener('pointerup', endPointer);
   canvas.addEventListener('pointercancel', endPointer);
@@ -1265,32 +1323,48 @@
     cameras[view] = { x: camera.x, y: camera.y, k: camera.k };
     view = name;
     document.body.classList.toggle('timeline', view === 'timeline');
+    document.body.classList.toggle('player-view', view === 'player');
     document.querySelectorAll('[data-view]').forEach(button => {
       button.setAttribute('aria-pressed', button.getAttribute('data-view') === view ? 'true' : 'false');
     });
     cameraTarget = null;
     state.follow = null;
     state.hover = null;
-    if (view === 'timeline') {
+    if (view === 'player') {
+      dock();
+      renderSongView();
+    } else if (view === 'timeline') {
+      resize();
       dock();
       if (!timeline.built) buildTimeline();
       if (cameras.timeline) Object.assign(camera, cameras.timeline); else timelineHome();
       timelineFocus();
     } else if (cameras.graph) {
+      resize();
       Object.assign(camera, cameras.graph);
       if (local) fitSoon(1.5);
     }
     try {
       const url = new URL(location.href);
-      if (view === 'timeline') url.searchParams.set('view', 'timeline'); else url.searchParams.delete('view');
+      if (view !== 'graph') url.searchParams.set('view', view); else url.searchParams.delete('view');
       history.replaceState(null, '', url);
     } catch (error) { /* file: pages */ }
     requestDraw();
+    // The player's home differs by view; let it settle there.
+    syncPlayerDock();
+    window.dispatchEvent(new Event('resize'));
   }
 
   document.querySelectorAll('[data-view]').forEach(button => {
     button.addEventListener('click', () => setView(button.getAttribute('data-view')));
   });
+
+  // On the Player view of a wide screen the player is a column of the
+  // layout rather than a floating box.
+  function syncPlayerDock() {
+    if (window.arrPlayer && window.arrPlayer.setDocked) window.arrPlayer.setDocked(view === 'player' && window.innerWidth >= 1100);
+  }
+  window.addEventListener('resize', syncPlayerDock);
 
   // ---------- Selection and the detail panel ----------
   const panel = document.getElementById('panel');
@@ -1406,6 +1480,7 @@
     state.combo = null;
     panel.hidden = true;
     document.body.classList.remove('has-panel');
+    renderSongView();
     if (silent) return;
     if (state.mirrored) { input.value = ''; clearButton.hidden = true; state.mirrored = false; }
     // Closing what was opened from a search goes back to that search.
@@ -1424,10 +1499,36 @@
     return escapeHtml(`${play.direct ? 'Play' : 'Open the album for'} ${song.name}${where ? ' (' + where + ')' : ''}`);
   }
 
+  // Songs and lists the open panel can hand to the player, by number.
+  let panelEntries = [];
+  let panelLists = [];
+  function remember(entry) { panelEntries.push(entry); return panelEntries.length - 1; }
+
+  // "Play all" and "Add all" for a list of songs.
+  function songActions(name, entries) {
+    if (!entries.length) return '';
+    panelLists.push({ name, entries });
+    const index = panelLists.length - 1;
+    const count = entries.length === 1 ? '1 song' : entries.length + ' songs';
+    return `<div class="song-actions"><button type="button" data-play-list="${index}">▶ Play all ${count}</button>`
+      + `<button type="button" data-add-list="${index}">+ Add all to playlist</button></div>`;
+  }
+
+  // Every playable song on these albums, oldest album first.
+  function albumEntries(list, languages) {
+    return entriesFor(list.slice().sort(byYear).flatMap(album => Array.from(album.songs.values())), languages);
+  }
+
   // One song in a list: its name opens the song on the graph, and a play
   // link for each language it comes in opens the track itself.
   function songRow(song, context, languages) {
     const plays = song.sources.filter(source => !languages || !languages.length || languages.includes(source.language)).map(source => {
+      if (source.entry) {
+        const key = remember(source.entry);
+        const what = escapeHtml(song.name + (source.label ? ' (' + source.label + ')' : ''));
+        return `<button type="button" class="lang" data-play="${key}" title="Play ${what} here" aria-label="Play ${what} here">▶ ${escapeHtml(source.label || 'Play')}</button>`
+          + `<button type="button" class="add" data-add="${key}" title="Add ${what} to the playlist" aria-label="Add ${what} to the playlist">+</button>`;
+      }
       const play = bestPlay(source);
       return play ? `<a class="lang" href="${escapeHtml(play.url)}" target="_blank" rel="noopener" title="${playTitle(song, source, play)}" aria-label="${playTitle(song, source, play)}">▶ ${escapeHtml(source.label || 'Play')}</a>` : '';
     }).join('');
@@ -1474,7 +1575,11 @@
     const only = combo.albums.length === 1 ? combo.albums[0] : null;
     const heading = only ? titleIn(only, combo.languages) : `${combo.albums.length} films and albums`;
     const known = only && heading !== only.label ? `<p class="by">${escapeHtml(combo.languages.join(' / '))} title of ${escapeHtml(only.label)}</p>` : '';
+    panelEntries = [];
+    panelLists = [];
     let body = '';
+    const comboName = state.filters.map(filter => filter.name || filter.label).join(' · ');
+    const comboEntries = entriesFor(combo.albums.slice().sort(byYear).flatMap(album => combo.songs.get(album) || []), combo.languages);
     if (!combo.albums.length) {
       body = '<section><p class="by">No film or album has all of these together. Remove a filter to widen it.</p></section>';
     } else if (only) {
@@ -1493,16 +1598,19 @@
         });
       }
     }
-    panelTitles.innerHTML = `<p class="kind">Filtered by</p><div class="facts filters">${chips}</div><h2>${escapeHtml(heading)}</h2>${known}`;
+    panelTitles.innerHTML = `<p class="kind">Filtered by</p><div class="facts filters">${chips}</div><h2>${escapeHtml(heading)}</h2>${known}${songActions(comboName, comboEntries)}`;
     panelBody.innerHTML = body;
     panel.hidden = false;
     document.body.classList.add('has-panel');
     panelBody.scrollTop = 0;
+    renderSongView();
   }
 
   function renderPanel() {
     if (state.combo) { renderCombo(); return; }
     const node = state.focus;
+    panelEntries = [];
+    panelLists = [];
     let titles = '', body = '';
     if (node.type === 'album') {
       const director = node.director ? nodesById.get('p:' + personKey(node.director)) : null;
@@ -1511,7 +1619,8 @@
         + (director ? `<p class="by">Directed by ${nodeButton(director)}</p>` : '')
         + (facts.length ? `<div class="facts">${facts.map(fact => (
           `<button type="button" class="t-${fact.type}" data-node="${escapeHtml(fact.id)}">${escapeHtml(fact.name || fact.label)}</button>`
-        )).join('')}</div>` : '');
+        )).join('')}</div>` : '')
+        + songActions(node.label, entriesFor(Array.from(node.songs.values())));
       const rows = listenRows(node);
       if (rows) body += `<section><h3>Listen to the album</h3><div class="listen">${rows}</div></section>`;
       if (node.songs.size) {
@@ -1534,11 +1643,15 @@
     } else if (node.type === 'song') {
       const song = node.song;
       const album = node.album;
+      const first = song.sources.find(source => source.entry);
       titles = `<p class="kind t-song">Song</p><h2>${escapeHtml(song.name)}</h2>`
-        + `<p class="by">From ${nodeButton(album)}${album.year ? ' · ' + album.year : ''}</p>`;
+        + `<p class="by">From ${nodeButton(album)}${album.year ? ' · ' + album.year : ''}</p>`
+        + (first ? `<div class="song-actions"><button type="button" data-play="${remember(first.entry)}">▶ Play${first.label ? ' ' + escapeHtml(first.label) : ''}</button>`
+          + `<button type="button" data-add="${panelEntries.length - 1}">+ Add to playlist</button></div>` : '');
       // Every provider the album is on, for each language the song is in.
       const plays = song.sources.filter(source => source.plays.length).map(source => (
         `<div class="row">${source.label ? `<span class="lang">${escapeHtml(source.label)}</span>` : ''}`
+        + (source.entry ? `<button type="button" class="pill here" data-play="${remember(source.entry)}">▶ Play here</button><button type="button" class="add" data-add="${panelEntries.length - 1}">+ Playlist</button>` : '')
         + source.plays.map(play => (
           `<a class="pill ${play.direct ? 'play-pill' : 'find-pill'}" href="${escapeHtml(play.url)}" target="_blank" rel="noopener" data-provider="${play.provider}" title="${playTitle(song, source, play)}">${PROVIDER_ICONS[play.provider]}${play.direct ? '▶ ' : 'Album on '}${PROVIDER_NAMES[play.provider]}</a>`
         )).join('') + '</div>'
@@ -1562,8 +1675,10 @@
       if (others.length) body += `<section><h3>More from ${escapeHtml(album.label)}</h3><ul class="songs">${others.map(other => songRow(other)).join('')}</ul></section>`;
     } else if (node.type === 'person') {
       const roles = Array.from(node.roles).join(' · ');
+      const personEntries = entriesFor(node.songs.map(item => item.song));
       titles = `<p class="kind t-${node.kind}">${escapeHtml(roles)}</p><h2>${escapeHtml(node.label)}</h2>`
-        + `<p class="by">${node.albums.length} ${node.albums.length === 1 ? 'album' : 'albums'}${node.id === COMPOSER_ID ? ' he is credited on as a performer or director' : ' with A. R. Rahman'}</p>`;
+        + `<p class="by">${node.albums.length} ${node.albums.length === 1 ? 'album' : 'albums'}${node.id === COMPOSER_ID ? ' he is credited on as a performer or director' : ' with A. R. Rahman'}</p>`
+        + songActions(node.label, personEntries);
       body = `<section><h3>Albums</h3>${albumList(node.albums)}</section>`;
       if (node.songs.length) {
         body += `<section><h3>Songs · ${node.songs.length}</h3><ul class="songs">${node.songs.map(item => songRow(item.song, item.album.label)).join('')}</ul></section>`;
@@ -1571,7 +1686,9 @@
     } else {
       const list = node.albums.slice().sort((a, b) => a.year - b.year || a.label.localeCompare(b.label));
       const name = node.type === 'language' ? node.name : node.label;
-      titles = `<p class="kind t-${node.type}">${node.type === 'language' ? 'Language' : 'Year'}</p><h2>${escapeHtml(name)}</h2><p class="by">${list.length} ${list.length === 1 ? 'film or album' : 'films and albums'}</p>`;
+      const entries = albumEntries(list, node.type === 'language' ? [node.name] : null);
+      titles = `<p class="kind t-${node.type}">${node.type === 'language' ? 'Language' : 'Year'}</p><h2>${escapeHtml(name)}</h2><p class="by">${list.length} ${list.length === 1 ? 'film or album' : 'films and albums'}</p>`
+        + songActions(`${name} songs`, entries);
       body = `<section><h3>Films &amp; albums</h3>${albumList(list)}</section>`;
     }
     panelTitles.innerHTML = titles;
@@ -1579,9 +1696,143 @@
     panel.hidden = false;
     document.body.classList.add('has-panel');
     panelBody.scrollTop = 0;
+    renderSongView();
   }
 
+  // ---------- Player view ----------
+  // The same search and filters as the graph, shown as a list of songs to
+  // play: a singer lists every song they are on, a language every song in
+  // it, an album its tracks. Names in the list open what they name.
+  const songView = document.getElementById('songview');
+
+  // One row per song: the version it plays (in the chosen languages, or
+  // its first playable one) and its other languages as extra buttons.
+  function songItems() {
+    const items = [];
+    const push = (song, album, languages) => {
+      const all = song.sources.filter(source => !languages || !languages.length || languages.includes(source.language));
+      if (!all.length) return;
+      const playable = all.filter(source => source.entry);
+      if (languages && languages.length) {
+        (playable.length ? playable : all.slice(0, 1)).forEach(source => items.push({ song, album, source, others: [] }));
+      } else {
+        const main = playable[0] || all[0];
+        items.push({ song, album, source: main, others: playable.filter(source => source !== main) });
+      }
+    };
+    const fromAlbums = (list, languages) => list.slice().sort(byYear).forEach(album => album.songs.forEach(song => push(song, album, languages)));
+    if (state.combo) {
+      state.combo.albums.slice().sort(byYear).forEach(album => (state.combo.songs.get(album) || []).forEach(song => push(song, album, state.combo.languages)));
+      return items;
+    }
+    const node = state.focus;
+    if (!node) return items;
+    if (node.type === 'album') fromAlbums([node]);
+    else if (node.type === 'song') {
+      push(node.song, node.album);
+      node.album.songs.forEach(song => { if (song !== node.song) push(song, node.album); });
+    } else if (node.type === 'person') node.songs.forEach(item => push(item.song, item.album));
+    else if (node.type === 'language') fromAlbums(node.albums, [node.name]);
+    else fromAlbums(node.albums);
+    return items;
+  }
+
+  function songViewHome() {
+    const top = kind => people.filter(person => person.id !== COMPOSER_ID && person.kind === kind && !(kind === 'person' && person.roles.has('Lyricist')) && person.songs.length)
+      .sort((a, b) => b.songs.length - a.songs.length).slice(0, 16);
+    const chip = node => `<button type="button" class="t-${kindOf(node)}" data-node="${escapeHtml(node.id)}">${escapeHtml(node.name || node.label)}</button>`;
+    return `<header class="sv-head"><p class="kind">Player</p><h2>Play <em>A.R.&nbsp;Rahman&rsquo;s</em> music</h2>`
+      + '<p class="by">Search above for a film, song, singer, lyricist, director, year or language, and its songs line up here. Combine with commas: hariharan, tamil.</p></header>'
+      + `<section class="sv-start"><h3>Languages</h3><div class="chips">${languages.slice().sort((a, b) => b.albums.length - a.albums.length).map(chip).join('')}</div></section>`
+      + `<section class="sv-start"><h3>Voices</h3><div class="chips">${top('person').map(chip).join('')}</div></section>`
+      + `<section class="sv-start"><h3>Lyricists</h3><div class="chips">${top('lyricist').map(chip).join('')}</div></section>`
+      + `<section class="sv-start"><h3>Years</h3><div class="chips">${years.map(chip).join('')}</div></section>`;
+  }
+
+  function songViewRow(item) {
+    const { song, album, source } = item;
+    const entry = source.entry;
+    const key = entry ? remember(entry) : -1;
+    const voices = Array.from(song.singers.keys()).map(id => nodesById.get('p:' + id)).filter(Boolean);
+    const writers = Array.from(song.lyricists.keys()).map(id => nodesById.get('p:' + id)).filter(Boolean);
+    const language = source.language ? nodesById.get('l:' + slug(source.language)) : null;
+    const who = voices.map(person => nodeButton(person)).join(', ')
+      + (writers.length ? `<span class="sv-dim"> · lyrics </span>${writers.map(person => nodeButton(person)).join(', ')}` : '');
+    const where = [nodeButton(album, titleIn(album, source.language ? [source.language] : null)), album.yearNode ? nodeButton(album.yearNode) : '',
+      language ? nodeButton(language, source.label) : (source.label ? escapeHtml(source.label) : '')].filter(Boolean).join('<span class="sv-dim"> · </span>');
+    const others = item.others.map(other => `<button type="button" class="sv-lang" data-play="${remember(other.entry)}" title="Play the ${escapeHtml(other.label)} version">▶ ${escapeHtml(other.label || 'Play')}</button>`).join('');
+    const play = bestPlay(source);
+    const start = entry
+      ? `<button type="button" class="sv-play" data-play="${key}" aria-label="Play ${escapeHtml(song.name)}">▶</button>`
+      : (play ? `<a class="sv-play sv-out" href="${escapeHtml(play.url)}" target="_blank" rel="noopener" title="${playTitle(song, source, play)}" aria-label="${playTitle(song, source, play)}">↗</a>` : '<span class="sv-play sv-none" aria-hidden="true">·</span>');
+    return `<li${entry ? ` data-key="${escapeHtml(entry.k)}"` : ''}>${start}<div class="sv-main">`
+      + (entry ? `<button type="button" class="sv-title" data-play="${key}">${escapeHtml(song.name)}</button>` : `<span class="sv-title">${escapeHtml(song.name)}</span>`)
+      + (who ? `<div class="sv-sub">${who}</div>` : '') + (others ? `<div class="sv-others">${others}</div>` : '') + '</div>'
+      + `<div class="sv-where">${where}</div>`
+      + (entry ? `<button type="button" class="sv-add" data-add="${key}" title="Add to playlist" aria-label="Add ${escapeHtml(song.name)} to the playlist">+</button>` : '')
+      + '</li>';
+  }
+
+  function renderSongView() {
+    if (view !== 'player') return;
+    if (!state.filters.length) { songView.innerHTML = songViewHome(); songView.scrollTop = 0; return; }
+    const items = songItems();
+    const entries = items.filter(item => item.source.entry).map(item => item.source.entry);
+    const filters = state.filters;
+    const name = filters.map(filter => filter.name || filter.label).join(' · ');
+    const node = state.focus;
+    const kind = state.combo ? 'Filtered by' : node.type === 'person' ? Array.from(node.roles).join(' · ')
+      : node.type === 'album' ? node.kind : node.type === 'song' ? 'Song' : node.type === 'language' ? 'Language' : 'Year';
+    const chips = state.combo ? `<div class="facts filters">${filters.map(filter => (
+      `<button type="button" class="t-${kindOf(filter)}" data-remove="${escapeHtml(filter.id)}" title="Remove this filter">${escapeHtml(filter.name || filter.label)} ×</button>`
+    )).join('')}</div>` : '';
+    const albumsCount = new Set(items.map(item => item.album)).size;
+    const by = node && node.type === 'album' && node.director ? `Directed by ${nodeButton(nodesById.get('p:' + personKey(node.director)) || node, node.director)} · ` : '';
+    songView.innerHTML = `<header class="sv-head"><p class="kind${node ? ' t-' + kindOf(node) : ''}">${escapeHtml(kind)}</p>${chips}<h2>${escapeHtml(state.combo ? name : (node.name || node.label))}</h2>`
+      + `<p class="by">${by}${items.length} ${items.length === 1 ? 'song' : 'songs'}${albumsCount > 1 ? ` on ${albumsCount} films and albums` : ''}${entries.length < items.length ? ` · ${entries.length} play here, ↗ opens the rest` : ''}</p>`
+      + `${songActions(node && node.type === 'language' ? `${node.name} songs` : name, entries)}</header>`
+      + (items.length ? `<ol class="sv-list">${items.map(songViewRow).join('')}</ol>` : '<p class="by">No songs listed for this yet.</p>');
+    songView.scrollTop = 0;
+    markPlaying();
+  }
+
+  // The song the player is on is marked in the list.
+  function markPlaying() {
+    const now = window.arrPlayer && window.arrPlayer.nowPlaying ? window.arrPlayer.nowPlaying() : '';
+    songView.querySelectorAll('li[data-key]').forEach(row => row.classList.toggle('now', row.getAttribute('data-key') === now));
+  }
+  document.addEventListener('arr-player-change', markPlaying);
+
+  songView.addEventListener('click', event => {
+    const player = window.arrPlayer;
+    const play = event.target.closest('[data-play]');
+    if (play && player) { player.playNow(panelEntries[Number(play.getAttribute('data-play'))]); return; }
+    const add = event.target.closest('[data-add]');
+    if (add && player) { player.add([panelEntries[Number(add.getAttribute('data-add'))]]); return; }
+    const playList = event.target.closest('[data-play-list]');
+    if (playList && player) { const list = panelLists[Number(playList.getAttribute('data-play-list'))]; player.playAll(list.name, list.entries); return; }
+    const addList = event.target.closest('[data-add-list]');
+    if (addList && player) { player.add(panelLists[Number(addList.getAttribute('data-add-list'))].entries); return; }
+    const remove = event.target.closest('[data-remove]');
+    if (remove) { setFilters(state.filters.filter(filter => filter.id !== remove.getAttribute('data-remove')), { mirror: true }); return; }
+    const target = event.target.closest('[data-node]');
+    const node = target && nodesById.get(target.getAttribute('data-node'));
+    if (!node) return;
+    // A singer, lyricist, director or album opens on its own; a year or a
+    // language narrows what is open ("Hariharan", then "Telugu").
+    if ((node.type === 'year' || node.type === 'language') && state.filters.length) pick(node); else select(node, { mirror: true });
+  });
+
   panel.addEventListener('click', event => {
+    const player = window.arrPlayer;
+    const play = event.target.closest('[data-play]');
+    if (play && player) { player.playNow(panelEntries[Number(play.getAttribute('data-play'))]); return; }
+    const add = event.target.closest('[data-add]');
+    if (add && player) { player.add([panelEntries[Number(add.getAttribute('data-add'))]]); return; }
+    const playList = event.target.closest('[data-play-list]');
+    if (playList && player) { const list = panelLists[Number(playList.getAttribute('data-play-list'))]; player.playAll(list.name, list.entries); return; }
+    const addList = event.target.closest('[data-add-list]');
+    if (addList && player) { player.add(panelLists[Number(addList.getAttribute('data-add-list'))].entries); return; }
     const provider = event.target.closest('[data-provider]');
     if (provider) {
       preferredProvider = provider.getAttribute('data-provider');
@@ -1855,26 +2106,16 @@
     refreshActive();
     state.follow = null;
     if (view === 'timeline') timelineHome(); else moveCamera(0, 0, HOME_ZOOM);
+    if (view === 'player') dock();
     try { history.replaceState(null, '', location.pathname + location.search); } catch (error) { /* file: pages */ }
   });
 
-  // ---------- Analytics notice (same wording and memory as the archive) ----------
-  function initAnalyticsNotice() {
-    const notice = document.getElementById('analytics-notice');
-    const close = document.getElementById('analytics-notice-close');
-    const storageKey = 'analytics-notice-dismissed';
-    let dismissed = false;
-    try { dismissed = window.localStorage.getItem(storageKey) === 'true'; } catch (error) { dismissed = false; }
-    if (dismissed) return;
-    notice.hidden = false;
-    close.addEventListener('click', () => {
-      notice.hidden = true;
-      try { window.localStorage.setItem(storageKey, 'true'); } catch (error) { /* storage can be blocked */ }
-    });
-  }
-
   // ---------- Start ----------
   function selectFromHash() {
+    if (window.arrPlayer && window.arrPlayer.openShared(location.hash, key => entriesByKey.get(key))) {
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (error) { /* file: pages */ }
+      return false;
+    }
     const list = location.hash.slice(1).split('&').map(id => nodesById.get(decodeURIComponent(id))).filter(Boolean);
     if (list.length) setFilters(list, { fromHash: true });
     return list.length > 0;
@@ -1884,7 +2125,6 @@
     const status = document.getElementById('status');
     resize();
     window.addEventListener('resize', resize);
-    initAnalyticsNotice();
     let data;
     try {
       const response = await fetch(DATA_URL);
@@ -1903,10 +2143,12 @@
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(() => { active.forEach(node => { node.measured = null; }); measureLabels(); requestDraw(); });
     }
+    if (window.arrPlayer) window.arrPlayer.onOpenSong(id => { const node = nodesById.get(id); if (node) select(node); });
     window.addEventListener('hashchange', selectFromHash);
     document.addEventListener('visibilitychange', () => { lastFrame = 0; requestDraw(); });
     if (!selectFromHash()) requestDraw();
-    if (new URLSearchParams(location.search).get('view') === 'timeline') setView('timeline');
+    const startView = new URLSearchParams(location.search).get('view');
+    if (startView === 'timeline' || startView === 'player') setView(startView);
     if (window.matchMedia('(pointer: fine)').matches && !location.hash) input.focus({ preventScroll: true });
   }
 

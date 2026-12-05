@@ -105,32 +105,6 @@
     empty.classList.add('show');
   }
 
-  function initAnalyticsNotice() {
-    const notice = document.getElementById('analytics-notice');
-    const close = document.getElementById('analytics-notice-close');
-    if (!notice || !close) return;
-
-    const storageKey = 'analytics-notice-dismissed';
-    let isDismissed = false;
-    try {
-      isDismissed = window.localStorage.getItem(storageKey) === 'true';
-    } catch (error) {
-      isDismissed = false;
-    }
-
-    if (isDismissed) return;
-    notice.hidden = false;
-
-    close.addEventListener('click', () => {
-      notice.hidden = true;
-      try {
-        window.localStorage.setItem(storageKey, 'true');
-      } catch (error) {
-        // Storage can be blocked; the close action should still work for this page view.
-      }
-    });
-  }
-
   // ---------- Helpers ----------
   const escapeHtml = (str) => {
     if (str == null) return '';
@@ -397,6 +371,7 @@
     ['artists', 'tracks', 'lyricists'].forEach(key => {
       const seen = new Set();
       targets.forEach(target => (target[key] || []).forEach((value, index) => {
+        const entry = key === 'tracks' ? playable(target)[index] : null;
         const id = value.toLowerCase();
         if (!seen.has(id)) { seen.add(id); merged[key].push(value); }
         if (key === 'tracks') {
@@ -404,11 +379,43 @@
             label: target.language || '',
             provider: target.trackSource || '',
             url: trackUrl(target, index),
+            play: entry ? rememberPlay([entry]) : -1,
           });
         }
       }));
     });
     return merged;
+  }
+
+  // ---------- Playing here ----------
+  // Songs the in-page player (playlist.js) can play, kept out of the DOM;
+  // buttons point at a list of them by index.
+  const playStore = [];
+  function rememberPlay(entries) {
+    playStore.push(entries);
+    return playStore.length - 1;
+  }
+
+  // Each album's songs as the player wants them, by track position (a
+  // song the player cannot play is an empty place).
+  const playableCache = new WeakMap();
+  function playable(target, album, year) {
+    if (!playableCache.has(target)) {
+      playableCache.set(target, window.arrPlayer
+        ? window.arrPlayer.entriesFromVersion(target, album || target.title, year || target.year || releaseYear(target.date, ''), true)
+        : []);
+    }
+    return playableCache.get(target);
+  }
+
+  // ▶ and + for a whole album, before its provider links.
+  function renderPlayButtons(target, label, year) {
+    const entries = playable(target, label, year).filter(Boolean);
+    if (!entries.length) return '';
+    const index = rememberPlay(entries);
+    const what = escapeHtml(`${label} (${entries.length} ${entries.length === 1 ? 'song' : 'songs'})`);
+    return `<button type="button" class="play-here" data-play-list="${index}" data-play-name="${escapeHtml(label)}" title="Play ${what} here" aria-label="Play ${what} here">▶</button>`
+      + `<button type="button" class="play-add" data-add-list="${index}" title="Add ${what} to your playlist" aria-label="Add ${what} to your playlist">+</button>`;
   }
 
   // Song lists are kept out of the DOM; entries point at them by index.
@@ -526,7 +533,7 @@
       return `<div class="entry-version" data-language="${escapeHtml(rowLanguage)}" data-year="${escapeHtml(versionYear)}" data-search="${escapeHtml(versionSearch)}">
         ${renderVersionBadge(title, rowLanguage === '' ? '' : versionLanguage, kindCounts)}
         <span class="version-title${baseTitle(title) === primaryTitle ? ' same-title' : ''}">${highlight(title)}</span>
-        <span class="version-actions">${renderProviderLinks(filmProviderQuery(title, version.language), version.links, version.providers || film.providers || subsectionProviders)}${renderSuggestEdit(title, version.language || '', version)}</span>
+        <span class="version-actions">${renderPlayButtons(version, title + (version.language ? ' · ' + version.language : ''), versionYear)}${renderProviderLinks(filmProviderQuery(title, version.language), version.links, version.providers || film.providers || subsectionProviders)}${renderSuggestEdit(title, version.language || '', version)}</span>
       </div>`;
     }).join('');
 
@@ -572,6 +579,7 @@
         </div>
         ${renderCredits(director, credits)}
         <div class="entry-actions">
+          ${renderPlayButtons(item, title, entryYear)}
           ${renderProviderLinks(q, item.links, item.providers || subsectionProviders)}
         </div>
       </div>
@@ -1324,6 +1332,11 @@
   const TRACK_PROVIDER_NAMES = { spotify: 'Spotify', appleMusic: 'Apple Music' };
 
   function trackLink(text, track, source) {
+    if (source.play >= 0) {
+      const what = escapeHtml(`${track}${source.label ? ' (' + source.label + ')' : ''}`);
+      return `<button type="button" class="match-track" data-play-one="${source.play}" title="Play ${what} here" aria-label="Play ${what} here">${escapeHtml(text)}</button>`
+        + `<button type="button" class="match-add" data-add-list="${source.play}" title="Add ${what} to your playlist" aria-label="Add ${what} to your playlist">+</button>`;
+    }
     const where = [source.label, TRACK_PROVIDER_NAMES[source.provider]].filter(Boolean).join(', ');
     const title = `Play ${track}${where ? ' (' + where + ')' : ''}`;
     return `<a class="match-track" href="${escapeHtml(source.url)}" target="_blank" rel="noopener" title="${escapeHtml(title)}" aria-label="${escapeHtml(title)}">${escapeHtml(text)}</a>`;
@@ -1336,12 +1349,12 @@
     const labelled = sources.filter(source => source.label);
     if (labelled.length > 1) {
       const versions = labelled.map(source => (
-        source.url ? trackLink(source.label, track, source) : `<span class="match-lang">${escapeHtml(source.label)}</span>`
+        source.url || source.play >= 0 ? trackLink(source.label, track, source) : `<span class="match-lang">${escapeHtml(source.label)}</span>`
       )).join(' ');
       return `♪ ${escapeHtml(track)} ${versions}`;
     }
     const source = sources[0] || {};
-    const name = source.url ? trackLink(track, track, source) : escapeHtml(track);
+    const name = source.url || source.play >= 0 ? trackLink(track, track, source) : escapeHtml(track);
     return `♪ ${name}${source.label ? ` <span class="match-lang">${escapeHtml(source.label)}</span>` : ''}`;
   }
 
@@ -1819,6 +1832,34 @@
   });
   }
 
+  // ---------- Play here (playlist.js) ----------
+  // The player sits at the top centre; once the search bar sticks to the
+  // top of the window, it moves down to just below the bar.
+  const stickyBar = document.querySelector('.search-bar');
+  let playerTopQueued = false;
+  function notePlayerTop() {
+    playerTopQueued = false;
+    if (!stickyBar) return;
+    const box = stickyBar.getBoundingClientRect();
+    const top = box.top <= 1 ? Math.round(box.bottom) + 8 : 12;
+    document.documentElement.style.setProperty('--player-top', top + 'px');
+  }
+  const queuePlayerTop = () => { if (!playerTopQueued) { playerTopQueued = true; requestAnimationFrame(notePlayerTop); } };
+  window.addEventListener('scroll', queuePlayerTop, { passive: true });
+  window.addEventListener('resize', queuePlayerTop);
+  notePlayerTop();
+
+  document.addEventListener('click', event => {
+    const player = window.arrPlayer;
+    if (!player) return;
+    const one = event.target.closest('[data-play-one]');
+    if (one) { player.playNow(playStore[Number(one.getAttribute('data-play-one'))][0]); return; }
+    const all = event.target.closest('[data-play-list]');
+    if (all) { player.playAll(all.getAttribute('data-play-name') || 'Album', playStore[Number(all.getAttribute('data-play-list'))]); return; }
+    const add = event.target.closest('[data-add-list]');
+    if (add) player.add(playStore[Number(add.getAttribute('data-add-list'))]);
+  });
+
   // Installable + offline: see sw.js. Skipped for file:// and the
   // single-file dist page, which have no service worker beside them.
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
@@ -1868,6 +1909,5 @@
     }
   }
 
-  initAnalyticsNotice();
   start();
 })();

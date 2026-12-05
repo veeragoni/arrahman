@@ -150,6 +150,7 @@ It never overwrites a link or a date you added by hand. To run it on demand, use
 - **Search** matches titles, languages, years, directors, singers and song titles. Several words narrow it, in any order: `shreya tamil 2010`, `mani ratnam 2022`.
 - Just start typing to search. `Cmd+K` / `Ctrl+K` or `/` focus the search box, `Enter` and `Shift+Enter` step through results, `Esc` clears.
 - **On a phone**, the button beside the search field opens the filters: language, year and section.
+- **Play here.** ▶ plays a song or album inside the site and + adds it to a playlist; *Play all* on a singer, lyricist, year or language queues every song. Songs play through Spotify's, Apple Music's or YouTube's own player (*Play with*); Spotify and Apple Music play 30-second previews unless you are logged in to them in that browser, YouTube plays whole songs. Playlists are kept in your browser; *Copy share link* sends one to someone else, and *Copy Spotify links* pastes it into a Spotify playlist in the Spotify desktop app. [arrahman.space/player](https://arrahman.space/player) is the same as a song list to search and play.
 - **Install it** with the browser's *Add to Home Screen* / *Install*. The installed app opens offline, refreshes itself when the data changes, and focuses search when you pull down at the top of the page.
 
 ---
@@ -159,7 +160,7 @@ It never overwrites a link or a date you added by hand. To run it on demand, use
 ```bash
 python3 scripts/build.py                    # build dist/
 python3 scripts/validate.py                 # validate data, page wiring, PWA files
-cd scripts && python3 -m unittest test_build_links test_discover_albums test_wikipedia_discography
+cd scripts && python3 -m unittest test_build_links test_discover_albums test_wikipedia_discography test_youtube_tracks
 ```
 
 The automation scripts, all with `--dry-run` and `--help`:
@@ -169,9 +170,10 @@ The automation scripts, all with `--dry-run` and `--help`:
 | `scripts/wikipedia_discography.py` | Extract the Wikipedia discography and reconcile the film list. No credentials. |
 | `scripts/discover_albums.py` | Spotify discovery and the link, date, cover and credit backfills. Needs `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`; Apple Music and YouTube Music need none. |
 | `scripts/apply_link_issue.py` | Apply a "Suggest a link or fix" issue to `data/source`; run by [`apply-suggestion.yml`](.github/workflows/apply-suggestion.yml). No credentials. |
+| `scripts/youtube_tracks.py` | Each song's YouTube video, for the site's player, through the official YouTube Data API: reads album playlists, and searches for an album page's playlist (checked against the album's song titles). Needs `YOUTUBE_API_KEY`; keeps each run under the free daily quota (`--budget`) and picks up the rest the next week. |
 | `scripts/build.py --resolve-spotify-albums` | Resolve missing film Spotify album links during a build. Needs the same Spotify credentials. |
 
-Deployment is [`pages.yml`](.github/workflows/pages.yml): on every push to `main` it builds, validates and publishes to GitHub Pages. The two Spotify values are repository secrets; without them the build still publishes, just without resolving new Spotify links.
+Deployment is [`pages.yml`](.github/workflows/pages.yml): on every push to `main` it builds, validates and publishes to GitHub Pages. The two Spotify values are repository secrets; without them the build still publishes, just without resolving new Spotify links. So is `YOUTUBE_API_KEY` (a Google Cloud API key restricted to the YouTube Data API v3), used by the weekly update; without it songs simply do not get YouTube videos.
 
 **GitHub Pages must be set to deploy from GitHub Actions** (repository Settings → Pages → Source: *GitHub Actions*). If it is set to *Deploy from a branch*, GitHub publishes the raw repository — which has no `dist/` — over the top of the real build, and the site shows "The archive could not load … HTTP 404". With the Actions source, a deployment replaces the site in one step: if a build, validation or deploy fails, the previous version stays live.
 

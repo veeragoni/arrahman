@@ -21,8 +21,10 @@ INDEX_HTML = ROOT / "index.html"
 DIST_HTML = ROOT / "dist" / "arrahman-discography.html"
 WORKFLOW = ROOT / ".github" / "workflows" / "pages.yml"
 PROVIDERS = {"spotify", "youtubeMusic", "appleMusic", "youtube", "web"}
-ANALYTICS_MEASUREMENT_ID = "G-BCFG606ELC"
-OLD_ANALYTICS_MEASUREMENT_IDS = {"G-6VD8ZYDD5J"}
+# Visits are counted with Cloudflare Web Analytics: no cookies and no
+# personal data, so no consent banner. Google Analytics must not return.
+CLOUDFLARE_BEACON = "https://static.cloudflareinsights.com/beacon.min.js"
+GOOGLE_ANALYTICS_MARKERS = ("googletagmanager.com", "gtag(", "google-analytics.com", "G-BCFG606ELC", "G-6VD8ZYDD5J")
 PROVIDER_URL_PATTERNS = {
     "spotify": re.compile(r"^https://open\.spotify\.com/(album|track|playlist)/"),
     "youtubeMusic": re.compile(r"^https://music\.youtube\.com/(watch|playlist|browse)"),
@@ -48,21 +50,18 @@ def require(condition: bool, message: str) -> None:
         raise SystemExit(f"ERROR: {message}")
 
 
-def require_analytics_notice(html: str, path: str) -> None:
-    require(f"https://www.googletagmanager.com/gtag/js?id={ANALYTICS_MEASUREMENT_ID}" in html, f"{path} must load the configured Google Analytics tag")
-    require(f"gtag('config', '{ANALYTICS_MEASUREMENT_ID}')" in html, f"{path} must configure Google Analytics with {ANALYTICS_MEASUREMENT_ID}")
-    for old_id in OLD_ANALYTICS_MEASUREMENT_IDS:
-        require(old_id not in html, f"{path} must not reference old Google Analytics measurement ID {old_id}")
-    require('id="analytics-notice"' in html, f"{path} must include an analytics notice banner")
-    require('class="analytics-notice"' in html, f"{path} analytics notice must use the analytics-notice class")
-    require('id="analytics-notice-close"' in html, f"{path} analytics notice must include a dismiss control")
-    require("Google Analytics" in html, f"{path} analytics notice must name Google Analytics")
-    notice_match = re.search(r'<aside[^>]+id="analytics-notice"[\s\S]*?</aside>', html)
-    require(notice_match is not None, f"{path} analytics notice must be an aside")
-    notice_text = notice_match.group(0).lower()
-    require("accept" not in notice_text, f"{path} analytics notice must not include accept language")
-    require("deny" not in notice_text, f"{path} analytics notice must not include deny language")
-    require("gtag('consent" not in html, f"{path} must not gate analytics behind consent mode")
+def require_cookieless_analytics(html: str, path: str) -> None:
+    """No Google Analytics and no banner; a Cloudflare beacon, when there is
+    one, is loaded deferred with a site token."""
+    for marker in GOOGLE_ANALYTICS_MARKERS:
+        require(marker not in html, f"{path} must not load Google Analytics ({marker})")
+    require('id="analytics-notice"' not in html, f"{path} must not show an analytics banner")
+    beacons = re.findall(r"<script[^>]*static\.cloudflareinsights\.com/beacon\.min\.js[^>]*>", html)
+    require(len(beacons) <= 1, f"{path} must load the Cloudflare Web Analytics beacon at most once")
+    for tag in beacons:
+        require(" defer" in tag or "type='module'" in tag, f"{path} must load the Cloudflare beacon without blocking the page (defer or module)")
+        require(re.search(r"data-cf-beacon='\{\"token\": \"[0-9a-f]{32}\"\}'", tag) is not None,
+                f"{path} Cloudflare beacon must carry a site token")
 
 
 def count_entries(category: dict) -> int:
@@ -261,7 +260,7 @@ def validate_explore_page() -> None:
     script = ROOT / "explore.js"
     require(page.exists() and script.exists(), "missing explore.html or explore.js")
     html = page.read_text(encoding="utf-8")
-    require_analytics_notice(html, "explore.html")
+    require_cookieless_analytics(html, "explore.html")
     require('<script src="./explore.js"></script>' in html, "explore.html must load explore.js")
     require('href="./explore.html"' in INDEX_HTML.read_text(encoding="utf-8"), "index.html must link the explore page")
     code = script.read_text(encoding="utf-8")
@@ -430,7 +429,7 @@ def main() -> None:
     require(not legacy_data_files, f"legacy data JS files remain: {', '.join(legacy_data_files)}")
 
     html = INDEX_HTML.read_text(encoding="utf-8")
-    require_analytics_notice(html, "index.html")
+    require_cookieless_analytics(html, "index.html")
     require('<script src="./app.js"></script>' in html, "index.html must load app.js")
     require('src="./data/' not in html, "index.html must not load data as JavaScript")
     require('data-stat-total="true"' in html, "index.html total stat must be data-driven")
@@ -482,10 +481,7 @@ def main() -> None:
     require(isinstance(missing_sources, list), "quality.missingSources must be a list")
 
     app_js = (ROOT / "app.js").read_text(encoding="utf-8")
-    require("function initAnalyticsNotice" in app_js, "app.js must initialize the analytics notice")
-    require("analytics-notice-dismissed" in app_js, "app.js must remember dismissed analytics notices")
-    require("analytics-notice-close" in app_js, "app.js must wire the analytics notice dismiss control")
-    require("gtag('consent" not in app_js, "app.js must not gate analytics behind consent mode")
+    require("analytics-notice" not in app_js and "gtag" not in app_js, "app.js must not carry the old Google Analytics notice")
     for stat_id in ("stat-films", "stat-singles", "stat-ads", "stat-total"):
         require(f"getElementById('{stat_id}')" not in app_js, "app.js must compute hero stats from data-stat attributes")
     require("appleMusic" in app_js, "app.js must support Apple Music links")
@@ -511,7 +507,7 @@ def main() -> None:
 
     require(DIST_HTML.exists(), "missing dist/arrahman-discography.html")
     dist_html = DIST_HTML.read_text(encoding="utf-8")
-    require_analytics_notice(dist_html, "dist/arrahman-discography.html")
+    require_cookieless_analytics(dist_html, "dist/arrahman-discography.html")
     require("'https://www.google.com/search?q=' + encodeURIComponent(q + ' spotify')" not in dist_html, "dist HTML must not use Google for Spotify fallback search")
     require("'https://open.spotify.com/search/' + encodeURIComponent('A R Rahman ' + q)" in dist_html, "dist HTML must use Spotify search fallback")
     require("'https://music.apple.com/us/search?term=' + encodeURIComponent('A R Rahman ' + q)" in dist_html, "dist HTML must use a storefront-scoped Apple Music search fallback")

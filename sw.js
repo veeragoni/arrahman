@@ -6,7 +6,7 @@
  * are served from cache. Everything else (album covers, analytics, provider
  * links) is left to the browser. */
 
-const VERSION = 'v4';
+const VERSION = 'v5';
 const SHELL_CACHE = `arr-shell-${VERSION}`;
 const FONT_CACHE = 'arr-fonts-v1';
 const SLOW_NETWORK_MS = 3500;
@@ -16,6 +16,9 @@ const PRECACHE = [
   './app.js',
   './explore.html',
   './explore.js',
+  './playlist.js',
+  './player.css',
+  './listen.html',
   './manifest.webmanifest',
   './dist/discography.json',
   './icons/icon-192.png',
