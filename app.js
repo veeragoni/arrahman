@@ -1049,6 +1049,11 @@
 
   // Cache entries and subsections for fast filtering
   const allEntries = Array.from(document.querySelectorAll('.entry'));
+  // Every word the archive has, for a search word that matches nothing as
+  // typed: "amrutha" finds Amritha, "bomay" Bombay (search.js).
+  const fuzzy = window.arrSearch
+    ? window.arrSearch.dictionary(allEntries.map(el => (el.getAttribute('data-search') || '') + ' ' + (el.getAttribute('data-entry-meta') || '')))
+    : null;
   const allSubsections = Array.from(document.querySelectorAll('.subsection'));
   const allSections = Array.from(document.querySelectorAll('.section'));
 
@@ -1236,14 +1241,24 @@
     if (terms.length > 1 && allEntries.some(el => (el.getAttribute('data-search') || '').indexOf(query) !== -1)) {
       terms = [query];
     }
-    activeTerms = terms;
+    // A word nothing contains is read as the archive's likeliest word for
+    // it ("amruta" as "amritha"), and the count says so.
+    const corrected = [];
+    const variants = terms.map(term => {
+      if (!fuzzy || term.length < 3 || allEntries.some(el => (el.getAttribute('data-search') || '').indexOf(term) !== -1)) return [term];
+      const [best] = fuzzy.closest(term, 1);
+      if (!best) return [term];
+      corrected.push(best);
+      return [best];
+    });
+    activeTerms = [].concat(...variants);
     let visibleCount = 0;
 
     // First pass: entries
     allEntries.forEach(el => {
       const matchesLanguage = qaEntryValues.has(el) ? qaMatches(el) : syncVersionRows(el);
       const text = entrySearchText(el);
-      const matchesQuery = terms.every(term => text.indexOf(term) !== -1);
+      const matchesQuery = variants.every(words => words.some(word => text.indexOf(word) !== -1));
       if (matchesLanguage && matchesQuery) {
         el.classList.remove('hidden');
         visibleCount++;
@@ -1276,7 +1291,9 @@
     });
 
     countEl.textContent = visibleCount;
-    document.getElementById('match-label').textContent = visibleCount === 1 ? 'entry' : 'entries';
+    const matchLabel = document.getElementById('match-label');
+    matchLabel.textContent = (visibleCount === 1 ? 'entry' : 'entries') + (corrected.length ? ` for “${corrected.join(' ')}”` : '');
+    matchLabel.title = corrected.length ? `No exact match, so showing the closest: ${corrected.join(', ')}` : '';
     clearBtn.hidden = (!query && activeCat === 'all' && activeLang === 'all' && activeYear === 'all' && !qaActive());
     syncQaFilters();
     syncSearchField();

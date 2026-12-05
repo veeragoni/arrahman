@@ -77,9 +77,9 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
-  function fold(text) {
-    return String(text || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
-  }
+  // fold, soundKey and prefixDistance are shared with the discography
+  // page (search.js).
+  const { fold, soundKey, skeleton, skeletonFor, prefixDistance } = window.arrSearch;
 
   function slug(text) {
     return fold(text).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -88,38 +88,6 @@
   // "K.S. Chithra" and "K S Chithra" are one person.
   function personKey(name) {
     return fold(name).replace(/[^a-z0-9]/g, '');
-  }
-
-  // How a transliterated word sounds, roughly: "Pachchani", "Pacchani" and
-  // "Pachani" all become the same key, as do "Chinna"/"China" and
-  // "Kadhal"/"Kaadal". Used to forgive spelling variants in search.
-  function soundKey(word) {
-    return word
-      .replace(/ph/g, 'f').replace(/w/g, 'v').replace(/z/g, 's').replace(/ck|q/g, 'k')
-      .replace(/([bcdgjkpst])h/g, '$1')
-      .replace(/oo|ou/g, 'u').replace(/ee|ie/g, 'i').replace(/ai|ay|ei|ey/g, 'e')
-      .replace(/y/g, 'i')
-      .replace(/(.)\1+/g, '$1');
-  }
-
-  // Fewest edits that turn `term` into the start of `word` (a typo-tolerant
-  // prefix test), giving up once it exceeds `limit`.
-  function prefixDistance(term, word, limit) {
-    const columns = Math.min(word.length, term.length + limit);
-    let previous = new Array(columns + 1);
-    for (let j = 0; j <= columns; j++) previous[j] = j;
-    for (let i = 1; i <= term.length; i++) {
-      const current = [i];
-      let best = i;
-      for (let j = 1; j <= columns; j++) {
-        const cost = term.charCodeAt(i - 1) === word.charCodeAt(j - 1) ? 0 : 1;
-        current[j] = Math.min(previous[j] + 1, current[j - 1] + 1, previous[j - 1] + cost);
-        if (current[j] < best) best = current[j];
-      }
-      if (best > limit) return limit + 1;
-      previous = current;
-    }
-    return Math.min.apply(null, previous);
   }
 
   function releaseYear(date, fallback) {
@@ -150,6 +118,14 @@
   const years = [];
   const languages = [];
   const searchIndex = [];
+
+  function songName(name) {
+    const bare = String(name || '')
+      .replace(/\s*[\(\[][^\)\]]*\bfrom\b[^\)\]]*[\)\]]/gi, '')
+      .replace(/\s+-\s+from\s+.*$/i, '')
+      .trim();
+    return bare || name;
+  }
 
   function makeNode(id, type, label) {
     const node = { id, type, label, x: 0, y: 0, vx: 0, vy: 0, px: 0, py: 0, size: 12, width: 0, links: [], base: true, phase: nodesById.size * 2.399 };
@@ -427,6 +403,7 @@
         group, node, weight, text, words, name: name || node.name || node.label,
         compact: words.join(''),
         sounds: words.map(soundKey),
+        skeletons: words.map(skeleton),
         soundsCompact: soundKey(words.join('')),
       });
     };
@@ -439,7 +416,10 @@
         titles.add(version.title);
         index('Films & albums', album, album.links.length, version.title);
       });
-      album.songs.forEach(song => index('Songs', song.node, album.links.length));
+      // A song is found by its own name: providers add the album's
+      // ('Naazuka - From "Ufff Yeh Siyapaa"'), which would put every song
+      // ahead of the album when the album is what was searched for.
+      album.songs.forEach(song => index('Songs', song.node, album.links.length, songName(song.name)));
     });
     people.forEach(person => index('People', person, person.albums.length));
     years.concat(languages).forEach(node => index('Years & languages', node, node.albums.length));
@@ -1635,16 +1615,18 @@
 
   // How well one typed word matches an entry: 0 for no match, higher for
   // closer. Exact text beats a spelling variant, which beats a typo.
-  function termScore(term, sound, entry) {
+  function termScore(term, sound, bones, entry) {
     const at = entry.text.indexOf(term);
     if (at === 0) return 12;
     if (at > 0) return /[^a-z0-9]/.test(entry.text[at - 1]) ? 10 : 7;
     if (term.length < 3) return 0;
     if (entry.compact.indexOf(term) !== -1) return 6;
-    if (sound.length >= 3) {
-      if (entry.sounds.some(word => word.indexOf(sound) === 0)) return 5;
-      if (entry.soundsCompact.indexOf(sound) !== -1) return 4;
-    }
+    // Sounds like the start of a word; a longer sound may also run across
+    // words ("pachaniyai" in "Pachai Niramae").
+    if (sound.length >= 2 && entry.sounds.some(word => word.indexOf(sound) === 0)) return 5;
+    if (sound.length >= 3 && entry.soundsCompact.indexOf(sound) !== -1) return 4;
+    // Same consonants, other vowels: Amrutha for Amritha.
+    if (bones && entry.skeletons.some(word => word === bones)) return 4;
     const limit = term.length >= 8 ? 2 : term.length >= 4 ? 1 : 0;
     if (!limit) return 0;
     for (let i = 0; i < entry.words.length; i++) {
@@ -1658,12 +1640,13 @@
     const terms = fold(query).split(/[^a-z0-9]+/).filter(Boolean);
     if (!terms.length) return [];
     const sounds = terms.map(soundKey);
+    const bones = terms.map(skeletonFor);
     const whole = terms.join(' ');
     const scored = [];
     for (const entry of searchIndex) {
       let score = 0;
       for (let i = 0; i < terms.length; i++) {
-        const points = termScore(terms[i], sounds[i], entry);
+        const points = termScore(terms[i], sounds[i], bones[i], entry);
         if (!points) { score = 0; break; }
         score += points;
       }
