@@ -76,6 +76,11 @@
   const POPOUT_NAME = 'arr-player';
   const channel = 'BroadcastChannel' in window ? new window.BroadcastChannel('arr-player') : null;
 
+  // Lower case without accents, for matching typed words.
+  function fold(value) {
+    return String(value == null ? '' : value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
+
   function escapeHtml(value) {
     return String(value == null ? '' : value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
@@ -120,16 +125,19 @@
     <div class="player-cast" id="player-cast" hidden></div>
     <div class="player-queue" id="player-queue" hidden>
       <div class="playlist-head">
-        <label class="playlist-name"><span class="visually-hidden">Playlist name</span>
-          <input type="text" id="playlist-name" maxlength="80" placeholder="Name this playlist" spellcheck="false" />
-          <span class="pen" aria-hidden="true">✎</span></label>
-        <button type="button" class="strong" id="playlist-keep" hidden>Save</button>
-      </div>
-      <div class="playlist-head">
         <select id="playlist-select" aria-label="Switch playlist"></select>
+        <label class="playlist-name" id="playlist-name-box" hidden><span class="visually-hidden">Playlist name</span>
+          <input type="text" id="playlist-name" maxlength="80" placeholder="Name this playlist" spellcheck="false" /></label>
+        <button type="button" class="playlist-rename" id="playlist-rename">✎</button>
+        <button type="button" class="strong" id="playlist-keep" hidden>Save</button>
         <button type="button" id="playlist-new">New</button>
         <button type="button" id="playlist-delete">Delete</button>
       </div>
+      <label class="queue-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="visually-hidden">Search this playlist</span>
+        <input type="search" id="queue-search" placeholder="Search this playlist" autocomplete="off" spellcheck="false" />
+      </label>
       <ol class="queue" id="queue"></ol>
       <div class="playlist-tools">
         <button type="button" id="playlist-share">Copy share link</button>
@@ -157,8 +165,13 @@
   const youtubeHost = $('player-youtube');
   const queueBox = $('player-queue');
   const queue = $('queue');
+  const queueSearch = $('queue-search');
   const select = $('playlist-select');
   const nameInput = $('playlist-name');
+  const nameBox = $('playlist-name-box');
+  const renameButton = $('playlist-rename');
+  // The playlist's name shows in the switcher; ✎ swaps it for a field.
+  let renaming = false;
   const keepButton = $('playlist-keep');
   const toast = $('player-toast');
   const importInput = $('playlist-import');
@@ -690,16 +703,26 @@
     // The name is edited in place; leave it alone while it is being typed.
     if (document.activeElement !== nameInput) nameInput.value = list ? list.name : '';
     nameInput.disabled = !list;
-    nameInput.title = list && list.temp ? 'Name it to save it as a playlist' : 'Rename this playlist';
+    select.hidden = renaming && Boolean(list);
+    nameBox.hidden = !select.hidden;
+    renameButton.hidden = !list || renaming;
+    renameButton.title = list && list.temp ? 'Name it to save it as a playlist' : 'Rename this playlist';
+    renameButton.setAttribute('aria-label', renameButton.title);
     select.innerHTML = store.lists.map(each => (
       `<option value="${escapeHtml(each.id)}"${each.id === store.current ? ' selected' : ''}>${escapeHtml(listLabel(each))}</option>`
     )).join('');
+    // "Search this playlist": only the songs matching every typed word
+    // show; each keeps its place (data-index) in the list.
+    const words = fold(queueSearch.value).split(/\s+/).filter(Boolean);
+    const shows = item => !words.length || words.every(word => fold([item.t, item.al, item.lg, item.y].join(' ')).includes(word));
+    const matches = words.length ? items.filter(shows).length : items.length;
     queue.innerHTML = items.length ? items.map((item, index) => (
-      `<li class="${item.k === playing ? 'now' : ''}" draggable="true" data-index="${index}">`
+      `<li class="${item.k === playing ? 'now' : ''}" draggable="true" data-index="${index}"${shows(item) ? '' : ' hidden'}>`
       + `<button type="button" class="q-play" data-q-play="${index}" title="Play this">`
       + `<span class="q-title">${escapeHtml(item.t)}</span><span class="q-meta">${escapeHtml([item.al, item.lg, item.y].filter(Boolean).join(' · '))}</span></button>`
       + `<button type="button" class="q-remove" data-q-remove="${index}" aria-label="Remove ${escapeHtml(item.t)}" title="Remove">&times;</button></li>`
     )).join('') : '<li class="q-empty">No songs yet. Use + next to a song or album, or “Add all” on a singer, year or language.</li>';
+    if (items.length && !matches) queue.insertAdjacentHTML('beforeend', `<li class="q-empty">No song in this playlist matches “${escapeHtml(queueSearch.value.trim())}”.</li>`);
   }
 
   // Leave room for the player under everything else on the page.
@@ -877,6 +900,19 @@
 
   // Drag a song up or down the list to reorder it.
   let dragFrom = -1;
+  queueSearch.addEventListener('input', () => render());
+  queueSearch.addEventListener('keydown', event => {
+    if (event.key === 'Enter') {
+      const first = queue.querySelector('li[data-index]:not([hidden])');
+      if (first) { event.preventDefault(); playIndex(Number(first.getAttribute('data-index'))); }
+    } else if (event.key === 'Escape' && queueSearch.value) {
+      event.preventDefault();
+      event.stopPropagation();
+      queueSearch.value = '';
+      render();
+    }
+  });
+
   queue.addEventListener('dragstart', event => {
     const row = event.target.closest('li[data-index]');
     if (!row) return;
@@ -941,6 +977,7 @@
   function editName() {
     queueBox.hidden = false;
     minimized = false;
+    renaming = true;
     render();
     nameInput.focus();
     nameInput.select();
@@ -951,7 +988,8 @@
     if (event.key === 'Enter') { event.preventDefault(); commitName(true); nameInput.blur(); }
     else if (event.key === 'Escape') { event.preventDefault(); const list = current(); nameInput.value = list ? list.name : ''; nameInput.blur(); }
   });
-  nameInput.addEventListener('blur', () => commitName(false));
+  nameInput.addEventListener('blur', () => { commitName(false); renaming = false; render(); });
+  renameButton.addEventListener('click', editName);
 
   $('playlist-new').addEventListener('click', () => {
     const list = newList('New playlist');
