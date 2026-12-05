@@ -124,8 +124,6 @@
   }
   .bar .views button:hover { color: var(--ink); }
   .bar .views button[aria-pressed="true"] { background: rgba(212, 165, 116, 0.2); color: var(--accent-bright); }
-  /* The timeline has no songs or people on it. */
-  body.timeline .legend .k-person, body.timeline .legend .k-lyricist, body.timeline .legend .k-director, body.timeline .legend .k-song, body.timeline .legend .k-language { display: none; }
 
   /* ---------- Search: centred with a headline, docks to the top once used ---------- */
   .finder {
@@ -730,7 +728,6 @@
     <a href="./explore.html" id="explore-home" title="Back to the start of the graph">Explore</a>
     <span class="views" role="group" aria-label="View">
       <button type="button" data-view="graph" aria-pressed="true">Graph</button>
-      <button type="button" data-view="timeline" aria-pressed="false">Timeline</button>
       <button type="button" data-view="player" aria-pressed="false">Player</button>
     </span>
   </nav>

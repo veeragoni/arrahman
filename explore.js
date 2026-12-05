@@ -663,8 +663,7 @@
   const HOME_ZOOM = 0.9;
   const camera = { x: 0, y: 0, k: HOME_ZOOM };
   let cameraTarget = null;
-  // 'graph' is the constellation; 'timeline' lays the same albums out by
-  // year and language.
+  // 'graph' is the constellation; 'player' lists the songs of what is open.
   let view = 'graph';
   let viewWidth = 0, viewHeight = 0, pixelRatio = 1;
   // follow: what the camera keeps framed while the layout settles — a node
@@ -725,7 +724,6 @@
   }
 
   function fitAll(maxZoom) {
-    if (view === 'timeline') { timelineFocus(); return; }
     // The whole constellation is too big to fit with readable labels;
     // "all of it" there means back to the middle at a comfortable zoom.
     if (!local) { moveCamera(0, 0, HOME_ZOOM); return; }
@@ -849,13 +847,12 @@
       node.px = node.x + (still ? 0 : Math.sin(swayClock * 0.0011 + node.phase) * sway);
       node.py = node.y + (still ? 0 : Math.cos(swayClock * 0.0009 + node.phase * 1.7) * sway);
     }
-    if (view === 'timeline') drawTimeline(); else draw();
+    draw();
     if (moving || swaying()) requestDraw();
   }
 
-  // Where the graph is drawn relative to its own coordinates: nowhere in
-  // the graph view; on the timeline, moved so the open album's graph sits
-  // on that album's place on the line.
+  // Where the graph is drawn relative to its own coordinates (always at
+  // its own place now; kept so drawing and hit-testing share one transform).
   const layer = { x: 0, y: 0, scale: 1, skip: null };
 
   function draw() {
@@ -963,8 +960,7 @@
       drag.node = null; drag.panning = false;
       return;
     }
-    // The timeline is a fixed layout: dragging always moves the view.
-    drag.node = view === 'timeline' ? null : nodeAt(event.clientX, event.clientY);
+    drag.node = nodeAt(event.clientX, event.clientY);
     drag.panning = !drag.node;
     drag.moved = false;
     drag.startX = drag.lastX = event.clientX;
@@ -985,7 +981,6 @@
     }
     if (!pointers.size) {
       if (event.pointerType !== 'mouse') return;
-      if (view === 'timeline') { canvas.classList.toggle('pointing', Boolean(timelineTarget(event.clientX, event.clientY))); return; }
       const hover = nodeAt(event.clientX, event.clientY);
       if (hover !== state.hover) {
         state.hover = hover;
@@ -1019,7 +1014,6 @@
     if (wasPinch || event.type === 'pointercancel') { drag.node = null; drag.panning = false; return; }
     const node = drag.node;
     drag.node = null; drag.panning = false;
-    if (view === 'timeline') { if (!drag.moved) timelineClick(event.clientX, event.clientY); return; }
     if (drag.moved || !node) return;
     // A song plays from its ▶, or from a second click once it is open.
     if (node.type === 'song' && (node === state.focus || onSongGlyph(node, event.clientX))) {
@@ -1054,14 +1048,6 @@
 
   canvas.addEventListener('wheel', event => {
     event.preventDefault();
-    // On the timeline a scroll moves along the years and lanes; pinch zooms.
-    if (view === 'timeline' && !event.ctrlKey) {
-      camera.x += event.deltaX / camera.k;
-      camera.y += event.deltaY / camera.k;
-      cameraTarget = null;
-      requestDraw();
-      return;
-    }
     const amount = event.ctrlKey ? event.deltaY * 0.012 : event.deltaY * 0.0022;
     zoomBy(Math.exp(-amount), event.clientX, event.clientY);
     dock();
@@ -1069,7 +1055,7 @@
 
   document.getElementById('zoom-in').addEventListener('click', () => { zoomBy(1.35, viewCentre().x, viewCentre().y); dock(); });
   document.getElementById('zoom-out').addEventListener('click', () => { zoomBy(1 / 1.35, viewCentre().x, viewCentre().y); dock(); });
-  document.getElementById('zoom-reset').addEventListener('click', () => { if (view === 'timeline') timelineHome(); else fitAll(); dock(); });
+  document.getElementById('zoom-reset').addEventListener('click', () => { fitAll(); dock(); });
 
   // Keep the whole graph framed while a change settles.
   function fitSoon(maxZoom) {
@@ -1081,248 +1067,13 @@
     document.body.classList.add('docked');
   }
 
-  // ---------- Timeline view ----------
-  // The same films and albums along one line of years, like a history
-  // chart: films stand above the line, other albums and singles hang below
-  // it. Search and filters light up what matches instead of rearranging.
-  const TIMELINE = { column: 230, line: 21, rows: 9, gap: 34, yearGap: 46, labelMax: 30, graphScale: 0.62 };
-  const timeline = { items: [], years: [], width: 0, built: false };
-  const cameras = { graph: null, timeline: null };
-
-  function buildTimeline() {
-    timeline.built = true;
-    let x = 0;
-    years.forEach(yearNode => {
-      const list = yearNode.albums.slice().sort((a, b) => a.label.localeCompare(b.label));
-      const above = list.filter(album => album.kind === 'Film');
-      const below = list.filter(album => album.kind !== 'Film');
-      // A busy year spreads sideways into more columns rather than upwards.
-      const columns = Math.max(1, Math.ceil(above.length / TIMELINE.rows), Math.ceil(below.length / TIMELINE.rows));
-      const place = (group, direction) => group.forEach((album, index) => {
-        timeline.items.push({
-          album,
-          x: x + Math.floor(index / TIMELINE.rows) * TIMELINE.column,
-          y: direction * (TIMELINE.gap + (index % TIMELINE.rows) * TIMELINE.line),
-          width: 0, text: '',
-        });
-      });
-      place(above, -1);
-      place(below, 1);
-      timeline.years.push({ node: yearNode, x, width: columns * TIMELINE.column, count: list.length });
-      x += columns * TIMELINE.column + TIMELINE.yearGap;
-    });
-    timeline.width = x;
-  }
-
-  function timelineHome() {
-    // Start at the first year with the line across the middle.
-    const area = freeArea();
-    Object.assign(camera, { k: 1, x: viewWidth / 2 - 40, y: viewHeight / 2 - (area.top + area.bottom) / 2 });
-    cameraTarget = null;
-    requestDraw();
-  }
-
-  // What the search and filters pick out on the timeline: the albums to keep
-  // bright, and the languages they are restricted to. null means everything.
-  function timelineLit() {
-    if (state.combo) return { albums: new Set(state.combo.albums), languages: state.combo.languages };
-    const focus = state.focus;
-    if (focus) {
-      if (focus.type === 'album') return { albums: new Set([focus]), languages: [] };
-      if (focus.type === 'song') return { albums: new Set([focus.album]), languages: [] };
-      return { albums: new Set(focus.albums), languages: focus.type === 'language' ? [focus.name] : [] };
-    }
-    if (state.matches) {
-      const set = new Set();
-      state.matches.forEach(node => albumsOf(node).forEach(album => set.add(album)));
-      return { albums: set, languages: [] };
-    }
-    return null;
-  }
-
-  // Bring the first thing the filters pick out into view.
-  function timelineFocus() {
-    const anchor = timelineAnchor();
-    if (anchor) { moveCamera(anchor.item.x + (anchor.item.width || 60) / 2, anchor.item.y, Math.max(camera.k, 1.3)); return; }
-    const lit = timelineLit();
-    if (!lit) return;
-    const first = timeline.items.filter(item => lit.albums.has(item.album)).sort((a, b) => a.x - b.x || a.y - b.y)[0];
-    if (!first) return;
-    const onScreenX = (first.x - camera.x) * camera.k + viewWidth / 2;
-    const onScreenY = (first.y - camera.y) * camera.k + viewHeight / 2;
-    const area = freeArea();
-    if (onScreenX > area.left + 30 && onScreenX < area.right - 200 && onScreenY > area.top + 30 && onScreenY < area.bottom - 30) { requestDraw(); return; }
-    moveCamera(first.x + 90, 0, camera.k);
-  }
-
-  // The album whose own graph is drawn on the timeline: the one that is
-  // open, the one an open song belongs to, or the only one the filters leave.
-  function timelineAnchor() {
-    let album = null;
-    if (state.focus && state.focus.type === 'album') album = state.focus;
-    else if (state.focus && state.focus.type === 'song') album = state.focus.album;
-    else if (state.combo && state.combo.albums.length === 1) album = state.combo.albums[0];
-    if (!album) return null;
-    const item = timeline.items.find(candidate => candidate.album === album);
-    return item ? { album, item } : null;
-  }
-
-  function drawTimeline() {
-    if (!timeline.built) buildTimeline();
-    const anchor = timelineAnchor();
-    const lit = timelineLit();
-    const selected = new Set(state.filters);
-    // The line never scrolls off: not past its ends, not off the top or bottom.
-    const reach = (TIMELINE.gap + TIMELINE.rows * TIMELINE.line);
-    const clamp = point => {
-      point.x = Math.min(Math.max(point.x, viewWidth / 2 / camera.k - 80), timeline.width - viewWidth / 2 / camera.k + 80);
-      point.y = Math.min(Math.max(point.y, -reach - 320), reach + 320);
-    };
-    clamp(camera);
-    if (cameraTarget) clamp(cameraTarget);
-
-    ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
-    ctx.clearRect(0, 0, viewWidth, viewHeight);
-    const toX = x => (x - camera.x) * camera.k + viewWidth / 2;
-    const toY = y => (y - camera.y) * camera.k + viewHeight / 2;
-    const size = Math.max(7, 12.5 * camera.k);
-    const lineY = Math.round(toY(0)) + 0.5;
-
-    // The line, with a tick and a label for each year.
-    ctx.lineWidth = 1.5;
-    ctx.strokeStyle = `rgba(${COLORS.year}, 0.55)`;
-    ctx.beginPath();
-    ctx.moveTo(Math.max(0, toX(-40)), lineY);
-    ctx.lineTo(Math.min(viewWidth, toX(timeline.width)), lineY);
-    ctx.stroke();
-    ctx.textAlign = 'left';
-    ctx.textBaseline = 'middle';
-    const yearSize = Math.max(12, Math.min(26, 22 * camera.k));
-    timeline.years.forEach(year => {
-      const x = toX(year.x);
-      if (x < -year.width * camera.k - 80 || x > viewWidth) return;
-      const chosen = selected.has(year.node);
-      // A stem from the line to the far end of the year's albums.
-      ctx.strokeStyle = `rgba(${COLORS.link}, 0.16)`;
-      ctx.lineWidth = 1;
-      ctx.beginPath();
-      ctx.moveTo(Math.round(x - 9 * camera.k) + 0.5, toY(-reach + TIMELINE.line / 2));
-      ctx.lineTo(Math.round(x - 9 * camera.k) + 0.5, toY(reach - TIMELINE.line / 2));
-      ctx.stroke();
-      ctx.fillStyle = `rgba(${COLORS.year}, 1)`;
-      ctx.beginPath();
-      ctx.arc(x - 9 * camera.k, lineY, chosen ? 5 : 3.5, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.font = `${chosen ? 500 : 300} ${yearSize}px ${DISPLAY_FONT}`;
-      const label = year.node.label;
-      const width = ctx.measureText(label).width;
-      // The year sits on the line, on a patch of background so the line breaks around it.
-      ctx.fillStyle = 'rgb(15, 16, 20)';
-      ctx.fillRect(x - 2, lineY - yearSize / 2 - 2, width + 10, yearSize + 4);
-      ctx.fillStyle = `rgba(${COLORS.year}, ${chosen ? 1 : 0.9})`;
-      ctx.fillText(label, x + 2, lineY);
-      year.labelWidth = width / camera.k;
-    });
-
-    // Albums: films above the line, the rest below.
-    for (const item of timeline.items) {
-      const x = toX(item.x), y = toY(item.y);
-      if (x < -TIMELINE.column * camera.k || x > viewWidth || y < -10 || y > viewHeight + 10) continue;
-      if (anchor && anchor.item === item) continue; // drawn as the centre of its graph below
-      const film = item.album.kind === 'Film';
-      const bright = !lit || lit.albums.has(item.album);
-      // Under a language filter a film goes by its title in that language.
-      const title = lit && lit.languages.length && bright ? titleIn(item.album, lit.languages) : item.album.label;
-      if (item.text !== title) {
-        item.text = title;
-        item.label = title.length > TIMELINE.labelMax ? title.slice(0, TIMELINE.labelMax - 1).trimEnd() + '…' : title;
-        item.width = 0;
-      }
-      ctx.font = `${film ? 600 : 400} ${size}px ${BODY_FONT}`;
-      if (!item.width) item.width = ctx.measureText(item.label).width / camera.k;
-      if (selected.has(item.album)) {
-        ctx.fillStyle = `rgba(${COLORS.album}, 0.16)`;
-        roundRect(x - 6, y - size / 2 - 4, item.width * camera.k + 12, size + 8, 6);
-        ctx.fill();
-      }
-      ctx.fillStyle = `rgba(${COLORS.album}, ${!bright ? 0.14 : film ? 0.95 : 0.66})`;
-      ctx.fillText(item.label, x, y);
-    }
-
-    // The open album's own graph, around its place on the line: its songs,
-    // singers, lyricists and languages, as in the graph view.
-    layer.x = 0; layer.y = 0; layer.scale = 1; layer.skip = null;
-    if (anchor) {
-      if (!anchor.item.width) anchor.item.width = anchor.album.width;
-      // Drawn smaller than in the graph view, so the line stays in sight.
-      layer.scale = TIMELINE.graphScale;
-      const centreX = anchor.item.x + anchor.item.width / 2, centreY = anchor.item.y;
-      layer.x = centreX - anchor.album.px * layer.scale;
-      layer.y = centreY - anchor.album.py * layer.scale;
-      layer.skip = 'year';
-      let reachOut = 120;
-      active.forEach(node => { if (node.type !== 'year') reachOut = Math.max(reachOut, Math.hypot(node.px - anchor.album.px, node.py - anchor.album.py)); });
-      const cx = toX(centreX), cy = toY(centreY);
-      const radius = (reachOut * layer.scale + 70) * camera.k;
-      const shade = ctx.createRadialGradient(cx, cy, radius * 0.6, cx, cy, radius);
-      shade.addColorStop(0, 'rgba(15, 16, 20, 0.88)');
-      shade.addColorStop(1, 'rgba(15, 16, 20, 0)');
-      ctx.fillStyle = shade;
-      ctx.fillRect(cx - radius, cy - radius, radius * 2, radius * 2);
-      ctx.save();
-      ctx.translate(viewWidth / 2, viewHeight / 2);
-      ctx.scale(camera.k, camera.k);
-      ctx.translate(-camera.x + layer.x, -camera.y + layer.y);
-      ctx.scale(layer.scale, layer.scale);
-      drawGraphLayer();
-      ctx.restore();
-      ctx.textAlign = 'left';
-      ctx.textBaseline = 'middle';
-    }
-
-    // Which side is which, pinned at the left edge.
-    const area = freeArea();
-    ctx.font = `500 10px ${MONO_FONT}`;
-    ctx.fillStyle = `rgba(${COLORS.album}, 0.5)`;
-    const edge = (area.left || 0) + 20;
-    if (lineY - 16 > area.top + 20) ctx.fillText('↑ FILMS', edge, lineY - 16);
-    if (lineY + 16 < viewHeight - 40) ctx.fillText('↓ ALBUMS & SINGLES', edge, lineY + 16);
-  }
-
-  // What is under a point on the timeline: a year or an album.
-  function timelineTarget(screenX, screenY) {
-    if (!timeline.built) return null;
-    if (timelineAnchor()) {
-      const node = nodeAt(screenX, screenY);
-      if (node) return { node };
-    }
-    const point = toWorld(screenX, screenY);
-    if (Math.abs(point.y) < 16 / camera.k) {
-      const year = timeline.years.find(candidate => point.x >= candidate.x - 16 && point.x <= candidate.x + (candidate.labelWidth || 50) + 12);
-      return year ? { node: year.node } : null;
-    }
-    const half = TIMELINE.line / 2;
-    const item = timeline.items.find(candidate => (
-      Math.abs(point.y - candidate.y) <= half && point.x >= candidate.x - 6 && point.x <= candidate.x + Math.max(candidate.width, 40) + 6
-    ));
-    return item ? { item } : null;
-  }
-
-  function timelineClick(screenX, screenY) {
-    const target = timelineTarget(screenX, screenY);
-    if (!target) return;
-    if (target.node) {
-      // A year on the line opens that year; a node of the open album's
-      // graph narrows or opens as it does in the graph view.
-      if (target.node.type === 'year') select(target.node, { mirror: true }); else if (!state.filters.includes(target.node)) pick(target.node);
-    } else select(target.item.album, { mirror: true });
-  }
+  // Where the graph camera was, for coming back to it from the Player view.
+  const cameras = { graph: null };
 
   function setView(name) {
     if (name === view) return;
-    cameras[view] = { x: camera.x, y: camera.y, k: camera.k };
+    if (view === 'graph') cameras.graph = { x: camera.x, y: camera.y, k: camera.k };
     view = name;
-    document.body.classList.toggle('timeline', view === 'timeline');
     document.body.classList.toggle('player-view', view === 'player');
     document.querySelectorAll('[data-view]').forEach(button => {
       button.setAttribute('aria-pressed', button.getAttribute('data-view') === view ? 'true' : 'false');
@@ -1333,12 +1084,6 @@
     if (view === 'player') {
       dock();
       renderSongView();
-    } else if (view === 'timeline') {
-      resize();
-      dock();
-      if (!timeline.built) buildTimeline();
-      if (cameras.timeline) Object.assign(camera, cameras.timeline); else timelineHome();
-      timelineFocus();
     } else if (cameras.graph) {
       resize();
       Object.assign(camera, cameras.graph);
@@ -2105,7 +1850,7 @@
     document.body.classList.remove('docked');
     refreshActive();
     state.follow = null;
-    if (view === 'timeline') timelineHome(); else moveCamera(0, 0, HOME_ZOOM);
+    moveCamera(0, 0, HOME_ZOOM);
     if (view === 'player') dock();
     try { history.replaceState(null, '', location.pathname + location.search); } catch (error) { /* file: pages */ }
   });
@@ -2148,7 +1893,7 @@
     document.addEventListener('visibilitychange', () => { lastFrame = 0; requestDraw(); });
     if (!selectFromHash()) requestDraw();
     const startView = new URLSearchParams(location.search).get('view');
-    if (startView === 'timeline' || startView === 'player') setView(startView);
+    if (startView === 'player') setView(startView);
     if (window.matchMedia('(pointer: fine)').matches && !location.hash) input.focus({ preventScroll: true });
   }
 
