@@ -322,13 +322,14 @@
     let person = nodesById.get(id);
     if (!person) {
       person = makeNode(id, 'person', name);
-      Object.assign(person, { roles: new Set(), albums: [], songs: [] });
+      Object.assign(person, { roles: new Set(), albums: [], songs: [], directed: [] });
       people.push(person);
     }
     // Prefer a mixed-case spelling over an all-caps one from a provider.
     if (person.label === person.label.toUpperCase() && name !== name.toUpperCase()) person.label = name;
     person.roles.add(role);
     if (!person.albums.includes(album)) person.albums.push(album);
+    if (role === 'Director' && !person.directed.includes(album)) person.directed.push(album);
   }
 
   function link(a, b, length) {
@@ -1420,7 +1421,7 @@
       if (others.length) body += `<section><h3>More from ${escapeHtml(album.label)}</h3><ul class="songs">${others.map(other => songRow(other)).join('')}</ul></section>`;
     } else if (node.type === 'person') {
       const roles = Array.from(node.roles).join(' · ');
-      const personEntries = entriesFor(node.songs.map(item => item.song));
+      const personEntries = entriesFor(personSongs(node).map(item => item.song));
       titles = `<p class="kind t-${node.kind}">${escapeHtml(roles)}</p><h2>${escapeHtml(node.label)}</h2>`
         + `<p class="by">${node.albums.length} ${node.albums.length === 1 ? 'album' : 'albums'}${node.id === COMPOSER_ID ? ' he is credited on as a performer or director' : ' with A. R. Rahman'}</p>`
         + songActions(node.label, personEntries);
@@ -1452,6 +1453,17 @@
 
   // One row per song: the version it plays (in the chosen languages, or
   // its first playable one) and its other languages as extra buttons.
+  // A person's songs: the ones they are credited on, and for a director
+  // (who is credited on films, not songs) every song of their films.
+  function personSongs(node) {
+    const list = [];
+    const seen = new Set();
+    const add = (song, album) => { if (!seen.has(song)) { seen.add(song); list.push({ song, album }); } };
+    (node.directed || []).slice().sort(byYear).forEach(album => album.songs.forEach(song => add(song, album)));
+    node.songs.forEach(item => add(item.song, item.album));
+    return list;
+  }
+
   function songItems() {
     const items = [];
     const push = (song, album, languages) => {
@@ -1476,7 +1488,7 @@
     else if (node.type === 'song') {
       push(node.song, node.album);
       node.album.songs.forEach(song => { if (song !== node.song) push(song, node.album); });
-    } else if (node.type === 'person') node.songs.forEach(item => push(item.song, item.album));
+    } else if (node.type === 'person') personSongs(node).forEach(item => push(item.song, item.album));
     else if (node.type === 'language') fromAlbums(node.albums, [node.name]);
     else fromAlbums(node.albums);
     return items;
@@ -1485,12 +1497,16 @@
   function songViewHome() {
     const top = kind => people.filter(person => person.id !== COMPOSER_ID && person.kind === kind && !(kind === 'person' && person.roles.has('Lyricist')) && person.songs.length)
       .sort((a, b) => b.songs.length - a.songs.length).slice(0, 16);
+    // Directors by how many of his films they made.
+    const directors = people.filter(person => person.id !== COMPOSER_ID && person.directed.length)
+      .sort((a, b) => b.directed.length - a.directed.length || a.label.localeCompare(b.label)).slice(0, 20);
     const chip = node => `<button type="button" class="t-${kindOf(node)}" data-node="${escapeHtml(node.id)}">${escapeHtml(node.name || node.label)}</button>`;
     return `<header class="sv-head"><p class="kind">Player</p><h2>Play <em>A.R.&nbsp;Rahman&rsquo;s</em> music</h2>`
       + '<p class="by">Search above for a film, song, singer, lyricist, director, year or language, and its songs line up here. Combine with commas: hariharan, tamil.</p></header>'
       + `<section class="sv-start"><h3>Languages</h3><div class="chips">${languages.slice().sort((a, b) => b.albums.length - a.albums.length).map(chip).join('')}</div></section>`
       + `<section class="sv-start"><h3>Voices</h3><div class="chips">${top('person').map(chip).join('')}</div></section>`
       + `<section class="sv-start"><h3>Lyricists</h3><div class="chips">${top('lyricist').map(chip).join('')}</div></section>`
+      + `<section class="sv-start"><h3>Directors</h3><div class="chips">${directors.map(chip).join('')}</div></section>`
       + `<section class="sv-start"><h3>Years</h3><div class="chips">${years.map(chip).join('')}</div></section>`;
   }
 
