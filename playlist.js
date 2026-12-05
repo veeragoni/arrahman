@@ -25,6 +25,23 @@
 (function () {
   'use strict';
 
+  // ---------- A page shown under the player ----------
+  // With a song loaded, a move to another of the site's pages opens it in
+  // a frame under this window's player rather than leaving, so the music
+  // carries on (see "Moving between pages" below). The page in the frame
+  // has no player of its own: it uses this window's.
+  const host = (() => {
+    try {
+      const parent = window.parent;
+      return parent !== window && parent.arrPlayerShell && parent.arrPlayerShell.attach(window) ? parent : null;
+    } catch (error) { return null; }
+  })();
+  if (host) {
+    window.arrPlayer = host.arrPlayer;
+    document.documentElement.classList.add('arr-framed');
+    return;
+  }
+
   const STORE_KEY = 'explore-playlists';
   const PROVIDER_KEY = 'explore-player-provider';
   // Set when Spotify's embed turned out to play only 30-second previews in
@@ -224,9 +241,12 @@
   if (layout.edge !== 'top') layout.edge = 'bottom';
   if (layout.size !== 'large') layout.size = 'compact';
   let minimized = Boolean(layout.min) && !POPOUT;
-  // Docked: part of a page's layout (the explore page's Player view), so
-  // not moved, folded or resized, and its list always showing.
-  let docked = false;
+  // Another of the site's pages shown under the player ("Moving between
+  // pages"), and what this page had set before it.
+  let frame = null;
+  let frameWin = null;
+  let ownTitle = '';
+  let ownOpenSong = null;
   function saveLayout() {
     if (POPOUT) return;
     layout.min = minimized;
@@ -609,16 +629,16 @@
 
   function render() {
     document.dispatchEvent(new CustomEvent('arr-player-change'));
+    if (frameWin) { try { frameWin.document.dispatchEvent(new frameWin.CustomEvent('arr-player-change')); } catch (error) { /* between pages */ } }
     const list = current();
     const hasSongs = store.lists.some(each => each.items.length);
-    player.hidden = !hasSongs && !playing && !docked;
+    player.hidden = !hasSongs && !playing;
     document.body.classList.toggle('has-player', !player.hidden);
-    player.classList.toggle('min', minimized && !docked);
-    player.classList.toggle('docked', docked);
+    player.classList.toggle('min', minimized);
     player.classList.toggle('large', layout.size === 'large');
     toggleButton.setAttribute('aria-expanded', String(!minimized));
-    // − folds the player to its bar, + opens it again; docked, it does neither.
-    toggleButton.textContent = docked ? '♪' : minimized ? '+' : '−';
+    // − folds the player to its bar, + opens it again.
+    toggleButton.textContent = minimized ? '+' : '−';
     toggleButton.title = minimized ? 'Open the player' : 'Minimize the player';
     toggleButton.setAttribute('aria-label', toggleButton.title);
     const large = layout.size === 'large';
@@ -704,10 +724,12 @@
   const SPLIT_PAGE = !POPOUT && document.body.hasAttribute('data-player-split');
   const splitWide = window.matchMedia('(min-width: 1100px)');
   function place() {
-    const split = SPLIT_PAGE && !docked && !minimized && !player.hidden && splitWide.matches;
+    const split = (SPLIT_PAGE || Boolean(frame)) && !minimized && !player.hidden && splitWide.matches;
     player.classList.toggle('split', split);
+    // The column always shows the list.
+    if (split) queueBox.hidden = false;
     document.body.classList.toggle('player-split', split);
-    if (POPOUT || docked || split) {
+    if (POPOUT || split) {
       player.classList.remove('floating', 'edge-top');
       player.style.left = '';
       player.style.top = '';
@@ -736,7 +758,7 @@
 
   let drag = null;
   head.addEventListener('pointerdown', event => {
-    if (POPOUT || docked || player.classList.contains('split') || event.button !== 0 || event.target.closest('.player-controls, .player-toggle')) return;
+    if (POPOUT || player.classList.contains('split') || event.button !== 0 || event.target.closest('.player-controls, .player-toggle')) return;
     const box = player.getBoundingClientRect();
     drag = { dx: event.clientX - box.left, dy: event.clientY - box.top, startX: event.clientX, startY: event.clientY, moved: false, pointer: event.pointerId };
   });
@@ -1272,15 +1294,103 @@
       return true;
     },
     onOpenSong(handler) { openSong = handler; render(); },
-    setDocked(on) {
-      if (docked === Boolean(on)) return;
-      docked = Boolean(on);
-      if (docked) queueBox.hidden = false;
-      render();
-    },
     // The key of the song loaded in the player, '' when none is.
     nowPlaying() { return playing; },
   };
+
+  // ---------- Moving between pages ----------
+  // A click on a link to another of the site's pages, with a song loaded,
+  // opens that page in a frame filling the window under the player; links
+  // inside it then move the frame along. The address bar follows the page
+  // in the frame, and going back past its first page closes the frame
+  // again. Nothing loaded: an ordinary link.
+  const SITE_PAGE = /\/(index\.html|explore\.html|player\.html)?$/;
+
+  function framedUrl(link) {
+    if (!link || link.origin !== location.origin || (link.target && link.target !== '_self') || link.hasAttribute('download')) return '';
+    if (!SITE_PAGE.test(link.pathname)) return '';
+    // The same page (a #part of it) is not a move.
+    if (link.pathname === location.pathname && link.search === location.search) return '';
+    // player.html only forwards to the explore page's Player view.
+    if (/\/player\.html$/.test(link.pathname)) return link.pathname.replace(/player\.html$/, 'explore.html') + '?view=player' + link.hash;
+    return link.href;
+  }
+
+  function openFrame(url, push) {
+    if (!frame) {
+      ownTitle = document.title;
+      ownOpenSong = openSong;
+      openSong = null;
+      frame = document.createElement('iframe');
+      frame.className = 'player-frame';
+      frame.title = 'Page';
+      frame.src = url;
+      frame.addEventListener('load', followFrame);
+      document.body.appendChild(frame);
+      document.documentElement.classList.add('player-shell');
+    } else {
+      frame.contentWindow.location.href = url;
+    }
+    if (push) { try { history.pushState({ arrFrame: url }, '', url); } catch (error) { /* file: pages */ } }
+    render();
+  }
+
+  function closeFrame() {
+    if (!frame) return;
+    frame.remove();
+    frame = null;
+    frameWin = null;
+    document.documentElement.classList.remove('player-shell');
+    document.title = ownTitle;
+    openSong = ownOpenSong;
+    render();
+  }
+
+  // The address bar and the tab's title say which page is showing.
+  function followFrame() {
+    let win = null;
+    try { win = frame && frame.contentWindow; if (win) void win.location.href; } catch (error) { win = null; }
+    if (!win) return;
+    try { history.replaceState({ arrFrame: win.location.href }, '', win.location.href); } catch (error) { /* file: pages */ }
+    try { document.title = win.document.title || ownTitle; } catch (error) { /* not the site's page */ }
+  }
+
+  if (!POPOUT) {
+    window.arrPlayerShell = {
+      // Called by playlist.js in the page loaded into the frame.
+      attach(win) {
+        if (!frame || win !== frame.contentWindow) return false;
+        frameWin = win;
+        openSong = null;
+        // Links that leave the site open in a new tab, so the music stays.
+        win.document.addEventListener('click', event => {
+          const link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+          if (link && link.origin !== location.origin && !link.target) link.target = '_blank';
+        }, true);
+        // The page's own address changes (#filters) show in the address bar.
+        ['pushState', 'replaceState'].forEach(name => {
+          const original = win.history[name];
+          win.history[name] = function () { const result = original.apply(this, arguments); followFrame(); return result; };
+        });
+        return true;
+      },
+    };
+
+    document.addEventListener('click', event => {
+      if (frame || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (!playing || isRemote()) return;
+      const url = framedUrl(event.target.closest && event.target.closest('a[href]'));
+      if (!url) return;
+      event.preventDefault();
+      openFrame(url, true);
+    });
+
+    window.addEventListener('popstate', event => {
+      const url = event.state && event.state.arrFrame;
+      if (frame && !url) closeFrame();
+      else if (!frame && url) openFrame(url, false);
+    });
+  }
 
   // Another tab changed the playlists: pick up the change.
   window.addEventListener('storage', event => {

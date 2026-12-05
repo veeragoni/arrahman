@@ -56,11 +56,29 @@
   .player.split .player-head { cursor: default; }
   .player.split .player-size, .player.split .player-list { display: none; }
   .player.split .player-body { flex: 1; min-height: 0; display: flex; flex-direction: column; padding-bottom: 12px; }
-  .player.split .player-queue, .player.split .player-queue[hidden] { flex: 1; min-height: 0; display: flex; flex-direction: column; }
-  .player.split .queue { flex: 1; min-height: 0; max-height: none; }
+  .player.split .player-queue { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+  .player.split .player-queue .queue { flex: 1; min-height: 0; max-height: none; }
   .player.split #player-spotify iframe { height: 152px !important; }
   .player.split #player-youtube { height: auto; aspect-ratio: 16 / 9; }
   .player.split .player-toast, .player.split.at-top .player-toast { top: 58px; bottom: auto; left: 10px; right: 10px; }
+}
+/* Another of the site's pages, in a frame under the player so the music
+ * carries on (playlist.js): this page's own content steps aside. */
+html.player-shell, html.player-shell body { overflow: hidden; }
+html.player-shell body > :not(.player):not(.player-frame) { display: none !important; }
+.player-frame {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: calc(100% - var(--player-h, 0px));
+  border: 0;
+  display: block;
+  background: var(--bg, #0f1014);
+  z-index: calc(var(--player-z, 30) - 1);
+}
+@media (min-width: 1100px) {
+  body.player-split .player-frame { width: calc(100% - var(--player-side-w)); }
 }
 /* High on the screen, messages open below the player instead of above. */
 .player.at-top .player-toast { bottom: auto; top: calc(100% + 8px); }
@@ -78,7 +96,6 @@
   font-size: 20px;
   line-height: 1;
 }
-.player.docked .player-toggle { font-size: 16px; }
 .player-now { flex: 1; min-width: 0; display: grid; }
 .player-now .now-title {
   font-size: 13px;

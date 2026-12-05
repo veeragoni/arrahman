@@ -652,14 +652,16 @@
   // filters: what is open. One filter is that item's own view (also kept in
   // focus); several narrow each other down (their result is kept in combo).
   const state = { filters: [], focus: null, combo: null, mirrored: false, hover: null, matches: null, follow: null };
-  const drag = { node: null, panning: false, moved: false, startX: 0, startY: 0, lastX: 0, lastY: 0 };
+  const drag = { node: null, panning: false, moved: false, touch: false, startX: 0, startY: 0, lastX: 0, lastY: 0 };
+  let lastTap = null;
   const pointers = new Map();
   let pinch = null;
 
   function resize() {
     pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
-    viewWidth = window.innerWidth;
-    viewHeight = window.innerHeight;
+    // Its own box: on a wide screen the open player takes a column on the right.
+    viewWidth = canvas.clientWidth || window.innerWidth;
+    viewHeight = canvas.clientHeight || window.innerHeight;
     canvas.width = Math.round(viewWidth * pixelRatio);
     canvas.height = Math.round(viewHeight * pixelRatio);
     requestDraw();
@@ -668,7 +670,7 @@
   // The part of the screen not covered by the search column or the panel.
   function freeArea() {
     const area = { left: 0, top: 0, right: viewWidth, bottom: viewHeight };
-    const narrow = viewWidth <= 760;
+    const narrow = window.innerWidth <= 760;
     const panel = document.getElementById('panel');
     if (!panel.hidden) {
       const box = panel.getBoundingClientRect();
@@ -677,7 +679,7 @@
     if (document.body.classList.contains('docked')) {
       const finder = document.getElementById('finder').getBoundingClientRect();
       const list = document.getElementById('results');
-      if (narrow || viewWidth < 1100) area.top = Math.min(finder.bottom, viewHeight * 0.5);
+      if (narrow || window.innerWidth < 1100) area.top = Math.min(finder.bottom, viewHeight * 0.5);
       else if (!list.hidden) area.left = finder.right;
     }
     if (area.bottom - area.top < 120) area.top = Math.max(0, area.bottom - 120);
@@ -716,7 +718,10 @@
     if (!isFinite(minX)) return;
     const area = freeArea();
     const fit = Math.min((area.right - area.left) / (maxX - minX + 320), (area.bottom - area.top) / (maxY - minY + 160));
-    moveCamera((minX + maxX) / 2, (minY + maxY) / 2, Math.max(0.25, Math.min(maxZoom || 1.1, fit)));
+    // On a phone, fitting everything would shrink the labels past reading
+    // and tapping; it stays close enough for both, and the rest is a drag away.
+    const least = window.innerWidth <= 760 ? 0.55 : 0.25;
+    moveCamera((minX + maxX) / 2, (minY + maxY) / 2, Math.max(least, Math.min(maxZoom || 1.1, fit)));
   }
 
   function zoomBy(factor, screenX, screenY) {
@@ -913,18 +918,25 @@
     ctx.closePath();
   }
 
-  function nodeAt(screenX, screenY) {
+  // The label under the pointer: a finger gets a wider reach than a mouse,
+  // and among labels in reach the nearest (a bright one before a dim one)
+  // wins.
+  function nodeAt(screenX, screenY, touch) {
     const point = toWorld(screenX, screenY);
     point.x = (point.x - layer.x) / layer.scale;
     point.y = (point.y - layer.y) / layer.scale;
     const lit = litNodes();
-    const slack = 9 / camera.k / layer.scale;
-    let found = null;
+    const slack = (touch ? 18 : 9) / camera.k / layer.scale;
+    let found = null, foundLit = false, foundGap = Infinity;
     for (const node of active) {
       if (!labelVisible(node, lit) || node.type === layer.skip) continue;
-      if (Math.abs(point.x - node.px) <= node.width / 2 + slack && Math.abs(point.y - node.py) <= node.size / 2 + slack) {
-        // A bright label wins over a dim one beneath it.
-        if (!found || (lit && lit.has(node) && !lit.has(found))) found = node;
+      const gapX = Math.max(0, Math.abs(point.x - node.px) - node.width / 2);
+      const gapY = Math.max(0, Math.abs(point.y - node.py) - node.size / 2);
+      if (gapX > slack || gapY > slack) continue;
+      const gap = Math.hypot(gapX, gapY);
+      const bright = Boolean(lit && lit.has(node));
+      if (!found || (bright && !foundLit) || (bright === foundLit && gap < foundGap)) {
+        found = node; foundLit = bright; foundGap = gap;
       }
     }
     return found;
@@ -941,13 +953,15 @@
       drag.node = null; drag.panning = false;
       return;
     }
-    drag.node = nodeAt(event.clientX, event.clientY);
-    drag.panning = !drag.node;
+    // A finger always moves the view; only a mouse drags a label about.
+    drag.touch = event.pointerType !== 'mouse';
+    drag.node = nodeAt(event.clientX, event.clientY, drag.touch);
+    drag.panning = !drag.node || drag.touch;
     drag.moved = false;
     drag.startX = drag.lastX = event.clientX;
     drag.startY = drag.lastY = event.clientY;
     cameraTarget = null;
-    if (drag.panning) state.follow = null;
+    if (!drag.node) state.follow = null;
   });
 
   canvas.addEventListener('pointermove', event => {
@@ -971,11 +985,13 @@
       return;
     }
     const dx = event.clientX - drag.lastX, dy = event.clientY - drag.lastY;
-    if (!drag.moved && Math.hypot(event.clientX - drag.startX, event.clientY - drag.startY) < 5) return;
+    // A finger wobbles: it has to travel further before a tap becomes a drag.
+    if (!drag.moved && Math.hypot(event.clientX - drag.startX, event.clientY - drag.startY) < (drag.touch ? 10 : 5)) return;
+    if (!drag.moved && drag.touch) state.follow = null;
     drag.moved = true;
     drag.lastX = event.clientX; drag.lastY = event.clientY;
     canvas.classList.add('dragging');
-    if (drag.node) {
+    if (drag.node && !drag.touch) {
       drag.node.x += dx / camera.k;
       drag.node.y += dy / camera.k;
       reheat(0.12);
@@ -992,10 +1008,28 @@
     pointers.delete(event.pointerId);
     if (pointers.size < 2) pinch = null;
     canvas.classList.remove('dragging');
-    if (wasPinch || event.type === 'pointercancel') { drag.node = null; drag.panning = false; return; }
+    if (wasPinch || event.type === 'pointercancel') {
+      drag.node = null;
+      drag.panning = false;
+      // The finger left on the screen after a pinch carries on moving the view.
+      const rest = wasPinch && pointers.size === 1 ? Array.from(pointers.values())[0] : null;
+      if (rest) { drag.panning = true; drag.moved = true; drag.lastX = rest.x; drag.lastY = rest.y; }
+      return;
+    }
     const node = drag.node;
     drag.node = null; drag.panning = false;
-    if (drag.moved || !node) return;
+    if (drag.moved) return;
+    if (!node) {
+      // Two quick taps on an empty spot zoom in there.
+      const now = Date.now();
+      if (drag.touch && lastTap && now - lastTap.t < 320 && Math.hypot(event.clientX - lastTap.x, event.clientY - lastTap.y) < 30) {
+        lastTap = null;
+        zoomBy(1.8, event.clientX, event.clientY);
+        dock();
+      } else lastTap = { t: now, x: event.clientX, y: event.clientY };
+      return;
+    }
+    lastTap = null;
     // A song plays from its ▶, or from a second click once it is open.
     if (node.type === 'song' && (node === state.focus || onSongGlyph(node, event.clientX))) {
       playSongNode(node);
@@ -1076,21 +1110,12 @@
       history.replaceState(null, '', url);
     } catch (error) { /* file: pages */ }
     requestDraw();
-    // The player's home differs by view; let it settle there.
-    syncPlayerDock();
     window.dispatchEvent(new Event('resize'));
   }
 
   document.querySelectorAll('[data-view]').forEach(button => {
     button.addEventListener('click', () => setView(button.getAttribute('data-view')));
   });
-
-  // On the Player view of a wide screen the player is a column of the
-  // layout rather than a floating box.
-  function syncPlayerDock() {
-    if (window.arrPlayer && window.arrPlayer.setDocked) window.arrPlayer.setDocked(view === 'player' && window.innerWidth >= 1100);
-  }
-  window.addEventListener('resize', syncPlayerDock);
 
   // ---------- Selection and the detail panel ----------
   const panel = document.getElementById('panel');
@@ -1595,6 +1620,12 @@
 
   // ---------- Search ----------
   const input = document.getElementById('search');
+  // A phone's search box is too narrow for the whole prompt.
+  const wideSearch = input.placeholder;
+  const narrowScreen = window.matchMedia('(max-width: 760px)');
+  const fitPlaceholder = () => { input.placeholder = narrowScreen.matches ? 'Search songs, films, people…' : wideSearch; };
+  fitPlaceholder();
+  if (narrowScreen.addEventListener) narrowScreen.addEventListener('change', fitPlaceholder);
   const results = document.getElementById('results');
   const clearButton = document.getElementById('search-clear');
   let options = [];
@@ -1720,7 +1751,7 @@
       return;
     }
     dock();
-    const cap = viewWidth <= 760 ? GRAPH_MATCHES_NARROW : GRAPH_MATCHES;
+    const cap = window.innerWidth <= 760 ? GRAPH_MATCHES_NARROW : GRAPH_MATCHES;
     options = [];
     optionNarrows = [];
     let html = '';
@@ -1870,6 +1901,8 @@
     const status = document.getElementById('status');
     resize();
     window.addEventListener('resize', resize);
+    // The player's column opening or folding changes the graph's width too.
+    if (window.ResizeObserver) new ResizeObserver(resize).observe(canvas);
     let data;
     try {
       const response = await fetch(DATA_URL);

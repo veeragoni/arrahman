@@ -39,7 +39,9 @@
     --body: 'Manrope', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
     --mono: 'JetBrains Mono', ui-monospace, monospace;
     --panel-width: 380px;
-    --player-z: 3;
+    /* Above the search box (4) and the panel (5): an opened player is what
+       the listener asked to see. */
+    --player-z: 6;
     --player-top: 12px;
   }
 
@@ -568,38 +570,28 @@
     z-index: 2;
   }
   /* Desktop: a split view. The songs and the search take the main area;
-     the player is a full-height column on the right (playlist.js marks it
-     .docked): now playing at the top, the list filling the rest. */
+     the open player is a full-height column on the right (playlist.js
+     marks the body .player-split; player.css places the column). */
   @media (min-width: 1100px) {
-    body.player-view { --side-w: clamp(360px, 28vw, 460px); }
     body.player-view .songview {
       top: calc(122px + env(safe-area-inset-top, 0px));
       left: 20px;
-      right: calc(var(--side-w) + 40px);
+      right: 20px;
       bottom: 12px;
       padding-right: 8px;
     }
-    body.player-view.docked .finder { left: 20px; width: min(760px, calc(100vw - var(--side-w) - 60px)); }
+    /* The graph and what floats over it keep to the left of the column. */
+    body.player-split .bar { right: var(--player-side-w); }
+    body.player-split #graph { width: calc(100% - var(--player-side-w)); }
+    body.player-split:not(.docked) .finder { left: calc(50% - var(--player-side-w) / 2); }
+    body.player-split .status { left: calc(50% - var(--player-side-w) / 2); }
+    body.player-split .panel { right: calc(var(--player-side-w) + 12px); }
+    body.player-split .zoom { right: calc(var(--player-side-w) + 20px); }
+    body.player-view.player-split .songview { right: calc(var(--player-side-w) + 20px); }
+    body.player-view.docked .finder { left: 20px; width: min(760px, calc(100vw - 60px)); }
+    body.player-view.docked.player-split .finder { width: min(760px, calc(100vw - var(--player-side-w) - 60px)); }
     body.player-view.docked .results { max-height: calc(100vh - 190px); }
-    body.player-view .player.docked {
-      top: calc(52px + env(safe-area-inset-top, 0px));
-      right: 20px;
-      bottom: 16px;
-      left: auto;
-      width: var(--side-w);
-      transform: none;
-      display: flex;
-      flex-direction: column;
-      box-shadow: none;
-    }
-    body.player-view .player.docked .player-body { flex: 1; min-height: 0; display: flex; flex-direction: column; }
-    body.player-view .player.docked .player-queue { flex: 1; min-height: 0; display: flex; flex-direction: column; }
-    body.player-view .player.docked .queue { flex: 1; max-height: none; }
-    body.player-view .player.docked #player-spotify iframe { height: 152px !important; }
-    body.player-view .player.docked #player-youtube { height: auto; aspect-ratio: 16 / 9; }
   }
-  body.player-view .player.docked .player-toggle, body.player-view .player.docked .player-size, body.player-view .player.docked .player-list { display: none; }
-  .player.docked .player-head { cursor: default; }
   .sv-head { padding: 6px 0 14px; border-bottom: 1px solid var(--line); }
   .sv-head .kind { font-family: var(--mono); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-dim); }
   .sv-head h2 { font-family: var(--display); font-weight: 400; font-size: clamp(26px, 4vw, 40px); line-height: 1.1; margin-top: 4px; }
@@ -688,7 +680,39 @@
     padding: 0 16px;
   }
 
+  /* The hint speaks of the pointer in hand. */
+  .finder .hint .for-touch { display: none; }
+  @media (pointer: coarse) {
+    .finder .hint .for-mouse { display: none; }
+    .finder .hint .for-touch { display: inline; }
+  }
+
   @media (max-width: 760px) {
+    /* The graph's labels pass under the bar, not through its links. */
+    .bar {
+      padding-bottom: 22px;
+      background: linear-gradient(to bottom, var(--bg) 55%, rgba(15, 16, 20, 0));
+    }
+    .finder .hint { font-size: 10px; letter-spacing: 0.08em; line-height: 1.7; }
+    /* One row, scrolled sideways, on a backdrop so labels don't run through it. */
+    .legend {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 14px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(15, 16, 20, 0.88);
+      border: 1px solid var(--line);
+      pointer-events: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
+      font-size: 9px;
+    }
+    .legend::-webkit-scrollbar { display: none; }
+    .legend span { flex: none; }
+    /* Pinch and double-tap zoom; the one button left shows everything. */
+    #zoom-in, #zoom-out { display: none; }
+    .legend { right: 66px; }
     .bar { padding-left: 16px; padding-right: 16px; }
     .bar .long { display: none; }
     .bar .marker { display: none; }
@@ -707,7 +731,8 @@
     .panel-body { padding: 4px 18px 20px; }
     body.has-panel .zoom, body.has-panel .legend { display: none; }
     .zoom { right: 16px; }
-    .legend { left: 16px; right: 120px; }
+    .legend { left: 16px; }
+    body.has-player .legend { bottom: calc(18px + var(--player-h, 0px) + env(safe-area-inset-bottom, 0px)); }
     body.has-player .panel { bottom: calc(16px + var(--player-h, 0px) + env(safe-area-inset-bottom, 0px)); max-height: calc(52vh - var(--player-h, 0px) / 2); }
     body.has-player .zoom { bottom: calc(18px + var(--player-h, 0px) + env(safe-area-inset-bottom, 0px)); }
   }
@@ -717,7 +742,7 @@
   }
 </style>
 </head>
-<body>
+<body data-player-split>
 
 <canvas id="graph" role="img" aria-label="Graph of A. R. Rahman's albums, songs, singers, lyricists, directors, years and languages. Use the search field to find an album, song or person."></canvas>
 
@@ -742,7 +767,7 @@
     <button type="button" class="clear" id="search-clear" aria-label="Clear search" hidden>&times;</button>
   </div>
   <ul class="results" id="results" role="listbox" aria-label="Search results" hidden></ul>
-  <p class="hint">Combine with commas: hariharan, tamil, 1995<br>Drag to move · scroll or pinch to zoom · tap a name</p>
+  <p class="hint">Combine with commas: hariharan, tamil, 1995<br><span class="for-mouse">Drag to move · scroll or pinch to zoom · click a name</span><span class="for-touch">Drag to move · pinch to zoom · tap a name</span></p>
 </div>
 
 <main class="songview" id="songview" aria-label="Songs" aria-live="polite"></main>
