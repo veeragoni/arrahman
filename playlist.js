@@ -27,6 +27,20 @@
 
   const STORE_KEY = 'explore-playlists';
   const PROVIDER_KEY = 'explore-player-provider';
+  // Set when Spotify's embed turned out to play only 30-second previews in
+  // this browser (phones mostly: the embed is another site inside this one,
+  // and the browser keeps the Spotify sign-in away from it). Songs then
+  // play whole from YouTube until Spotify is picked again.
+  const PREVIEW_KEY = 'arr-spotify-preview-only';
+  // Spotify's player has played a whole song on this phone, so it is not
+  // assumed to get previews. Only a phone's own play counts: a desktop
+  // play says nothing about the phone view of the same browser.
+  const SPOTIFY_FULL_KEY = 'arr-spotify-full-phone';
+  // Spotify picked by hand in this tab: give its player a try even on a phone.
+  const SPOTIFY_TRY_KEY = 'arr-spotify-try';
+  const PREVIEW_FOR_MS = 3 * 24 * 60 * 60 * 1000;
+  // Spotify's previews are 30 seconds long; whole songs are longer.
+  const PREVIEW_MAX_MS = 31000;
   const SPOTIFY_API = 'https://open.spotify.com/embed/iframe-api/v1';
   const YOUTUBE_API = 'https://www.youtube.com/iframe_api';
   const PROVIDER_LABELS = { spotify: 'Spotify', appleMusic: 'Apple Music', youtube: 'YouTube' };
@@ -58,7 +72,7 @@
   player.innerHTML = `
   <p class="player-toast" id="player-toast" role="status" hidden></p>
   <div class="player-head">
-    <button type="button" class="player-toggle" id="player-toggle" aria-expanded="true" aria-controls="player-body">♪</button>
+    <button type="button" class="player-toggle" id="player-toggle" aria-expanded="true" aria-controls="player-body">−</button>
     <div class="player-now" id="player-now"></div>
     <div class="player-controls">
       <button type="button" id="player-prev" aria-label="Previous song" title="Previous song">&#9198;&#xFE0E;</button>
@@ -66,17 +80,10 @@
       <button type="button" id="player-next" aria-label="Next song" title="Next song">&#9197;&#xFE0E;</button>
       <button type="button" class="player-list" id="player-list" aria-expanded="false" aria-controls="player-queue">List</button>
       <button type="button" class="player-size" id="player-size"></button>
-      <button type="button" class="player-popout" id="player-popout" hidden>&#10697;&#xFE0E;</button>
+      <button type="button" class="player-popout" id="player-popout" hidden>&#8599;&#xFE0E;</button>
     </div>
   </div>
   <div class="player-body" id="player-body">
-    <div class="player-remote" id="player-remote" hidden>
-      <span>Playing in the pop-out window, so refreshing or browsing here won’t stop it. Close that window to bring the music back here.</span>
-      <span class="player-remote-actions">
-        <button type="button" id="player-remote-show">Show it</button>
-        <button type="button" id="player-remote-back">Play here instead</button>
-      </span>
-    </div>
     <div class="player-embed empty" id="player-embed">
       <div id="player-spotify"></div>
       <div id="player-apple" hidden></div>
@@ -113,7 +120,7 @@
         <button type="button" id="playlist-export">Export</button>
         <label class="import">Import<input type="file" id="playlist-import" accept="application/json,.json" hidden /></label>
       </div>
-      <p class="note">Playlists are saved in this browser only. Drag songs to reorder. Spotify and Apple Music play 30-second previews unless you are logged in to them in this browser.</p>
+      <p class="note">Playlists are saved in this browser only. Drag songs to reorder. Spotify and Apple Music play 30-second previews unless you are logged in to them in this browser; on phones they usually can’t see that sign-in, so a Spotify preview carries on from YouTube.</p>
     </div>
   </div>`;
   document.body.appendChild(player);
@@ -141,7 +148,6 @@
   const popoutButton = $('player-popout');
   const castOpen = $('player-cast-open');
   const castBox = $('player-cast');
-  const remoteBox = $('player-remote');
 
   // ---------- Stored playlists ----------
   function validItem(item) {
@@ -230,7 +236,31 @@
   function canPlay(item, which) {
     return which === 'spotify' ? Boolean(item.s) : which === 'appleMusic' ? Boolean(item.a && item.au) : Boolean(item.v);
   }
+  // Phones and tablets: Spotify's player there gives a 30-second preview
+  // (and a "Preview" badge) even to a signed-in listener, so songs go to
+  // YouTube from the start rather than after the preview shows up.
+  function phone() {
+    const nav = window.navigator;
+    if (nav.userAgentData && typeof nav.userAgentData.mobile === 'boolean' && nav.userAgentData.mobile) return true;
+    return /iPhone|iPad|iPod|Android/i.test(nav.userAgent) || (nav.platform === 'MacIntel' && nav.maxTouchPoints > 1);
+  }
+  function spotifyPreviewOnly() {
+    try {
+      if (Date.now() - (Number(window.localStorage.getItem(PREVIEW_KEY)) || 0) < PREVIEW_FOR_MS) return true;
+      return phone() && !window.localStorage.getItem(SPOTIFY_FULL_KEY) && !window.sessionStorage.getItem(SPOTIFY_TRY_KEY);
+    } catch (error) { return phone(); }
+  }
+  function noteSpotifyPreviewOnly(yes) {
+    try {
+      if (yes) {
+        window.localStorage.setItem(PREVIEW_KEY, String(Date.now()));
+      } else {
+        window.localStorage.removeItem(PREVIEW_KEY);
+      }
+    } catch (error) { /* storage can be blocked */ }
+  }
   function withWhich(item) {
+    if (provider === 'spotify' && spotifyPreviewOnly() && canPlay(item, 'youtube')) return 'youtube';
     if (canPlay(item, provider)) return provider;
     return ['spotify', 'youtube', 'appleMusic'].find(which => canPlay(item, which)) || '';
   }
@@ -256,6 +286,10 @@
     const autoplay = options.autoplay !== false;
     playing = item.k;
     playingWith = withWhich(item);
+    if (provider === 'spotify' && playingWith === 'youtube' && canPlay(item, 'spotify') && !spotify.previewNoted) {
+      spotify.previewNoted = true;
+      flash('Spotify’s player here only gives 30-second previews (on phones even when you’re signed in), so whole songs play from YouTube. Tap Spotify under “Play with” to try it anyway.', 9000);
+    }
     if (playingWith === 'spotify') playSpotify(item.s, options.startAt || 0, autoplay);
     else if (playingWith === 'youtube') playYouTube(item.v, options.startAt || 0, autoplay);
     else playApple(item);
@@ -400,10 +434,38 @@
     }
     if (!spotify.seekTo) noteResume(position / 1000, data.isPaused);
     if (!data.isPaused && position > 0) spotify.started = true;
+    if (duration > PREVIEW_MAX_MS) {
+      noteSpotifyPreviewOnly(false);
+      if (phone()) { try { window.localStorage.setItem(SPOTIFY_FULL_KEY, '1'); } catch (error) { /* storage can be blocked */ } }
+    }
+    else if (duration >= 29000 && !data.isPaused && onSpotifyPreview(position)) return;
     const ended = spotify.started && data.isPaused && duration > 0
       && (position >= duration - 1500 || (position === 0 && spotify.last >= duration - 2500));
     spotify.last = position;
     if (ended) { spotify.started = false; step(1, true); }
+  }
+
+  // Only a preview is playing: carry on with the whole song from YouTube,
+  // from the same spot, and use YouTube for the songs after it.
+  function onSpotifyPreview(position) {
+    noteSpotifyPreviewOnly(true);
+    const list = current();
+    const item = list && list.items.find(each => each.k === playing);
+    if (!item) return false;
+    if (!canPlay(item, 'youtube')) {
+      if (!spotify.previewNoted) flash('Spotify is only playing a 30-second preview: on phones its player inside this site can’t use your Spotify sign-in. Pick YouTube under “Play with” for whole songs.', 9000);
+      spotify.previewNoted = true;
+      return false;
+    }
+    playingWith = 'youtube';
+    playYouTube(item.v, position / 1000, true);
+    render();
+    flash('Spotify only gives this site 30-second previews here (on phones its player can’t use your Spotify sign-in), so whole songs now play from YouTube. Tap Spotify under “Play with” to try it again.', 9000);
+    // A phone may not start sound that no tap asked for.
+    setTimeout(() => {
+      if (playing === item.k && playingWith === 'youtube' && !youtube.started) flash('Tap ▶ to play the whole song from YouTube.');
+    }, 4000);
+    return true;
   }
 
   function pauseSpotify() {
@@ -532,11 +594,11 @@
 
   // ---------- Showing it ----------
   let toastTimer = 0;
-  function flash(text) {
+  function flash(text, ms) {
     toast.textContent = text;
     toast.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { toast.hidden = true; }, 4500);
+    toastTimer = setTimeout(() => { toast.hidden = true; }, ms || 4500);
   }
 
   let openSong = null;
@@ -555,7 +617,10 @@
     player.classList.toggle('docked', docked);
     player.classList.toggle('large', layout.size === 'large');
     toggleButton.setAttribute('aria-expanded', String(!minimized));
+    // − folds the player to its bar, + opens it again; docked, it does neither.
+    toggleButton.textContent = docked ? '♪' : minimized ? '+' : '−';
     toggleButton.title = minimized ? 'Open the player' : 'Minimize the player';
+    toggleButton.setAttribute('aria-label', toggleButton.title);
     const large = layout.size === 'large';
     sizeButton.innerHTML = large ? '&#10529;&#xFE0E;' : '&#10530;&#xFE0E;';
     sizeButton.title = large ? 'Smaller player' : 'Larger player';
@@ -588,7 +653,6 @@
     listButton.textContent = `List · ${items.length}`;
     listButton.setAttribute('aria-expanded', String(!queueBox.hidden));
     embed.classList.toggle('empty', !playing || remoteNow);
-    remoteBox.hidden = !remoteNow;
     popoutButton.hidden = POPOUT || !channel;
     popoutButton.title = remoteNow ? 'Show the pop-out player' : 'Pop out: keep playing while you refresh or browse';
     popoutButton.setAttribute('aria-label', popoutButton.title);
@@ -597,8 +661,9 @@
       document.title = nowItem ? `♪ ${nowItem.t} · A. R. Rahman` : 'Player · A. R. Rahman';
       broadcast();
     }
+    const using = !remoteNow && playing && playingWith ? playingWith : provider;
     player.querySelectorAll('[data-provider-choice]').forEach(button => {
-      button.setAttribute('aria-pressed', String(button.getAttribute('data-provider-choice') === provider));
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-provider-choice') === using));
     });
 
     keepButton.hidden = !(list && list.temp);
@@ -632,8 +697,17 @@
 
   // ---------- Moving it ----------
   const narrow = () => window.matchMedia('(max-width: 760px)').matches;
+  // Split: on a wide screen, a page that asks for it (data-player-split on
+  // its body) gives the open player a full-height column on the right and
+  // narrows itself to make room, so nothing is hidden under it. Minimized,
+  // it goes back to its small bar.
+  const SPLIT_PAGE = !POPOUT && document.body.hasAttribute('data-player-split');
+  const splitWide = window.matchMedia('(min-width: 1100px)');
   function place() {
-    if (POPOUT || docked) {
+    const split = SPLIT_PAGE && !docked && !minimized && !player.hidden && splitWide.matches;
+    player.classList.toggle('split', split);
+    document.body.classList.toggle('player-split', split);
+    if (POPOUT || docked || split) {
       player.classList.remove('floating', 'edge-top');
       player.style.left = '';
       player.style.top = '';
@@ -662,7 +736,7 @@
 
   let drag = null;
   head.addEventListener('pointerdown', event => {
-    if (POPOUT || docked || event.button !== 0 || event.target.closest('.player-controls, .player-toggle')) return;
+    if (POPOUT || docked || player.classList.contains('split') || event.button !== 0 || event.target.closest('.player-controls, .player-toggle')) return;
     const box = player.getBoundingClientRect();
     drag = { dx: event.clientX - box.left, dy: event.clientY - box.top, startX: event.clientX, startY: event.clientY, moved: false, pointer: event.pointerId };
   });
@@ -740,7 +814,7 @@
     const choice = event.target.closest('[data-provider-choice]');
     if (choice) {
       const next = choice.getAttribute('data-provider-choice');
-      if (next === provider) return;
+      if (next === provider && (!playing || isRemote() || playingWith === next)) return;
       setProvider(next);
       return;
     }
@@ -755,6 +829,12 @@
 
   function setProvider(next) {
     provider = next;
+    // Picking Spotify again tries it again (signed in since, or on a
+    // browser that lets its player see the sign-in).
+    if (next === 'spotify') {
+      noteSpotifyPreviewOnly(false);
+      try { window.sessionStorage.setItem(SPOTIFY_TRY_KEY, '1'); } catch (error) { /* storage can be blocked */ }
+    }
     try { window.localStorage.setItem(PROVIDER_KEY, provider); } catch (error) { /* storage can be blocked */ }
     if (isRemote()) { send({ type: 'provider', provider }); render(); return; }
     const list = current();
@@ -1064,8 +1144,6 @@
     render();
   }
   popoutButton.addEventListener('click', popOut);
-  $('player-remote-show').addEventListener('click', popOut);
-  $('player-remote-back').addEventListener('click', () => send({ type: 'return' }));
 
   if (channel) {
     channel.addEventListener('message', event => {
@@ -1082,14 +1160,6 @@
         } else if (message.type === 'toggle') togglePlay();
         else if (message.type === 'provider' && PROVIDER_LABELS[message.provider]) setProvider(message.provider);
         else if (message.type === 'stop') { stopLocal(); playing = ''; noteResume(); render(); }
-        else if (message.type === 'return') {
-          noteResume(position(), false, true);
-          stopLocal();
-          playing = '';
-          send({ type: 'returned' });
-          // Closing at once can lose the message on its way.
-          setTimeout(() => window.close(), 400);
-        }
         return;
       }
       if (message.type === 'state') {
@@ -1102,11 +1172,6 @@
         if (message.provider && PROVIDER_LABELS[message.provider]) provider = message.provider;
         if (message.list && store.lists.some(list => list.id === message.list)) store.current = message.list;
         render();
-      } else if (message.type === 'returned') {
-        remote = null;
-        playing = '';
-        render();
-        resume(true);
       } else if (message.type === 'took-back') {
         // Another page has the music now.
         remote = null;

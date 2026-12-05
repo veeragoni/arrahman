@@ -34,6 +34,34 @@
     transition: top 0.2s ease;
   }
 }
+/* Split (a wide screen, on a page that asks for it): the open player is a
+ * full-height column on the right and the page narrows beside it. */
+:root { --player-side-w: clamp(360px, 28vw, 460px); }
+@media (min-width: 1100px) {
+  body.player-split { padding-right: var(--player-side-w); }
+  .player.split:not(.floating):not(.dragging) {
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: auto;
+    width: var(--player-side-w);
+    transform: none;
+    display: flex;
+    flex-direction: column;
+    border-width: 0 0 0 1px;
+    border-radius: 0;
+    box-shadow: none;
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .player.split .player-head { cursor: default; }
+  .player.split .player-size, .player.split .player-list { display: none; }
+  .player.split .player-body { flex: 1; min-height: 0; display: flex; flex-direction: column; padding-bottom: 12px; }
+  .player.split .player-queue, .player.split .player-queue[hidden] { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+  .player.split .queue { flex: 1; min-height: 0; max-height: none; }
+  .player.split #player-spotify iframe { height: 152px !important; }
+  .player.split #player-youtube { height: auto; aspect-ratio: 16 / 9; }
+  .player.split .player-toast, .player.split.at-top .player-toast { top: 58px; bottom: auto; left: 10px; right: 10px; }
+}
 /* High on the screen, messages open below the player instead of above. */
 .player.at-top .player-toast { bottom: auto; top: calc(100% + 8px); }
 /* Large: wider, the bigger Spotify player with cover art, a longer list. */
@@ -47,8 +75,10 @@
   border-radius: 50%;
   background: rgba(77, 163, 255, 0.14);
   color: var(--c-song, #4da3ff);
-  font-size: 16px;
+  font-size: 20px;
+  line-height: 1;
 }
+.player.docked .player-toggle { font-size: 16px; }
 .player-now { flex: 1; min-width: 0; display: grid; }
 .player-now .now-title {
   font-size: 13px;
@@ -184,17 +214,6 @@
 }
 
 /* Playing in the pop-out window: a note and its two choices instead of the embed. */
-.player-remote { display: grid; gap: 8px; padding: 8px 2px 2px; font-size: 12px; color: var(--ink-dim); }
-.player-remote-actions { display: flex; flex-wrap: wrap; gap: 6px; }
-.player-remote button {
-  padding: 5px 11px;
-  border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  font-size: 12px;
-  color: var(--ink-dim);
-}
-.player-remote button:first-child { color: var(--accent-bright); border-color: var(--accent); }
-.player-remote button:hover { color: var(--ink); border-color: var(--accent); }
 .player-controls .player-popout { font-size: 14px; }
 
 /* The pop-out window: the player is the whole page. */

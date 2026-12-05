@@ -1609,6 +1609,9 @@
     if (!node) return;
     if (optionNarrows[index] && comboFound) {
       setFilters(comboFound.includes(node) ? comboFound : comboFound.filter(filter => filter.type !== 'album').concat(node), { mirror: true });
+    } else if (comboFound && comboFound.includes(node)) {
+      // One of the typed filters: apply all of them together.
+      setFilters(comboFound, { mirror: true });
     } else select(node);
     input.blur();
   }
@@ -1721,7 +1724,6 @@
     options = [];
     optionNarrows = [];
     let html = '';
-    let firstOption = 0;
     const addOption = (node, words, narrows, name) => {
       html += `<li class="option" role="option" id="option-${options.length}" aria-selected="false" data-index="${options.length}">`
         + `<span class="name t-${kindOf(node)}">${node.type === 'song' ? '♪ ' : ''}${markTerms(name || node.name || node.label, words)}</span>`
@@ -1738,13 +1740,13 @@
         return { part, node: hit ? hit.entry.node : null };
       });
       const found = filters.filter(filter => filter.node);
-      comboFound = found.map(filter => filter.node);
+      comboFound = Array.from(new Set(found.map(filter => filter.node)));
       const combo = combine(comboFound);
       const list = combo.albums;
       // The graph previews exactly what choosing these filters would show.
       state.matches = comboNodes(comboFound, combo);
       state.preview = true;
-      html += '<li class="group" role="presentation">Filters</li>';
+      html += `<li class="group" role="presentation">${comboFound.length > 1 ? 'Filters · applied together' : 'Filters'}</li>`;
       filters.forEach(filter => {
         if (filter.node) addOption(filter.node, fold(filter.part).split(/[^a-z0-9]+/).filter(Boolean));
         else html += `<li class="empty" role="presentation">No match for “${escapeHtml(filter.part)}”</li>`;
@@ -1752,7 +1754,6 @@
       if (found.length > 1) {
         html += `<li class="group" role="presentation">With all of them · ${list.length}</li>`;
         if (!list.length) html += '<li class="empty" role="presentation">No film or album has all of these together.</li>';
-        firstOption = list.length ? options.length : 0;
         list.slice(0, COMBINED_RESULTS).forEach(album => addOption(album, [], true));
       }
     } else {
@@ -1774,7 +1775,7 @@
     results.innerHTML = html;
     results.hidden = false;
     input.setAttribute('aria-expanded', 'true');
-    setActiveOption(options.length ? Math.min(firstOption, options.length - 1) : -1);
+    setActiveOption(options.length ? 0 : -1);
     refreshActive();
     fitSoon(1.5);
   }
