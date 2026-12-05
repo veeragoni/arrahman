@@ -104,6 +104,16 @@ class FetchTests(unittest.TestCase):
         self.assertIn("YOUTUBE_API_KEY is not set", out.getvalue())
 
 
+    def test_only_official_album_playlists_are_taken_from_a_search(self) -> None:
+        url = "https://music.youtube.com/browse/MPREb_roja"
+        target = {"title": "Roja", "language": "Tamil", "tracks": ["Chinna Chinna Aasai", "Kadhal Rojave"]}
+        fake = FakeApi({"PLfan": ROJA}, {"Roja A. R. Rahman Tamil": [("PLfan", "Roja songs")]})
+        cache = {"byUrl": {}}
+        with mock.patch.object(youtube_tracks, "api_get", fake):
+            youtube_tracks.update(cache, [(url, {"label": "Roja"}, target)], "key", youtube_tracks.Budget(1000), pause=0)
+        self.assertTrue(cache["byUrl"][url]["missing"])
+
+
 class BuildTests(unittest.TestCase):
     def apply(self, versions, by_url):
         categories = films(versions)

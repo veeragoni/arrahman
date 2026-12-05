@@ -14,8 +14,10 @@ link, like the other caches):
 - A playlist link (YouTube Music album playlists, "OLAK5uy_…"): the
   playlist's videos and their titles. 1 quota unit per 50 songs.
 - An album page link (music.youtube.com/browse/MPREb_…), which the API
-  cannot open: a search for the album's playlist (100 units), checked
-  against the album's song titles before it is trusted.
+  cannot open: a search for the album's official playlist (100 units),
+  checked against the album's song titles before it is trusted. The
+  weekly update replaces such links with playlist links where it can
+  (discover_albums.py --upgrade-youtube-music-links), so this is rare.
 - A single-song watch link needs nothing; the site reads the video id from
   the link itself.
 
@@ -136,9 +138,14 @@ def title_overlap(ours, theirs):
     return sum(1 for title in ours if song_key(title) in keys) / len(ours)
 
 
+def official(pid):
+    """YouTube Music's own album playlists; fan-made ones are not trusted."""
+    return pid.startswith("OLAK5uy_")
+
+
 def find_album_playlist(subject, target, key, budget):
-    """Search for the album's playlist and keep the first candidate whose
-    songs are the album's songs."""
+    """Search for the album's official playlist and keep the first one
+    whose songs are the album's songs."""
     title = target.get("title") or subject.get("label", "")
     ours = target.get("tracks", [])
     query = f"{title} A. R. Rahman {target.get('language', '')}".strip()
@@ -147,16 +154,15 @@ def find_album_playlist(subject, target, key, budget):
     for result in found.get("items", []):
         pid = result.get("id", {}).get("playlistId", "")
         name = song_key(result.get("snippet", {}).get("title", ""))
-        if not pid or wanted not in name:
+        if not pid or not official(pid) or wanted not in name:
             continue
         items = playlist_items(pid, key, budget)
         if not items:
             continue
         if ours and title_overlap(ours, [t for _v, t in items]) < MIN_TITLE_MATCH:
             continue
-        # With no song list of our own, only YouTube Music's own album
-        # playlist ("Album - <title>") is trusted.
-        if not ours and not (pid.startswith("OLAK5uy_") and name in {wanted, "album " + wanted}):
+        # With no song list of our own, the playlist's name must be the album's.
+        if not ours and name not in {wanted, "album " + wanted}:
             continue
         return pid, items
     return "", []
@@ -250,8 +256,15 @@ def main(argv=None):
     path = Path(args.cache)
     cache = load_cache(path)
     budget = Budget(args.budget)
+    targets = list(album_targets())
+    # Links the site no longer has (an album page replaced by its playlist)
+    # are forgotten.
+    # Fan-made playlists found by earlier searches are dropped too.
+    linked = {url for url, _subject, _target in targets}
+    cache["byUrl"] = {url: record for url, record in cache["byUrl"].items()
+                      if url in linked and not (record.get("source") == "search" and not official(record.get("playlistId", "")))}
     try:
-        found, missing, stopped = update(cache, list(album_targets()), key, budget)
+        found, missing, stopped = update(cache, targets, key, budget)
     finally:
         if not args.dry_run:
             save_cache(cache, path)

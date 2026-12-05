@@ -3,7 +3,10 @@
 
 from __future__ import annotations
 
+import contextlib
+import io
 import unittest
+from unittest import mock
 
 import discover_albums
 
@@ -433,6 +436,41 @@ class YouTubeMusicTests(unittest.TestCase):
         albums = discover_albums.ytmusic_albums_from_payload(self._payload())
         # Tamil-tagged album must not satisfy the Hindi version.
         self.assertEqual(discover_albums.pick_ytmusic_link(subject, albums), "")
+
+    def test_an_album_with_a_playlist_is_linked_by_its_playlist(self) -> None:
+        payload = {"contents": [{"musicResponsiveListItemRenderer": {
+            "navigationEndpoint": {"browseEndpoint": {"browseId": "MPREb_roja"}},
+            "overlay": {"musicItemThumbnailOverlayRenderer": {"content": {"musicPlayButtonRenderer": {
+                "playNavigationEndpoint": {"watchPlaylistEndpoint": {"playlistId": "OLAK5uy_roja"}}}}}},
+            "flexColumns": [{"musicResponsiveListItemFlexColumnRenderer": {"text": {"runs": [{"text": "Roja"}]}}}],
+        }}]}
+        [album] = discover_albums.ytmusic_albums_from_payload(payload)
+        self.assertEqual(album["playlistId"], "OLAK5uy_roja")
+        self.assertEqual(album["url"], "https://music.youtube.com/playlist?list=OLAK5uy_roja")
+        self.assertEqual(album["browseUrl"], "https://music.youtube.com/browse/MPREb_roja")
+
+    def test_album_pages_are_upgraded_only_to_the_same_albums_playlist(self) -> None:
+        class FakeYouTubeMusic:
+            def search_albums(self, query):
+                return [
+                    {"browseId": "MPREb_other", "playlistId": "OLAK5uy_other", "url": "https://music.youtube.com/playlist?list=OLAK5uy_other"},
+                    {"browseId": "MPREb_roja", "playlistId": "OLAK5uy_roja", "url": "https://music.youtube.com/playlist?list=OLAK5uy_roja"},
+                ]
+        categories = [{"id": "films", "title": "Films", "subsections": [{"id": "films-main", "title": "Films", "items": [
+            {"type": "film", "year": 1992, "versions": [
+                {"language": "Tamil", "title": "Roja", "links": {"youtubeMusic": "https://music.youtube.com/browse/MPREb_roja"}},
+                {"language": "Hindi", "title": "Roja", "links": {"youtubeMusic": "https://music.youtube.com/browse/MPREb_gone"}},
+            ]},
+        ]}]}]
+        written = []
+        with mock.patch.object(discover_albums, "load_source_categories", return_value=categories), \
+                mock.patch.object(discover_albums.build, "load_link_cache", return_value={}), \
+                mock.patch.object(discover_albums, "write_provider_link_replacing",
+                                  side_effect=lambda _dir, subject, provider, url: written.append((subject["language"], url)) or True), \
+                contextlib.redirect_stderr(io.StringIO()):
+            upgraded = discover_albums.upgrade_ytmusic_album_links(FakeYouTubeMusic())
+        self.assertEqual(upgraded, 1)
+        self.assertEqual(written, [("Tamil", "https://music.youtube.com/playlist?list=OLAK5uy_roja")])
 
     def test_query_includes_language(self) -> None:
         subject = {"label": "Roja", "language": "Tamil"}

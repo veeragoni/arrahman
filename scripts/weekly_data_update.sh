@@ -30,6 +30,7 @@ python3 scripts/discover_albums.py \
   --backfill-spotify \
   --backfill-apple \
   --backfill-youtube-music \
+  --upgrade-youtube-music-links \
   --backfill-dates \
   --backfill-artwork \
   --backfill-credits \

@@ -210,9 +210,34 @@ def pick_apple_term_search_link(subject, results, minimum_score=APPLE_TERM_SEARC
     return best_url if best_url and best_score >= minimum_score else ""
 
 
+def ytmusic_album_playlist_id(renderer):
+    """The album's own YouTube Music playlist ("OLAK5uy_…"), which its play
+    button carries; the official YouTube Data API can read a playlist, not
+    an album page."""
+    found = []
+
+    def walk(node):
+        if found:
+            return
+        if isinstance(node, dict):
+            value = node.get("playlistId")
+            if isinstance(value, str) and value.startswith("OLAK5uy_"):
+                found.append(value)
+                return
+            for child in node.values():
+                walk(child)
+        elif isinstance(node, list):
+            for child in node:
+                walk(child)
+
+    walk(renderer)
+    return found[0] if found else ""
+
+
 def ytmusic_albums_from_payload(payload):
     """Pull album results (MPREb… browse ids) out of an InnerTube search
-    response, tolerating the deeply nested renderer structure."""
+    response, tolerating the deeply nested renderer structure. An album's
+    link is its playlist when the result names one, else its album page."""
     renderers = []
 
     def walk(node):
@@ -238,11 +263,15 @@ def ytmusic_albums_from_payload(payload):
         for column in renderer.get("flexColumns", []):
             runs = ((column.get("musicResponsiveListItemFlexColumnRenderer") or {}).get("text") or {}).get("runs", [])
             texts.append("".join(run.get("text", "") for run in runs if isinstance(run, dict)))
+        playlist_id = ytmusic_album_playlist_id(renderer)
+        browse_url = f"https://music.youtube.com/browse/{browse_id}"
         albums.append({
             "browseId": browse_id,
+            "playlistId": playlist_id,
             "title": texts[0] if texts else "",
             "subtitle": " ".join(texts[1:]),
-            "url": f"https://music.youtube.com/browse/{browse_id}",
+            "browseUrl": browse_url,
+            "url": f"https://music.youtube.com/playlist?list={playlist_id}" if playlist_id else browse_url,
         })
     return albums
 
@@ -1073,6 +1102,49 @@ def backfill_ytmusic_links(ytmusic, limit, dry_run=False):
             print("      source JSON not updated; entry already linked or not found", file=sys.stderr)
     print(f"YouTube Music backfill: resolved {resolved} of {len(targets)} checked entries.", file=sys.stderr)
     return resolved
+
+
+YTMUSIC_BROWSE_PATTERN = re.compile(r"^https://music\.youtube\.com/browse/(MPRE[\w-]+)")
+
+
+def upgrade_ytmusic_album_links(ytmusic, limit=0, dry_run=False):
+    """Replace album-page links (music.youtube.com/browse/MPREb…) with the
+    same album's playlist link, found by searching for the album and taking
+    the result with the same album id; a different album is never taken.
+    Playlists can be read through the official YouTube Data API, so the
+    site's player gets the album's songs (scripts/youtube_tracks.py)."""
+    categories = load_source_categories()
+    build.apply_cached_links(categories, build.load_link_cache(build.LINK_CACHE))
+    targets = []
+    for subject, target in iter_link_targets(categories):
+        match = YTMUSIC_BROWSE_PATTERN.match((target.get("links") or {}).get("youtubeMusic", ""))
+        if match:
+            targets.append((subject, match.group(1)))
+    total = len(targets)
+    if limit:
+        targets = targets[:limit]
+    print(f"YouTube Music links: upgrading {len(targets)} of {total} album pages to playlists.", file=sys.stderr)
+    upgraded = failures = 0
+    for index, (subject, browse_id) in enumerate(targets, start=1):
+        try:
+            albums = ytmusic.search_albums(ytmusic_query(subject))
+        except Exception as exc:
+            print(f"  [{index}] {subject['label']}: search failed: {exc}", file=sys.stderr)
+            failures += 1
+            if failures >= 5:
+                print("Stopping the YouTube Music link upgrade after repeated failures.", file=sys.stderr)
+                break
+            continue
+        failures = 0
+        same = next((album for album in albums if album.get("browseId") == browse_id and album.get("playlistId")), None)
+        if not same:
+            print(f"  [{index}] {subject['label']}{subject_context_suffix(subject)}: no playlist found for {browse_id}", file=sys.stderr)
+            continue
+        if dry_run or write_provider_link_replacing(SOURCE_DIR, subject, "youtubeMusic", same["url"]):
+            upgraded += 1
+            print(f"  [{index}] {subject['label']}{subject_context_suffix(subject)}: {same['url']}", file=sys.stderr)
+    print(f"YouTube Music links: upgraded {upgraded} of {len(targets)}.", file=sys.stderr)
+    return upgraded
 
 
 def spotify_album_image(album, preferred=300):
@@ -2034,6 +2106,8 @@ def main():
                         help="Retry Spotify album search for entries still missing a direct link")
     parser.add_argument("--backfill-youtube-music", action="store_true",
                         help="Resolve missing youtubeMusic links via YouTube Music search")
+    parser.add_argument("--upgrade-youtube-music-links", action="store_true",
+                        help="Replace YouTube Music album-page links with the same album's playlist link")
     parser.add_argument("--backfill-dates", action="store_true",
                         help="Fill missing release dates from linked Spotify albums")
     parser.add_argument("--backfill-artwork", action="store_true",
@@ -2090,6 +2164,8 @@ def main():
         backfill_apple_links(spotify, itunes, args.backfill_limit, dry_run=args.dry_run)
     if args.backfill_youtube_music:
         backfill_ytmusic_links(YouTubeMusicClient(), args.backfill_limit, dry_run=args.dry_run)
+    if args.upgrade_youtube_music_links:
+        upgrade_ytmusic_album_links(YouTubeMusicClient(), dry_run=args.dry_run)
     if args.backfill_dates:
         backfill_release_dates(spotify, dry_run=args.dry_run)
     if args.backfill_artwork:
