@@ -19,7 +19,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       # Always the newest main, whichever push or dispatch started this run,
@@ -47,15 +47,27 @@ jobs:
           path: .
 
       # A deployment replaces the site in one step, so if anything above
-      # fails the previous version simply stays live.
+      # fails the previous version simply stays live. GitHub Pages now and
+      # then refuses a deployment for a moment ("Deployment failed, try
+      # again later"); one retry after a short wait gets past that.
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying the deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       # Fail loudly if the published site cannot load its own data.
       - name: Check the live site
         env:
-          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+          SITE_URL: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
         run: |
           for path in "" "app.js" "dist/discography.json"; do
             ok=""
