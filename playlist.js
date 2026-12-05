@@ -89,7 +89,11 @@
         <button type="button" data-provider-choice="appleMusic" aria-pressed="false">Apple Music</button>
         <button type="button" data-provider-choice="youtube" aria-pressed="false">YouTube</button>
       </span>
+      <button type="button" class="player-cast-open" id="player-cast-open" aria-expanded="false" aria-controls="player-cast">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16.5a5.5 5.5 0 0 1 5.5 5.5M2 12.5a9.5 9.5 0 0 1 9.5 9.5M2 20.5a1.5 1.5 0 0 1 1.5 1.5M5 6V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Cast
+      </button>
     </div>
+    <div class="player-cast" id="player-cast" hidden></div>
     <div class="player-queue" id="player-queue" hidden>
       <div class="playlist-head">
         <label class="playlist-name"><span class="visually-hidden">Playlist name</span>
@@ -135,6 +139,8 @@
   const toast = $('player-toast');
   const importInput = $('playlist-import');
   const popoutButton = $('player-popout');
+  const castOpen = $('player-cast-open');
+  const castBox = $('player-cast');
   const remoteBox = $('player-remote');
 
   // ---------- Stored playlists ----------
@@ -946,6 +952,47 @@
     }
     return '';
   }
+
+  // ---------- Cast and AirPlay ----------
+  // The music plays inside Spotify's, Apple's or YouTube's own players, which
+  // a site cannot cast. This says how to, for the device in hand.
+  function device() {
+    const ua = navigator.userAgent || '';
+    const ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const android = /Android/.test(ua);
+    const chromium = Boolean(window.chrome) || /Chrome|CriOS|Edg\//.test(ua);
+    const mac = /Macintosh|Mac OS X/.test(ua) && !ios;
+    return { ios, android, chromium, mac };
+  }
+  function castSteps() {
+    const { ios, android, chromium, mac } = device();
+    const steps = [];
+    if (ios) steps.push(['AirPlay', 'Open Control Center, press and hold the music card, tap the AirPlay icon and pick a speaker or TV.']);
+    if (android) steps.push(['Cast', 'In Chrome, tap ⋮ → Cast… and pick your device; or use Quick Settings → Cast / Smart View.']);
+    if (mac) steps.push(['AirPlay', 'Control Center (menu bar) → Sound → choose an AirPlay speaker or Apple TV. All of the Mac’s sound goes there.']);
+    if (chromium && !ios && !android) steps.push(['Chromecast', 'Chrome menu ⋮ → Cast… → choose a device; under Sources pick Cast tab. This works with Spotify, Apple Music and YouTube.']);
+    if (!steps.length) steps.push(['Cast or AirPlay', 'Use your device’s sound output or screen casting settings to send this tab’s sound to a speaker or TV.']);
+    return steps;
+  }
+  function renderCast() {
+    const onYouTube = provider === 'youtube';
+    castBox.innerHTML = '<div class="cast-head"><strong>Play on a speaker or TV</strong>'
+      + '<button type="button" class="cast-close" data-cast-close aria-label="Close">&times;</button></div>'
+      + `<p class="cast-best">Best quality: play with YouTube, then use the Cast or AirPlay button in YouTube’s player.${onYouTube ? '' : ' <button type="button" data-cast-youtube>Switch to YouTube</button>'}</p>`
+      + '<ul>' + castSteps().map(([name, text]) => `<li><b>${escapeHtml(name)}</b> ${escapeHtml(text)}</li>`).join('') + '</ul>'
+      + '<p class="cast-note">Spotify casts from its own app only (Spotify Connect); here it goes by casting the tab or the device’s sound.</p>';
+  }
+  castOpen.addEventListener('click', () => {
+    const show = castBox.hidden;
+    if (show) renderCast();
+    castBox.hidden = !show;
+    castOpen.setAttribute('aria-expanded', String(show));
+    if (show) { minimized = false; render(); }
+  });
+  castBox.addEventListener('click', event => {
+    if (event.target.closest('[data-cast-close]')) { castBox.hidden = true; castOpen.setAttribute('aria-expanded', 'false'); return; }
+    if (event.target.closest('[data-cast-youtube]')) { setProvider('youtube'); renderCast(); }
+  });
 
   // ---------- Pop-out player ----------
   // `remote` is what a page knows of the pop-out playing for it; it lapses
