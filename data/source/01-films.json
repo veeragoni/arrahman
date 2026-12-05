@@ -4190,6 +4190,25 @@
         },
         {
           "type": "film",
+          "year": 2025,
+          "note": "Hansal Mehta · Listed as released on Wikipedia",
+          "versions": [
+            {
+              "language": "Hindi",
+              "title": "Gandhi",
+              "sources": [
+                "https://en.wikipedia.org/wiki/Gandhi_(TV_series)"
+              ],
+              "links": {
+                "spotify": "https://open.spotify.com/album/5qgZc1IJvWcjZmq4WCVCSq",
+                "appleMusic": "https://music.apple.com/in/album/gandhi-talks-original-motion-picture-soundtrack/1873236253"
+              },
+              "date": "30-01-2026"
+            }
+          ]
+        },
+        {
+          "type": "film",
           "year": 2026,
           "versions": [
             {
@@ -4373,7 +4392,8 @@
               "language": "Hindi",
               "date": "02-12-2026",
               "links": {
-                "appleMusic": "https://music.apple.com/in/album/baliye-from-moonwalk-single/6841922654"
+                "appleMusic": "https://music.apple.com/in/album/baliye-from-moonwalk-single/6841922654",
+                "spotify": "https://open.spotify.com/album/2rzE4A3lXdIYLoCxME1DWo"
               },
               "sources": [
                 "https://music.apple.com/in/album/baliye-from-moonwalk-single/6841922654"
@@ -4407,7 +4427,8 @@
               "date": "20-03-2026",
               "links": {
                 "spotify": "https://open.spotify.com/album/1UuOJhe5Y943sE3LCHvUXq",
-                "appleMusic": "https://music.apple.com/in/album/main-vaapas-aaunga-teaser-theme-single/1886701896"
+                "appleMusic": "https://music.apple.com/in/album/main-vaapas-aaunga-teaser-theme-single/1886701896",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_d3gzEEfjgJv"
               },
               "sources": [
                 "https://open.spotify.com/album/1UuOJhe5Y943sE3LCHvUXq"
@@ -4443,7 +4464,8 @@
               "date": "07-08-2026",
               "links": {
                 "spotify": "https://open.spotify.com/album/6xYYlhqRtQKkxMLUaLZysw",
-                "appleMusic": "https://music.apple.com/in/album/tabassum-from-batwara-1947-single/6798680358"
+                "appleMusic": "https://music.apple.com/in/album/tabassum-from-batwara-1947-single/6798680358",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_Ux5wG7mf9zD"
               },
               "sources": [
                 "https://open.spotify.com/album/6xYYlhqRtQKkxMLUaLZysw"
@@ -4455,7 +4477,8 @@
               "date": "22-07-2026",
               "links": {
                 "spotify": "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna",
-                "appleMusic": "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514"
+                "appleMusic": "https://music.apple.com/in/album/kahaan-chale-gaye-ho-ram-from-batwara-1947-single/6793186514",
+                "youtubeMusic": "https://music.youtube.com/browse/MPREb_r1QJJRYch3Z"
               },
               "sources": [
                 "https://open.spotify.com/album/6FzFkAuOhw3EOpSPrnOfna"
@@ -4869,11 +4892,6 @@
         {
           "type": "work",
           "title": "Lahore 1947"
-        },
-        {
-          "type": "work",
-          "title": "Gandhi — Web Series",
-          "note": "Hansal Mehta"
         },
         {
           "type": "work",

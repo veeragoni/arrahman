@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://en.wikipedia.org/wiki/A._R._Rahman_discography",
-  "revisionId": 1388863588,
+  "revisionId": 1389442176,
   "sections": [
     {
       "id": "original-scores/1990s",
@@ -1297,6 +1297,14 @@
         },
         {
           "year": 2025,
+          "title": "Gandhi",
+          "article": "Gandhi_(TV_series)",
+          "director": "Hansal Mehta",
+          "language": "Hindi",
+          "notes": "TV series"
+        },
+        {
+          "year": 2025,
           "title": "Tere Ishk Mein",
           "article": "Tere_Ishk_Mein",
           "director": "Aanand L. Rai",
@@ -1353,9 +1361,9 @@
       "entries": [
         {
           "year": 2026,
-          "title": "Moon Walk",
-          "article": "Prabhu_Deva",
-          "director": "Manoj N. S",
+          "title": "Moonwalk",
+          "article": "Moonwalk_(2026_film)",
+          "director": "Manoj Nirmala Sreedharan",
           "language": "Tamil",
           "notes": "Releasing on 24 December 2026"
         },
@@ -1408,14 +1416,6 @@
           "director": "Vikas Khanna",
           "language": "English",
           "notes": "Completed"
-        },
-        {
-          "yearText": "TBA",
-          "title": "Gandhi",
-          "article": "Gandhi_(TV_series)",
-          "director": "Hansal Mehta",
-          "language": "Hindi",
-          "notes": "Completed (TV series)"
         }
       ]
     },

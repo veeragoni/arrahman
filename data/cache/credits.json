@@ -21812,6 +21812,149 @@
     "Jalali"
    ]
   },
+  "https://open.spotify.com/album/06ZpiZ28CpnSRitF4srJFc": {
+   "artists": [
+    "K. S. Chithra",
+    "Shankar Mahadevan",
+    "Devan Ekambaram",
+    "Clinton Cerejo",
+    "Dominique Cerejo",
+    "Sadhana Sargam",
+    "Hariharan",
+    "Mahalakshmi Iyer",
+    "Srinivas"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Shankar Mahadevan"
+    ],
+    [
+     "Devan Ekambaram",
+     "Clinton Cerejo",
+     "Dominique Cerejo"
+    ],
+    [
+     "K. S. Chithra"
+    ],
+    [
+     "Sadhana Sargam"
+    ],
+    [
+     "Hariharan",
+     "Mahalakshmi Iyer"
+    ],
+    [
+     "K. S. Chithra",
+     "Srinivas"
+    ]
+   ],
+   "trackIds": [
+    "6GgP6NTpwRaokozTVyC6Be",
+    "5wnEIr8o5AfQDzOOPRI7cI",
+    "5oDobj69DBJ5BfWFhYb9Rp",
+    "5iniII0Xj5bTvB9bmaMNlD",
+    "1VUP3WpWaT0XsolQr20ili",
+    "0GitUBRi5uPaRLyjoeyFkj"
+   ],
+   "tracks": [
+    "Yemi Cheyamanduve",
+    "Smaiyai",
+    "Doboochulaatelara",
+    "Palike Gorinka",
+    "Thongi Choose",
+    "Yemaaye Naa Kavitna"
+   ]
+  },
+  "https://open.spotify.com/album/07qw6WgmXr7RzNA9jHIpuD": {
+   "artists": [
+    "Gulzar",
+    "Shilpa Rao",
+    "Kavita Krishnamurthy",
+    "Shreya Ghoshal",
+    "Arman Dehlvi",
+    "Arijit Singh",
+    "Jonita Gandhi",
+    "Antara Nandy",
+    "Pooja Tiwari",
+    "Dilshaad Shabbir Shaikh",
+    "Sathyaprakash",
+    "Dr. Narayanan",
+    "Sreekanth Hariharan",
+    "Nivas",
+    "Aravind Srinivas",
+    "Shenbagaraj G",
+    "T.S. Ayyappan",
+    "Adi Shankara",
+    "Khatija Rahman"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Shilpa Rao",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Kavita Krishnamurthy",
+     "Shreya Ghoshal",
+     "Arman Dehlvi",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Arijit Singh",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Jonita Gandhi",
+     "Antara Nandy",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Pooja Tiwari",
+     "Dilshaad Shabbir Shaikh",
+     "Gulzar"
+    ],
+    [
+     "A. R. Rahman",
+     "Sathyaprakash",
+     "Dr. Narayanan",
+     "Sreekanth Hariharan",
+     "Nivas",
+     "Aravind Srinivas",
+     "Shenbagaraj G",
+     "T.S. Ayyappan",
+     "Adi Shankara"
+    ],
+    [
+     "A. R. Rahman",
+     "Khatija Rahman",
+     "Gulzar"
+    ]
+   ],
+   "trackIds": [
+    "1vC7RSTZOi8D4bPDgY1gki",
+    "60fyKjKygvMuVArFIlioyb",
+    "7mnmnaqBLPDEcCSRDmXto4",
+    "348XEwX3DRp0ZfpSHqyNvh",
+    "4f2pGLXKCOEWwBbSv4Ubty",
+    "7syuHuStTbaig68Bv2Xo1c",
+    "5TVzkxrruE8abjgbmui39p"
+   ],
+   "tracks": [
+    "Ruaa Ruaa [Hindi]",
+    "Veera Raja Veera",
+    "Mera Aasmaan Jal Gaya",
+    "Megha Re Megha",
+    "Mukti Do",
+    "Shivoham",
+    "Mera Aasmaan Jal Gaya (Reprise)"
+   ]
+  },
   "https://open.spotify.com/album/09p4icXnEyH39Ud41pbTel": {
    "artists": [],
    "schema": 2,
@@ -26402,6 +26545,92 @@
     "Marvel Anthem"
    ]
   },
+  "https://open.spotify.com/album/1wxcAmD6J7nFky6m9PuYTH": {
+   "artists": [
+    "K Kalyan",
+    "LAKSHMI",
+    "Rajesh Krishnan",
+    "KK",
+    "Sonu Nigam",
+    "Sunidhi Chauhan",
+    "Shreya Ghoshal",
+    "Jali Mukharji",
+    "Kalpana Patowary",
+    "Nalini",
+    "Kaviraj",
+    "Anu Malik",
+    "Shaan",
+    "Hamsalekha"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "Rajesh Krishnan",
+     "LAKSHMI",
+     "K Kalyan"
+    ],
+    [
+     "KK",
+     "Sunidhi Chauhan",
+     "K Kalyan"
+    ],
+    [
+     "Sonu Nigam",
+     "Shreya Ghoshal",
+     "K Kalyan"
+    ],
+    [
+     "LAKSHMI",
+     "K Kalyan"
+    ],
+    [
+     "Jali Mukharji",
+     "KK",
+     "Kalpana Patowary",
+     "Nalini",
+     "Kaviraj"
+    ],
+    [
+     "Rajesh Krishnan",
+     "LAKSHMI",
+     "K Kalyan"
+    ],
+    [
+     "Anu Malik",
+     "K Kalyan"
+    ],
+    [
+     "Shaan",
+     "Hamsalekha"
+    ],
+    [
+     "Sonu Nigam",
+     "K Kalyan"
+    ]
+   ],
+   "trackIds": [
+    "4FzPOrIUBJodd41CvFmVeC",
+    "0f79lkwR7QTtiNVwbJjRzm",
+    "6iJe6Of9o2LijIZvq4YY4Q",
+    "1X1V36kVOJ93xiQRUoF6uf",
+    "5WMwrExVy5fLj84aMLJMKr",
+    "6dDtT5qJB3nlutbEbWzCpF",
+    "20nBZ4Fz7aAl97pxLScohb",
+    "53WJ5O8L9LLuORUN3YkIA7",
+    "0xfFeMpx6HgXKhlxfUeoBd"
+   ],
+   "tracks": [
+    "Twinkle Twinkle",
+    "Yelu Bannada",
+    "Love Ge",
+    "Jim Jim",
+    "Margayore",
+    "Jil Jil",
+    "Love Ge (Anu Malik)",
+    "Ye Jambada Koli",
+    "Are Jaamu"
+   ]
+  },
   "https://open.spotify.com/album/1yhVLCFqvjIAARRbzbhY30": {
    "artists": [
     "Minmini",
@@ -29909,6 +30138,26 @@
     "Massa Massa (TELUGU)"
    ]
   },
+  "https://open.spotify.com/album/2rzE4A3lXdIYLoCxME1DWo": {
+   "artists": [
+    "Double J The Rapper",
+    "Raqueeb Alam"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Double J The Rapper",
+     "Raqueeb Alam"
+    ]
+   ],
+   "trackIds": [
+    "5Hyk3wbBSy8NymJ3jxzUDD"
+   ],
+   "tracks": [
+    "Baliye"
+   ]
+  },
   "https://open.spotify.com/album/2sZ7TxoVW4krpe6Flm4EEj": {
    "artists": [
     "Sid Sriram",
@@ -30874,6 +31123,78 @@
    ],
    "tracks": [
     "Ravana Tandavam [MALAYALAM]"
+   ]
+  },
+  "https://open.spotify.com/album/39LmpbWKlJzIC2cBdqVVif": {
+   "artists": [
+    "Rayhanah",
+    "Ustad Ghulam Mustafa Khan",
+    "Murtuza Mustafa",
+    "Qadir Mustafa",
+    "Rabbani Mustafa",
+    "Hasan Musta",
+    "Faiz Mustafa",
+    "Farah Siraj",
+    "Ani Choying Drolma",
+    "Issrath Quadhri",
+    "Suchi",
+    "Blaaze"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Farah Siraj",
+     "Ani Choying Drolma"
+    ],
+    [
+     "A. R. Rahman",
+     "Rayhanah"
+    ],
+    [
+     "A. R. Rahman",
+     "Ustad Ghulam Mustafa Khan",
+     "Murtuza Mustafa",
+     "Qadir Mustafa",
+     "Rabbani Mustafa",
+     "Hasan Musta",
+     "Faiz Mustafa"
+    ],
+    [
+     "A. R. Rahman",
+     "Rayhanah",
+     "Issrath Quadhri"
+    ],
+    [
+     "A. R. Rahman",
+     "Suchi",
+     "Blaaze"
+    ],
+    [
+     "A. R. Rahman",
+     "Ustad Ghulam Mustafa Khan",
+     "Murtuza Mustafa",
+     "Qadir Mustafa",
+     "Rabbani Mustafa",
+     "Hasan Musta",
+     "Faiz Mustafa"
+    ]
+   ],
+   "trackIds": [
+    "1qm4W0HboioIBvqKcR4KRN",
+    "1V7HlJgYDA26DuRibbwbnj",
+    "24jVsTcLQ7baoLjanFwawz",
+    "7q4IsDIej2MmFrcofwhduZ",
+    "5c1k0IQVmf1x6E4ZDERYtM",
+    "0UWMRbNVOUn5Qlumu79UMu"
+   ],
+   "tracks": [
+    "Zariya",
+    "Naan Yen",
+    "Aao Balma",
+    "Ennile Maha Oliyo",
+    "Jagaao Mere Des Ko",
+    "Soz O Salaam"
    ]
   },
   "https://open.spotify.com/album/39znQhf1dN9clozTnKlPGY": {
@@ -39776,6 +40097,26 @@
     "For You My Love (O Bandeya)"
    ]
   },
+  "https://open.spotify.com/album/63eooiYwuxmCtwZL1rsltN": {
+   "artists": [
+    "Double J The Rapper",
+    "Rakendu Mouli"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Double J The Rapper",
+     "Rakendu Mouli"
+    ]
+   ],
+   "trackIds": [
+    "0JuKswETuIUeSa1fAlrtEu"
+   ],
+   "tracks": [
+    "Jee Ley"
+   ]
+  },
   "https://open.spotify.com/album/64fHKUIMRdOSsIpF6lLWqo": {
    "artists": [
     "Vairamuthu",
@@ -42174,6 +42515,62 @@
    ],
    "tracks": [
     "Bhagwe Ki Shaan - Aaya Re Toofaan"
+   ]
+  },
+  "https://open.spotify.com/album/6gxU4jf09uHgtvmJSAa09G": {
+   "artists": [
+    "K. S. Chithra",
+    "Sri Kumar",
+    "S. P. Balasubrahmanyam",
+    "Unnikrishnan",
+    "Rafi",
+    "Harini"
+   ],
+   "schema": 2,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Unnikrishnan",
+     "K. S. Chithra"
+    ],
+    [
+     "A. R. Rahman",
+     "Sri Kumar"
+    ],
+    [
+     "A. R. Rahman",
+     "S. P. Balasubrahmanyam"
+    ],
+    [
+     "A. R. Rahman",
+     "S. P. Balasubrahmanyam",
+     "K. S. Chithra"
+    ],
+    [
+     "A. R. Rahman",
+     "Rafi"
+    ],
+    [
+     "A. R. Rahman",
+     "Sri Kumar",
+     "Harini"
+    ]
+   ],
+   "trackIds": [
+    "4nqkaQUFX5uvl5I9tmiiLc",
+    "39WKbW6D0cnw4j0C4780V9",
+    "21UaIpoUEbkDxILtGTRPox",
+    "0uQBcoY1uKSrhGLfTBqa1U",
+    "0uUujPgjiIGFE37YxeMvNO",
+    "5p2Ocyqus8ezM9Fg616zWr"
+   ],
+   "tracks": [
+    "Tholisaari",
+    "Naa Praanajyothi",
+    "Klang Klang",
+    "Leela Mruduleela",
+    "Jumbalaka",
+    "Allukunnadi Jallumannadi"
    ]
   },
   "https://open.spotify.com/album/6haBl2H3dApFPOIfacu1lO": {
