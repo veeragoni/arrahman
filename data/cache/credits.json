@@ -357,7 +357,7 @@
     "Shreedhar",
     "Srinivas Murthy"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Usha Uthup",
@@ -4119,7 +4119,7 @@
     "Vinod Rathod",
     "Deena Chandra Dass"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Remo Fernandes"
@@ -6480,7 +6480,7 @@
     "Harine",
     "Rajagopal"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Hariharan"
@@ -6727,7 +6727,7 @@
   },
   "https://music.apple.com/in/album/iruvar-original-soundtrack/1720714567": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -12192,7 +12192,7 @@
     "Unnikrishnan",
     "K.S. Chithra"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Mano",
