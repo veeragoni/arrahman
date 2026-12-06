@@ -367,6 +367,14 @@ def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None, trus
     return applied, notes
 
 
+def already_in_place(applied, notes):
+    """True when nothing was applied only because the site already has
+    everything the suggestion asks for (every item says "already"), so a
+    maintainer's approval can simply close it."""
+    items = [note for note in notes if note.startswith("- ")]
+    return not applied and bool(items) and all("already" in note for note in items)
+
+
 def render_summary(applied, notes, fields):
     lines = []
     lines.append(
@@ -408,6 +416,8 @@ def main():
             "applied": len(applied),
             # Safe to publish unreviewed only when every change is confirmed.
             "verified": bool(applied) and all(verified for _, _, verified in applied),
+            # Nothing to add: the site already has all of it.
+            "done": already_in_place(applied, notes),
         }), encoding="utf-8")
     print(summary)
     return 0 if applied else 2

@@ -265,6 +265,15 @@ class ApplyTests(unittest.TestCase):
         applied, notes = apply_link_issue.apply_suggestion({"entry": "Roja"}, source_dir=self.source_dir)
         self.assertEqual((applied, notes), ([], ["No links, release date or source were given."]))
 
+    def test_a_suggestion_the_site_already_has_counts_as_done(self) -> None:
+        done = apply_link_issue.already_in_place
+        self.assertTrue(done([], ["Entry: **Roja**", "- YouTube: already linked to this address."]))
+        self.assertTrue(done([], ["Entry: **Roja**", "- Release date: already 1992-08-15.", "- Source: `x` is already cited."]))
+        self.assertFalse(done([], ["Entry: **Roja**", "- YouTube: already linked to this address.",
+                                   "- Spotify: `x` is not a direct Spotify link this entry accepts."]))
+        self.assertFalse(done([], ["No entry titled **X** was found."]))
+        self.assertFalse(done([("youtube", "u", True)], ["- YouTube: already linked to this address."]))
+
     def test_summary_quotes_notes_without_applying_them(self) -> None:
         fields = apply_link_issue.parse_issue_form(ISSUE_BODY)
         applied, notes = apply_link_issue.apply_suggestion(fields, source_dir=self.source_dir)

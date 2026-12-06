@@ -13,6 +13,10 @@ name: Apply suggestion
 #     or a date. The bot posts the pull request link on the issue; merging
 #     it publishes the change and closes the issue.
 #
+# A maintainer can also approve a suggestion by commenting "approved" on
+# the issue: it is then applied as theirs (trusted) and published, or, when
+# the site already has everything it asks for, closed.
+#
 # The issue body is untrusted. It reaches the job only as an environment
 # variable written to a file and parsed by scripts/apply_link_issue.py; it
 # is never interpolated into a shell command.
@@ -20,6 +24,8 @@ name: Apply suggestion
 on:
   issues:
     types: [opened, edited, reopened]
+  issue_comment:
+    types: [created]
 
 permissions:
   contents: write
@@ -33,16 +39,23 @@ concurrency:
 
 jobs:
   apply:
+    # A comment counts only when it is a maintainer's "approved" on the
+    # issue itself (not on a pull request). startsWith ignores case.
     if: >-
       github.event.issue.state == 'open' &&
+      !github.event.issue.pull_request &&
       (startsWith(github.event.issue.title, 'Suggestion:') ||
        startsWith(github.event.issue.title, 'Link:') ||
-       contains(github.event.issue.labels.*.name, 'link-suggestion'))
+       contains(github.event.issue.labels.*.name, 'link-suggestion')) &&
+      (github.event_name == 'issues' ||
+       (startsWith(github.event.comment.body, 'approve') &&
+        contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.comment.author_association)))
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
       ISSUE_NUMBER: ${{ github.event.issue.number }}
       BRANCH: suggestion/issue-${{ github.event.issue.number }}
+      APPROVED: ${{ github.event_name == 'issue_comment' }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -54,7 +67,7 @@ jobs:
           ISSUE_BODY: ${{ github.event.issue.body }}
         run: printf '%s' "$ISSUE_BODY" > "$RUNNER_TEMP/issue.md"
 
-      # A maintainer opening or editing the issue has already reviewed it,
+      # A maintainer opening, editing or approving the issue has reviewed it,
       # and may override an entry's usual link rule (a playlist for a film
       # whose soundtrack has no album); the override is recorded on the row.
       - name: Check whether a maintainer submitted it
@@ -86,12 +99,28 @@ jobs:
           if [ "$status" -ne 0 ] && [ "$status" -ne 2 ]; then exit "$status"; fi
           applied=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['applied'])" "$RUNNER_TEMP/result.json")
           verified=$(python3 -c "import json,sys; print(str(json.load(open(sys.argv[1]))['verified']).lower())" "$RUNNER_TEMP/result.json")
+          done=$(python3 -c "import json,sys; print(str(json.load(open(sys.argv[1])).get('done', False)).lower())" "$RUNNER_TEMP/result.json")
           echo "applied=$applied" >> "$GITHUB_OUTPUT"
           echo "verified=$verified" >> "$GITHUB_OUTPUT"
+          echo "done=$done" >> "$GITHUB_OUTPUT"
 
+      # On a maintainer's approval, a suggestion the site already fully has
+      # is closed; anything else that could not be applied is explained.
       - name: Explain why nothing was added
         if: steps.apply.outputs.applied == '0'
+        env:
+          TRUSTED: ${{ steps.trust.outputs.trusted }}
+          DONE: ${{ steps.apply.outputs.done }}
         run: |
+          if [ "$APPROVED" = "true" ] && [ "$TRUSTED" = "true" ] && [ "$DONE" = "true" ]; then
+            {
+              cat "$RUNNER_TEMP/summary.md"
+              printf '\nApproved: the site already has all of this, so there is nothing to add. Closing.\n'
+            } > "$RUNNER_TEMP/comment.md"
+            gh issue close "$ISSUE_NUMBER" --reason completed --comment "$(cat "$RUNNER_TEMP/comment.md")"
+            gh pr close "$BRANCH" --delete-branch --comment "Nothing left to apply." 2>/dev/null || true
+            exit 0
+          fi
           {
             cat "$RUNNER_TEMP/summary.md"
             printf '\nEdit this issue to correct it and it will be tried again.\n'
@@ -169,7 +198,7 @@ jobs:
           fi
           if [ -z "$review" ]; then
             pr_url=$(gh pr list --head "$BRANCH" --state open --json url --jq '.[0].url')
-            review="Maintainers: review and merge it here to publish — ${pr_url}"
+            review="Maintainers: review and merge it here to publish — ${pr_url} — or comment \`approved\` on this issue."
           fi
           {
             cat "$RUNNER_TEMP/summary.md"
