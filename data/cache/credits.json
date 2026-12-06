@@ -10972,7 +10972,7 @@
     "Srinivas",
     "Kavita Krishnamurthy"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -11497,7 +11497,7 @@
     "Sanjeevani",
     "Hariharan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Udit Narayan",
@@ -16029,7 +16029,7 @@
   },
   "https://music.apple.com/in/album/sangamam-original-soundtrack/1720720094": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -17230,10 +17230,11 @@
     "Swarnalatha",
     "T.K.Kala",
     "Srinivas",
+    "Sujatha",
     "Sree Ram",
     "Kalpana"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Febi",
@@ -17266,6 +17267,9 @@
      "Srinivas"
     ],
     [
+     "Sujatha"
+    ],
+    [
      "Sree Ram",
      "Kalpana"
     ]
@@ -17279,6 +17283,7 @@
     "686307000",
     "686307001",
     "686307007",
+    "686307008",
     "686307015"
    ],
    "tracks": [
@@ -17289,6 +17294,7 @@
     "Kilakke Nanthavanam",
     "Kulliruthu Kulliruthu",
     "Senkathay",
+    "Sotta Sotta",
     "Sotta Sotta",
     "Tirupatchi Aruvallu"
    ]
@@ -18929,7 +18935,7 @@
     "Shankar Mahadevan",
     "A.M. Ratnam"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
