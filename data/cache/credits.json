@@ -7054,7 +7054,7 @@
     "Sonu Nigam",
     "Harini"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Hariharan",
@@ -7650,7 +7650,7 @@
   },
   "https://music.apple.com/in/album/kabhi-na-kabhi-original-motion-picture-soundtrack/1668744438": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -10813,7 +10813,7 @@
     "Mano",
     "Krishnaraja"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Prabhakar"
@@ -14429,7 +14429,7 @@
     "Kavitha Paudwal",
     "Sukhvindera Singh"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "P. Unnikrishnan",
@@ -20692,7 +20692,7 @@
     "Harini",
     "Srinivas"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
