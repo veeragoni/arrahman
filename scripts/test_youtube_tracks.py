@@ -132,6 +132,15 @@ class BuildTests(unittest.TestCase):
         )
         self.assertEqual(version["trackIdsBy"]["youtube"], ["v2", "v1", ""])
 
+    def test_songs_sharing_a_title_get_their_own_videos(self) -> None:
+        url = "https://music.youtube.com/playlist?list=OLAK5uy_indira"
+        [version] = self.apply(
+            [{"title": "Indira", "links": {"youtubeMusic": url},
+              "tracks": ["Tholi Tholi", "Laali Laali", "Earuvaka", "Laali Laali"]}],
+            {url: {"tracks": ["Tholi Tholi", "Laali Laali", "Earuvaka", "Laali Laali"], "videoIds": ["v1", "v2", "v3", "v4"]}},
+        )
+        self.assertEqual(version["trackIdsBy"]["youtube"], ["v1", "v2", "v3", "v4"])
+
     def test_a_few_spelling_differences_fall_back_to_position(self) -> None:
         url = "https://music.youtube.com/playlist?list=OLAK5uy_x"
         [version] = self.apply(
@@ -139,6 +148,15 @@ class BuildTests(unittest.TestCase):
             {url: {"tracks": ["Chinna Chinna Aasai", "Kadhal Rojave", "Rukkumani"], "videoIds": ["v1", "v2", "v3"]}},
         )
         self.assertEqual(version["trackIdsBy"]["youtube"], ["v1", "v2", "v3"])
+
+    def test_position_is_not_used_when_youtube_has_another_order(self) -> None:
+        url = "https://music.youtube.com/playlist?list=OLAK5uy_kd"
+        [version] = self.apply(
+            [{"title": "Kaadhal Desam", "links": {"youtubeMusic": url},
+              "tracks": ["Ennai Kaanavillaiye", "Hello Doctor", "Mustafa Mustafa", "O Vennila"]}],
+            {url: {"tracks": ["Mustafaa Mustafaa", "Anbay", "O Vennilla", "Hello Doctor"], "videoIds": ["v1", "v2", "v3", "v4"]}},
+        )
+        self.assertEqual(version["trackIdsBy"]["youtube"], ["", "v4", "v1", "v3"])
 
     def test_an_album_without_songs_takes_youtubes_and_keeps_other_ids(self) -> None:
         url = "https://www.youtube.com/playlist?list=PLx"

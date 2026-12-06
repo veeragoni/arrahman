@@ -689,13 +689,14 @@ def apply_artwork(categories, path=ARTWORK_CACHE):
             target["art"] = art
 
 
-def title_occurrences(names):
+def title_occurrences(names, key_of=None):
     """(title key, how many times that title has come up so far) for each
     name, so two different songs that share a title stay apart."""
+    key_of = key_of or slugify
     counts = {}
     keys = []
     for name in names:
-        key = slugify(name)
+        key = key_of(name)
         counts[key] = counts.get(key, 0) + 1
         keys.append((key, counts[key]))
     return keys
@@ -781,12 +782,19 @@ def apply_youtube_tracks(categories, path=YOUTUBE_TRACKS_CACHE):
             target["tracks"] = list(titles)
             target.setdefault("trackIdsBy", {})["youtube"] = list(ids)
             continue
-        by_title = {}
-        for title, vid in zip(titles, ids):
-            by_title.setdefault(youtube_song_key(title), vid)
-        matched = [by_title.get(youtube_song_key(name), "") for name in ours]
+        # By title and by which of that title it is: the second "Laali
+        # Laali" gets YouTube's second, not the first one again. Doubled
+        # letters count once ("Mustafaa" is "Mustafa", "Vennilla" "Vennila").
+        def key_of(name):
+            return re.sub(r"(.)\1+", r"\1", youtube_song_key(name))
+        by_title = dict(zip(title_occurrences(titles, key_of), ids))
+        matched = [by_title.get(key, "") for key in title_occurrences(ours, key_of)]
         found = sum(1 for vid in matched if vid)
-        if len(ours) == len(ids) and found >= len(ours) / 2:
+        # The rest by position, only when the two lists are in the same
+        # order (every song that matched is at its own place); otherwise a
+        # song would play another song's video.
+        same_order = all(vid == ids[index] for index, vid in enumerate(matched) if vid) if len(ours) == len(ids) else False
+        if same_order and found >= len(ours) / 2:
             matched = [vid or ids[index] for index, vid in enumerate(matched)]
         if any(matched):
             target.setdefault("trackIdsBy", {})["youtube"] = matched

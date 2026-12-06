@@ -1921,6 +1921,7 @@
     }
     status.hidden = true;
     buildGraph(data);
+    if (window.arrPlayer && window.arrPlayer.refreshSongs) window.arrPlayer.refreshSongs(data);
     placeNodes();
     refreshActive();
     // Lay the whole graph out before the first frame.

@@ -1269,6 +1269,32 @@
         return { k: s ? 's:' + s : a ? 'a:' + a : 'v:' + v, t: title, al: album || version.title || '', lg: version.language || '', y: year || '', s, a, au: a ? links.appleMusic : '', v, n: '' };
       }).filter(entry => keepGaps || entry);
     },
+    // Bring saved songs' YouTube videos up to date with freshly loaded
+    // discography data: a song kept from before a fix (two songs sharing a
+    // title, say) would otherwise go on playing the wrong video.
+    refreshSongs(data) {
+      const videos = new Map();
+      const walk = node => {
+        if (Array.isArray(node)) { node.forEach(walk); return; }
+        if (!node || typeof node !== 'object') return;
+        if (Array.isArray(node.tracks) && node.links) {
+          for (const entry of window.arrPlayer.entriesFromVersion(node)) if (!entry.k.startsWith('v:') && !videos.get(entry.k)) videos.set(entry.k, entry.v);
+        }
+        Object.values(node).forEach(value => { if (value && typeof value === 'object') walk(value); });
+      };
+      walk(data);
+      let changed = false;
+      for (const list of store.lists) {
+        for (const item of list.items) {
+          if (!videos.has(item.k) || videos.get(item.k) === (item.v || '')) continue;
+          const next = Object.assign({}, item, { v: videos.get(item.k) });
+          if (!validItem(next) || item.k === playing) continue;
+          item.v = next.v;
+          changed = true;
+        }
+      }
+      if (changed) { save(); render(); }
+    },
     // Play one song now: it goes into the open list after the current song.
     playNow(item) {
       if (!validItem(item)) return;

@@ -1918,7 +1918,9 @@
 
   async function start() {
     try {
-      mount(await loadDiscography());
+      const data = await loadDiscography();
+      mount(data);
+      if (window.arrPlayer && window.arrPlayer.refreshSongs) window.arrPlayer.refreshSongs(data);
       try { sessionStorage.removeItem(REPAIR_FLAG); } catch (error) { /* nothing to clear */ }
     } catch (error) {
       if (await repairAndReload()) return;
