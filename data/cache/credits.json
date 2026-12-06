@@ -3083,7 +3083,7 @@
     "Anupama",
     "Malgudi Subha"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -3168,7 +3168,7 @@
     "Anupama",
     "Shuba"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "K.S. Chithra"
@@ -5636,7 +5636,7 @@
     "Minimi",
     "Swarlatha"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "K.S. Chithra",
@@ -6551,9 +6551,10 @@
     "CHITRA",
     "Harini",
     "T L Maharajan",
-    "Swarnalatha"
+    "Swarnalatha",
+    "Hariharan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "G.V. Prakash Kumar",
@@ -6577,6 +6578,9 @@
     [
      "T L Maharajan",
      "Swarnalatha"
+    ],
+    [
+     "Hariharan"
     ]
    ],
    "trackIds": [
@@ -6584,14 +6588,16 @@
     "1836708659",
     "1836708660",
     "1836708661",
-    "1836708662"
+    "1836708662",
+    "1836708663"
    ],
    "tracks": [
     "Acham Acham Illai",
     "Odakaara",
     "Thoda Thoda",
     "Nila Kaaigiradhu",
-    "Munnerudhan"
+    "Munnerudhan",
+    "Nila Kaaigiradhu"
    ]
   },
   "https://music.apple.com/in/album/indira-original-motion-picture-soundtrack-ep/1836830670": {
@@ -6606,9 +6612,10 @@
     "K.S. Chithra",
     "Harini",
     "T.L. Maharajan",
-    "Swarnalatha"
+    "Swarnalatha",
+    "Hariharan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Eeshwar",
@@ -6631,6 +6638,9 @@
     [
      "T.L. Maharajan",
      "Swarnalatha"
+    ],
+    [
+     "Hariharan"
     ]
    ],
    "trackIds": [
@@ -6638,14 +6648,16 @@
     "1836830672",
     "1836830673",
     "1836830674",
-    "1836830675"
+    "1836830675",
+    "1836830676"
    ],
    "tracks": [
     "Jai Andamantha",
     "Ea Balla Kattu",
     "Tholi Tholi",
     "Laali Laali",
-    "Earuvaka"
+    "Earuvaka",
+    "Laali Laali"
    ]
   },
   "https://music.apple.com/in/album/iravin-nizhal-original-motion-picture-soundtrack-ep/1706137125": {
