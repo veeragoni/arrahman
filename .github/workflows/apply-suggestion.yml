@@ -13,8 +13,8 @@ name: Apply suggestion
 #     or a date. The bot posts the pull request link on the issue; merging
 #     it publishes the change and closes the issue.
 #
-# A maintainer can also approve a suggestion by commenting "approved" on
-# the issue: it is then applied as theirs (trusted) and published, or, when
+# The repository owner can also approve a suggestion by commenting
+# "approved" on the issue (nobody else's approval counts): it is then applied as theirs (trusted) and published, or, when
 # the site already has everything it asks for, closed.
 #
 # The issue body is untrusted. It reaches the job only as an environment
@@ -39,8 +39,9 @@ concurrency:
 
 jobs:
   apply:
-    # A comment counts only when it is a maintainer's "approved" on the
-    # issue itself (not on a pull request). startsWith ignores case.
+    # A comment counts only when it is the repository owner's "approved" on
+    # the issue itself (not on a pull request); anyone else's is ignored,
+    # collaborators included. startsWith ignores case.
     if: >-
       github.event.issue.state == 'open' &&
       !github.event.issue.pull_request &&
@@ -49,7 +50,7 @@ jobs:
        contains(github.event.issue.labels.*.name, 'link-suggestion')) &&
       (github.event_name == 'issues' ||
        (startsWith(github.event.comment.body, 'approve') &&
-        contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.comment.author_association)))
+        github.event.comment.user.login == github.repository_owner))
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
