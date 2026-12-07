@@ -3825,7 +3825,13 @@
             {
               "language": "Tamil",
               "title": "Aadujeevitham-The Goat Life",
-              "date": "18-03-2024"
+              "date": "18-03-2024",
+              "links": {
+                "spotify": "https://open.spotify.com/album/14S7MgoOoVwnb9JVH24OkF",
+                "appleMusic": "https://music.apple.com/us/album/the-goat-life-aadujeevitham-ep/1736675786",
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_ktSA5qdpc6A0gJesdNCYCW-5g9mpr7Mck",
+                "youtube": "https://www.youtube.com/watch?v=eCMkH2dciLo"
+              }
             },
             {
               "language": "Telugu",
