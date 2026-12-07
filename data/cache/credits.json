@@ -1035,7 +1035,7 @@
     "Sujatha",
     "Shalini Singh"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -1517,7 +1517,7 @@
     "Srinivas",
     "S. Janaki"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Vairamuthu",
@@ -2303,7 +2303,7 @@
     "Sujatha",
     "P. Jayachandran"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -3349,7 +3349,7 @@
     "Udit Narayan",
     "Sadhana Sargam"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Karthik",
@@ -3418,7 +3418,7 @@
     "Clinton",
     "Shankar Mahadevan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Adnan Sami",
@@ -4559,7 +4559,7 @@
     "Raquib",
     "Himesh Reshammiya"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Kamaal Khan",
@@ -5141,7 +5141,7 @@
     "Unni Menon",
     "Gopika Poornima"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -7382,7 +7382,7 @@
     "Clinton",
     "Mano"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -8253,7 +8253,7 @@
     "Harini",
     "Mukesh"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -8318,7 +8318,7 @@
     "Febi",
     "Manicka Vinayagam"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -9007,7 +9007,7 @@
     "Lata Mangeshkar",
     "Anuradha Sriram"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -9088,7 +9088,7 @@
     "Asha Bhosle",
     "Viva"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Daler Mehndi",
@@ -10206,7 +10206,7 @@
     "Murtuza Khan",
     "Qadir Khan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -11634,7 +11634,7 @@
     "Sreya",
     "Unni Menon"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Anupama",
@@ -11734,7 +11734,7 @@
     "Hariharan",
     "Harini"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Aparna",
@@ -12620,7 +12620,7 @@
     "Nithyasree Mahadevan",
     "Mathangi Jagdish"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -12680,7 +12680,7 @@
     "Shankar Mahadevan",
     "Nityasree"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Rehana",
@@ -16875,7 +16875,7 @@
     "Unni Menon",
     "Shankar Mahadevan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Karthik",
@@ -17038,7 +17038,7 @@
     "Vijay Prakash",
     "Ashutosh Gowariker"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Udit Narayan",
@@ -17384,7 +17384,7 @@
     "Mathangi",
     "Vijaya"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Shaan"
@@ -18195,7 +18195,7 @@
     "Karthik",
     "Raquib"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -18823,7 +18823,7 @@
     "S.P. Balasubrahmanyam",
     "S. Janaki"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Hariharan"
@@ -19923,7 +19923,7 @@
     "Sunitha",
     "Tanvi"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -20061,7 +20061,7 @@
     "Udit Narayan",
     "Richa Sharma"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -21535,7 +21535,7 @@
     "Shankar Mahadevan",
     "Lucky Ali"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Blazee",
@@ -24425,6 +24425,54 @@
     "Laali Laali",
     "Earuvaka",
     "Laali Laali"
+   ]
+  },
+  "https://open.spotify.com/album/14S7MgoOoVwnb9JVH24OkF": {
+   "artists": [
+    "Jithin Raj",
+    "Vijay Yesudas",
+    "Chinmayi",
+    "Rakshita Suresh",
+    "Navin Chander",
+    "Sanaa Moussa",
+    "Raja Hasan",
+    "Faiz Mustafa"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "Jithin Raj"
+    ],
+    [
+     "Vijay Yesudas",
+     "Chinmayi",
+     "Rakshita Suresh"
+    ],
+    [
+     "A. R. Rahman",
+     "Navin Chander"
+    ],
+    [
+     "Sanaa Moussa"
+    ],
+    [
+     "Raja Hasan",
+     "Faiz Mustafa"
+    ]
+   ],
+   "trackIds": [
+    "7DGm63OI5tWdHp1GXtj9e2",
+    "1th3PfaVxvE0IP4q2aAoyW",
+    "6fY4T7M5m3wKjF1Hpm5zoo",
+    "0QKIHbPmOcnh9TZ073kAIE",
+    "1ALsijzGHFaIEsW8PGs6Ef"
+   ],
+   "tracks": [
+    "PERIYONEY EN RAHMAANEY",
+    "PATHIKATHA THEE",
+    "Benevolent Breeze",
+    "Badaweih - Palestinian Folk Song",
+    "Istigfar"
    ]
   },
   "https://open.spotify.com/album/14ssSeZ0JOsaBITu0pGX3y": {
