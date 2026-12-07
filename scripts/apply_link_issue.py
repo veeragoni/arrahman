@@ -122,6 +122,13 @@ def clean_url(text):
     return urllib.parse.urlunsplit(("https", host, parts.path, urllib.parse.urlencode(query), ""))
 
 
+def same_link(existing, url):
+    """Whether two links are the same address once tracking parameters are
+    dropped. Parameters that pick the page are compared: every YouTube
+    video is "watch?v=...", so cutting at "?" made them all look alike."""
+    return bool(existing) and clean_url(existing) == clean_url(url)
+
+
 def fetch_json(url, timeout=15):
     request = urllib.request.Request(url, headers={"User-Agent": "arrahman-discography-suggestions/1.0"})
     with urllib.request.urlopen(request, timeout=timeout) as response:
@@ -308,7 +315,7 @@ def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None, trus
             not build.provider_url_allowed(provider, url, subject)
             and trusted
             and build.provider_url_allowed(provider, url, subject, override=True)
-            and existing.split("?")[0] != url.split("?")[0]
+            and not same_link(existing, url)
         ):
             if dry_run or write_field(source_dir, subject, provider, url, link=True, override=True):
                 applied.append((provider, url, False))
@@ -324,7 +331,7 @@ def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None, trus
             if subject.get("categoryId") == "films" and provider in build.FILM_SOUNDTRACK_URL_PATTERNS:
                 rule = " Films need an album link, not a song or playlist. A maintainer can override this by opening or editing the suggestion themselves."
             notes.append(f"- {name}: `{url}` is not a direct {name} link this entry accepts.{rule}")
-        elif existing.split("?")[0] == url.split("?")[0]:
+        elif same_link(existing, url):
             notes.append(f"- {name}: already linked to this address.")
         elif dry_run or write_field(source_dir, subject, provider, url, link=True):
             title = title_of(provider, url) if title_of else ""

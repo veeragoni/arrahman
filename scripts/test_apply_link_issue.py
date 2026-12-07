@@ -265,6 +265,14 @@ class ApplyTests(unittest.TestCase):
         applied, notes = apply_link_issue.apply_suggestion({"entry": "Roja"}, source_dir=self.source_dir)
         self.assertEqual((applied, notes), ([], ["No links, release date or source were given."]))
 
+    def test_different_youtube_videos_are_different_links(self) -> None:
+        same = apply_link_issue.same_link
+        self.assertFalse(same("https://www.youtube.com/watch?v=euXeFo687sg", "https://www.youtube.com/watch?v=lprQ2BHUy4I"))
+        self.assertTrue(same("https://www.youtube.com/watch?v=euXeFo687sg&si=abc", "https://www.youtube.com/watch?v=euXeFo687sg"))
+        self.assertFalse(same("https://www.youtube.com/playlist?list=PLa", "https://www.youtube.com/playlist?list=PLb"))
+        self.assertTrue(same("https://open.spotify.com/album/x?si=1", "https://open.spotify.com/album/x"))
+        self.assertFalse(same("", "https://www.youtube.com/watch?v=lprQ2BHUy4I"))
+
     def test_a_suggestion_the_site_already_has_counts_as_done(self) -> None:
         done = apply_link_issue.already_in_place
         self.assertTrue(done([], ["Entry: **Roja**", "- YouTube: already linked to this address."]))
