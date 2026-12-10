@@ -345,25 +345,27 @@ def validate_source_category(category: dict, source_name: str) -> None:
                         require((version_providers or effective_item_providers) == ["youtube"], "Advertisements & Ringtones versions must use the YouTube provider")
                     validate_links(version.get("links", {}), version_path, category["id"], version.get("linkOverrides"))
                     require(isinstance(version.get("sources", []), list), f"{version_path}.sources must be a list")
-                singles = item.get("singles", [])
-                require(isinstance(singles, list), f"{item_path}.singles must be a list")
-                seen_singles = set()
-                for single_idx, single in enumerate(singles, start=1):
-                    single_path = f"{item_path}.singles[{single_idx}]"
-                    require(isinstance(single, dict), f"{single_path} must be an object")
-                    require(single.get("title"), f"{single_path} must have title")
-                    require(single.get("links"), f"{single_path} must have at least one link")
-                    validate_providers(single.get("providers"), f"{single_path}.providers")
-                    validate_links(single.get("links", {}), single_path, category["id"], single.get("linkOverrides"))
-                    require(isinstance(single.get("sources", []), list), f"{single_path}.sources must be a list")
-                    key = ((single.get("links") or {}).get("spotify") or (single.get("links") or {}).get("appleMusic") or "").split("?")[0]
-                    require(key not in seen_singles, f"{single_path} repeats another single's link")
-                    seen_singles.add(key)
             else:
-                require("singles" not in item, f"{item_path} only films carry singles")
+                require("singles" not in item or category["id"] == "films", f"{item_path} only films carry singles")
                 require(item.get("title"), f"{item_path} work must have title")
                 validate_links(item.get("links", {}), item_path, category["id"], item.get("linkOverrides"))
                 require(isinstance(item.get("sources", []), list), f"{item_path}.sources must be a list")
+            singles = item.get("singles", [])
+            require(isinstance(singles, list), f"{item_path}.singles must be a list")
+            seen_singles = set()
+            for single_idx, single in enumerate(singles, start=1):
+                single_path = f"{item_path}.singles[{single_idx}]"
+                require(isinstance(single, dict), f"{single_path} must be an object")
+                require(single.get("title"), f"{single_path} must have title")
+                require(single.get("links"), f"{single_path} must have at least one link")
+                validate_providers(single.get("providers"), f"{single_path}.providers")
+                validate_links(single.get("links", {}), single_path, category["id"], single.get("linkOverrides"))
+                require(isinstance(single.get("sources", []), list), f"{single_path}.sources must be a list")
+                key = ((single.get("links") or {}).get("spotify") or (single.get("links") or {}).get("appleMusic") or "").split("?")[0]
+                require(key not in seen_singles, f"{single_path} repeats another single's link")
+                seen_singles.add(key)
+            aliases = item.get("aliases", [])
+            require(isinstance(aliases, list) and all(isinstance(name, str) and name for name in aliases), f"{item_path}.aliases must be a list of names")
 
 
 def main() -> None:
@@ -420,10 +422,10 @@ def main() -> None:
                 if item.get("type") == "film":
                     for version_idx, version in enumerate(item.get("versions", []), start=1):
                         validate_links(version.get("links", {}), f"{item_path}.versions[{version_idx}]", category["id"], version.get("linkOverrides"))
-                    for single_idx, single in enumerate(item.get("singles", []), start=1):
-                        validate_links(single.get("links", {}), f"{item_path}.singles[{single_idx}]", category["id"], single.get("linkOverrides"))
                 else:
                     validate_links(item.get("links", {}), item_path, category["id"], item.get("linkOverrides"))
+                for single_idx, single in enumerate(item.get("singles", []), start=1):
+                    validate_links(single.get("links", {}), f"{item_path}.singles[{single_idx}]", category["id"], single.get("linkOverrides"))
 
     legacy_data_files = sorted(path.name for path in (ROOT / "data").glob("*.js"))
     require(not legacy_data_files, f"legacy data JS files remain: {', '.join(legacy_data_files)}")

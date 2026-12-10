@@ -836,6 +836,7 @@ def graduated_film_item(entry, pending_item, sections=()):
     for source in pending_item.get("sources", []):
         if source not in first["sources"]:
             first["sources"].append(source)
+    item.update({key: pending_item[key] for key in ("aliases", "singles") if pending_item.get(key)})
     return item
 
 

@@ -602,6 +602,7 @@ class GraduateForthcomingTests(unittest.TestCase):
                 {"id": "forthcoming", "num": "8", "title": "Forthcoming", "type": "list", "items": [
                     {"type": "work", "title": "Inji Vellam", "note": "Dir. Mani Ratnam",
                      "links": {"spotify": "https://open.spotify.com/album/full1"},
+                     "aliases": ["Adugu Adugulo"], "singles": [{"title": "Aachi Aachi"}],
                      "sources": ["https://en.wikipedia.org/wiki/Inji_Vellam"]},
                     {"type": "work", "title": "Inji Vellam 2",
                      "links": {"spotify": "https://open.spotify.com/album/single1"}},
@@ -621,6 +622,8 @@ class GraduateForthcomingTests(unittest.TestCase):
         self.assertEqual(main[0]["year"], 2026)
         self.assertEqual(main[0]["note"], "Dir. Mani Ratnam · Soundtrack released")
         self.assertEqual(main[0]["versions"][0]["title"], "Inji Vellam")
+        self.assertEqual(main[0]["singles"], [{"title": "Aachi Aachi"}])
+        self.assertEqual(main[0]["aliases"], ["Adugu Adugulo"])
         self.assertEqual(main[0]["versions"][0]["date"], "20-11-2026")
         self.assertEqual(main[0]["versions"][0]["links"], {"spotify": "https://open.spotify.com/album/full1"})
 
@@ -915,6 +918,128 @@ class FilmSinglesTests(unittest.TestCase):
             [item["title"] for item in left["subsections"][0]["items"]],
             ["Kuchi Kuchi Rakkamma", 'Album (From "Moonwalk")'],
         )
+
+    def test_hints_see_past_brackets_and_spacing_inside_the_from_tag(self) -> None:
+        hints = discover_albums.single_film_hints
+        self.assertIn("moonwalk", hints('Yethu (From "Moonwalk (Original Motion Picture Soundtrack)")'))
+        self.assertIn("injivellam", hints('Achchi Achchi [From "Inji Vellam (Hindi)"]'))
+        self.assertIn("padayappa", hints('Minsara Kanna (From" Padayappa")'))
+        self.assertEqual(hints("Song (Fromage)"), set())
+        self.assertEqual(discover_albums.single_language('Achchi Achchi [From "Inji Vellam (Hindi)"]'), "Hindi")
+        self.assertEqual(discover_albums.single_language('Padhe Padhe (From "Gandhi Talks") (Telugu)'), "Telugu")
+
+    def test_forthcoming_films_are_found_by_title_and_alias(self) -> None:
+        pending = {"type": "work", "title": "Inji Vellam", "year": 2027, "aliases": ["Adugu Adugulo"],
+                   "links": {"spotify": "https://open.spotify.com/album/s9"}}
+        films = {"id": "films", "subsections": [
+            {"id": "forthcoming", "items": [pending, {"type": "work", "title": "Muthu"}]},
+            {"id": "foreign-ost", "items": [{"type": "work", "title": "Pele", "year": 2016}]},
+            *self.FILMS["subsections"],
+        ]}
+        find = discover_albums.find_film_for_hints
+        self.assertIs(find([films], {"injivellam"}, 2026), pending)
+        self.assertIs(find([films], {"aduguadugulo"}, 2026), pending)
+        self.assertIsNone(find([films], {"pele"}, 2026))
+        # A dated film of that name wins over an undated forthcoming one.
+        self.assertEqual(find([films], {"muthu"}, 2026)["year"], 1995)
+        # Its own link is a stand-in, so that single still joins the list.
+        single = self.entry('Aachi Aachi (From "Inji Vellam")', spotify="s9")
+        self.assertTrue(discover_albums.add_single_to_film(pending, single, "Tamil"))
+        self.assertFalse(discover_albums.add_single_to_film(pending, single, "Tamil"))
+
+
+class CatalogListingTests(unittest.TestCase):
+    """The API lists albums, then singles, and the page the two share comes
+    back without its singles, so each group must be listed on its own."""
+
+    def test_groups_are_listed_separately_and_every_page_is_read(self) -> None:
+        import urllib.parse
+
+        groups = {"album": [f"a{i}" for i in range(72)], "single": [f"s{i}" for i in range(120)]}
+
+        class FakeCatalog(discover_albums.SpotifyCatalogClient):
+            def _get(self, url):
+                query = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query))
+                offset, limit = int(query.get("offset", 0)), int(query["limit"])
+                wanted = query["include_groups"].split(",")
+                listing = [(group, album_id) for group in wanted for album_id in groups[group]]
+                page = listing[offset:offset + limit]
+                items = [{"id": album_id} for group, album_id in page if group == page[0][0]]
+                query["offset"] = offset + limit
+                more = offset + limit < len(listing)
+                return {"items": items, "total": len(listing),
+                        "next": f"https://api.example/albums?{urllib.parse.urlencode(query)}" if more else None}
+
+        albums = FakeCatalog(client_id="x", client_secret="y").artist_albums("artist")
+        self.assertEqual([album["id"] for album in albums], groups["album"] + groups["single"])
+
+
+class DiscoverFilmSinglesTests(unittest.TestCase):
+    """A single that names its film reaches the film, even when a single in
+    another language has the same title or the song is on the film's album."""
+
+    def test_each_language_of_a_song_reaches_its_film(self) -> None:
+        import json
+        import tempfile
+        from datetime import date
+        from pathlib import Path
+        from unittest import mock
+
+        today = date.today()
+
+        def release(album_id, name, album_type="single", tracks=None):
+            return spotify_album(
+                id=album_id, name=name, album_type=album_type, release_date=today.isoformat(),
+                external_urls={"spotify": f"https://open.spotify.com/album/{album_id}"},
+                tracks={"items": [{"name": track, "artists": [{"name": "A.R. Rahman"}]} for track in tracks or [name]]},
+            )
+
+        catalog = [
+            release("film", "MoonWalk (Original Motion Picture Soundtrack)", "album", ["Tinga", "Yethu"]),
+            release("have", 'Tinga (From "Moonwalk") [HINDI]'),
+            release("tinga", 'Tinga (From "Moonwalk") [TELUGU]'),
+            release("yethu-hi", 'Yethu (From "Moonwalk")'),
+            release("yethu-te", 'Yethu (From "Moonwalk")'),
+            release("loose", "Asha Forever"),
+        ]
+
+        class FakeSpotify:
+            def artist_albums(self, artist_id):
+                return catalog
+
+            def full_albums(self, ids):
+                return [album for album in catalog if album["id"] in ids]
+
+        link = "https://open.spotify.com/album/{}".format
+        films = {"id": "films", "num": "01", "title": "Films", "subsections": [
+            {"id": "films-main", "num": "1", "title": "Films", "type": "films", "items": [
+                {"type": "film", "year": today.year,
+                 "versions": [{"language": "Tamil", "title": "MoonWalk", "links": {"spotify": link("film")}}],
+                 "singles": [{"title": 'Tinga (From "Moonwalk") [HINDI]', "language": "Hindi", "links": {"spotify": link("have")}}]},
+            ]},
+        ]}
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp)
+            (source / "01-films.json").write_text(json.dumps(films), encoding="utf-8")
+            new_releases = source / "06-new-releases.json"
+            with mock.patch.object(discover_albums, "SOURCE_DIR", source), \
+                    mock.patch.object(discover_albums.build, "SOURCE_DIR", source), \
+                    mock.patch.object(discover_albums, "NEW_RELEASES_PATH", new_releases), \
+                    mock.patch.object(discover_albums, "save_state"), \
+                    mock.patch.object(discover_albums, "load_new_releases_category",
+                                      lambda path=new_releases, load=discover_albums.load_new_releases_category: load(path)), \
+                    mock.patch.object(discover_albums, "save_new_releases_category",
+                                      lambda category, path=new_releases, save=discover_albums.save_new_releases_category: save(category, path)), \
+                    mock.patch.object(discover_albums, "resolve_apple_link", return_value=("", "")):
+                added = discover_albums.discover_new_releases(FakeSpotify(), None, {"artistId": "x"}, 90)
+                discover_albums.link_film_singles(source_dir=source)
+            film = json.loads((source / "01-films.json").read_text(encoding="utf-8"))["subsections"][0]["items"][0]
+            left = json.loads(new_releases.read_text(encoding="utf-8"))["subsections"][0]["items"]
+        self.assertEqual(added, 4)
+        self.assertEqual({single["links"]["spotify"] for single in film["singles"]},
+                         {link("have"), link("tinga"), link("yethu-hi"), link("yethu-te")})
+        self.assertEqual([item["title"] for item in left], ["Asha Forever"])
+
 
 
 if __name__ == "__main__":

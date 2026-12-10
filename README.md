@@ -87,6 +87,7 @@ Rules worth knowing:
 - Dates are `DD-MM-YYYY`. Language is `Tamil`, `Telugu`, `Hindi`, `Malayalam`, `Kannada` or `Other`.
 - Link keys are `spotify`, `appleMusic`, `youtubeMusic`, `youtube` and `web`. Leave out any you don't have; the site shows a search link instead.
 - **Film links must point at the album**, not a song (`open.spotify.com/album/...`, not `/track/...`). The one exception is YouTube Music, where a video link (`music.youtube.com/watch?v=...`) is also accepted, since many soundtracks are only there as a jukebox.
+- Optional: `aliases`, a list of other names a film's singles may use (`["Adugu Adugulo"]` on *Inji Vellam*), so those singles find it.
 - Optional: `note` for a short remark, `sources` for a list of URLs that back the entry up.
 - Don't add covers, singers or song lists. Scripts fetch those from the link.
 
@@ -136,7 +137,7 @@ The site never reads `data/source/` directly. `build.py` joins the source entrie
 Every Monday, [`weekly-update.yml`](.github/workflows/weekly-update.yml) runs these steps and commits whatever changed, so most upkeep needs no hand editing:
 
 1. **Syncs the film list from Wikipedia.** New films are added; a film that Wikipedia now lists as released moves from Forthcoming into Films; missing release dates are filled in.
-2. **Finds new releases on Spotify** and files them under Latest Releases. Compilations are skipped, remixes go to their own list, and a full album replaces its pre-release singles.
+2. **Finds new releases on Spotify.** A single that names its film (`Yethu (From "Moonwalk")`) goes onto that film's Singles list, once per language, whether the film is out or still forthcoming. Everything else is filed under Latest Releases. Compilations are skipped, remixes go to their own list, and a full album replaces its pre-release singles.
 3. **Moves a Forthcoming film into Films** once its full soundtrack album is on Spotify.
 4. **Fills in missing links** for Spotify, Apple Music and YouTube Music, newest entries first.
 5. **Fetches covers, singers and song titles** for linked albums.

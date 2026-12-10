@@ -234,13 +234,14 @@
     sections.forEach(section => {
       (section.subsections || []).forEach(subsection => {
         (subsection.items || []).forEach(item => {
-          if (item.type !== 'film' && subsection.type !== 'films') return;
-          const versions = Array.isArray(item.versions) ? item.versions : legacyVersions(item);
-          versions.forEach(version => {
-            if (!version.language && isLanguageless(version.title)) return;
-            const key = languageKey(version.language || 'Version');
-            if (!labels.has(key)) labels.set(key, languageLabel(key));
-          });
+          if (item.type === 'film' || subsection.type === 'films') {
+            const versions = Array.isArray(item.versions) ? item.versions : legacyVersions(item);
+            versions.forEach(version => {
+              if (!version.language && isLanguageless(version.title)) return;
+              const key = languageKey(version.language || 'Version');
+              if (!labels.has(key)) labels.set(key, languageLabel(key));
+            });
+          }
           (item.singles || []).forEach(single => {
             if (!single.language) return;
             const key = languageKey(single.language);
@@ -291,7 +292,7 @@
         (subsection.items || []).forEach(item => {
           if (item.type === 'film' || subsection.type === 'films') {
             const versions = Array.isArray(item.versions) ? item.versions : legacyVersions(item);
-            versions.concat(item.singles || []).forEach(version => {
+            versions.forEach(version => {
               const year = releaseYear(version.date, item.year || item.y);
               if (year) years.add(year);
             });
@@ -299,6 +300,10 @@
             const year = releaseYear(item.date, item.year || item.y);
             if (year) years.add(year);
           }
+          (item.singles || []).forEach(single => {
+            const year = releaseYear(single.date, item.year || item.y);
+            if (year) years.add(year);
+          });
         });
       });
     });
@@ -456,6 +461,9 @@
 
   function singleTitle(title) {
     return (title || '')
+      // The quoted film name may hold brackets of its own:
+      // [From "Inji Vellam (Hindi)"].
+      .replace(/\s*[(\[]\s*from\s*["“][^"”]*["”]\s*[)\]]/ig, '')
       .replace(/\s*[(\[]\s*from\s+[^)\]]*[)\]]/ig, '')
       .replace(/\s*\[[^\]]*\]/g, '')
       .trim() || title || '';
@@ -564,7 +572,9 @@
     const meta = year || releaseYear(date, '') || '—';
     const director = item.director || '';
     const credits = mergeCredits([item]);
-    const searchText = [title, date, formatDisplayDate(date), year, note, director, creditText(item)].join(' ').toLowerCase();
+    const singlesText = (item.singles || []).map(single => [single.language, single.title, creditText(single)].join(' ')).join(' ');
+    const searchText = [title, date, formatDisplayDate(date), year, note, director, creditText(item), singlesText].join(' ').toLowerCase();
+    const singlesRow = renderSinglesRow(title, item.singles, item.providers || subsectionProviders);
     const noteHtml = note ? ` <em style="color:var(--ink-faint);font-style:italic;">· ${highlight(note)}</em>` : '';
     const q = title;
     const entryYear = releaseYear(date, year);
@@ -577,6 +587,7 @@
           <div class="entry-year">${meta}</div>
           ${suggestable(item.providers || subsectionProviders) ? renderSuggestEdit(title, '', item) : ''}
         </div>
+        ${singlesRow ? `<div class="entry-versions">${singlesRow}</div>` : ''}
         ${renderCredits(director, credits)}
         <div class="entry-actions">
           ${renderPlayButtons(item, title, entryYear)}
@@ -1157,6 +1168,8 @@
       singlesRow.classList.toggle('hidden', !singlesVisible);
     }
     if (!versionRows.length) {
+      // A forthcoming film has no album rows, but its singles have languages.
+      if (singlesVisible && (activeLang !== 'all' || activeYear !== 'all')) return true;
       if (activeLang !== 'all') return false;
       return activeYear === 'all' || (el.getAttribute('data-year') || '') === activeYear;
     }

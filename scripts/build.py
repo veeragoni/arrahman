@@ -632,20 +632,6 @@ def iter_link_targets(categories):
                             "providers": version.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
                             "languageEvidenceRequired": slugify(version.get("title", "")) in language_evidence_titles,
                         }, version
-                    # Songs released on their own, linked to the film.
-                    for single_index, single in enumerate(item.get("singles", []), start=1):
-                        yield {
-                            **base,
-                            "type": "filmSingle",
-                            "singleIndex": single_index,
-                            "label": single.get("title", ""),
-                            "language": single.get("language", ""),
-                            "year": extract_year(single.get("date", "")) or item.get("year"),
-                            "date": single.get("date", ""),
-                            "versionYear": extract_year(single.get("date", "")) or item.get("year"),
-                            "providers": single.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
-                            "languageEvidenceRequired": False,
-                        }, single
                 else:
                     yield {
                         **base,
@@ -658,6 +644,21 @@ def iter_link_targets(categories):
                         "providers": item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
                         "languageEvidenceRequired": False,
                     }, item
+                # Songs released on their own, linked to the film (a
+                # forthcoming film is still a plain work entry).
+                for single_index, single in enumerate(item.get("singles", []), start=1):
+                    yield {
+                        **base,
+                        "type": "filmSingle",
+                        "singleIndex": single_index,
+                        "label": single.get("title", ""),
+                        "language": single.get("language", ""),
+                        "year": extract_year(single.get("date", "")) or item.get("year"),
+                        "date": single.get("date", ""),
+                        "versionYear": extract_year(single.get("date", "")) or item.get("year"),
+                        "providers": single.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
+                        "languageEvidenceRequired": False,
+                    }, single
 
 
 def apply_cached_links(categories, cache):
@@ -1361,6 +1362,21 @@ def resolve_missing_spotify_album_links(categories, cache, limit=0, resolver=Non
     return resolved
 
 
+def normalize_singles(item, item_providers):
+    return [
+        compact_empty({
+            "title": single.get("title", ""),
+            "language": single.get("language", ""),
+            "date": single.get("date", ""),
+            "links": normalize_links(single.get("links")),
+            "linkOverrides": normalize_link_overrides(single.get("linkOverrides"), normalize_links(single.get("links"))),
+            "sources": normalize_sources(single.get("sources")),
+            "providers": normalize_providers(single.get("providers") or item_providers),
+        })
+        for single in item.get("singles", [])
+    ]
+
+
 def normalize_item(item, subsection_type, providers=None):
     if item.get("type") == "film" or subsection_type == "films":
         item_providers = normalize_providers(item.get("providers") or providers)
@@ -1377,18 +1393,7 @@ def normalize_item(item, subsection_type, providers=None):
                 "providers": normalize_providers(version.get("providers") or item_providers),
             }))
 
-        singles = [
-            compact_empty({
-                "title": single.get("title", ""),
-                "language": single.get("language", ""),
-                "date": single.get("date", ""),
-                "links": normalize_links(single.get("links")),
-                "linkOverrides": normalize_link_overrides(single.get("linkOverrides"), normalize_links(single.get("links"))),
-                "sources": normalize_sources(single.get("sources")),
-                "providers": normalize_providers(single.get("providers") or item_providers),
-            })
-            for single in item.get("singles", [])
-        ]
+        singles = normalize_singles(item, item_providers)
 
         return compact_empty({
             "type": "film",
@@ -1408,6 +1413,7 @@ def normalize_item(item, subsection_type, providers=None):
         "linkOverrides": normalize_link_overrides(item.get("linkOverrides"), normalize_links(item.get("links"))),
         "sources": normalize_sources(item.get("sources")),
         "providers": normalize_providers(item.get("providers") or providers),
+        "singles": normalize_singles(item, item.get("providers") or providers),
     })
 
 
@@ -1474,18 +1480,6 @@ def quality_subjects(categories):
                             "sources": version.get("sources", []),
                             "providers": version.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
                         }
-                    for single_index, single in enumerate(item.get("singles", []), start=1):
-                        yield {
-                            **base,
-                            "type": "filmSingle",
-                            "singleIndex": single_index,
-                            "label": single.get("title", ""),
-                            "language": single.get("language", ""),
-                            "year": extract_year(single.get("date", "")) or item.get("year"),
-                            "links": single.get("links", {}),
-                            "sources": single.get("sources", []),
-                            "providers": single.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
-                        }
                 else:
                     yield {
                         **base,
@@ -1495,6 +1489,18 @@ def quality_subjects(categories):
                         "links": item.get("links", {}),
                         "sources": item.get("sources", []),
                         "providers": item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
+                    }
+                for single_index, single in enumerate(item.get("singles", []), start=1):
+                    yield {
+                        **base,
+                        "type": "filmSingle",
+                        "singleIndex": single_index,
+                        "label": single.get("title", ""),
+                        "language": single.get("language", ""),
+                        "year": extract_year(single.get("date", "")) or item.get("year"),
+                        "links": single.get("links", {}),
+                        "sources": single.get("sources", []),
+                        "providers": single.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
                     }
 
 

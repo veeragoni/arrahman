@@ -417,7 +417,7 @@ def classify_album(album, min_track_share=RAHMAN_TRACK_SHARE_MINIMUM):
     return True, ""
 
 
-FROM_HINT_PATTERN = re.compile(r'[(\[]\s*from\s+["“]?([^"”)\]]+)', re.IGNORECASE)
+FROM_HINT_PATTERN = re.compile(r'[(\[]\s*from(?=[\s"“])[\s"“]*([^"”)\]]+)', re.IGNORECASE)
 
 
 def normalized_track_keys(album):
@@ -873,19 +873,33 @@ class SpotifyCatalogClient(SpotifyAlbumResolver):
         best = max(candidates, key=lambda artist: artist.get("followers", {}).get("total", 0))
         return best["id"]
 
-    def artist_albums(self, artist_id, include_groups="album,single"):
-        params = urllib.parse.urlencode({
-            "include_groups": include_groups,
-            "market": self.market,
-            "limit": 50,
-        })
-        url = f"{SPOTIFY_API}/artists/{artist_id}/albums?{params}"
-        albums = []
-        while url:
-            payload = self._get(url)
-            albums.extend(item for item in payload.get("items", []) if isinstance(item, dict))
-            url = payload.get("next")
-        return albums
+    def artist_albums(self, artist_id, include_groups=("album", "single")):
+        """Every release of the artist. Each group is listed on its own:
+        asked for together, Spotify lists the albums and then the singles,
+        and the page where one ends and the other begins comes back without
+        its singles, which are the newest ones."""
+        albums = {}
+        for group in include_groups:
+            params = urllib.parse.urlencode({
+                "include_groups": group,
+                "market": self.market,
+                "limit": 50,
+            })
+            url = f"{SPOTIFY_API}/artists/{artist_id}/albums?{params}"
+            listed = total = 0
+            while url:
+                payload = self._get(url)
+                items = payload.get("items", [])
+                listed += len(items)
+                total = payload.get("total") or total
+                for item in items:
+                    if isinstance(item, dict) and item.get("id"):
+                        albums.setdefault(item["id"], item)
+                url = payload.get("next")
+            print(f"Spotify catalog: {listed} of {total} {group} releases listed.", file=sys.stderr)
+            if listed < total:
+                print(f"::warning::Spotify listed only {listed} of {total} {group} releases; some may be missed.", file=sys.stderr)
+        return list(albums.values())
 
     def full_albums(self, album_ids):
         albums = []
@@ -1538,11 +1552,21 @@ def discover_new_releases(spotify, itunes, state, max_age_days,
     if not recent:
         return 0
 
+    _, films_category = build.find_source_category(SOURCE_DIR, "films")
+    film_single_ids = set()
     accepted = []
     for album in spotify.full_albums([album.get("id") for album in recent]):
         album_id = album.get("id", "")
         name = album.get("name", "")
-        if is_existing_release(album, spotify_urls, labels):
+        # A single that names its film goes onto that film whatever else
+        # shares its title: the same song comes out once per language.
+        film = film_of_single(name, extract_year(album.get("release_date", "")), films_category) if is_single(album) else None
+        if film:
+            film_single_ids.add(album_id)
+            known = film_has_release(film, build_release_entry(album))
+        else:
+            known = is_existing_release(album, spotify_urls, labels)
+        if known:
             print(f"  skip (already curated): {name}", file=sys.stderr)
             seen_ids.add(album_id)
             continue
@@ -1566,7 +1590,7 @@ def discover_new_releases(spotify, itunes, state, max_age_days,
     for album in accepted:
         album_id = album.get("id", "")
         name = album.get("name", "")
-        container = checker.container_for(album, batch_albums)
+        container = None if album_id in film_single_ids else checker.container_for(album, batch_albums)
         if container:
             print(f"  skip (single contained in album {container.get('name', '')!r}): {name}", file=sys.stderr)
             seen_ids.add(album_id)
@@ -1739,7 +1763,9 @@ def released_film_item(item, album, language):
     if item.get("sources"):
         version["sources"] = list(item["sources"])
     note = " · ".join(part for part in (item.get("note", ""), RELEASED_NOTE) if part)
-    return {"type": "film", "year": int(year or item.get("year") or date.today().year), "note": note, "versions": [version]}
+    film = {"type": "film", "year": int(year or item.get("year") or date.today().year), "note": note, "versions": [version]}
+    film.update({key: item[key] for key in ("aliases", "singles") if item.get(key)})
+    return film
 
 
 def graduate_forthcoming_albums(spotify, dry_run=False, today=None,
@@ -1949,7 +1975,7 @@ APPLE_GENRE_LANGUAGES = {
     "bengali": "Bengali", "punjabi": "Punjabi", "gujarati": "Gujarati",
 }
 
-LANGUAGE_TAG_PATTERN = re.compile(r"\[\s*([A-Za-z]+)\s*\]")
+LANGUAGE_TAG_PATTERN = re.compile(r"[\[(]\s*([A-Za-z]+)\s*[\])]")
 
 
 def compact_key(text):
@@ -1957,11 +1983,12 @@ def compact_key(text):
 
 
 def film_name_keys(item):
-    """Compact names a film is known by: each album row's title, and the
-    part before a colon ("Ramayana" for "Ramayana: Part 1")."""
+    """Compact names a film is known by: each album row's title (or a
+    forthcoming film's own), the part before a colon ("Ramayana" for
+    "Ramayana: Part 1"), and any other names listed under "aliases"."""
     keys = set()
-    for version in item.get("versions", []):
-        title = version.get("title", "")
+    titles = [version.get("title", "") for version in item.get("versions", [])] or [item.get("title", "")]
+    for title in titles + item.get("aliases", []):
         if build.version_kind(title):
             continue
         for name in (build.base_title(title), title.split(":")[0]):
@@ -1977,9 +2004,12 @@ def single_film_hints(name, extra_names=()):
     hints = set()
     for text in [name, *extra_names]:
         for match in FROM_HINT_PATTERN.finditer(text or ""):
-            key = compact_key(match.group(1))
-            if key:
-                hints.add(key)
+            # 'From "Moonwalk (Original Motion Picture Soundtrack)"' and
+            # 'From "Inji Vellam (Hindi)"' name the film before the bracket.
+            for film_name in (match.group(1), re.split(r"[(\[]", match.group(1))[0]):
+                key = compact_key(film_name)
+                if key:
+                    hints.add(key)
     # The shortest film name followed only by promo words, at least one of
     # which says what it is ("Teaser Theme", not just "The").
     tokens = normalize_search_text(re.sub(r"[()\[\]]", " ", name or "")).split()
@@ -1992,7 +2022,7 @@ def single_film_hints(name, extra_names=()):
 
 
 def find_film_for_hints(categories, hints, year=None):
-    """(path, category, item) of the film a single belongs to, or Nones.
+    """The film a single belongs to, released or still forthcoming, or None.
     Several films sharing the name: the one released closest to it."""
     best = None
     for category in categories:
@@ -2000,9 +2030,11 @@ def find_film_for_hints(categories, hints, year=None):
             continue
         for subsection in category.get("subsections", []):
             for item in subsection.get("items", []):
-                if not isinstance(item.get("versions"), list) or not (film_name_keys(item) & hints):
+                pending = subsection.get("id") in build.FILM_LINK_AUDIT_EXCLUDED_SUBSECTIONS
+                if not (pending or isinstance(item.get("versions"), list)) or not (film_name_keys(item) & hints):
                     continue
-                distance = abs(int(year) - int(item.get("year") or year)) if year and item.get("year") else 0
+                # A forthcoming film without a year ranks behind any dated one.
+                distance = abs(int(year or item["year"]) - int(item["year"])) if item.get("year") else 1000
                 rank = (distance, -(int(item.get("year") or 0)))
                 if best is None or rank < best[0]:
                     best = (rank, item)
@@ -2010,11 +2042,11 @@ def find_film_for_hints(categories, hints, year=None):
 
 
 def single_language(name, note="", apple_genre=""):
-    """A single's language: a "[TELUGU]" tag, the language the discovery note
+    """A single's language: a "[TELUGU]" or "(Telugu)" tag, the language the discovery note
     detected, or Apple Music's genre. Empty when none says."""
-    match = LANGUAGE_TAG_PATTERN.search(name or "")
-    if match and wikipedia_discography.LANGUAGE_LABELS.get(match.group(1).lower()):
-        return wikipedia_discography.LANGUAGE_LABELS[match.group(1).lower()]
+    for tag in LANGUAGE_TAG_PATTERN.findall(name or ""):
+        if wikipedia_discography.LANGUAGE_LABELS.get(tag.lower()):
+            return wikipedia_discography.LANGUAGE_LABELS[tag.lower()]
     first = (note or "").split("·")[0].strip()
     if "/" not in first and wikipedia_discography.LANGUAGE_LABELS.get(first.lower()):
         return wikipedia_discography.LANGUAGE_LABELS[first.lower()]
@@ -2037,13 +2069,25 @@ def single_link_keys(row):
     return {url.split("?")[0] for url in (links.get("spotify"), links.get("appleMusic")) if url}
 
 
+def film_has_release(film, entry):
+    """Whether the film lists this release, as a single or as one of its
+    albums. A forthcoming film's own link does not count: until the album is
+    out it is often one of the singles."""
+    keys = single_link_keys(entry)
+    return any(keys & single_link_keys(row) for row in film.get("versions", []) + film.get("singles", []))
+
+
+def film_of_single(name, year, films_category):
+    """The catalogued film a single's title names, or None."""
+    hints = single_film_hints(name)
+    return find_film_for_hints([films_category], hints, year) if hints and films_category else None
+
+
 def add_single_to_film(film, entry, language):
     """Put a release on the film's singles list. False when the film already
-    has it, as a single or as one of its albums."""
-    keys = single_link_keys(entry)
-    for row in film.get("versions", []) + film.get("singles", []):
-        if keys & single_link_keys(row):
-            return False
+    has it."""
+    if film_has_release(film, entry):
+        return False
     single = {"title": entry.get("title", "")}
     if language:
         single["language"] = language
@@ -2073,15 +2117,14 @@ def link_film_singles(itunes=None, dry_run=False, source_dir=None):
         for entry in subsection.get("items", []):
             title = entry.get("title", "")
             note = entry.get("note", "")
-            hints = single_film_hints(title) if "Single" in note.split(" · ") else set()
-            film = find_film_for_hints([films_category], hints, entry.get("year")) if hints else None
+            film = film_of_single(title, entry.get("year"), films_category) if "Single" in note.split(" · ") else None
             if not film:
                 kept.append(entry)
                 continue
             language = single_language(title, note)
             if not language:
                 language = single_language(title, apple_genre=apple_genre(itunes, (entry.get("links") or {}).get("appleMusic", "")))
-            film_title = build.base_title(film["versions"][0].get("title", ""))
+            film_title = build.base_title((film.get("versions") or [film])[0].get("title", ""))
             if add_single_to_film(film, entry, language):
                 print(f"  single -> {film_title!r}: {title}" + (f" [{language}]" if language else ""), file=sys.stderr)
             else:
@@ -2155,10 +2198,11 @@ def main():
                               min_track_share=args.min_track_share, dry_run=args.dry_run)
     if args.relocate_forthcoming:
         relocate_released_forthcoming(dry_run=args.dry_run)
-    if args.reaudit:
-        reaudit_new_releases(spotify, min_track_share=args.min_track_share, dry_run=args.dry_run)
+    # Before the reaudit, which drops singles whose song is on an album.
     if args.link_film_singles:
         link_film_singles(itunes, dry_run=args.dry_run)
+    if args.reaudit:
+        reaudit_new_releases(spotify, min_track_share=args.min_track_share, dry_run=args.dry_run)
     # After discovery and reaudit (both can link an album to a forthcoming
     # film) and before the backfills, which only search entries under Films.
     if args.graduate_forthcoming:
