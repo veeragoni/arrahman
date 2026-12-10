@@ -371,7 +371,8 @@
   // "sources" remembers, per song, each album it is on (a film's language
   // version) and the song's own link there, so a search hit can say which
   // language a song belongs to and open it directly.
-  function mergeCredits(targets) {
+  // A film's singles join the songs of its albums, each once per language.
+  function mergeCredits(targets, singles) {
     const merged = { artists: [], tracks: [], lyricists: [], sources: {} };
     ['artists', 'tracks', 'lyricists'].forEach(key => {
       const seen = new Set();
@@ -388,6 +389,25 @@
           });
         }
       }));
+    });
+    const add = (list, value) => {
+      if (!list.some(each => each.toLowerCase() === value.toLowerCase())) list.push(value);
+    };
+    (singles || []).forEach(single => {
+      (single.artists || []).forEach(name => add(merged.artists, name));
+      (single.tracks || []).forEach((track, index) => {
+        const name = singleTitle(track);
+        const known = merged.tracks.find(each => singleTitle(each).toLowerCase() === name.toLowerCase());
+        if (!known) merged.tracks.push(name);
+        const id = (known || name).toLowerCase();
+        const sources = merged.sources[id] = merged.sources[id] || [];
+        const url = trackUrl(single, index);
+        const same = sources.find(source => url && source.url === url);
+        if (same) { same.label = same.label || single.language || ''; return; }
+        if (sources.some(source => (!single.language || source.label === single.language) && (source.url || source.play >= 0))) return;
+        const entry = playable(single)[index];
+        sources.push({ label: single.language || '', provider: single.trackSource || '', url, play: entry ? rememberPlay([entry]) : -1 });
+      });
     });
     return merged;
   }
@@ -465,6 +485,7 @@
       // [From "Inji Vellam (Hindi)"].
       .replace(/\s*[(\[]\s*from\s*["“][^"”]*["”]\s*[)\]]/ig, '')
       .replace(/\s*[(\[]\s*from\s+[^)\]]*[)\]]/ig, '')
+      .replace(/\s+-\s+from\s+["“].*$/i, '')
       .replace(/\s*\[[^\]]*\]/g, '')
       .trim() || title || '';
   }
@@ -485,6 +506,12 @@
     </button>`;
   }
 
+  // Saved songs are listed under their film, so the player is told its name
+  // before anything else asks for a single's songs.
+  function nameSingles(film, filmTitle) {
+    (film.singles || []).forEach(single => playable(single, filmTitle, releaseYear(single.date, film.year)));
+  }
+
   function renderSingleRow(single, providerIds) {
     const title = singleTitle(single.title);
     const language = single.language || '';
@@ -494,7 +521,7 @@
         <span class="single-title">${escapeHtml(title)}</span>
         <span class="single-meta">${language ? `<span class="lang ${escapeHtml(langClass(language))}">${escapeHtml(language)}</span>` : ''}${date ? `<span class="single-date">${escapeHtml(date)}</span>` : ''}</span>
       </div>
-      <div class="single-actions">${renderProviderLinks(filmProviderQuery(title, language), single.links, single.providers || providerIds)}${renderSuggestEdit(single.title || title, language, single)}</div>
+      <div class="single-actions">${renderPlayButtons(single, `${title}${language ? ' · ' + language : ''}`, '')}${renderProviderLinks(filmProviderQuery(title, language), single.links, single.providers || providerIds)}${renderSuggestEdit(single.title || title, language, single)}</div>
     </li>`;
   }
 
@@ -526,7 +553,8 @@
       + ' ' + (film.note || '') + ' ' + (film.year || film.y || '') + ' ' + director
     ).toLowerCase();
     const entryMeta = ((film.note || '') + ' ' + (film.year || film.y || '') + ' ' + director).toLowerCase();
-    const credits = mergeCredits(versions);
+    nameSingles(film, primaryTitle);
+    const credits = mergeCredits(versions, film.singles);
 
     const yearStr = film.year || film.y || '';
     const noteHtml = film.note ? `<div class="entry-note">${highlight(film.note)}</div>` : '';
@@ -571,7 +599,8 @@
     const note = item.note || '';
     const meta = year || releaseYear(date, '') || '—';
     const director = item.director || '';
-    const credits = mergeCredits([item]);
+    nameSingles(item, title);
+    const credits = mergeCredits([item], item.singles);
     const singlesText = (item.singles || []).map(single => [single.language, single.title, creditText(single)].join(' ')).join(' ');
     const searchText = [title, date, formatDisplayDate(date), year, note, director, creditText(item), singlesText].join(' ').toLowerCase();
     const singlesRow = renderSinglesRow(title, item.singles, item.providers || subsectionProviders);
@@ -1710,6 +1739,8 @@
   });
   singlesSheet.addEventListener('click', (e) => {
     if (e.target === singlesSheet) { singlesSheet.close(); return; }
+    // Playing one leaves the sheet, which would cover the player.
+    if (e.target.closest('.play-here')) { singlesSheet.close(); return; }
     // A suggestion for one single opens the suggest sheet in its place.
     const trigger = e.target.closest('[data-suggest]');
     if (!trigger || e.metaKey || e.ctrlKey || e.shiftKey) return;

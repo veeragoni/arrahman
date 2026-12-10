@@ -154,6 +154,21 @@ def itunes_collections(payload):
     ]
 
 
+def wrong_release_for_single(subject, name, expected_language, detected_languages):
+    """Whether a search result may not stand for a film's single. It must
+    name the song and not just the film, and when the film's songs come in
+    several languages it must name the single's language: another
+    language's release of the song often has the very same title."""
+    if subject.get("type") != "filmSingle":
+        return False
+    song = re.sub(r"\s*[(\[]\s*from(?=[\s\"“]).*$", "", subject.get("label", ""), flags=re.IGNORECASE)
+    if not set(normalize_search_text(song).split()) <= set(normalize_search_text(name).split()):
+        return True
+    return bool(subject.get("languageEvidenceRequired")) and (
+        not expected_language or expected_language not in detected_languages
+    )
+
+
 def apple_candidate_score(subject, result):
     """Score a fuzzy iTunes term-search result against a subject."""
     url = clean_apple_url(result.get("collectionViewUrl", ""))
@@ -174,6 +189,8 @@ def apple_candidate_score(subject, result):
         return -1
 
     if not build.kinds_agree(subject.get("label", ""), result.get("collectionName", "")):
+        return -1
+    if wrong_release_for_single(subject, result.get("collectionName", ""), expected_language, detected_languages):
         return -1
 
     score = title_token_match_score(subject.get("label", ""), haystack)
@@ -288,6 +305,8 @@ def ytmusic_candidate_score(subject, album):
         return -1
 
     if not build.kinds_agree(subject.get("label", ""), album.get("title", "")):
+        return -1
+    if wrong_release_for_single(subject, album.get("title", ""), expected_language, detected_languages):
         return -1
 
     score = title_token_match_score(subject.get("label", ""), haystack)
@@ -577,6 +596,16 @@ def write_release_date_to_source(source_dir, subject, release_date):
     if not path or not target or not release_date or target.get("date"):
         return False
     target["date"] = release_date
+    path.write_text(json.dumps(category, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return True
+
+
+def write_single_language_to_source(source_dir, subject, language):
+    """Fill in the language of a film's single that was added without one."""
+    path, category, target = locate_source_target(source_dir, subject)
+    if not path or not target or not language or target.get("language"):
+        return False
+    target["language"] = language
     path.write_text(json.dumps(category, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return True
 
@@ -1284,7 +1313,9 @@ def split_artist_names(text, keep_composer=False):
 
 def clean_track_name(name):
     """Track title without the '(From "Film")' decoration."""
-    cleaned = FROM_HINT_PATTERN.sub("", name or "")
+    # A quoted film name may hold brackets: [From "Inji Vellam (Hindi)"].
+    cleaned = re.sub(r'\s*[(\[]\s*from\s*["“][^"”]*["”]\s*[)\]]', "", name or "", flags=re.IGNORECASE)
+    cleaned = FROM_HINT_PATTERN.sub("", cleaned)
     cleaned = re.sub(r"[(\[]\s*[)\]]", "", cleaned)   # brackets the hint left empty
     cleaned = re.sub(r'["”]\s*[)\]]', "", cleaned)     # its trailing quote + bracket
     return " ".join(cleaned.split()).strip(" -–")
@@ -1508,12 +1539,13 @@ def resolve_apple_link(itunes, subject, upc=""):
 # Discovery + backfill
 # ---------------------------------------------------------------------------
 
-def album_subject(album):
+def album_subject(album, film_single=False):
     """Shape a Spotify album like an iter_link_targets subject for scoring."""
     year = extract_year(album.get("release_date", ""))
     return {
         "categoryId": "new-releases",
-        "type": "work",
+        "type": "filmSingle" if film_single else "work",
+        "languageEvidenceRequired": film_single,
         "label": album.get("name", ""),
         "language": "",
         "year": year,
@@ -1596,7 +1628,7 @@ def discover_new_releases(spotify, itunes, state, max_age_days,
             seen_ids.add(album_id)
             continue
         upc = (album.get("external_ids") or {}).get("upc", "")
-        apple_url, method = resolve_apple_link(itunes, album_subject(album), upc=upc)
+        apple_url, method = resolve_apple_link(itunes, album_subject(album, film_single=album_id in film_single_ids), upc=upc)
         entry = build_release_entry(album, apple_url=apple_url)
         if is_companion_album(album):
             attached, subject, reason = attach_companion_to_film(
@@ -1946,6 +1978,8 @@ def backfill_apple_links(spotify, itunes, limit, dry_run=False):
             continue
         if write_provider_link_to_source(SOURCE_DIR, subject, "appleMusic", url):
             resolved += 1
+            if subject.get("type") == "filmSingle" and not subject.get("language"):
+                write_single_language_to_source(SOURCE_DIR, subject, single_language("", apple_genre=apple_genre(itunes, url)))
         else:
             print("      source JSON not updated; entry already linked or not found", file=sys.stderr)
     print(f"Apple backfill: resolved {resolved} of {len(targets)} checked entries.", file=sys.stderr)
@@ -2064,17 +2098,21 @@ def apple_genre(itunes, apple_url):
         return ""
 
 
-def single_link_keys(row):
-    links = row.get("links") or {}
-    return {url.split("?")[0] for url in (links.get("spotify"), links.get("appleMusic")) if url}
+def same_release(row, other):
+    """Whether two rows are one release: by Spotify link when both have one,
+    by Apple Music link otherwise."""
+    links, others = row.get("links") or {}, other.get("links") or {}
+    for provider in ("spotify", "appleMusic"):
+        if links.get(provider) and others.get(provider):
+            return links[provider].split("?")[0] == others[provider].split("?")[0]
+    return False
 
 
 def film_has_release(film, entry):
     """Whether the film lists this release, as a single or as one of its
     albums. A forthcoming film's own link does not count: until the album is
     out it is often one of the singles."""
-    keys = single_link_keys(entry)
-    return any(keys & single_link_keys(row) for row in film.get("versions", []) + film.get("singles", []))
+    return any(same_release(entry, row) for row in film.get("versions", []) + film.get("singles", []))
 
 
 def film_of_single(name, year, films_category):

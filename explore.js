@@ -127,6 +127,13 @@
     return bare || name;
   }
 
+  // What a single is called without its film and language:
+  // 'Ravana Tandavam (From "Ramayana") [TAMIL]' is "Ravana Tandavam".
+  function singleName(name) {
+    const bare = songName(String(name || '').replace(/\s*[(\[]\s*from\s*["“][^"”]*["”]\s*[)\]]/ig, ''));
+    return bare.replace(/\s*\[[^\]]*\]/g, '').trim() || bare;
+  }
+
   function makeNode(id, type, label) {
     const node = { id, type, label, x: 0, y: 0, vx: 0, vy: 0, px: 0, py: 0, size: 12, width: 0, links: [], base: true, phase: nodesById.size * 2.399 };
     nodesById.set(id, node);
@@ -258,8 +265,48 @@
         const written = (version.trackLyricists || [])[index] || [];
         const writers = written.length ? written : ((version.lyricists || []).length === 1 ? version.lyricists : []);
         writers.forEach(writer => { const id = personKey(writer); if (id) song.lyricists.set(id, writer); });
-        album.songs.get(key).sources.push({ label, language, plays: songPlays(name, version, index) });
+        album.songs.get(key).sources.push({ label, language, links: version.links || {}, plays: songPlays(name, version, index) });
       });
+    });
+    (item.singles || []).forEach(single => addSingle(album, single));
+  }
+
+  // A song released on its own belongs to its film: as one more language of
+  // a song the album has, or as a song of its own. One whose song list is
+  // not fetched yet is listed by its title.
+  function addSingle(album, single) {
+    const language = single.language || '';
+    if (language && !/^(other|version)$/i.test(language)) album.languages.add(language);
+    if (!album.art && single.art) album.art = single.art;
+    const credit = (song, name) => {
+      const id = personKey(name);
+      if (!id) return;
+      const writes = establishedLyricists.has(id);
+      (writes ? song.lyricists : song.singers).set(id, name);
+      const onAlbum = writes ? album.lyricists : album.people;
+      if (!onAlbum.has(id)) onAlbum.set(id, name);
+    };
+    const tracks = (single.tracks || []).length ? single.tracks : [single.title];
+    tracks.forEach((track, index) => {
+      const name = singleName(track);
+      const base = fold(name);
+      if (!base) return;
+      let song = album.songs.get(base) || Array.from(album.songs.values()).find(each => fold(songName(each.name)) === base);
+      if (!song) {
+        song = { name, key: base, sources: [], singers: new Map(), lyricists: new Map() };
+        album.songs.set(base, song);
+      }
+      ((single.trackArtists || [])[index] || []).forEach(singer => credit(song, singer));
+      const plays = songPlays(name, single, index);
+      const ids = new Set(plays.filter(play => play.id).map(play => play.id));
+      const same = song.sources.find(source => source.plays.some(play => play.id && ids.has(play.id)));
+      if (same) {
+        // The very same recording, where the album did not say its language.
+        if (!same.label && language) Object.assign(same, { label: language, language });
+        return;
+      }
+      const onAlbum = song.sources.some(source => (!language || source.language === language) && source.plays.some(play => play.direct));
+      if (!onAlbum) song.sources.push({ label: language, language, links: single.links || {}, plays });
     });
   }
 
@@ -271,11 +318,10 @@
     const apple = source.plays.find(play => play.provider === 'appleMusic' && play.id);
     const video = source.plays.find(play => (play.provider === 'youtubeMusic' || play.provider === 'youtube') && play.id);
     if (!spotify && !apple && !video) return null;
-    const version = album.versions.find(each => each.label === source.label && each.links.appleMusic) || {};
     const entry = {
       k: spotify ? 's:' + spotify.id : apple ? 'a:' + apple.id : 'v:' + video.id,
       t: song.name, al: album.label, lg: source.label || '', y: album.year || '',
-      s: spotify ? spotify.id : '', a: apple && version.links ? apple.id : '', au: apple && version.links ? version.links.appleMusic : '',
+      s: spotify ? spotify.id : '', a: apple ? apple.id : '', au: apple ? source.links.appleMusic : '',
       v: video ? video.id : '',
       n: song.node.id,
     };

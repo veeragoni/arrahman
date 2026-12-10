@@ -4397,15 +4397,24 @@
           "singles": [
             {
               "title": "Yethu (From \"Moonwalk\")",
-              "language": "Tamil",
+              "language": "Hindi",
               "date": "10-12-2026",
               "links": {
-                "spotify": "https://open.spotify.com/album/1ugo0EciXKSzYF9pQFqRna",
-                "appleMusic": "https://music.apple.com/in/album/yethu-from-moonwalk-original-motion-picture-soundtrack/1879786100",
-                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lcB31qME5eHAYYG_gqnzBZ-TVxz3t78Hw"
+                "spotify": "https://open.spotify.com/album/1ugo0EciXKSzYF9pQFqRna"
               },
               "sources": [
                 "https://open.spotify.com/album/1ugo0EciXKSzYF9pQFqRna"
+              ]
+            },
+            {
+              "title": "Yethu (From \"Moonwalk\")",
+              "language": "Telugu",
+              "date": "10-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/4MfW4RVmarzcs8r4Pa8AK3"
+              },
+              "sources": [
+                "https://open.spotify.com/album/4MfW4RVmarzcs8r4Pa8AK3"
               ]
             },
             {
@@ -4438,8 +4447,7 @@
               "date": "08-12-2026",
               "links": {
                 "spotify": "https://open.spotify.com/album/4tjmcjnfHaZzA6kk8fHHj5",
-                "appleMusic": "https://music.apple.com/in/album/tinga-from-moonwalk-single/6845041272",
-                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lWv9CdvK_cExPu2LSbstMREmpt70LtCnU"
+                "appleMusic": "https://music.apple.com/in/album/tinga-from-moonwalk-single/6845041272"
               },
               "sources": [
                 "https://open.spotify.com/album/4tjmcjnfHaZzA6kk8fHHj5"

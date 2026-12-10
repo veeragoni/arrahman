@@ -947,6 +947,36 @@ class FilmSinglesTests(unittest.TestCase):
         self.assertTrue(discover_albums.add_single_to_film(pending, single, "Tamil"))
         self.assertFalse(discover_albums.add_single_to_film(pending, single, "Tamil"))
 
+    def test_search_never_gives_a_single_another_languages_release(self) -> None:
+        single = {"type": "filmSingle", "label": 'Yethu (From "Moonwalk")', "language": "Hindi", "year": 2026,
+                  "versionYear": 2026, "languageEvidenceRequired": True}
+        tamil = {"artistName": "A.R. Rahman & Vivek", "releaseDate": "2026-02-24T08:00:00Z",
+                 "collectionName": 'Yethu (From "Moonwalk (Original Motion Picture Soundtrack)") - Single',
+                 "collectionViewUrl": "https://music.apple.com/in/album/yethu/1"}
+        pick = discover_albums.pick_apple_term_search_link
+        self.assertEqual(pick(single, [tamil]), "")
+        self.assertEqual(pick({**single, "language": ""}, [tamil]), "")
+        self.assertTrue(pick({**single, "languageEvidenceRequired": False}, [tamil]))
+        film = {"title": "Moonwalk (Original Motion Picture Soundtrack)", "subtitle": "EP • A.R. Rahman • 2026", "url": "album"}
+        song = {"title": 'Yethu (From "Moonwalk")', "subtitle": "Single • A.R. Rahman • 2026", "url": "song"}
+        one_language = {**single, "languageEvidenceRequired": False}
+        self.assertEqual(discover_albums.pick_ytmusic_link(one_language, [film]), "")
+        self.assertEqual(discover_albums.pick_ytmusic_link(one_language, [film, song]), "song")
+
+    def test_spotify_link_decides_whether_two_singles_are_one(self) -> None:
+        def row(spotify, apple):
+            return {"links": {key: url for key, url in (("spotify", spotify), ("appleMusic", apple)) if url}}
+        same = discover_albums.same_release
+        self.assertFalse(same(row("s1", "a1"), row("s2", "a1")))
+        self.assertTrue(same(row("s1", "a1"), row("s1?si=x", "")))
+        self.assertTrue(same(row("", "a1"), row("s1", "a1")))
+        self.assertFalse(same(row("s1", ""), row("", "a1")))
+
+    def test_track_name_drops_a_film_name_with_brackets_in_it(self) -> None:
+        clean = discover_albums.clean_track_name
+        self.assertEqual(clean('Achchi Achchi [From "Inji Vellam (Hindi)"]'), "Achchi Achchi")
+        self.assertEqual(clean('Macarena (From "Moonwalk")'), "Macarena")
+
 
 class CatalogListingTests(unittest.TestCase):
     """The API lists albums, then singles, and the page the two share comes

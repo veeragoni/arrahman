@@ -646,6 +646,7 @@ def iter_link_targets(categories):
                     }, item
                 # Songs released on their own, linked to the film (a
                 # forthcoming film is still a plain work entry).
+                languages = {language_key(row.get("language", "")) for row in item.get("versions", []) + item.get("singles", [])}
                 for single_index, single in enumerate(item.get("singles", []), start=1):
                     yield {
                         **base,
@@ -657,7 +658,8 @@ def iter_link_targets(categories):
                         "date": single.get("date", ""),
                         "versionYear": extract_year(single.get("date", "")) or item.get("year"),
                         "providers": single.get("providers") or item.get("providers") or subsection.get("providers") or DEFAULT_PROVIDERS,
-                        "languageEvidenceRequired": False,
+                        # The same song comes out once per language.
+                        "languageEvidenceRequired": len(languages - {""}) > 1,
                     }, single
 
 
