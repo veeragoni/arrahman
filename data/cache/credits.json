@@ -1176,7 +1176,7 @@
     "Parul Mishra",
     "P. Jayachandran"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Rashid Ali"
@@ -1671,7 +1671,7 @@
     "Hariharan",
     "Haricharan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -2889,7 +2889,7 @@
     "Udit Narayan",
     "Madhushree"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Kylie Minogue",
@@ -2963,7 +2963,7 @@
     "Shi Millhouse",
     "Raven Millhouse"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Kartik",
@@ -4225,7 +4225,7 @@
     "Shraddha Pandit",
     "Sujata Majumdar"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Amitabh Bachchan"
@@ -5010,7 +5010,7 @@
     "Megha",
     "Sanjeev T"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -5229,7 +5229,7 @@
   },
   "https://music.apple.com/in/album/enthiran-original-background-score/1444862137": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -5324,7 +5324,7 @@
     "Kirthi Sagathia",
     "Swetha Mohan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -6837,7 +6837,7 @@
     "Shakthisree Gopalan",
     "Mohit Chauhan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Shah Rukh Khan"
@@ -7128,7 +7128,7 @@
     "Karthik",
     "Vijay Yesudas"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Rashid Ali",
@@ -7672,7 +7672,7 @@
     "Chinmayi Sripada",
     "Tanvi Shah"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -7735,7 +7735,7 @@
     "Chinmayi Sripada",
     "Tanvi Shah"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -8866,7 +8866,7 @@
     "London Sessions Orchestra",
     "A. R. Raihanah"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -8947,7 +8947,7 @@
     "Madhushree",
     "Harini"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -10026,7 +10026,7 @@
     "Blaaze",
     "Syed Subhan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -10092,7 +10092,7 @@
     "Blaaze",
     "Yuvan Shankar Raja"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -14088,7 +14088,7 @@
     "Kirti Sagathia",
     "Pooja AV"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -14170,7 +14170,7 @@
     "Sapna Awasthi",
     "Kunal Ganjawala"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Vijay Prakash",
@@ -14233,7 +14233,7 @@
     "Sangeetha",
     "The Chennai Strings Orchestra"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Vijay Prakash",
@@ -15187,7 +15187,7 @@
     "Srinivas D.",
     "Khatija Rahman"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -15264,7 +15264,7 @@
     "Swetha Mohan",
     "Tanvi Shah"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -15332,7 +15332,7 @@
     "Suzanne D'Mello",
     "Ranbir Kapoor"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Mohit Chauhan"
@@ -19449,7 +19449,7 @@
     "Suvi Suresh",
     "Sangeetha"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -19517,7 +19517,7 @@
     "Shreya Ghoshal",
     "Alphons Joseph"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -19799,7 +19799,7 @@
     "Shreya Ghoshal",
     "Alphons Joseph"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -21996,6 +21996,26 @@
     "Mukti Do",
     "Shivoham",
     "Mera Aasmaan Jal Gaya (Reprise)"
+   ]
+  },
+  "https://open.spotify.com/album/09bkfaWoQhDfKWb3upQwnI": {
+   "artists": [
+    "Shreya Ghoshal",
+    "Kumar Vishwas"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Shreya Ghoshal",
+     "Kumar Vishwas"
+    ]
+   ],
+   "trackIds": [
+    "01f30LJ0lcCbO152FJIxSU"
+   ],
+   "tracks": [
+    "Judi Jodi"
    ]
   },
   "https://open.spotify.com/album/09p4icXnEyH39Ud41pbTel": {
@@ -25376,6 +25396,26 @@
     "The Flying Lotus"
    ]
   },
+  "https://open.spotify.com/album/1FsiYPt0A1l1rtvDbbHFsM": {
+   "artists": [
+    "Devi Sri Prasad",
+    "Rakendu Mouli"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Devi Sri Prasad",
+     "Rakendu Mouli"
+    ]
+   ],
+   "trackIds": [
+    "6PzEC4bRxGwiGkPfBD49k8"
+   ],
+   "tracks": [
+    "Ravana Tandavam [TELUGU]"
+   ]
+  },
   "https://open.spotify.com/album/1KUhs5DCSDhq6V1AcgjXab": {
    "artists": [
     "Chinmayi",
@@ -25884,6 +25924,26 @@
     "Aaromale"
    ]
   },
+  "https://open.spotify.com/album/1VJNes1rFOsVztkvZW7L4W": {
+   "artists": [
+    "Heer",
+    "Karthik Netha"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Heer",
+     "Karthik Netha"
+    ]
+   ],
+   "trackIds": [
+    "0IZH7d7PpPC2XMtgWxahpk"
+   ],
+   "tracks": [
+    "Pudhu Jodi"
+   ]
+  },
   "https://open.spotify.com/album/1WPFb6vREdHYVn4b93skZj": {
    "artists": [
     "Yashika Sikka",
@@ -25989,6 +26049,26 @@
     "Tanha Tanha Yahan Pe Jeena",
     "Yaaron Sun Lo Zara",
     "Hai Rama - Remix"
+   ]
+  },
+  "https://open.spotify.com/album/1Xfhl4V7TqY9rWDT7I3WYx": {
+   "artists": [
+    "Amritha Suressh",
+    "Vinayak Sasikumar"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Amritha Suressh",
+     "Vinayak Sasikumar"
+    ]
+   ],
+   "trackIds": [
+    "7G25C7sZz4G2ZVeSyQXPoQ"
+   ],
+   "tracks": [
+    "Manam Pole"
    ]
   },
   "https://open.spotify.com/album/1Yy9IJzbvmd5T8lHGkGJKQ": {
@@ -26336,6 +26416,26 @@
     "Ramayana (The Introduction Theme)"
    ]
   },
+  "https://open.spotify.com/album/1iSsGoRcYp1v0rUxBn7sPY": {
+   "artists": [
+    "Adithya RK",
+    "MC Heam"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Adithya RK",
+     "MC Heam"
+    ]
+   ],
+   "trackIds": [
+    "01ShWi5ot3OgXeCLIxT61F"
+   ],
+   "tracks": [
+    "Macarena"
+   ]
+  },
   "https://open.spotify.com/album/1kh5N4HNo4AnNstoL8q2PT": {
    "artists": [
     "Vaishali Samant",
@@ -26609,6 +26709,26 @@
    ],
    "tracks": [
     "Nahin Saamne Tu (Instrumental)"
+   ]
+  },
+  "https://open.spotify.com/album/1ugo0EciXKSzYF9pQFqRna": {
+   "artists": [
+    "Nitesh Aher",
+    "MC Heam"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Nitesh Aher",
+     "MC Heam"
+    ]
+   ],
+   "trackIds": [
+    "3e6vnRC3JOwCSekofOX7iN"
+   ],
+   "tracks": [
+    "Yethu"
    ]
   },
   "https://open.spotify.com/album/1vgA0OMWlZrFsnza2ql0IZ": {
@@ -27129,6 +27249,52 @@
     "Vellum Vengai",
     "War is Declared",
     "Young Nandini & Karikalan"
+   ]
+  },
+  "https://open.spotify.com/album/24ASfTQJP33MPdmWvJJQSC": {
+   "artists": [
+    "Heer",
+    "Deepali Sahay",
+    "Mehboob",
+    "Vinayak Sasikumar"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Heer",
+     "Deepali Sahay",
+     "Mehboob",
+     "Vinayak Sasikumar"
+    ]
+   ],
+   "trackIds": [
+    "4s1e9YLspi5R7btphI0ebH"
+   ],
+   "tracks": [
+    "Achchi Achchi )"
+   ]
+  },
+  "https://open.spotify.com/album/24BTMMvxl4FPFUImqcHjQp": {
+   "artists": [
+    "G. V. Prakash",
+    "Anirudh Ravichander",
+    "Ilango Krishnan"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "G. V. Prakash",
+     "Anirudh Ravichander",
+     "Ilango Krishnan"
+    ]
+   ],
+   "trackIds": [
+    "7ielgUcFGW0Y7BF0uNwUJp"
+   ],
+   "tracks": [
+    "Ravana Tandavam [TAMIL]"
    ]
   },
   "https://open.spotify.com/album/24C47633GRlozws7WBth7t": {
@@ -27836,6 +28002,26 @@
     "Telu Kuttina Thenalilo",
     "Pakka Gentleman",
     "Mukambe Mukambe"
+   ]
+  },
+  "https://open.spotify.com/album/2CTVbLaJ657y9QfjNv2KT8": {
+   "artists": [
+    "Prags",
+    "Shankar Mahadevan"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "Prags",
+     "Shankar Mahadevan",
+     "A. R. Rahman"
+    ]
+   ],
+   "trackIds": [
+    "3IKEevQXZ6shfYeXwAswx6"
+   ],
+   "tracks": [
+    "Enna Solla Pogirai - Chill Trap"
    ]
   },
   "https://open.spotify.com/album/2CUXo26JAWIbQx0EVMnjpA": {
@@ -30101,6 +30287,26 @@
     "Kuch Bhi Na Socho - Bombay / Soundtrack Version"
    ]
   },
+  "https://open.spotify.com/album/2oTLoEkG227WU58heEDgJL": {
+   "artists": [
+    "Sireesha Bhagavatula",
+    "Rakendu Mouli"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Sireesha Bhagavatula",
+     "Rakendu Mouli"
+    ]
+   ],
+   "trackIds": [
+    "620X69RT0OGkxl90e6OSI0"
+   ],
+   "tracks": [
+    "Jatha Goode"
+   ]
+  },
   "https://open.spotify.com/album/2ou4GeN2fDNV8DEoSSJyc7": {
    "artists": [
     "Unni Menon",
@@ -32362,6 +32568,26 @@
     "Romeo Teri Kismat"
    ]
   },
+  "https://open.spotify.com/album/3QoToFCrafhtghBd3LWeYk": {
+   "artists": [
+    "Chitra",
+    "Moin"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Chitra",
+     "Moin"
+    ]
+   ],
+   "trackIds": [
+    "0UbJtXM28izxuXBeN4ydVU"
+   ],
+   "tracks": [
+    "Kehna Hi Kya - Baile Funk"
+   ]
+  },
   "https://open.spotify.com/album/3RI89AzBkDYBubQBGmWE0B": {
    "artists": [
     "Haricharan",
@@ -33489,6 +33715,48 @@
     "Baaja Eclipsa Audio"
    ]
   },
+  "https://open.spotify.com/album/3Z2FxWnZ9DDIzhBucn44T4": {
+   "artists": [
+    "Hariharan",
+    "Kavita Krishnamurthy",
+    "Moin"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Hariharan",
+     "Kavita Krishnamurthy",
+     "Moin"
+    ]
+   ],
+   "trackIds": [
+    "6ro0HAb3U7O4CaQ5SxUFhd"
+   ],
+   "tracks": [
+    "Tu Hi Re - Sarangi Version"
+   ]
+  },
+  "https://open.spotify.com/album/3ZaVSgnEi9bY3NgYSaggpZ": {
+   "artists": [
+    "Adithya RK",
+    "Rakendu Mouli"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Adithya RK",
+     "Rakendu Mouli"
+    ]
+   ],
+   "trackIds": [
+    "18Vt477Gawlr2cntq9IxST"
+   ],
+   "tracks": [
+    "Macarena"
+   ]
+  },
   "https://open.spotify.com/album/3aQiBqxpDKJKGAlUSFFaHc": {
    "artists": [
     "Abbas Tyrewala",
@@ -33532,6 +33800,30 @@
     "Mechanical Sundariye",
     "Rakshassi",
     "Nanhi Si Jaan"
+   ]
+  },
+  "https://open.spotify.com/album/3aqXSbFuwG83KtVnFgGG1n": {
+   "artists": [
+    "Vaishali Samant",
+    "Sharanya Srinivas",
+    "Anantha Sriram",
+    "Vinayak Sasikumar"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Vaishali Samant",
+     "Sharanya Srinivas",
+     "Anantha Sriram",
+     "Vinayak Sasikumar"
+    ]
+   ],
+   "trackIds": [
+    "22DMaEu9ZXSOZxSdRxpDrt"
+   ],
+   "tracks": [
+    "Aachi Aachi"
    ]
   },
   "https://open.spotify.com/album/3azkIGiPYwfvGmAgDQsq0p": {
@@ -34518,6 +34810,28 @@
    ],
    "tracks": [
     "Ponni Nadhi (Lofi Mix)"
+   ]
+  },
+  "https://open.spotify.com/album/3zMJabgdu8wV9cna4E8yhU": {
+   "artists": [
+    "Chinmayi",
+    "Haricharan",
+    "Karthik Netha"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Chinmayi",
+     "Haricharan",
+     "Karthik Netha"
+    ]
+   ],
+   "trackIds": [
+    "2tQPhcbelljNZf0MIwg9bo"
+   ],
+   "tracks": [
+    "Jai Jai Rama [TAMIL]"
    ]
   },
   "https://open.spotify.com/album/407E0npGz085kKFAiKvEtz": {
@@ -35960,6 +36274,28 @@
     "Jai Jai Rama [MALAYALAM]"
    ]
   },
+  "https://open.spotify.com/album/4G1bGXacBWnxfkV4vk9elG": {
+   "artists": [
+    "Raghav Kaushik",
+    "Vaishali Samant",
+    "Rakendu Mouli"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Raghav Kaushik",
+     "Vaishali Samant",
+     "Rakendu Mouli"
+    ]
+   ],
+   "trackIds": [
+    "0t2y2M0nKrBzTDMVPZwKrk"
+   ],
+   "tracks": [
+    "Rangulu Ranguley"
+   ]
+  },
   "https://open.spotify.com/album/4Gni3ZrqVO7mJ3KxUffCHW": {
    "artists": [
     "Abhimanyu-Pragya",
@@ -37231,6 +37567,26 @@
     "Jaane Do"
    ]
   },
+  "https://open.spotify.com/album/4lVey2gBG9d3ibvKNEQVqu": {
+   "artists": [
+    "Pooja Vaidyanath",
+    "Karthik Saragur"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Pooja Vaidyanath",
+     "Karthik Saragur"
+    ]
+   ],
+   "trackIds": [
+    "0W5WhPWFpDWo90cP8PlXgy"
+   ],
+   "tracks": [
+    "Janumada Jodi"
+   ]
+  },
   "https://open.spotify.com/album/4lhTQ9erlBUvRlnign5aG9": {
    "artists": [
     "Pa. Vijay",
@@ -37590,6 +37946,26 @@
     "Al Maddath Maula )"
    ]
   },
+  "https://open.spotify.com/album/4tjmcjnfHaZzA6kk8fHHj5": {
+   "artists": [
+    "Nitesh Aher",
+    "Raqueeb Alam"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Nitesh Aher",
+     "Raqueeb Alam"
+    ]
+   ],
+   "trackIds": [
+    "5r9IeTxrLRU7RmWv7u8L7X"
+   ],
+   "tracks": [
+    "Tinga"
+   ]
+  },
   "https://open.spotify.com/album/4uIrOH6m0hgpPyq2qwq1Ld": {
    "artists": [
     "Udit Narayan",
@@ -37724,6 +38100,28 @@
     "Rural Folk + Thavil",
     "Rural Folk BGM",
     "Sowkiyama Musical"
+   ]
+  },
+  "https://open.spotify.com/album/4x7GV2cIg3cyzajNnQP5iZ": {
+   "artists": [
+    "DJ VIM",
+    "Unnikrishnan",
+    "Kavita Krishnamurthy"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "DJ VIM",
+     "Unnikrishnan",
+     "Kavita Krishnamurthy",
+     "A. R. Rahman"
+    ]
+   ],
+   "trackIds": [
+    "3uXzzpmrwcNF3dzjciU01E"
+   ],
+   "tracks": [
+    "Kaatre En Vaasal - RnB Flip"
    ]
   },
   "https://open.spotify.com/album/4xh8b46TsysD9SK9QtD29k": {
@@ -38191,6 +38589,28 @@
     "Thoda Thoda Pyar - Hariharan Version",
     "Thoda Thoda Pyar - S. P. Balasubrahmanyam Version",
     "Yeh Jaati Paati Kaisi"
+   ]
+  },
+  "https://open.spotify.com/album/58Ze0iYKXbnPIYbj56lmhI": {
+   "artists": [
+    "Naresh Iyer",
+    "Amritha Rajan",
+    "Vinayak Sasikumar"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Naresh Iyer",
+     "Amritha Rajan",
+     "Vinayak Sasikumar"
+    ]
+   ],
+   "trackIds": [
+    "41Jq9foDAS6xZh3QWT25I0"
+   ],
+   "tracks": [
+    "Jeevitha Ragame"
    ]
   },
   "https://open.spotify.com/album/5DcUVMWoylf2fKpVsqKWpA": {
@@ -40433,6 +40853,28 @@
     "Light Upon Light"
    ]
   },
+  "https://open.spotify.com/album/65gjQkV06ClMRDbMIbVJsw": {
+   "artists": [
+    "Deepali Sahay",
+    "Raghav Kaushik",
+    "Rakendu Mouli"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Deepali Sahay",
+     "Raghav Kaushik",
+     "Rakendu Mouli"
+    ]
+   ],
+   "trackIds": [
+    "5Im4n8wL8UE6UmJXKAbmZo"
+   ],
+   "tracks": [
+    "Jai Jai Rama [TELUGU]"
+   ]
+  },
   "https://open.spotify.com/album/66GypleNyBvRB81vfj15Ib": {
    "artists": [
     "Sudaala Ashok Teja",
@@ -41104,6 +41546,28 @@
     "Bombay Sleeps"
    ]
   },
+  "https://open.spotify.com/album/6KP7QpzHzjHgK6GUtz6vEX": {
+   "artists": [
+    "Armaan Malik",
+    "Bela Shende",
+    "Karthik Saragur"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Armaan Malik",
+     "Bela Shende",
+     "Karthik Saragur"
+    ]
+   ],
+   "trackIds": [
+    "1GdD8qDqkPfk5UkWcoGSrj"
+   ],
+   "tracks": [
+    "Mangala Sangama"
+   ]
+  },
   "https://open.spotify.com/album/6M7MlqCrudE4UdUnAUt4iL": {
    "artists": [
     "Vaishali Samant",
@@ -41126,6 +41590,28 @@
    ],
    "tracks": [
     "Jinguchaa Eclipsa Audio"
+   ]
+  },
+  "https://open.spotify.com/album/6NCQ2MfAMMOk35hmJ2aSw5": {
+   "artists": [
+    "Arijit Singh",
+    "Shreya Ghoshal",
+    "Kumar Vishwas"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Arijit Singh",
+     "Shreya Ghoshal",
+     "Kumar Vishwas"
+    ]
+   ],
+   "trackIds": [
+    "3B8DYPlLYdqUMlmnFYWqSS"
+   ],
+   "tracks": [
+    "Mangal Rang"
    ]
   },
   "https://open.spotify.com/album/6R8U1HCSeyNXqmQD9614Gb": {
@@ -41520,6 +42006,26 @@
     "Dol Dol Dol",
     "Vachinda Megham",
     "Deham Thiri"
+   ]
+  },
+  "https://open.spotify.com/album/6W5gI5AsIWB22jMwq8PR7Q": {
+   "artists": [
+    "Gayathry Rajiv",
+    "M.S.Jones Rupert"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "Gayathry Rajiv",
+     "M.S.Jones Rupert",
+     "A. R. Rahman"
+    ]
+   ],
+   "trackIds": [
+    "5cGuLooHzcFT9ijnvuPeoS"
+   ],
+   "tracks": [
+    "Kannamoochi Yenada - Cover"
    ]
   },
   "https://open.spotify.com/album/6XBC9UsX48MzHICIr9m0hj": {
@@ -44406,6 +44912,28 @@
     "Ninnu Talachitey"
    ]
   },
+  "https://open.spotify.com/album/72nDkX643kiknBxoHpYpI6": {
+   "artists": [
+    "Abhay Jodhpurkar",
+    "Saindhavi",
+    "Karthik Netha"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Abhay Jodhpurkar",
+     "Saindhavi",
+     "Karthik Netha"
+    ]
+   ],
+   "trackIds": [
+    "5eQ52p3sx7ozbcpWcJBjc4"
+   ],
+   "tracks": [
+    "Mangala Vanname"
+   ]
+  },
   "https://open.spotify.com/album/72oHSx1OrxR0gig6JcVAEW": {
    "artists": [
     "Udit Narayan",
@@ -44918,6 +45446,32 @@
     "Thanga Thamari Magale",
     "Strawberry Kanne Vinveli Penne",
     "Vennilave Vennilave Vinnai"
+   ]
+  },
+  "https://open.spotify.com/album/7AtyDx57kdBwX6cLLYbhSu": {
+   "artists": [
+    "Shankar Mahadevan",
+    "Diljit Dosanjh",
+    "Sukhwinder Singh",
+    "Mohit Chauhan",
+    "Kailash Kher"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Shankar Mahadevan",
+     "Diljit Dosanjh",
+     "Sukhwinder Singh",
+     "Mohit Chauhan",
+     "Kailash Kher"
+    ]
+   ],
+   "trackIds": [
+    "7GXbdVwzCKUbM3WjHpFbte"
+   ],
+   "tracks": [
+    "Shree Hanuman Chalisa"
    ]
   },
   "https://open.spotify.com/album/7CoIMQXFRFOr1PgKS9ecsM": {

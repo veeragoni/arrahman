@@ -1777,6 +1777,17 @@
       ],
       "checked": "2026-12-05"
     },
+    "https://music.youtube.com/playlist?list=OLAK5uy_lcB31qME5eHAYYG_gqnzBZ-TVxz3t78Hw": {
+      "source": "playlist",
+      "playlistId": "OLAK5uy_lcB31qME5eHAYYG_gqnzBZ-TVxz3t78Hw",
+      "tracks": [
+        "Yethu (From \"Moonwalk\" (Original Motion Picture Soundtrack))"
+      ],
+      "videoIds": [
+        "gmBPWhoJk60"
+      ],
+      "checked": "2026-12-10"
+    },
     "https://music.youtube.com/playlist?list=OLAK5uy_lcDw6IVSraX5XZJwfvzxrIiWfWyEzvEQQ": {
       "source": "playlist",
       "playlistId": "OLAK5uy_lcDw6IVSraX5XZJwfvzxrIiWfWyEzvEQQ",

@@ -18,6 +18,74 @@
       "items": [
         {
           "type": "work",
+          "title": "Kaatre En Vaasal - RnB Flip",
+          "note": "Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/4x7GV2cIg3cyzajNnQP5iZ"
+          },
+          "sources": [
+            "https://open.spotify.com/album/4x7GV2cIg3cyzajNnQP5iZ"
+          ],
+          "year": 2026,
+          "date": "02-12-2026"
+        },
+        {
+          "type": "work",
+          "title": "Tu Hi Re (Sarangi Version)",
+          "note": "Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/3Z2FxWnZ9DDIzhBucn44T4",
+            "appleMusic": "https://music.apple.com/in/album/tu-hi-re-sarangi-version-single/6832769516"
+          },
+          "sources": [
+            "https://open.spotify.com/album/3Z2FxWnZ9DDIzhBucn44T4"
+          ],
+          "year": 2026,
+          "date": "01-12-2026"
+        },
+        {
+          "type": "work",
+          "title": "ENNA SOLLA POGIRAI - CHILL TRAP",
+          "note": "Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/2CTVbLaJ657y9QfjNv2KT8",
+            "appleMusic": "https://music.apple.com/in/album/enna-solla-pogirai-electronic-mix-single/1869826639"
+          },
+          "sources": [
+            "https://open.spotify.com/album/2CTVbLaJ657y9QfjNv2KT8"
+          ],
+          "year": 2026,
+          "date": "24-11-2026"
+        },
+        {
+          "type": "work",
+          "title": "Kannamoochi Yenada - Cover",
+          "note": "Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/6W5gI5AsIWB22jMwq8PR7Q"
+          },
+          "sources": [
+            "https://open.spotify.com/album/6W5gI5AsIWB22jMwq8PR7Q"
+          ],
+          "year": 2026,
+          "date": "20-11-2026"
+        },
+        {
+          "type": "work",
+          "title": "Kehna Hi Kya (Baile Funk)",
+          "note": "Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/3QoToFCrafhtghBd3LWeYk",
+            "appleMusic": "https://music.apple.com/in/album/kehna-hi-kya-baile-funk-single/6827999826"
+          },
+          "sources": [
+            "https://open.spotify.com/album/3QoToFCrafhtghBd3LWeYk"
+          ],
+          "year": 2026,
+          "date": "03-11-2026"
+        },
+        {
+          "type": "work",
           "title": "Muththa Mazhai Eclipsa Audio",
           "note": "Single · Auto-added via weekly Spotify discovery",
           "links": {
@@ -55,20 +123,6 @@
           ],
           "year": 2026,
           "date": "08-09-2026"
-        },
-        {
-          "type": "work",
-          "title": "Title Teaser (From \"Inji Vellam\")",
-          "note": "Single · Auto-added via weekly Spotify discovery",
-          "links": {
-            "spotify": "https://open.spotify.com/album/6VF7vrBrq7exXFJqu9t5M5",
-            "appleMusic": "https://music.apple.com/in/album/title-teaser-from-inji-vellam-single/6808661764"
-          },
-          "sources": [
-            "https://open.spotify.com/album/6VF7vrBrq7exXFJqu9t5M5"
-          ],
-          "year": 2026,
-          "date": "04-09-2026"
         },
         {
           "type": "work",
