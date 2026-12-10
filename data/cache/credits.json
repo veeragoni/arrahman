@@ -1440,7 +1440,7 @@
   },
   "https://music.apple.com/in/album/al-maddath-maula-from-mangal-pandey-the-rising/1844431558": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -1775,7 +1775,7 @@
     "Shreya Ghoshal",
     "Sadhana Sargam"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -2189,7 +2189,7 @@
     "Archith",
     "Dharshana"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -3225,7 +3225,7 @@
     "Satyanarayan Mishra",
     "4NRhythm"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -3289,6 +3289,9 @@
     ],
     [
      "A. R. Rahman"
+    ],
+    [
+     "A. R. Rahman"
     ]
    ],
    "trackIds": [
@@ -3308,6 +3311,7 @@
     "131277278",
     "131277306",
     "131277346",
+    "131277353",
     "131277456",
     "131277489",
     "131277519"
@@ -3329,6 +3333,7 @@
     "War Themes",
     "Emilie Theme, Pt. 2",
     "Kadam Kadam Barhaye Ja",
+    "Desh Ki Mitti",
     "U Boat Theme Underwater Battle",
     "Netaji Theme, Pt. 2",
     "Jana Gana Mana"
@@ -4321,7 +4326,7 @@
     "Hariharan",
     "T L Maharajan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam"
@@ -5793,7 +5798,7 @@
     "Benny Dayal",
     "Karthik"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Javed Ali",
@@ -5846,7 +5851,7 @@
     "Nivas",
     "Megha"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Abhay Jodhpurkar",
@@ -5916,7 +5921,7 @@
     "Kalpana",
     "Sonu Kakar"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Suresh Peters",
@@ -5994,7 +5999,7 @@
     "Madhushree",
     "Madras Chorale Group"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -6067,7 +6072,7 @@
     "Hariharan",
     "Sujatha"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Shreya Ghoshal",
@@ -6751,7 +6756,7 @@
     "Sukhwinder Singh",
     "Krishna Chetan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Rashid Ali"
@@ -7206,7 +7211,7 @@
     "Karthik",
     "Srinivas"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -7260,7 +7265,7 @@
     "Karthik",
     "Srinivas"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -8619,7 +8624,7 @@
     "Sunitha Sarathy",
     "Mohd.Salamat"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Alka Yagnik",
@@ -9714,7 +9719,7 @@
     "Saindhavi",
     "Benny Dayal"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Roshini",
@@ -11877,7 +11882,7 @@
     "Gomathi",
     "Tanvi"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -14843,7 +14848,7 @@
     "Lata Mangeshkar",
     "Aamir Khan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -15976,7 +15981,7 @@
     "Naresh Iyer",
     "Reena Bhardwaj"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -16576,7 +16581,7 @@
     "Naresh Iyer",
     "Raqueeb Alam"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "S.P. Balasubrahmanyam",
@@ -16645,7 +16650,7 @@
     "Naresh",
     "Raqueeb Aalam"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -16723,7 +16728,7 @@
     "Vijay Yesudas",
     "Gomathi Sree"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Spbalasubramaniam",
@@ -16798,7 +16803,7 @@
     "Palakkad Sriram",
     "Blaaze"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Alka Yagnik",
@@ -19585,7 +19590,7 @@
     "Ajay Chakraborthy",
     "Kaushiki Chakraborthy"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Mychael Danna"
@@ -19988,7 +19993,7 @@
     "Javed Ali",
     "Srinivas"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Sonu Nigam",
@@ -21299,7 +21304,7 @@
     "Shaan",
     "Hamsalekha"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Rajesh Krishnan",
@@ -21770,6 +21775,26 @@
     "Aamani Ruthuve",
     "Aamani Ruthuve - Instrumental",
     "Khwaja Ma Khwaja - Instrumental"
+   ]
+  },
+  "https://open.spotify.com/album/05DEZAO57XaUpMMs15BveN": {
+   "artists": [
+    "Vishal Dadlani",
+    "Kumar Vishwas"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Vishal Dadlani",
+     "Kumar Vishwas"
+    ]
+   ],
+   "trackIds": [
+    "5Bks0fnpnmV4Tt0PzieAOL"
+   ],
+   "tracks": [
+    "Ravana Tandav [HINDI]"
    ]
   },
   "https://open.spotify.com/album/06WsEYnFZMI2uk6GTnPfHx": {
@@ -22377,6 +22402,26 @@
     "Heart Break",
     "She Says",
     "Dark Moon"
+   ]
+  },
+  "https://open.spotify.com/album/0EbMWPcRue4nHeOrzFfGNx": {
+   "artists": [
+    "Ravi Basrur",
+    "Karthik Saragur"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Ravi Basrur",
+     "Karthik Saragur"
+    ]
+   ],
+   "trackIds": [
+    "50rEb3F2MLMbwxtdGjGDN8"
+   ],
+   "tracks": [
+    "Ravana Tandava [KANNADA]"
    ]
   },
   "https://open.spotify.com/album/0EqWxQF5wAfvqeEyEobTc3": {

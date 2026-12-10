@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://en.wikipedia.org/wiki/A._R._Rahman_discography",
-  "revisionId": 1389442176,
+  "revisionId": 1390666682,
   "sections": [
     {
       "id": "original-scores/1990s",
@@ -239,13 +239,6 @@
           "title": "Jeans",
           "article": "Jeans_(film)",
           "director": "S. Shankar",
-          "language": "Tamil"
-        },
-        {
-          "year": 1998,
-          "title": "Uyire..",
-          "article": "Uyire..",
-          "director": "Mani Ratnam",
           "language": "Tamil"
         },
         {
@@ -1807,32 +1800,31 @@
         },
         {
           "year": 1998,
-          "title": "Uyire..",
+          "title": "Dil Se..",
           "versions": [
-            {
-              "language": "Tamil",
-              "title": "Uyire..",
-              "article": "Uyire.."
-            },
             {
               "language": "Hindi",
               "title": "Dil Se..",
               "article": "Dil_Se.."
+            },
+            {
+              "language": "Tamil",
+              "title": "Uyire.."
             }
           ]
         },
         {
           "year": 1998,
-          "title": "Mona Lisa",
+          "title": "Kabhi Na Kabhi",
           "versions": [
-            {
-              "language": "Tamil",
-              "title": "Mona Lisa"
-            },
             {
               "language": "Hindi",
               "title": "Kabhi Na Kabhi",
               "article": "Kabhi_Na_Kabhi"
+            },
+            {
+              "language": "Tamil",
+              "title": "Monalisa"
             }
           ]
         },
@@ -1846,23 +1838,23 @@
               "article": "Earth_(1998_film)"
             },
             {
-              "language": "English",
+              "language": "Tamil",
               "title": "Earth"
             }
           ]
         },
         {
           "year": 1998,
-          "title": "Oonjal",
+          "title": "Doli Saja Ke Rakhna",
           "versions": [
-            {
-              "language": "Tamil",
-              "title": "Oonjal"
-            },
             {
               "language": "Hindi",
               "title": "Doli Saja Ke Rakhna",
               "article": "Doli_Saja_Ke_Rakhna"
+            },
+            {
+              "language": "Tamil",
+              "title": "Oonjal"
             }
           ]
         },
@@ -1906,16 +1898,16 @@
         },
         {
           "year": 1999,
-          "title": "Thaalam",
+          "title": "Taal",
           "versions": [
-            {
-              "language": "Tamil",
-              "title": "Thaalam"
-            },
             {
               "language": "Hindi",
               "title": "Taal",
               "article": "Taal_(film)"
+            },
+            {
+              "language": "Tamil",
+              "title": "Thaalam"
             }
           ]
         },
