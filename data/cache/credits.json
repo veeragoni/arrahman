@@ -77,7 +77,7 @@
     "A.R. Ameen",
     "Suzanne D'Mello"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Armaan Malik",
@@ -115,7 +115,7 @@
     "A.R. Ameen",
     "Suzanne D'Mello"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -157,7 +157,7 @@
     "A.R. Ameen",
     "Suzanne D'Mello"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Sid Sriram",
@@ -204,7 +204,7 @@
     "Abhay Jodhpurkar",
     "Arjun Chandy"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -286,7 +286,7 @@
     "Deepak",
     "Arjun Chandy"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -1119,7 +1119,7 @@
     "Sid Sriram",
     "Aparna Narayanan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -1254,7 +1254,7 @@
     "Deepak",
     "Pooja AV"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -3570,7 +3570,7 @@
     "Tanvi Shah",
     "Tejinder Singh"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -6187,7 +6187,7 @@
     "Sunidhi Chauhan",
     "Shweta Pandit"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Sultana",
@@ -6416,7 +6416,7 @@
     "Shreya Ghoshal",
     "Natalie Di Luccio"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -9343,7 +9343,7 @@
     "Shiraz Uppal",
     "Shweta Pandit"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -9425,7 +9425,7 @@
     "Neeti Mohan",
     "Haricharan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -9479,7 +9479,7 @@
     "Aaryan Dinesh Kanagaratnam",
     "Haricharan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -9534,7 +9534,7 @@
     "Neeti Mohan",
     "Mano"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -10312,7 +10312,7 @@
     "Deepak",
     "Pooja AV"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -10690,7 +10690,7 @@
     "Shashwat Singh",
     "Shashaa Tirupati"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -10756,7 +10756,7 @@
     "Darshana KT",
     "Sudeep Jaipurwale"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -11944,7 +11944,7 @@
     "K.S. Chithra",
     "A.R. Ameen"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -12025,7 +12025,7 @@
     "Dr Narayan",
     "A.R. Ameen"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -12115,7 +12115,7 @@
     "Tanishk Bagchi",
     "Jubin Nautiyal"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -12737,7 +12737,7 @@
     "Shreya Ghoshal",
     "Hariharan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Shreya Ghoshal",
@@ -15742,7 +15742,7 @@
     "Vijay Prakash",
     "Sid Sriram"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Aditya Rao",
@@ -15872,7 +15872,7 @@
     "A.R. Ameen",
     "Anjali Gaikwad"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -17319,7 +17319,7 @@
     "Alma Ferovic",
     "Arjun Chandy"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Mohit Chauhan"
@@ -20144,7 +20144,7 @@
   },
   "https://music.apple.com/us/album/2-0-original-sound-track/1702863121": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -26979,6 +26979,26 @@
    ],
    "tracks": [
     "Muththa Mazhai Eclipsa Audio"
+   ]
+  },
+  "https://open.spotify.com/album/20MKednnanus84uEHfRvVQ": {
+   "artists": [
+    "Adithya RK",
+    "Rakendu Mouli"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "Adithya RK",
+     "A. R. Rahman",
+     "Rakendu Mouli"
+    ]
+   ],
+   "trackIds": [
+    "3pYzz4RGAXUonRrQhJm4Xq"
+   ],
+   "tracks": [
+    "Premanayyana"
    ]
   },
   "https://open.spotify.com/album/237a62e5OURRgvJ9G3yHM3": {
@@ -36515,6 +36535,26 @@
     "Heera"
    ]
   },
+  "https://open.spotify.com/album/4MfW4RVmarzcs8r4Pa8AK3": {
+   "artists": [
+    "Nitesh Aher",
+    "Rakendu Mouli"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Nitesh Aher",
+     "Rakendu Mouli"
+    ]
+   ],
+   "trackIds": [
+    "0scdiy0ZJgiaqqvW7LXnHY"
+   ],
+   "tracks": [
+    "Yethu"
+   ]
+  },
   "https://open.spotify.com/album/4NHRsm0K6U2PhxFgNhEBby": {
    "artists": [
     "Vijay Prakash",
@@ -38100,6 +38140,26 @@
     "Rural Folk + Thavil",
     "Rural Folk BGM",
     "Sowkiyama Musical"
+   ]
+  },
+  "https://open.spotify.com/album/4wVXnHxG8SKpdUFtcjYCnF": {
+   "artists": [
+    "Nitesh Aher",
+    "Rakendu Mouli"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Nitesh Aher",
+     "Rakendu Mouli"
+    ]
+   ],
+   "trackIds": [
+    "5LubHTfvXixjFd4flavQ0A"
+   ],
+   "tracks": [
+    "Tinga"
    ]
   },
   "https://open.spotify.com/album/4x7GV2cIg3cyzajNnQP5iZ": {
@@ -46824,6 +46884,26 @@
     "Veerane",
     "Raasa Kannu",
     "Jigu Jigu Rail"
+   ]
+  },
+  "https://open.spotify.com/album/7sqRl8WORANutcQaRrJm0d": {
+   "artists": [
+    "Adithya RK",
+    "Mashook Rahman"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "Adithya RK",
+     "A. R. Rahman",
+     "Mashook Rahman"
+    ]
+   ],
+   "trackIds": [
+    "5sugrdxrCyQ4gk0HD683Wt"
+   ],
+   "tracks": [
+    "Aval Peroli"
    ]
   },
   "https://open.spotify.com/album/7tJng3wvP3e4VXTadYCKYp": {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://en.wikipedia.org/wiki/A._R._Rahman_discography",
-  "revisionId": 1390666682,
+  "revisionId": 1391097355,
   "sections": [
     {
       "id": "original-scores/1990s",
@@ -1385,7 +1385,7 @@
         {
           "yearText": "TBA",
           "title": "Banaras",
-          "director": "BharatBala",
+          "director": "Bharat Bala",
           "language": "Hindi",
           "notes": "Completed"
         },
@@ -1402,6 +1402,27 @@
           "director": "S.J. Suryah",
           "language": "Tamil",
           "notes": "Filming"
+        },
+        {
+          "yearText": "TBA",
+          "title": "VP13",
+          "director": "Venkat Prabhu",
+          "language": "Tamil",
+          "notes": "Announced"
+        },
+        {
+          "yearText": "TBA",
+          "title": "Amri",
+          "director": "Mira Nair",
+          "language": "English",
+          "notes": "Post-Production"
+        },
+        {
+          "yearText": "TBA",
+          "title": "Massoom: Next Generation",
+          "director": "Shekhar Kapur",
+          "language": "Hindi",
+          "notes": "Pre-Production"
         },
         {
           "yearText": "TBA",

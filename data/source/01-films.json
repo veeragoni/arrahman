@@ -2901,7 +2901,7 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/6ppvLftZIWFQMlVTT6zpHA",
                 "appleMusic": "https://music.apple.com/in/album/sachin-a-billion-dreams-original-motion-picture/1237594374",
-                "youtubeMusic": "https://music.youtube.com/browse/MPREb_zxyJZhwC9Zl"
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_n5VB-HQk75Z_MYM0Mo2Hf2RF670ttjqeg"
               }
             },
             {
@@ -4397,11 +4397,36 @@
           ],
           "singles": [
             {
+              "title": "Premanayyana (From \"Moonwalk\")",
+              "language": "Telugu",
+              "date": "11-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/20MKednnanus84uEHfRvVQ",
+                "appleMusic": "https://music.apple.com/in/album/premanayyana-from-moonwalk-single/6846130465"
+              },
+              "sources": [
+                "https://open.spotify.com/album/20MKednnanus84uEHfRvVQ"
+              ]
+            },
+            {
+              "title": "Aval Peroli (From \"Moonwalk\")",
+              "language": "Tamil",
+              "date": "11-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/7sqRl8WORANutcQaRrJm0d",
+                "appleMusic": "https://music.apple.com/in/album/aval-peroli-from-moonwalk-single/6846442750"
+              },
+              "sources": [
+                "https://open.spotify.com/album/7sqRl8WORANutcQaRrJm0d"
+              ]
+            },
+            {
               "title": "Yethu (From \"Moonwalk\")",
               "language": "Hindi",
               "date": "10-12-2026",
               "links": {
-                "spotify": "https://open.spotify.com/album/1ugo0EciXKSzYF9pQFqRna"
+                "spotify": "https://open.spotify.com/album/1ugo0EciXKSzYF9pQFqRna",
+                "appleMusic": "https://music.apple.com/in/album/yethu-from-moonwalk-single/6845893518"
               },
               "sources": [
                 "https://open.spotify.com/album/1ugo0EciXKSzYF9pQFqRna"
@@ -4412,7 +4437,8 @@
               "language": "Telugu",
               "date": "10-12-2026",
               "links": {
-                "spotify": "https://open.spotify.com/album/4MfW4RVmarzcs8r4Pa8AK3"
+                "spotify": "https://open.spotify.com/album/4MfW4RVmarzcs8r4Pa8AK3",
+                "appleMusic": "https://music.apple.com/in/album/yethu-from-moonwalk-single/6845893087"
               },
               "sources": [
                 "https://open.spotify.com/album/4MfW4RVmarzcs8r4Pa8AK3"
@@ -4452,6 +4478,18 @@
               },
               "sources": [
                 "https://open.spotify.com/album/4tjmcjnfHaZzA6kk8fHHj5"
+              ]
+            },
+            {
+              "title": "Tinga (From \"Moonwalk\")",
+              "language": "Telugu",
+              "date": "08-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/4wVXnHxG8SKpdUFtcjYCnF",
+                "appleMusic": "https://music.apple.com/in/album/tinga-from-moonwalk-single/6845041059"
+              },
+              "sources": [
+                "https://open.spotify.com/album/4wVXnHxG8SKpdUFtcjYCnF"
               ]
             },
             {
@@ -5311,6 +5349,30 @@
             "appleMusic": "https://music.apple.com/in/album/banaras-original-motion-picture-soundtrack/1753413645"
           },
           "date": "03-01-2009"
+        },
+        {
+          "type": "work",
+          "title": "VP13",
+          "note": "Dir. Venkat Prabhu · Announced · Auto-added from Wikipedia discography",
+          "sources": [
+            "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+          ]
+        },
+        {
+          "type": "work",
+          "title": "Amri",
+          "note": "Dir. Mira Nair · Post-Production · Auto-added from Wikipedia discography",
+          "sources": [
+            "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+          ]
+        },
+        {
+          "type": "work",
+          "title": "Massoom: Next Generation",
+          "note": "Dir. Shekhar Kapur · Pre-Production · Auto-added from Wikipedia discography",
+          "sources": [
+            "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+          ]
         }
       ]
     },
