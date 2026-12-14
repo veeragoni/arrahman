@@ -5237,11 +5237,7 @@
         {
           "type": "work",
           "title": "Killer",
-          "note": "SJ Suriya",
-          "links": {
-            "spotify": "https://open.spotify.com/album/28bd96tbsfh7ii02qKsvaY"
-          },
-          "date": "29-07-1991"
+          "note": "SJ Suriya"
         },
         {
           "type": "work",
@@ -5343,12 +5339,7 @@
           "note": "Dir. BharatBala · Completed · Auto-added from Wikipedia discography",
           "sources": [
             "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
-          ],
-          "links": {
-            "spotify": "https://open.spotify.com/album/2WSfhVd261luZu0mvkAM14",
-            "appleMusic": "https://music.apple.com/in/album/banaras-original-motion-picture-soundtrack/1753413645"
-          },
-          "date": "03-01-2009"
+          ]
         },
         {
           "type": "work",

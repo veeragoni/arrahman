@@ -592,7 +592,7 @@
   }
 
   // ---------- Render compact list items (everything except films) ----------
-  function renderListItem(item, subsectionProviders) {
+  function renderListItem(item, subsectionProviders, forthcoming) {
     const title = item.title || '';
     const date = item.date || '';
     const year = item.year || item.y || '';
@@ -613,7 +613,7 @@
       <div class="entry-body">
         <div class="entry-top">
           <div class="entry-title">${highlight(title)}${noteHtml}</div>
-          <div class="entry-year">${meta}</div>
+          <div class="entry-year">${forthcoming ? `<span class="lang lang-forthcoming">Forthcoming${year ? ' · ' + escapeHtml(String(year)) : ''}</span>` : meta}</div>
           ${suggestable(item.providers || subsectionProviders) ? renderSuggestEdit(title, '', item) : ''}
         </div>
         ${singlesRow ? `<div class="entry-versions">${singlesRow}</div>` : ''}
@@ -655,22 +655,57 @@
     return (parseInt(releaseYear(item.date, item.year || item.y), 10) || 0) * 10000;
   }
 
-  function renderSubsection(sub) {
-    if (!sub.items || sub.items.length === 0) return '';
+  // Forthcoming work is kept in its own subsection in the data (discovery
+  // moves an entry out once it releases), but it is shown at the top of its
+  // section's first list, newest first, so it reads as the head of that list.
+  // Only forthcoming work with released audio (a single, or a linked album)
+  // is shown; the rest has nothing to play yet and stays out of the page.
+  const FORTHCOMING_SUBSECTION_IDS = new Set(['forthcoming']);
+
+  const hasLinks = (target) => Object.values((target && target.links) || {}).some(Boolean);
+
+  function hasReleasedAudio(item) {
+    return hasLinks(item) || (item.singles || []).length > 0
+      || (item.versions || []).some(hasLinks);
+  }
+
+  function shownItems(sub) {
+    const items = sub.items || [];
+    return FORTHCOMING_SUBSECTION_IDS.has(sub.id) ? items.filter(hasReleasedAudio) : items;
+  }
+
+  function sortByRelease(items, isFilm) {
+    return items.slice().sort((a, b) => entrySortKey(b, isFilm(b)) - entrySortKey(a, isFilm(a)));
+  }
+
+  function renderSubsection(sub, forthcoming) {
+    const upcoming = forthcoming && forthcoming.items ? forthcoming.items : [];
+    if ((!sub.items || sub.items.length === 0) && upcoming.length === 0) return '';
     const isFilm = (item) => item.type === 'film' || sub.type === 'films';
     renderContext.subsection = sub.title || '';
-    const sortedItems = sub.items.slice().sort((a, b) => entrySortKey(b, isFilm(b)) - entrySortKey(a, isFilm(a)));
+    const sortedItems = sortByRelease(sub.items || [], isFilm);
     let entriesHtml = '';
-    if (sub.type === 'films') {
-      entriesHtml = sortedItems.map(item => renderFilmEntry(item, null, sub.providers)).join('');
-    } else {
-      entriesHtml = sortedItems.map(item => renderListItem(item, sub.providers)).join('');
+    if (upcoming.length) {
+      renderContext.subsection = forthcoming.title || renderContext.subsection;
+      entriesHtml += sortByRelease(upcoming, item => item.type === 'film')
+        .map(item => item.type === 'film'
+          ? renderFilmEntry(item, null, forthcoming.providers || sub.providers)
+          : renderListItem(item, forthcoming.providers || sub.providers, true))
+        .join('');
+      renderContext.subsection = sub.title || '';
     }
+    if (sub.type === 'films') {
+      entriesHtml += sortedItems.map(item => renderFilmEntry(item, null, sub.providers)).join('');
+    } else {
+      entriesHtml += sortedItems.map(item => renderListItem(item, sub.providers)).join('');
+    }
+    const count = (sub.items || []).length + upcoming.length;
+    const countText = upcoming.length ? `${count} entries · ${upcoming.length} forthcoming` : `${count} entries`;
     return `<div class="subsection" data-sub-id="${sub.id}">
       <div class="sub-head">
         <span class="sub-num">${sub.num}</span>
         <span class="sub-title">${escapeHtml(sub.title)}</span>
-        <span class="sub-count">${sub.items.length} entries</span>
+        <span class="sub-count">${countText}</span>
       </div>
       <div class="grid">
         ${entriesHtml}
@@ -681,9 +716,16 @@
   function renderSection(section) {
     // count
     let total = 0;
-    section.subsections.forEach(s => total += (s.items ? s.items.length : 0));
+    section.subsections.forEach(s => total += shownItems(s).length);
     renderContext.category = section.title || '';
-    const subsHtml = section.subsections.map(renderSubsection).join('');
+    const forthcoming = section.subsections.filter(sub => FORTHCOMING_SUBSECTION_IDS.has(sub.id));
+    const lists = section.subsections.filter(sub => !FORTHCOMING_SUBSECTION_IDS.has(sub.id));
+    const upcoming = forthcoming.length ? {
+      title: forthcoming[0].title,
+      providers: forthcoming[0].providers,
+      items: forthcoming.flatMap(shownItems),
+    } : null;
+    const subsHtml = lists.map((sub, i) => renderSubsection(sub, i === 0 ? upcoming : null)).join('');
     return `<section class="section" id="section-${section.id}" data-section-id="${section.id}">
       <div class="section-head">
         <div class="section-num">${section.num}</div>
@@ -1036,7 +1078,7 @@
 
   // ---------- Stats ----------
   const countSectionEntries = (section) =>
-    (section.subsections || []).reduce((count, subsection) => count + (subsection.items ? subsection.items.length : 0), 0);
+    (section.subsections || []).reduce((count, subsection) => count + shownItems(subsection).length, 0);
 
   const splitStatIds = (value) =>
     (value || '').split(',').map(id => id.trim()).filter(Boolean);
@@ -1052,7 +1094,7 @@
       // Fan sites are pointers to other people's collections, not works.
       if (section.id !== 'fans') total += sectionTotal;
       (section.subsections || []).forEach(subsection => {
-        subsectionCounts.set(subsection.id, subsection.items ? subsection.items.length : 0);
+        subsectionCounts.set(subsection.id, shownItems(subsection).length);
       });
     });
 
