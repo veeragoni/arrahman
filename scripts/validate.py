@@ -496,7 +496,7 @@ def main() -> None:
     require("'https://music.apple.com/search?term=' + encodeURIComponent('A R Rahman ' + q)" not in app_js, "Apple Music fallback must not use the no-storefront search URL")
     require("'https://www.google.com/search?q=' + encodeURIComponent(q + ' spotify')" not in app_js, "Spotify must not fall back to Google search")
     require("'https://open.spotify.com/search/' + encodeURIComponent('A R Rahman ' + q)" in app_js, "Spotify fallback must use Spotify search")
-    require("if (!directUrl && !provider.search) return ''" in app_js, "app.js must hide providers without direct links or generated search fallbacks")
+    require("if (!directUrl && (directOnly || !provider.search)) return ''" in app_js, "app.js must hide providers without direct links or generated search fallbacks, and searches on films still to come")
     require("youtube:" in app_js, "app.js must support YouTube links")
     require("function filmProviderQuery" in app_js, "app.js must build film provider searches with language context")
     require("function languageKey" in app_js, "app.js must normalize language filter keys")

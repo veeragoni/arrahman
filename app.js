@@ -157,12 +157,16 @@
 
   const providerOrder = ['spotify', 'youtubeMusic', 'appleMusic', 'youtube'];
 
-  function renderProviderLinks(query, links = {}, providerIds = providerOrder) {
+  // A film still to come has no album to search for: a search for its bare
+  // title only finds other people's songs, so it shows its own links or none.
+  const PENDING_SUBSECTION_IDS = new Set(['forthcoming', 'announced', 'no-updates']);
+
+  function renderProviderLinks(query, links = {}, providerIds = providerOrder, directOnly = false) {
     return providerIds.map((providerId) => {
       const provider = providers[providerId];
       if (!provider) return '';
       const directUrl = links && links[providerId];
-      if (!directUrl && !provider.search) return '';
+      if (!directUrl && (directOnly || !provider.search)) return '';
       const href = directUrl || provider.search(query);
       const mode = directUrl ? 'Open' : 'Search';
       return `<a class="provider-link ${provider.className} ${directUrl ? '' : 'generated'}" href="${escapeHtml(href)}" target="_blank" rel="noopener" title="${mode} ${provider.label}: ${escapeHtml(query)}" aria-label="${mode} ${provider.label}: ${escapeHtml(query)}">
@@ -592,7 +596,7 @@
   }
 
   // ---------- Render compact list items (everything except films) ----------
-  function renderListItem(item, subsectionProviders, forthcoming) {
+  function renderListItem(item, subsectionProviders, forthcoming, pending = forthcoming) {
     const title = item.title || '';
     const date = item.date || '';
     const year = item.year || item.y || '';
@@ -620,7 +624,7 @@
         ${renderCredits(director, credits)}
         <div class="entry-actions">
           ${renderPlayButtons(item, title, entryYear)}
-          ${renderProviderLinks(q, item.links, item.providers || subsectionProviders)}
+          ${renderProviderLinks(q, item.links, item.providers || subsectionProviders, pending)}
         </div>
       </div>
     </div>`;
@@ -697,7 +701,7 @@
     if (sub.type === 'films') {
       entriesHtml += sortedItems.map(item => renderFilmEntry(item, null, sub.providers)).join('');
     } else {
-      entriesHtml += sortedItems.map(item => renderListItem(item, sub.providers)).join('');
+      entriesHtml += sortedItems.map(item => renderListItem(item, sub.providers, false, PENDING_SUBSECTION_IDS.has(sub.id))).join('');
     }
     const count = (sub.items || []).length + upcoming.length;
     const countText = upcoming.length ? `${count} entries · ${upcoming.length} forthcoming` : `${count} entries`;

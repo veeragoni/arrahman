@@ -724,6 +724,80 @@ def is_pending_subsection(category_id, subsection_id):
     return category_id == FILMS_CATEGORY_ID and subsection_id in PENDING_SUBSECTION_IDS
 
 
+def release_fits_pending_film(release_year, film_year=None, today=None):
+    """Whether a release from ``release_year`` can belong to a film that has
+    not come out yet. A film with a year (its own, or Wikipedia's) takes
+    releases within a year of it: Inji Vellam (2027) has 2026 singles. A film
+    Wikipedia lists as TBA is due this year or later, so its releases are at
+    most a year old. Anything older is another album that shares the name."""
+    if not release_year:
+        return True
+    today = today or date.today()
+    if film_year:
+        return abs(int(release_year) - int(film_year)) <= 1
+    return int(release_year) >= today.year - 1
+
+
+def pending_film_year(item, sections=(), today=None):
+    """A pending film's year: its own, else the one Wikipedia gives it. Only
+    unreleased rows count: "Slumdog Millionaire [Sequel]" is not the 2008
+    film its title matches."""
+    if item.get("year"):
+        return int(item["year"])
+    names = [item.get("title", "")] + list(item.get("aliases") or [])
+    for section in sections:
+        if section.get("kind") not in {"film", "film-upcoming"}:
+            continue
+        for entry in section.get("entries", []):
+            if entry.get("year") and not is_released(entry, section, today) and any(
+                titles_match(wiki_name, name) for wiki_name in entry_names(entry) for name in names
+            ):
+                return int(entry["year"])
+    return None
+
+
+def drop_mismatched_pending_links(sections=(), source_dir=SOURCE_DIR, dry_run=False, today=None):
+    """Take album links and singles off Forthcoming / Announced / No Updates
+    films when their release year does not fit the film's (see
+    release_fits_pending_film), so a same-named album from years ago never
+    stands in for a film still to come. Returns the number of entries
+    changed."""
+    path, category = build.find_source_category(source_dir, FILMS_CATEGORY_ID)
+    if not path or not category:
+        return 0
+    changed = 0
+    for subsection in category.get("subsections", []):
+        if subsection.get("id") not in PENDING_SUBSECTION_IDS:
+            continue
+        for item in subsection.get("items", []):
+            title = item.get("title", "")
+            film_year = pending_film_year(item, sections, today)
+            touched = False
+            # A pending entry's date came with its link: it is the album's.
+            if item.get("links") and not release_fits_pending_film(build.extract_year(item.get("date")), film_year, today):
+                print(f"  unlink ({subsection['id']}): {title} — album from {item.get('date')} "
+                      f"does not fit {film_year or 'TBA'}", file=sys.stderr)
+                item.pop("links")
+                item.pop("date", None)
+                touched = True
+            singles = item.get("singles") or []
+            kept = [s for s in singles if release_fits_pending_film(build.extract_year(s.get("date")), film_year, today)]
+            for single in singles:
+                if single not in kept:
+                    print(f"  drop single ({subsection['id']}): {title} — {single.get('title', '')} "
+                          f"({single.get('date')}) does not fit {film_year or 'TBA'}", file=sys.stderr)
+            if len(kept) != len(singles):
+                if kept:
+                    item["singles"] = kept
+                else:
+                    item.pop("singles")
+                touched = True
+            changed += touched
+    if changed and not dry_run:
+        path.write_text(json.dumps(category, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return changed
+
+
 def version_languages(language_text):
     """Source-JSON language labels for a Wikipedia language cell."""
     labels = []
@@ -1061,6 +1135,7 @@ def sync(html, revid, dry_run=False, extract_only=False, min_year=None, today=No
             file=sys.stderr,
         )
     changed = apply_plan(plan, sections, source_dir=source_dir, dry_run=dry_run)
+    changed += drop_mismatched_pending_links(sections, source_dir=source_dir, dry_run=dry_run, today=today)
     if fetch_dates and not dry_run:
         try:
             changed += backfill_release_dates(sections, source_dir=source_dir)

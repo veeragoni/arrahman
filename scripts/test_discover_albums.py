@@ -802,6 +802,23 @@ class ExtrasRowTests(unittest.TestCase):
                  "collectionViewUrl": "https://music.apple.com/in/album/x/1"}
         self.assertEqual(discover_albums.apple_candidate_score(self.film_row(), cover), -1)
 
+    def test_another_rahmans_album_is_never_matched(self) -> None:
+        names = discover_albums.build.names_rahman
+        self.assertTrue(names("A.R. Rahman"))
+        self.assertTrue(names("AR Rahman & Shreya Ghoshal"))
+        self.assertTrue(names("A. R. Rahman"))
+        self.assertFalse(names("Anisur Rahman Rana"))
+        self.assertFalse(names("Ummeed Global Ki Dilkashi Wali Rahmani"))
+        other = {"wrapperType": "collection", "artistName": "Anisur Rahman Rana",
+                 "collectionName": "Padaiyappa - Single", "releaseDate": "1999-01-01T00:00:00Z",
+                 "collectionViewUrl": "https://music.apple.com/in/album/x/2"}
+        self.assertEqual(discover_albums.apple_candidate_score(self.film_row(), other), -1)
+        album = self.album("Padaiyappa (Original Motion Picture Soundtrack)", "x3")
+        album["artists"] = [{"name": "Anisur Rahman Rana"}]
+        for track in album.get("tracks", {}).get("items", []):
+            track["artists"] = [{"name": "Anisur Rahman Rana"}]
+        self.assertEqual(discover_albums.build.spotify_album_score(self.film_row(), album), -1)
+
     def test_extras_album_is_filed_under_its_film(self) -> None:
         score = self.album("Padaiyappa (Original Background Score)")
         targets = [(self.film_row(), {}), (self.film_row("Narasimha", "Telugu"), {})]
@@ -940,6 +957,8 @@ class FilmSinglesTests(unittest.TestCase):
         self.assertIs(find([films], {"injivellam"}, 2026), pending)
         self.assertIs(find([films], {"aduguadugulo"}, 2026), pending)
         self.assertIsNone(find([films], {"pele"}, 2026))
+        # A single years before the film is another song of that name.
+        self.assertIsNone(find([films], {"injivellam"}, 2024))
         # A dated film of that name wins over an undated forthcoming one.
         self.assertEqual(find([films], {"muthu"}, 2026)["year"], 1995)
         # Its own link is a stand-in, so that single still joins the list.

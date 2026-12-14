@@ -399,6 +399,39 @@ class SnapshotTests(unittest.TestCase):
         changed[0]["entries"].append({"year": 2026, "title": "New Film"})
         self.assertEqual(wiki.build_snapshot(changed, 102, first)["revisionId"], 102)
 
+    def test_pending_films_lose_releases_from_the_wrong_year(self) -> None:
+        today = date(2026, 12, 14)
+        fits = wiki.release_fits_pending_film
+        self.assertTrue(fits(2026, 2027, today))      # Inji Vellam's singles
+        self.assertFalse(fits(2024, 2026, today))
+        self.assertTrue(fits(2025, None, today))      # TBA: due now or later
+        self.assertFalse(fits(2024, None, today))
+        self.assertTrue(fits(None, None, today))
+
+        old = {"spotify": "https://open.spotify.com/album/old"}
+        new = {"spotify": "https://open.spotify.com/album/new"}
+        category = films_category(
+            forthcoming=[
+                {"type": "work", "title": "Dilkashi", "links": old, "date": "06-10-2024"},
+                {"type": "work", "title": "Inji Vellam", "year": 2027, "links": new, "date": "29-01-2027",
+                 "singles": [{"title": "Aachi Aachi", "date": "25-11-2026", "links": new},
+                             {"title": "Old Song", "date": "01-01-2020", "links": old}]},
+            ],
+            announced=[{"type": "work", "title": "Slumdog Millionaire [Sequel]", "links": old, "date": "12-01-2009"}],
+        )
+        sections = [{"kind": "film", "entries": [{"year": 2008, "title": "Slumdog Millionaire"}]}]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "01-films.json"
+            path.write_text(json.dumps(category), encoding="utf-8")
+            self.assertEqual(wiki.drop_mismatched_pending_links(sections, source_dir=Path(tmp), today=today), 3)
+            saved = json.loads(path.read_text(encoding="utf-8"))
+        dilkashi, inji = saved["subsections"][1]["items"]
+        self.assertNotIn("links", dilkashi)
+        self.assertNotIn("date", dilkashi)
+        self.assertEqual(inji["links"], new)
+        self.assertEqual([s["title"] for s in inji["singles"]], ["Aachi Aachi"])
+        self.assertNotIn("links", saved["subsections"][2]["items"][0])
+
     def test_sync_refuses_an_article_without_film_tables(self) -> None:
         with self.assertRaises(RuntimeError):
             wiki.sync("<h2>Original scores</h2><p>nothing here</p>", 1, dry_run=True, fetch_dates=False)

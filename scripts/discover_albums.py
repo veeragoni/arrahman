@@ -180,7 +180,8 @@ def apple_candidate_score(subject, result):
         result.get("artistName", ""),
     ])
     normalized_haystack = normalize_search_text(haystack)
-    if "rahman" not in normalized_haystack:
+    # His album, not another artist's that shares the title.
+    if not build.names_rahman(result.get("artistName", "")):
         return -1
 
     expected_language = build.spotify_expected_language(subject)
@@ -296,7 +297,7 @@ def ytmusic_albums_from_payload(payload):
 def ytmusic_candidate_score(subject, album):
     haystack = " ".join([album.get("title", ""), album.get("subtitle", "")])
     normalized_haystack = normalize_search_text(haystack)
-    if "rahman" not in normalized_haystack:
+    if not build.names_rahman(album.get("subtitle", "")):
         return -1
 
     expected_language = build.spotify_expected_language(subject)
@@ -390,7 +391,7 @@ def rahman_track_share(album):
         1
         for track in tracks
         if any(
-            "rahman" in normalize_search_text(artist.get("name", ""))
+            build.names_rahman(artist.get("name", ""))
             for artist in track.get("artists", [])
             if isinstance(artist, dict)
         )
@@ -2066,6 +2067,8 @@ def find_film_for_hints(categories, hints, year=None):
             for item in subsection.get("items", []):
                 pending = subsection.get("id") in build.FILM_LINK_AUDIT_EXCLUDED_SUBSECTIONS
                 if not (pending or isinstance(item.get("versions"), list)) or not (film_name_keys(item) & hints):
+                    continue
+                if pending and not wikipedia_discography.release_fits_pending_film(year, item.get("year")):
                     continue
                 # A forthcoming film without a year ranks behind any dated one.
                 distance = abs(int(year or item["year"]) - int(item["year"])) if item.get("year") else 1000
