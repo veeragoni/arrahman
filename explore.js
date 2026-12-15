@@ -39,6 +39,8 @@
   const GRAPH_MATCHES_NARROW = 12;
   const COMBINED_RESULTS = 40;
   const EXPAND_MATCHES = 4;
+  // While searching, the Player lists at most this many of the songs found.
+  const TYPED_SONGS = 200;
   // How many shared singers and directors a year or language view draws.
   const HUB_PEOPLE = 36;
   const PERSON_SONGS_SHOWN = 120;
@@ -216,7 +218,7 @@
       album = makeNode(id, 'album', title);
       Object.assign(album, {
         year, kind: category.id === 'films' ? 'Film' : category.id === 'new-releases' ? 'Release' : 'Album', versions: [], songs: new Map(),
-        people: new Map(), lyricists: new Map(), languages: new Set(), director: '', art: '',
+        people: new Map(), lyricists: new Map(), writtenIn: new Map(), languages: new Set(), director: '', art: '',
       });
       albums.push(album);
     }
@@ -229,15 +231,22 @@
       album.versions.push({ label, language, title: baseTitle(version.title || ''), extra: Boolean(extra), links: version.links || {} });
       if (language && !/^(other|version)$/i.test(language)) album.languages.add(language);
       if (!album.art && version.art) album.art = version.art;
+      // Which languages of the album each lyricist wrote for.
+      const wroteFor = key => {
+        if (!album.writtenIn.has(key)) album.writtenIn.set(key, new Set());
+        album.writtenIn.get(key).add(language);
+      };
       (version.lyricists || []).forEach(name => {
         const key = personKey(name);
-        if (key && !album.lyricists.has(key)) album.lyricists.set(key, name);
+        if (!key) return;
+        if (!album.lyricists.has(key)) album.lyricists.set(key, name);
+        wroteFor(key);
       });
       (version.artists || []).forEach(name => {
         const key = personKey(name);
         if (!key) return;
         // Providers list some lyricists among a track's artists.
-        if (establishedLyricists.has(key)) { if (!album.lyricists.has(key)) album.lyricists.set(key, name); return; }
+        if (establishedLyricists.has(key)) { if (!album.lyricists.has(key)) album.lyricists.set(key, name); wroteFor(key); return; }
         if (!album.people.has(key)) album.people.set(key, name);
       });
       // A second song of the same title on one listing (two "Laali Laali"s,
@@ -250,10 +259,12 @@
         const key = nth > 1 ? `${base}~${nth}` : base;
         if (!album.songs.has(key)) album.songs.set(key, { name, key, sources: [], singers: new Map(), lyricists: new Map() });
         const song = album.songs.get(key);
+        let byArtist = false;
         ((version.trackArtists || [])[index] || []).forEach(singer => {
           const id = personKey(singer);
           if (!id) return;
           if (establishedLyricists.has(id)) {
+            byArtist = true;
             song.lyricists.set(id, singer);
             if (!album.lyricists.has(id)) album.lyricists.set(id, singer);
             return;
@@ -265,7 +276,7 @@
         const written = (version.trackLyricists || [])[index] || [];
         const writers = written.length ? written : ((version.lyricists || []).length === 1 ? version.lyricists : []);
         writers.forEach(writer => { const id = personKey(writer); if (id) song.lyricists.set(id, writer); });
-        album.songs.get(key).sources.push({ label, language, links: version.links || {}, plays: songPlays(name, version, index) });
+        album.songs.get(key).sources.push({ label, language, written: byArtist || writers.length > 0, links: version.links || {}, plays: songPlays(name, version, index) });
       });
     });
     (item.singles || []).forEach(single => addSingle(album, single));
@@ -704,7 +715,7 @@
   // ({ node, k }) or everything on the graph ({ fit: maxZoom }).
   // filters: what is open. One filter is that item's own view (also kept in
   // focus); several narrow each other down (their result is kept in combo).
-  const state = { filters: [], focus: null, combo: null, mirrored: false, hover: null, matches: null, follow: null };
+  const state = { filters: [], focus: null, combo: null, mirrored: false, hover: null, matches: null, typed: null, follow: null };
   const drag = { node: null, panning: false, moved: false, touch: false, startX: 0, startY: 0, lastX: 0, lastY: 0 };
   let lastTap = null;
   const pointers = new Map();
@@ -1207,11 +1218,22 @@
       // A singer or lyricist narrows an album's songs only where the album
       // says who is on which song; otherwise all its songs stay.
       const singersKnown = album.songNodes.some(node => node.song.singers.size);
-      const lyricsKnown = album.songNodes.some(node => node.song.lyricists.size);
+      // A lyricist credited on the album but on none of its songs may have
+      // written any song that names no writer, in a language they are
+      // credited for or one that credits nobody (Veturi on Sakhi, whose
+      // lyricists are all listed under Alai Payuthey).
+      const creditedLanguages = new Set(Array.from(album.writtenIn.values()).flatMap(set => Array.from(set)));
+      const onNoSong = key => !album.songNodes.some(node => node.song.lyricists.has(key) || node.song.singers.has(key));
+      const mayHaveWritten = (key, song) => song.sources.some(source => !source.written
+        && (!creditedLanguages.has(source.language) || (album.writtenIn.get(key) || new Set()).has(source.language))
+        && (!languages.length || languages.includes(source.language)));
       const onSong = (person, song) => {
+        // A director is on every song of their own film, also when they are
+        // credited as a singer or lyricist elsewhere (Mani Ratnam).
+        if (person.directed.includes(album)) return true;
         const key = person.id.slice(2);
         if (song.singers.has(key) || song.lyricists.has(key)) return true;
-        if (album.lyricists.has(key) && !lyricsKnown) return true;
+        if (album.lyricists.has(key) && onNoSong(key)) return mayHaveWritten(key, song);
         return album.people.has(key) && !singersKnown;
       };
       songs.set(album, Array.from(album.songs.values()).filter(song => (
@@ -1244,6 +1266,7 @@
     state.focus = list.length === 1 ? list[0] : null;
     state.combo = list.length > 1 ? combine(list) : null;
     state.matches = null;
+    state.typed = null;
     state.preview = false;
     // The search box always says what the graph is filtered by.
     if (options.mirror || list.length > 1) {
@@ -1506,7 +1529,8 @@
   // ---------- Player view ----------
   // The same search and filters as the graph, shown as a list of songs to
   // play: a singer lists every song they are on, a language every song in
-  // it, an album its tracks. Names in the list open what they name.
+  // it, an album its tracks. It narrows while typing, as the graph does.
+  // Names in the list open what they name.
   const songView = document.getElementById('songview');
 
   // One row per song: the version it plays (in the chosen languages, or
@@ -1524,6 +1548,8 @@
 
   function songItems() {
     const items = [];
+    const typed = state.filters.length ? null : state.typed;
+    const combo = state.combo || (typed && typed.combo);
     const push = (song, album, languages) => {
       const all = song.sources.filter(source => !languages || !languages.length || languages.includes(source.language));
       if (!all.length) return;
@@ -1536,8 +1562,23 @@
       }
     };
     const fromAlbums = (list, languages) => list.slice().sort(byYear).forEach(album => album.songs.forEach(song => push(song, album, languages)));
-    if (state.combo) {
-      state.combo.albums.slice().sort(byYear).forEach(album => (state.combo.songs.get(album) || []).forEach(song => push(song, album, state.combo.languages)));
+    if (combo) {
+      combo.albums.slice().sort(byYear).forEach(album => (combo.songs.get(album) || []).forEach(song => push(song, album, combo.languages)));
+      return items;
+    }
+    if (typed) {
+      // The songs of everything the search matched, best match first.
+      const seen = new Set();
+      const add = (song, album, languages) => {
+        if (seen.has(song) || items.length >= TYPED_SONGS) return;
+        seen.add(song);
+        push(song, album, languages);
+      };
+      typed.nodes.forEach(match => {
+        if (match.type === 'song') add(match.song, match.album);
+        else if (match.type === 'person') personSongs(match).forEach(item => add(item.song, item.album));
+        else albumsOf(match).slice().sort(byYear).forEach(album => album.songs.forEach(song => add(song, album, match.type === 'language' ? [match.name] : null)));
+      });
       return items;
     }
     const node = state.focus;
@@ -1594,23 +1635,33 @@
 
   function renderSongView() {
     if (view !== 'player') return;
-    if (!state.filters.length) { songView.innerHTML = songViewHome(); songView.scrollTop = 0; return; }
+    const typed = state.filters.length ? null : state.typed;
+    if (!state.filters.length && !typed) { songView.innerHTML = songViewHome(); songView.scrollTop = 0; return; }
+    // Nothing is open while typing, so the numbered songs start over.
+    if (typed) { panelEntries = []; panelLists = []; }
     const items = songItems();
     const entries = items.filter(item => item.source.entry).map(item => item.source.entry);
-    const filters = state.filters;
-    const name = filters.map(filter => filter.name || filter.label).join(' · ');
+    const filters = typed ? typed.filters : state.filters;
+    const name = filters.map(filter => filter.name || filter.label).join(' · ') || typed.query;
     const node = state.focus;
-    const kind = state.combo ? 'Filtered by' : node.type === 'person' ? Array.from(node.roles).join(' · ')
+    const kind = typed ? 'Search' : state.combo ? 'Filtered by' : node.type === 'person' ? Array.from(node.roles).join(' · ')
       : node.type === 'album' ? node.kind : node.type === 'song' ? 'Song' : node.type === 'language' ? 'Language' : 'Year';
     const chips = state.combo ? `<div class="facts filters">${filters.map(filter => (
       `<button type="button" class="t-${kindOf(filter)}" data-remove="${escapeHtml(filter.id)}" title="Remove this filter">${escapeHtml(filter.name || filter.label)} ×</button>`
     )).join('')}</div>` : '';
     const albumsCount = new Set(items.map(item => item.album)).size;
     const by = node && node.type === 'album' && node.director ? `Directed by ${nodeButton(nodesById.get('p:' + personKey(node.director)) || node, node.director)} · ` : '';
-    songView.innerHTML = `<header class="sv-head"><p class="kind${node ? ' t-' + kindOf(node) : ''}">${escapeHtml(kind)}</p>${chips}<h2>${escapeHtml(state.combo ? name : (node.name || node.label))}</h2>`
-      + `<p class="by">${by}${items.length} ${items.length === 1 ? 'song' : 'songs'}${albumsCount > 1 ? ` on ${albumsCount} films and albums` : ''}${entries.length < items.length ? ` · ${entries.length} play here, ↗ opens the rest` : ''}</p>`
+    const capped = typed && !typed.combo && items.length >= TYPED_SONGS;
+    const combo = state.combo || (typed && typed.combo);
+    const found = !typed || (typed.combo ? filters : typed.nodes).length > 0;
+    const none = !found ? 'Nothing matches that. Try a song, film or singer.'
+      : combo && !combo.albums.length ? 'No film or album has all of these together.'
+        : combo ? `${combo.albums.length === 1 ? 'One film or album matches' : combo.albums.length + ' films and albums match'}, but no single song on ${combo.albums.length === 1 ? 'it' : 'them'} has all of these together.`
+          : 'No songs listed for this yet.';
+    songView.innerHTML = `<header class="sv-head"><p class="kind${node ? ' t-' + kindOf(node) : ''}">${escapeHtml(kind)}</p>${chips}<h2>${escapeHtml(name)}</h2>`
+      + `<p class="by">${by}${capped ? 'First ' : ''}${items.length} ${items.length === 1 ? 'song' : 'songs'}${albumsCount > 1 ? ` on ${albumsCount} films and albums` : ''}${entries.length < items.length ? ` · ${entries.length} play here, ↗ opens the rest` : ''}</p>`
       + `${songActions(node && node.type === 'language' ? `${node.name} songs` : name, entries)}</header>`
-      + (items.length ? `<ol class="sv-list">${items.map(songViewRow).join('')}</ol>` : '<p class="by">No songs listed for this yet.</p>');
+      + (items.length ? `<ol class="sv-list">${items.map(songViewRow).join('')}</ol>` : `<p class="by">${none}</p>`);
     songView.scrollTop = 0;
     markPlaying();
   }
@@ -1796,9 +1847,11 @@
     if (!terms.length) {
       const wasSearching = Boolean(state.matches);
       state.matches = null;
+      state.typed = null;
       state.preview = false;
       closeResults();
       refreshActive();
+      renderSongView();
       if (wasSearching) fitSoon();
       requestDraw();
       return;
@@ -1830,6 +1883,7 @@
       // The graph previews exactly what choosing these filters would show.
       state.matches = comboNodes(comboFound, combo);
       state.preview = true;
+      state.typed = { query, filters: comboFound, combo };
       html += `<li class="group" role="presentation">${comboFound.length > 1 ? 'Filters · applied together' : 'Filters'}</li>`;
       filters.forEach(filter => {
         if (filter.node) addOption(filter.node, fold(filter.part).split(/[^a-z0-9]+/).filter(Boolean));
@@ -1844,6 +1898,8 @@
       const scored = runSearch(query);
       // The graph itself is the result: it narrows to what matched.
       state.matches = new Set(scored.slice(0, cap).map(item => item.entry.node));
+      // The Player lists the songs of the same matches.
+      state.typed = { query, filters: [], nodes: Array.from(state.matches) };
       const groups = ['Films & albums', 'People', 'Songs', 'Years & languages'];
       const bestOf = group => { const hit = scored.find(item => item.entry.group === group); return hit ? hit.score : 0; };
       groups.sort((a, b) => bestOf(b) - bestOf(a));
@@ -1861,6 +1917,7 @@
     input.setAttribute('aria-expanded', 'true');
     setActiveOption(options.length ? 0 : -1);
     refreshActive();
+    renderSongView();
     fitSoon(1.5);
   }
 
@@ -1928,6 +1985,7 @@
     clearButton.hidden = true;
     state.mirrored = false;
     state.matches = null;
+    state.typed = null;
     state.preview = false;
     state.hover = null;
     closeResults();
@@ -1935,7 +1993,7 @@
     refreshActive();
     state.follow = null;
     moveCamera(0, 0, HOME_ZOOM);
-    if (view === 'player') dock();
+    if (view === 'player') { dock(); renderSongView(); }
     try { history.replaceState(null, '', location.pathname + location.search); } catch (error) { /* file: pages */ }
   });
 

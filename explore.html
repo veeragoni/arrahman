@@ -590,7 +590,14 @@
     body.player-view.player-split .songview { right: calc(var(--player-side-w) + 20px); }
     body.player-view.docked .finder { left: 20px; width: min(760px, calc(100vw - 60px)); }
     body.player-view.docked.player-split .finder { width: min(760px, calc(100vw - var(--player-side-w) - 60px)); }
-    body.player-view.docked .results { max-height: calc(100vh - 190px); }
+    /* While the results are open they take a left column and the songs sit
+       beside them, so the list is in view as it narrows. */
+    body.player-view.docked .results { width: 360px; }
+    body.player-view .finder:has(.results:not([hidden])) ~ .songview { left: 396px; }
+  }
+  /* No room beside them on a smaller screen: the songs move below. */
+  @media (max-width: 1099px) {
+    body.player-view .finder:has(.results:not([hidden])) ~ .songview { top: calc(126px + 30vh + env(safe-area-inset-top, 0px)); }
   }
   .sv-head { padding: 6px 0 14px; border-bottom: 1px solid var(--line); }
   .sv-head .kind { font-family: var(--mono); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-dim); }
