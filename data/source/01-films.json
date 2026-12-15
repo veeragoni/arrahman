@@ -4397,6 +4397,16 @@
           ],
           "singles": [
             {
+              "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
+              "date": "13-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/0YT2OgRAH0TZGBN2lDhhTh"
+              },
+              "sources": [
+                "https://open.spotify.com/album/0YT2OgRAH0TZGBN2lDhhTh"
+              ]
+            },
+            {
               "title": "Premanayyana (From \"Moonwalk\")",
               "language": "Telugu",
               "date": "11-12-2026",
@@ -5445,15 +5455,24 @@
         },
         {
           "type": "work",
-          "title": "Slumdog Millionaire [Sequel]"
+          "title": "Slumdog Millionaire [Sequel]",
+          "links": {
+            "spotify": "https://open.spotify.com/album/28tUf89XzjZ5O5yOnvVTqM"
+          }
         },
         {
           "type": "work",
-          "title": "Slumdog Millionaire [Musical]"
+          "title": "Slumdog Millionaire [Musical]",
+          "links": {
+            "spotify": "https://open.spotify.com/album/28tUf89XzjZ5O5yOnvVTqM"
+          }
         },
         {
           "type": "work",
-          "title": "Slumdog Millionaire [TV Series]"
+          "title": "Slumdog Millionaire [TV Series]",
+          "links": {
+            "spotify": "https://open.spotify.com/album/28tUf89XzjZ5O5yOnvVTqM"
+          }
         },
         {
           "type": "work",

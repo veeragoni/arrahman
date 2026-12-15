@@ -417,16 +417,16 @@
    "artists": [
     "Hiral Viradia",
     "Linda Lind",
+    "Suzanne Dmello",
     "Dilshaad",
     "Shabbir Shaikh",
     "Jonita Gandhi",
     "Lady Kash",
     "Ella Fitzgerald",
     "Louis Armstrong",
-    "Madhura Talluri",
-    "Suzanne Dmello"
+    "Madhura Talluri"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -507,6 +507,11 @@
     ],
     [
      "A. R. Rahman",
+     "Linda Lind",
+     "Suzanne Dmello"
+    ],
+    [
+     "A. R. Rahman",
      "Linda Lind"
     ],
     [
@@ -550,6 +555,7 @@
     "1661083842",
     "1661083843",
     "1661083845",
+    "1661083966",
     "1661083967",
     "1661083968",
     "1661083969",
@@ -580,6 +586,7 @@
     "Interrogation (Background Score)",
     "Threads Are Like Harp Strings (Background Score)",
     "Escape (Background Score)",
+    "Polo's Family (Background Score)",
     "Father Is No More (Background Score)",
     "Concubine's Wisdom (Background Score)",
     "Mother (Background Score)",
@@ -608,7 +615,7 @@
     "Shreya Ghoshal",
     "Bela Shende"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -725,7 +732,7 @@
     "Shreya Ghoshal",
     "Bela Shende"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -1891,7 +1898,7 @@
     "Shashaa Tirupati",
     "Rashid Ali"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Daler Mehndi",
@@ -1944,7 +1951,7 @@
    "artists": [
     "Alan Silvestri"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Alan Silvestri"
@@ -2692,7 +2699,7 @@
     "Akshara",
     "Vithusayni"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -3500,7 +3507,7 @@
     "Aparna Narayanan",
     "Karthik"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -3839,7 +3846,7 @@
     "Mira Sengupta",
     "Keerthana Vaidyanathan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -3891,7 +3898,7 @@
     "Mira Sengupta",
     "Parvathy Jayadevan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -3942,7 +3949,7 @@
     "Mira Sengupta",
     "Sireesha Bhagavatula"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -4422,7 +4429,7 @@
     "Aditya Narayan",
     "Poorvi Koutish"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -10575,7 +10582,7 @@
     "Julia Gartha",
     "Khatija Rahman"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -11431,7 +11438,7 @@
     "Aparna Narayanan",
     "Sid Sriram"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -13398,7 +13405,7 @@
   },
   "https://music.apple.com/in/album/ponniyin-selvan/1689558578": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -13826,7 +13833,7 @@
     "Mahesh Vinayakram",
     "Sireesha Bhagavatula"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -16116,7 +16123,7 @@
     "Nakash Aziz",
     "Nikhita Gandhi"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Sonu Nigam",
@@ -16237,7 +16244,7 @@
     "Nakul Abhyankar",
     "Blaaze"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Bamba Bakya",
@@ -16287,7 +16294,7 @@
     "Nakul Abhyankar",
     "Blaaze"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Bamba Bakya",
@@ -16337,7 +16344,7 @@
     "Anthony Daasan",
     "Bombay Jayashri"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Haricharan",
@@ -16391,7 +16398,7 @@
     "Anthony Daasan",
     "Bombay Jayashri"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Haricharan",
@@ -17864,7 +17871,7 @@
   },
   "https://music.apple.com/in/album/the-fakir-of-venice/1779340115": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -18273,7 +18280,7 @@
     "Chinmayi Sripada",
     "Sarthak Kalyani"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -19221,7 +19228,7 @@
     "Sarthak Kalyani",
     "Madhushree"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -19717,7 +19724,7 @@
     "Chinmayi Sripada",
     "Sireesha"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -20469,7 +20476,7 @@
     "Shashaa Tirupati",
     "A.R. Ameen"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -23331,6 +23338,26 @@
     "Shakalakka Baby",
     "Erruvaaka",
     "Uttimeedha Koodu"
+   ]
+  },
+  "https://open.spotify.com/album/0YT2OgRAH0TZGBN2lDhhTh": {
+   "artists": [
+    "Adithya RK",
+    "MC Heam"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Adithya RK",
+     "MC Heam"
+    ]
+   ],
+   "trackIds": [
+    "46S7fojkkzEjap39G78f35"
+   ],
+   "tracks": [
+    "Jabse Tu Hain Mili"
    ]
   },
   "https://open.spotify.com/album/0YvytTk1eqopnyg5CiOhd5": {
