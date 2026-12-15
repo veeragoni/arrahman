@@ -92,6 +92,9 @@
     position: absolute;
     top: 30px;
     right: 8vw;
+    /* Above the title: its fade-in gives it a layer of its own, and its box
+       spans the whole line, so it would take the links' clicks. */
+    z-index: 1;
     margin: 0;
   }
 
