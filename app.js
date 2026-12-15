@@ -608,7 +608,7 @@
     const singlesText = (item.singles || []).map(single => [single.language, single.title, creditText(single)].join(' ')).join(' ');
     const searchText = [title, date, formatDisplayDate(date), year, note, director, creditText(item), singlesText].join(' ').toLowerCase();
     const singlesRow = renderSinglesRow(title, item.singles, item.providers || subsectionProviders);
-    const noteHtml = note ? ` <em style="color:var(--ink-faint);font-style:italic;">· ${highlight(note)}</em>` : '';
+    const noteHtml = note ? `<div class="entry-note">${highlight(note)}</div>` : '';
     const q = title;
     const entryYear = releaseYear(date, year);
     const art = item.art || '';
@@ -616,12 +616,13 @@
       ${art ? `<img class="entry-art" loading="lazy" alt="" src="${escapeHtml(art)}">` : ''}
       <div class="entry-body">
         <div class="entry-top">
-          <div class="entry-title">${highlight(title)}${noteHtml}</div>
+          <div class="entry-title">${highlight(title)}</div>
           <div class="entry-year">${forthcoming ? `<span class="lang lang-forthcoming">Forthcoming${year ? ' · ' + escapeHtml(String(year)) : ''}</span>` : meta}</div>
           ${suggestable(item.providers || subsectionProviders) ? renderSuggestEdit(title, '', item) : ''}
         </div>
         ${singlesRow ? `<div class="entry-versions">${singlesRow}</div>` : ''}
         ${renderCredits(director, credits)}
+        ${noteHtml}
         <div class="entry-actions">
           ${renderPlayButtons(item, title, entryYear)}
           ${renderProviderLinks(q, item.links, item.providers || subsectionProviders, pending)}
@@ -707,7 +708,6 @@
     const countText = upcoming.length ? `${count} entries · ${upcoming.length} forthcoming` : `${count} entries`;
     return `<div class="subsection" data-sub-id="${sub.id}">
       <div class="sub-head">
-        <span class="sub-num">${sub.num}</span>
         <span class="sub-title">${escapeHtml(sub.title)}</span>
         <span class="sub-count">${countText}</span>
       </div>
@@ -732,11 +732,10 @@
     const subsHtml = lists.map((sub, i) => renderSubsection(sub, i === 0 ? upcoming : null)).join('');
     return `<section class="section" id="section-${section.id}" data-section-id="${section.id}">
       <div class="section-head">
-        <div class="section-num">${section.num}</div>
         <h2 class="section-title">${escapeHtml(section.title)}</h2>
         <div class="section-count">${total} entries</div>
       </div>
-      ${section.blurb ? `<p style="color:var(--ink-dim);font-size:14px;max-width:60ch;margin-bottom:32px;line-height:1.6;font-style:italic;">${escapeHtml(section.blurb)}</p>` : ''}
+      ${section.blurb ? `<p style="color:var(--ink-dim);font-size:14px;max-width:60ch;margin-bottom:20px;line-height:1.6;">${escapeHtml(section.blurb)}</p>` : ''}
       ${subsHtml}
     </section>`;
   }
@@ -928,7 +927,6 @@
   function renderQualitySubsection(id, title, items, kind) {
     return `<div class="subsection" data-sub-id="${id}">
       <div class="sub-head">
-        <span class="sub-num">QA</span>
         <span class="sub-title">${escapeHtml(title)}</span>
         <span class="sub-count" data-total="${items.length}">${items.length} entries</span>
       </div>
@@ -944,7 +942,6 @@
     const sectionTitles = new Map(sections.map(section => [section.id, section.title]));
     return `<section class="section data-quality hidden" id="section-data-quality" data-section-id="data-quality">
       <div class="section-head">
-        <div class="section-num">QA</div>
         <h2 class="section-title">Missing Links / Sources</h2>
         <div class="section-count">${missingLinks.length + missingSources.length} gaps</div>
       </div>
@@ -980,8 +977,11 @@
   const cats = [{ id: 'all', label: 'All' }]
     .concat(sections.map(s => ({ id: s.id, label: s.title })))
     .concat([{ id: 'data-quality', label: 'Missing Links / Sources' }]);
+  // The tab row uses short names so it fits on one line; headings and the
+  // phone filter sheet keep the full ones.
+  const SHORT_LABELS = { films: 'Films', nonfilm: 'Non-film', ads: 'Ads & ringtones', noncreative: 'Other work', videos: 'Videos', 'new-releases': 'Latest', fans: 'Fan sites', 'data-quality': 'Missing links' };
   catsContainer.innerHTML = cats.map((c, i) =>
-    `<button class="cat-pill ${i === 0 ? 'active' : ''}" type="button" data-cat="${c.id}" aria-pressed="${i === 0 ? 'true' : 'false'}">${escapeHtml(c.label)}</button>`
+    `<button class="cat-pill ${i === 0 ? 'active' : ''}" type="button" data-cat="${c.id}" title="${escapeHtml(c.label)}" aria-pressed="${i === 0 ? 'true' : 'false'}">${escapeHtml(SHORT_LABELS[c.id] || c.label)}</button>`
   ).join('');
   const languages = [{ id: 'all', label: 'Language' }].concat(collectLanguages(sections));
   // Language is a pull-down menu (a native select), like the year filter.

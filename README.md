@@ -184,4 +184,4 @@ Notes:
 - GitHub Pages marks every file as fresh for ten minutes. The page and the service worker therefore always revalidate with the server (`cache: 'no-cache'`), so an edit shows on the next load after its deploy finishes rather than up to ten minutes later.
 - If the page needs a new file offline, add it to `PRECACHE` in `sw.js` and bump `VERSION` there. `validate.py` checks that every precached file exists.
 - `icons/icon.svg` is the source for the PNG icons. On macOS: `qlmanage -t -s 1024 -o /tmp icons/icon.svg`, then `sips -z 512 512 /tmp/icon.svg.png --out icons/icon-512.png` (and likewise for 192 and the 180px `apple-touch-icon.png`).
-- `validate.py` pins a few layout decisions on purpose, for example that the section chips wrap and never scroll sideways.
+- `validate.py` pins a few layout decisions on purpose, for example that the section tabs wrap and never scroll sideways.
