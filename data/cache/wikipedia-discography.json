@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://en.wikipedia.org/wiki/A._R._Rahman_discography",
-  "revisionId": 1391097355,
+  "revisionId": 1391667525,
   "sections": [
     {
       "id": "original-scores/1990s",
@@ -1405,7 +1405,7 @@
         },
         {
           "yearText": "TBA",
-          "title": "VP13",
+          "title": "VP13 x ARR",
           "director": "Venkat Prabhu",
           "language": "Tamil",
           "notes": "Announced"
@@ -1423,6 +1423,20 @@
           "director": "Shekhar Kapur",
           "language": "Hindi",
           "notes": "Pre-Production"
+        },
+        {
+          "yearText": "TBA",
+          "title": "Kamal Aur Meena",
+          "director": "Sidharth Malhotra",
+          "language": "Hindi",
+          "notes": "Pre-Production"
+        },
+        {
+          "yearText": "TBA",
+          "title": "Taal 2",
+          "director": "TBA",
+          "language": "Hindi",
+          "notes": "Announced"
         },
         {
           "yearText": "TBA",

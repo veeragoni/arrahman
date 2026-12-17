@@ -1315,7 +1315,7 @@
     "Mohit Chauhan",
     "Suryansh"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -1374,7 +1374,7 @@
     "Deepthi Suresh",
     "Sreekanth Hariharan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -2143,7 +2143,7 @@
     "Shashaa Tirupati",
     "A.R. Ameen"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -6140,7 +6140,7 @@
     "Faiz Mustafa",
     "Thoughtsfornow"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -6687,7 +6687,7 @@
     "Hiral Viradia",
     "Shreya Ghoshal"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -9160,7 +9160,7 @@
     "Mashook Rahman",
     "Sarath Santhosh"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -9224,7 +9224,7 @@
     "Akshaya Shivkumar",
     "Sarath Santhosh"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -9659,7 +9659,7 @@
     "A.R. Ameen",
     "Vadivelu"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -9780,7 +9780,7 @@
     "Allahrakka Ameen",
     "Khatija Rahman"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Narayanan Ravishankar",
@@ -9937,7 +9937,7 @@
     "Swetha Mohan",
     "K.S. Chithra"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -10439,7 +10439,7 @@
     "Abhilasha Sinha",
     "Khatija Rahman"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -11574,7 +11574,7 @@
     "A.R. Ameen",
     "Kailash Kher"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -12778,7 +12778,7 @@
     "Shuba",
     "Nivas"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -13334,7 +13334,7 @@
     "Vishal Mishra",
     "Suzanne D'Mello"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -13906,7 +13906,7 @@
     "Shankar Mahadevan",
     "Chinmayi Sriprada"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -17836,7 +17836,7 @@
   },
   "https://music.apple.com/in/album/the-beloved/1741012990": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -18015,7 +18015,7 @@
     "Raja Hasan",
     "Faiz Mustafa"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Jithin Raj"
@@ -18062,7 +18062,7 @@
     "Raja Hasan",
     "Fiaz Mustafa"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Vijay Yesudas",
@@ -19121,7 +19121,7 @@
   },
   "https://music.apple.com/in/album/vaishnav-jan-to-from-gandhi-godse-ek-yudh-single/1735117868": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [],
    "trackIds": [],
    "tracks": []
@@ -19268,7 +19268,7 @@
   },
   "https://music.apple.com/in/album/vendhu-thanindhathu-kaadu-original-score/1670414172": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -20322,7 +20322,7 @@
     "Sanjith Hegde",
     "Shashaa Tirupati"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -20825,7 +20825,7 @@
     "Allahrakka Ameen",
     "Khatija Rahman"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Narayanan Ravishankar",
@@ -21089,7 +21089,7 @@
     "Adi Shankara",
     "Khatija Rahman"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -21244,6 +21244,54 @@
     "Aarathi"
    ]
   },
+  "https://music.apple.com/us/album/the-goat-life-aadujeevitham-ep/1736675786": {
+   "artists": [
+    "Jithin Raj",
+    "Vijay Yesudas",
+    "Chinmayi Sripada",
+    "Rakshita Suresh",
+    "Navin Chander",
+    "Sanaa Moussa",
+    "Raja Hasan",
+    "Faiz Mustafa"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "Jithin Raj"
+    ],
+    [
+     "Vijay Yesudas",
+     "Chinmayi Sripada",
+     "Rakshita Suresh"
+    ],
+    [
+     "A. R. Rahman",
+     "Navin Chander"
+    ],
+    [
+     "Sanaa Moussa"
+    ],
+    [
+     "Raja Hasan",
+     "Faiz Mustafa"
+    ]
+   ],
+   "trackIds": [
+    "1736675796",
+    "1736675800",
+    "1736676111",
+    "1736676124",
+    "1736676229"
+   ],
+   "tracks": [
+    "PERIYONEY EN RAHMAANEY",
+    "PATHIKATHA THEE",
+    "Benevolent Breeze",
+    "Badaweih (Palestinian Folk Song)",
+    "Istigfar"
+   ]
+  },
   "https://music.apple.com/us/album/the-goat-life-aadujeevitham-original-motion-picture/1736483873": {
    "artists": [
     "Jithin Raj",
@@ -21255,7 +21303,7 @@
     "Raja Hasan",
     "Faiz Mustafa"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -24256,6 +24304,28 @@
    ],
    "tracks": [
     "Pachai Nirame – Chill Mix"
+   ]
+  },
+  "https://open.spotify.com/album/0yaGx7NcvAxmeKUtFy1DB5": {
+   "artists": [
+    "Raja Kumari",
+    "Arivu",
+    "Yoku Big"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "Raja Kumari",
+     "Arivu",
+     "A. R. Rahman",
+     "Yoku Big"
+    ]
+   ],
+   "trackIds": [
+    "3nP5dYnjuZmkMCSVD6x7RW"
+   ],
+   "tracks": [
+    "Do It Again"
    ]
   },
   "https://open.spotify.com/album/0ybQqp29DWmNr8rdHnxJ8Q": {

@@ -4397,14 +4397,28 @@
           ],
           "singles": [
             {
+              "title": "Do It Again (From \"Moonwalk\")",
+              "language": "Hindi",
+              "date": "15-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/0yaGx7NcvAxmeKUtFy1DB5",
+                "appleMusic": "https://music.apple.com/in/album/do-it-again-from-moonwalk-single/6847600730"
+              },
+              "sources": [
+                "https://open.spotify.com/album/0yaGx7NcvAxmeKUtFy1DB5"
+              ]
+            },
+            {
               "title": "Jabse Tu Hain Mili (From \"Moonwalk\")",
               "date": "13-12-2026",
               "links": {
-                "spotify": "https://open.spotify.com/album/0YT2OgRAH0TZGBN2lDhhTh"
+                "spotify": "https://open.spotify.com/album/0YT2OgRAH0TZGBN2lDhhTh",
+                "appleMusic": "https://music.apple.com/in/album/jabse-tu-hain-mili-from-moonwalk-single/6847388992"
               },
               "sources": [
                 "https://open.spotify.com/album/0YT2OgRAH0TZGBN2lDhhTh"
-              ]
+              ],
+              "language": "Hindi"
             },
             {
               "title": "Premanayyana (From \"Moonwalk\")",
@@ -5364,6 +5378,25 @@
           "sources": [
             "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
           ]
+        },
+        {
+          "type": "work",
+          "title": "VP13 x ARR",
+          "note": "Dir. Venkat Prabhu · Announced · Auto-added from Wikipedia discography",
+          "sources": [
+            "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+          ]
+        },
+        {
+          "type": "work",
+          "title": "Taal 2",
+          "note": "Dir. TBA · Announced · Auto-added from Wikipedia discography",
+          "sources": [
+            "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+          ],
+          "links": {
+            "spotify": "https://open.spotify.com/album/3bqIzWWbArrjJ963HKeZcd"
+          }
         }
       ]
     },
@@ -5458,21 +5491,24 @@
           "title": "Slumdog Millionaire [Sequel]",
           "links": {
             "spotify": "https://open.spotify.com/album/28tUf89XzjZ5O5yOnvVTqM"
-          }
+          },
+          "date": "12-01-2009"
         },
         {
           "type": "work",
           "title": "Slumdog Millionaire [Musical]",
           "links": {
             "spotify": "https://open.spotify.com/album/28tUf89XzjZ5O5yOnvVTqM"
-          }
+          },
+          "date": "12-01-2009"
         },
         {
           "type": "work",
           "title": "Slumdog Millionaire [TV Series]",
           "links": {
             "spotify": "https://open.spotify.com/album/28tUf89XzjZ5O5yOnvVTqM"
-          }
+          },
+          "date": "12-01-2009"
         },
         {
           "type": "work",
