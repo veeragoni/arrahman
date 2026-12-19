@@ -369,7 +369,10 @@
                 "appleMusic": "https://music.apple.com/in/album/kaadhalan-original-motion-picture-soundtrack/1842069461",
                 "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lJMgg3U50QBhNJp1J58Syk_RZGbM5_new",
                 "youtube": "https://www.youtube.com/watch?v=cLqv3P2hAmM"
-              }
+              },
+              "linkOverrides": [
+                "appleMusic"
+              ]
             },
             {
               "language": "Telugu",
@@ -1003,10 +1006,7 @@
             {
               "language": "Telugu",
               "title": "Prematho",
-              "date": "1998",
-              "links": {
-                "spotify": "https://open.spotify.com/album/7wdYLj7GQIeNon7USxAQGt"
-              }
+              "date": "1998"
             },
             {
               "language": "Hindi",
@@ -1036,11 +1036,7 @@
             {
               "language": "Hindi",
               "title": "Fire",
-              "date": "05-11-1998",
-              "links": {
-                "spotify": "https://open.spotify.com/album/55PO9HphOaC7SNduWk91OD",
-                "appleMusic": "https://music.apple.com/in/album/himel-on-fire-single/1653849777"
-              }
+              "date": "05-11-1998"
             }
           ]
         },
@@ -1383,11 +1379,7 @@
             {
               "language": "Telugu",
               "title": "Tenali",
-              "date": "2000",
-              "links": {
-                "spotify": "https://open.spotify.com/album/24eFWOcTlyhl5ulIQ3aOfP",
-                "appleMusic": "https://music.apple.com/in/album/tenali-raman-original-motion-picture-soundtrack/848910971"
-              }
+              "date": "2000"
             }
           ]
         },
@@ -2147,7 +2139,12 @@
                 "spotify": "https://open.spotify.com/album/1wxcAmD6J7nFky6m9PuYTH",
                 "appleMusic": "https://music.apple.com/us/album/twinkle-twinkle/1816939981",
                 "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lsj3wRNs1EU12mW0vr4RuDXSOAJb_R48Y"
-              }
+              },
+              "linkOverrides": [
+                "spotify",
+                "appleMusic",
+                "youtubeMusic"
+              ]
             }
           ]
         },
@@ -2528,7 +2525,10 @@
                 "appleMusic": "https://music.apple.com/in/album/jab-tak-hai-jaan-original-soundtrack/673998947",
                 "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_mXpqt_ChnOxi4Aj-gj36DIw9ve8wSaEhw",
                 "youtube": "https://www.youtube.com/watch?v=PBh9G5vipDY"
-              }
+              },
+              "linkOverrides": [
+                "youtubeMusic"
+              ]
             }
           ]
         },
@@ -3194,7 +3194,10 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/6r4Vfnoifx2CLiTKCaKji8",
                 "appleMusic": "https://music.apple.com/in/album/avengers-endgame-original-motion-picture-soundtrack/1460618908"
-              }
+              },
+              "linkOverrides": [
+                "appleMusic"
+              ]
             },
             {
               "language": "Telugu",
@@ -3213,7 +3216,10 @@
                 "spotify": "https://open.spotify.com/album/1vipv5Lz8ddNghQOXidXU2",
                 "appleMusic": "https://music.apple.com/in/album/avengers-endgame-original-motion-picture-soundtrack/1460618908",
                 "youtube": "https://www.youtube.com/watch?v=w5LGdqQAChs"
-              }
+              },
+              "linkOverrides": [
+                "appleMusic"
+              ]
             }
           ]
         },
@@ -3611,7 +3617,10 @@
                 "appleMusic": "https://music.apple.com/in/album/malayankunju-original-motion-picture-soundtrack-single/6789017108",
                 "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_mh0zcmC2AOomqzjS6RDwZrJO33y6QUpyk&drli=1",
                 "youtube": "https://youtu.be/VqiX5WQleis?is=Wyuy4QFGEKm9tv2T"
-              }
+              },
+              "linkOverrides": [
+                "youtubeMusic"
+              ]
             }
           ]
         },
@@ -3971,7 +3980,10 @@
                 "spotify": "https://open.spotify.com/album/35KVJtxstvE1phsQI2bKF2",
                 "appleMusic": "https://music.apple.com/us/album/raayan-original-motion-picture-soundtrack-ep/1758384414",
                 "youtube": "https://www.youtube.com/watch?v=GuvrEve0C3o&list=PL6iYYDmWfRtNUYZTkPcxpLUZA88k8eFoh"
-              }
+              },
+              "linkOverrides": [
+                "appleMusic"
+              ]
             },
             {
               "language": "Malayalam",
@@ -4021,7 +4033,10 @@
                 "spotify": "https://open.spotify.com/album/7mbvUIVOl6vON1sCqdPJjT",
                 "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_nQgpYt7tj6XbNTdDaaZdoi183_D-am2EE&drli=1",
                 "youtube": "https://youtu.be/JIB_HDUjKAQ"
-              }
+              },
+              "linkOverrides": [
+                "youtubeMusic"
+              ]
             },
             {
               "language": "Telugu",
@@ -4361,7 +4376,10 @@
                 "appleMusic": "https://music.apple.com/in/album/peddi-dialogues-original-motion-picture-soundtrack/6801460459",
                 "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_k9qDL2Pj0jZ_NA0fwYR9ZIoroeUq6dTfo",
                 "youtube": "https://youtu.be/-U_h8faX9N0?is=yTxb_lyCW3-HCPVF"
-              }
+              },
+              "linkOverrides": [
+                "youtubeMusic"
+              ]
             }
           ],
           "singles": [
@@ -5002,12 +5020,7 @@
           "type": "work",
           "title": "Fire",
           "year": 1996,
-          "note": "OST",
-          "links": {
-            "spotify": "https://open.spotify.com/album/55PO9HphOaC7SNduWk91OD",
-            "appleMusic": "https://music.apple.com/in/album/himel-on-fire-single/1653849777"
-          },
-          "date": "20-11-2022"
+          "note": "OST"
         },
         {
           "type": "work",
@@ -5470,12 +5483,7 @@
         {
           "type": "work",
           "title": "Confessions",
-          "note": "VR film",
-          "links": {
-            "spotify": "https://open.spotify.com/album/2MPiNEaNM1apvpRzYHFVm8",
-            "appleMusic": "https://music.apple.com/in/album/midnight-confessions-male-version-single/1816635940"
-          },
-          "date": "25-05-2025"
+          "note": "VR film"
         },
         {
           "type": "work",

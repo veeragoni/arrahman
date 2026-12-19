@@ -21,11 +21,7 @@
         {
           "type": "work",
           "title": "Disco Disco",
-          "year": 1988,
-          "links": {
-            "spotify": "https://open.spotify.com/album/0S9uIbAgLGVS7CtUTEelLh"
-          },
-          "date": "20-07-2017"
+          "year": 1988
         },
         {
           "type": "work",
@@ -37,7 +33,11 @@
             "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lRsVCwJayr7vVoyFYn0cAe1SYHvMLOCrI",
             "youtube": "https://www.youtube.com/watch?v=6szoIsA9hTE"
           },
-          "date": "01-08-2014"
+          "date": "01-08-2014",
+          "linkOverrides": [
+            "appleMusic",
+            "youtubeMusic"
+          ]
         },
         {
           "type": "work",
@@ -49,7 +49,10 @@
             "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_n_eEyaD8oHPwJgXoIqIf0CLToiGVqUEro",
             "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_ng4w9EkDI8dDh33Ayj6cLVGc20ISTpxhU"
           },
-          "date": "12-10-2025"
+          "date": "12-10-2025",
+          "linkOverrides": [
+            "youtubeMusic"
+          ]
         },
         {
           "type": "work",
@@ -226,12 +229,7 @@
           "type": "work",
           "title": "Navaratna",
           "year": 2015,
-          "note": "1 song",
-          "links": {
-            "spotify": "https://open.spotify.com/album/7Ixbmg25LPiYoKRa8jpKVj",
-            "appleMusic": "https://music.apple.com/in/album/navaratna-malika-dasara-pada/1508286507"
-          },
-          "date": "11-03-2020"
+          "note": "1 song"
         },
         {
           "type": "work",
@@ -272,10 +270,11 @@
           "type": "work",
           "title": "A. R. Rahman — Firdaus Orchestra Album",
           "links": {
-            "spotify": "https://open.spotify.com/album/4WXQQBBQsr1sKMp2I3IPGB",
             "appleMusic": "https://music.apple.com/us/artist/firdaus-orchestra/1603660423"
           },
-          "date": "28-09-2023"
+          "linkOverrides": [
+            "appleMusic"
+          ]
         },
         {
           "type": "work",
@@ -486,11 +485,7 @@
         {
           "type": "work",
           "title": "One Love",
-          "year": 2007,
-          "links": {
-            "spotify": "https://open.spotify.com/album/1nIYXeHYYgAlBMHvf7LZPT"
-          },
-          "date": "07-04-2026"
+          "year": 2007
         },
         {
           "type": "work",
@@ -506,8 +501,7 @@
           "year": 2009,
           "links": {
             "spotify": "https://open.spotify.com/album/5WxZ2oI2zrNVQfZUaGHowC",
-            "appleMusic": "https://music.apple.com/in/album/jai-ho-you-are-my-destiny-feat-nicole-scherzinger-single/1445277968",
-            "youtubeMusic": "https://music.youtube.com/browse/MPREb_NiAHp5HTpDV"
+            "appleMusic": "https://music.apple.com/in/album/jai-ho-you-are-my-destiny-feat-nicole-scherzinger-single/1445277968"
           },
           "date": "01-01-2009"
         },
@@ -550,12 +544,7 @@
         {
           "type": "work",
           "title": "Dhun",
-          "year": 2014,
-          "links": {
-            "spotify": "https://open.spotify.com/album/4XqmsWF4AOUyP5h46pbevN",
-            "appleMusic": "https://music.apple.com/in/album/muharram-tajiya-jharni-marsiya-dhun-muharram-dhun-single/1700412701"
-          },
-          "date": "01-08-2023"
+          "year": 2014
         },
         {
           "type": "work",
@@ -776,7 +765,10 @@
             "youtubeMusic": "https://music.youtube.com/watch?v=v9lNu-jgUfs&drli=1",
             "youtube": "https://www.youtube.com/watch?v=TEUZDxiMvCU"
           },
-          "date": "28-01-2022"
+          "date": "28-01-2022",
+          "linkOverrides": [
+            "appleMusic"
+          ]
         },
         {
           "type": "work",
