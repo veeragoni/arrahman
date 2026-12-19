@@ -819,6 +819,23 @@ class ExtrasRowTests(unittest.TestCase):
             track["artists"] = [{"name": "Anisur Rahman Rana"}]
         self.assertEqual(discover_albums.build.spotify_album_score(self.film_row(), album), -1)
 
+    def test_spotify_profile_sharing_his_name_is_not_him(self) -> None:
+        real = {"id": "1mYsTxnqsietFxj1OgoGbG", "name": "A.R. Rahman"}
+        for name in ("Ar Rahman", "A.R. Rahman"):
+            fake = {"id": "6jMPDgDop4FIHMm642o27B", "name": name}
+            for artist, his in ((real, True), (fake, False)):
+                with self.subTest(name=name, artist=artist["id"]):
+                    album = self.album("Padaiyappa (Original Motion Picture Soundtrack)", "x4")
+                    album["artists"] = [artist]
+                    album["tracks"] = {"items": [{"name": "Minsara Kanna", "artists": [artist]}]}
+                    self.assertEqual(discover_albums.build.spotify_album_score(self.film_row(), album) > 0, his)
+                    self.assertEqual(discover_albums.classify_album(album)[0], his)
+        # A singer's album that credits him on its tracks is still his.
+        album["artists"] = [{"id": "singer", "name": "Some Singer"}]
+        album["tracks"] = {"items": [{"name": "Minsara Kanna", "artists": [fake, real]}]}
+        self.assertGreater(discover_albums.build.spotify_album_score(self.film_row(), album), 0)
+        self.assertTrue(discover_albums.classify_album(album)[0])
+
     def test_extras_album_is_filed_under_its_film(self) -> None:
         score = self.album("Padaiyappa (Original Background Score)")
         targets = [(self.film_row(), {}), (self.film_row("Narasimha", "Telugu"), {})]
@@ -1054,6 +1071,7 @@ class DiscoverFilmSinglesTests(unittest.TestCase):
 
         class FakeSpotify:
             def artist_albums(self, artist_id):
+                assert artist_id == "1mYsTxnqsietFxj1OgoGbG", artist_id
                 return catalog
 
             def full_albums(self, ids):
@@ -1080,7 +1098,7 @@ class DiscoverFilmSinglesTests(unittest.TestCase):
                     mock.patch.object(discover_albums, "save_new_releases_category",
                                       lambda category, path=new_releases, save=discover_albums.save_new_releases_category: save(category, path)), \
                     mock.patch.object(discover_albums, "resolve_apple_link", return_value=("", "")):
-                added = discover_albums.discover_new_releases(FakeSpotify(), None, {"artistId": "x"}, 90)
+                added = discover_albums.discover_new_releases(FakeSpotify(), None, {"artistId": "6jMPDgDop4FIHMm642o27B"}, 90)
                 discover_albums.link_film_singles(source_dir=source)
             film = json.loads((source / "01-films.json").read_text(encoding="utf-8"))["subsections"][0]["items"][0]
             left = json.loads(new_releases.read_text(encoding="utf-8"))["subsections"][0]["items"]

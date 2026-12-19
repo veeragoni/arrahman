@@ -390,11 +390,7 @@ def rahman_track_share(album):
     credited = sum(
         1
         for track in tracks
-        if any(
-            build.names_rahman(artist.get("name", ""))
-            for artist in track.get("artists", [])
-            if isinstance(artist, dict)
-        )
+        if build.spotify_credits_rahman(track.get("artists"))
     )
     return credited / len(tracks)
 
@@ -888,20 +884,6 @@ class SpotifyCatalogClient(SpotifyAlbumResolver):
             },
         )
         return urlopen_json_with_retry(request)
-
-    def resolve_artist_id(self):
-        params = urllib.parse.urlencode({"q": ARTIST_NAME, "type": "artist", "limit": 10})
-        payload = self._get(f"{SPOTIFY_API}/search?{params}")
-        wanted = normalize_search_text(ARTIST_NAME)
-        candidates = [
-            artist
-            for artist in payload.get("artists", {}).get("items", [])
-            if normalize_search_text(artist.get("name", "")) == wanted
-        ]
-        if not candidates:
-            raise RuntimeError(f"Spotify artist search returned no exact match for {ARTIST_NAME!r}")
-        best = max(candidates, key=lambda artist: artist.get("followers", {}).get("total", 0))
-        return best["id"]
 
     def artist_albums(self, artist_id, include_groups=("album", "single")):
         """Every release of the artist. Each group is listed on its own:
@@ -1557,7 +1539,8 @@ def album_subject(album, film_single=False):
 
 def discover_new_releases(spotify, itunes, state, max_age_days,
                           min_track_share=RAHMAN_TRACK_SHARE_MINIMUM, dry_run=False):
-    artist_id = state.get("artistId") or spotify.resolve_artist_id()
+    # Never looked up by name: other Spotify profiles share it.
+    artist_id = build.RAHMAN_SPOTIFY_ARTIST_ID
     state["artistId"] = artist_id
 
     categories = load_source_categories()

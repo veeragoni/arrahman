@@ -142,6 +142,21 @@ def names_rahman(text):
     return bool(RAHMAN_NAME_PATTERN.search(normalize_search_text(text)))
 
 
+# His Spotify profile. Other profiles carry the same name (for one,
+# 6jMPDgDop4FIHMm642o27B, "Ar Rahman"), so on Spotify he is told by id.
+RAHMAN_SPOTIFY_ARTIST_ID = "1mYsTxnqsietFxj1OgoGbG"
+
+
+def spotify_credits_rahman(artists):
+    """True when a Spotify artist list credits A. R. Rahman himself. The name
+    only counts for an artist listed without an id."""
+    return any(
+        artist["id"] == RAHMAN_SPOTIFY_ARTIST_ID if artist.get("id") else names_rahman(artist.get("name", ""))
+        for artist in artists or []
+        if isinstance(artist, dict)
+    )
+
+
 def slugify(value):
     return normalize_search_text(value).replace(" ", "-")
 
@@ -398,17 +413,15 @@ def spotify_album_artist_text(album):
     )
 
 
-def spotify_album_track_artist_text(album):
+def spotify_album_tracks_credit_rahman(album):
     tracks = album.get("tracks", {}) if isinstance(album, dict) else {}
     items = tracks.get("items", []) if isinstance(tracks, dict) else tracks
     if not isinstance(items, list):
-        return ""
-    return " ".join(
-        artist.get("name", "")
+        return False
+    return any(
+        spotify_credits_rahman(track.get("artists"))
         for track in items
         if isinstance(track, dict)
-        for artist in track.get("artists", [])
-        if isinstance(artist, dict)
     )
 
 
@@ -436,8 +449,9 @@ def spotify_album_score(subject, album, any_kind=False):
     if not any_kind and not kinds_agree(subject.get("label", ""), name):
         return -1
     artist_text = spotify_album_artist_text(album)
-    # His album, not another artist's that shares the title.
-    if not names_rahman(artist_text) and not names_rahman(spotify_album_track_artist_text(album)):
+    # His album, not another artist's that shares the title or his name.
+    his_album = spotify_credits_rahman(album.get("artists"))
+    if not his_album and not spotify_album_tracks_credit_rahman(album):
         return -1
     haystack = " ".join([
         name,
@@ -462,7 +476,7 @@ def spotify_album_score(subject, album, any_kind=False):
     normalized_label = normalize_search_text(subject.get("label", ""))
     if label_in_name(subject.get("label", ""), name):
         score += 50
-    if names_rahman(artist_text):
+    if his_album:
         score += 30
     if any(term in normalized_haystack for term in ("soundtrack", "motion picture", "original score", "ost")):
         score += 20
