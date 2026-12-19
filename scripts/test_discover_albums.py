@@ -392,6 +392,52 @@ class PromotionTests(unittest.TestCase):
         self.assertFalse(promoted)
         self.assertIn("already links a full album", reason)
 
+    def test_a_link_a_maintainer_chose_is_never_replaced(self) -> None:
+        links = {"spotify": "https://open.spotify.com/album/album1", "appleMusic": "https://music.apple.com/in/album/x/1"}
+        single = self._single(['Vo Nahin (From "Main Vaapas Aaunga")'])
+        subject, target = curated_target("Main Vaapas Aaunga", "https://open.spotify.com/album/single1")
+        target["linkOverrides"] = ["spotify"]
+        promoted, _, reason = discover_albums.promote_album_to_curated(
+            StubSpotify({"single1": single}), self._full_album(), links, [(subject, target)], dry_run=True)
+        self.assertFalse(promoted)
+        self.assertIn("chosen by a maintainer", reason)
+        # A vouched-for Apple Music link stays when the Spotify album arrives.
+        subject, target = curated_target("Main Vaapas Aaunga")
+        subject = {**subject, "providers": ["spotify", "appleMusic"]}
+        target["linkOverrides"] = ["appleMusic"]
+        with mock.patch.object(discover_albums, "write_provider_link_replacing") as write, \
+                mock.patch.object(discover_albums, "write_release_date_to_source"):
+            promoted, _, _ = discover_albums.promote_album_to_curated(
+                StubSpotify({}), self._full_album(), links, [(subject, target)])
+        self.assertTrue(promoted)
+        self.assertEqual([call.args[2] for call in write.call_args_list], ["spotify"])
+
+    def test_reaudit_keeps_an_entry_a_maintainer_vouched_for(self) -> None:
+        def other(album_id):
+            return spotify_album(id=album_id, name=album_id, tracks={"items": [
+                {"name": "Song", "artists": [{"id": "6jMPDgDop4FIHMm642o27B", "name": "Ar Rahman"}]}]})
+
+        def entry(album_id, **extra):
+            return {"type": "work", "title": album_id, "links": {"spotify": f"https://open.spotify.com/album/{album_id}"}, **extra}
+        category = {"id": "new-releases", "subsections": [
+            {"id": "auto-discovered", "items": [entry("chosen", linkOverrides=["spotify"]), entry("found")]}]}
+        saved = []
+        with mock.patch.object(discover_albums, "load_new_releases_category", return_value=category), \
+                mock.patch.object(discover_albums, "save_new_releases_category", saved.append), \
+                mock.patch.object(discover_albums, "load_source_categories", return_value=[]), \
+                contextlib.redirect_stderr(io.StringIO()):
+            removed = discover_albums.reaudit_new_releases(StubSpotify({"chosen": other("chosen"), "found": other("found")}))
+        self.assertEqual(removed, 1)
+        self.assertEqual([item["title"] for sub in saved[0]["subsections"] for item in sub["items"]], ["chosen"])
+
+    def test_an_override_moves_with_its_entry(self) -> None:
+        row = {"title": "Genie", "links": {"spotify": "https://open.spotify.com/album/g"}, "linkOverrides": ["spotify"]}
+        film = discover_albums.released_film_item(row, spotify_album(), "Tamil")
+        self.assertEqual(film["versions"][0]["linkOverrides"], ["spotify"])
+        other = {"versions": []}
+        self.assertTrue(discover_albums.add_single_to_film(other, row, "Tamil"))
+        self.assertEqual(other["singles"][0]["linkOverrides"], ["spotify"])
+
     def test_unrelated_album_does_not_match(self) -> None:
         album = self._full_album()
         targets = [curated_target("Completely Different Film")]

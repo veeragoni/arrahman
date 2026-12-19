@@ -257,8 +257,9 @@ def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None, trus
     was not done. ``title_of`` looks up a provider page's title; without it
     nothing counts as verified. ``trusted`` means a maintainer submitted it:
     a link of the right provider is then accepted even where the entry
-    normally wants another kind (a playlist where a film wants an album),
-    and the row records that override."""
+    normally wants another kind (a playlist where a film wants an album).
+    Every link a maintainer vouched for is recorded on the row, and the
+    weekly update never replaces or drops it, whoever it is credited to."""
     source_dir = source_dir or build.SOURCE_DIR
     notes = []
     entry = fields.get("entry", "")[:MAX_FIELD_LENGTH]
@@ -333,7 +334,7 @@ def apply_suggestion(fields, source_dir=None, dry_run=False, title_of=None, trus
             notes.append(f"- {name}: `{url}` is not a direct {name} link this entry accepts.{rule}")
         elif same_link(existing, url):
             notes.append(f"- {name}: already linked to this address.")
-        elif dry_run or write_field(source_dir, subject, provider, url, link=True):
+        elif dry_run or write_field(source_dir, subject, provider, url, link=True, override=trusted):
             title = title_of(provider, url) if title_of else ""
             # Only a new link can go out unreviewed; a replacement never does.
             verified = not existing and title_confirms(subject, title)

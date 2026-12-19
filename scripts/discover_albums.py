@@ -632,7 +632,8 @@ def promote_album_to_curated(spotify, album, links, link_targets, dry_run=False)
     """Point a matching curated entry (e.g. a film awaiting its soundtrack) at
     a newly released full album. A curated link to a pre-release single is
     replaced only when every song of that single is on the album; an existing
-    album link is never touched. Returns (promoted, subject, reason)."""
+    album link, or any link a maintainer vouched for, is never touched.
+    Returns (promoted, subject, reason)."""
     if is_single(album) or is_alternate_version_title(album.get("name", "")):
         return False, None, ""
     match = find_curated_match(album, link_targets)
@@ -643,8 +644,11 @@ def promote_album_to_curated(spotify, album, links, link_targets, dry_run=False)
     if not album_url:
         return False, None, ""
 
+    vouched = target.get("linkOverrides") or []
     current = ((target.get("links") or {}).get("spotify", "")).split("?")[0]
     if current and current != album_url:
+        if "spotify" in vouched:
+            return False, subject, "curated link was chosen by a maintainer"
         current_id = spotify_album_id_from_url(current)
         if not current_id:
             return False, subject, "curated entry has a non-album Spotify link"
@@ -665,7 +669,7 @@ def promote_album_to_curated(spotify, album, links, link_targets, dry_run=False)
     if not dry_run:
         for provider in ("spotify", "appleMusic"):
             url = (links or {}).get(provider, "")
-            if url and provider in subject.get("providers", []):
+            if url and provider in subject.get("providers", []) and provider not in vouched:
                 write_provider_link_replacing(SOURCE_DIR, subject, provider, url)
         target.setdefault("links", {})["spotify"] = album_url
         # Fill in the album release date when the curated entry lacks one so
@@ -1818,6 +1822,8 @@ def released_film_item(item, album, language):
         version["date"] = item["date"]
     if item.get("links"):
         version["links"] = dict(item["links"])
+    if item.get("linkOverrides"):
+        version["linkOverrides"] = list(item["linkOverrides"])
     if item.get("sources"):
         version["sources"] = list(item["sources"])
     note = " · ".join(part for part in (item.get("note", ""), RELEASED_NOTE) if part)
@@ -1916,8 +1922,9 @@ def reaudit_new_releases(spotify, min_track_share=RAHMAN_TRACK_SHARE_MINIMUM, dr
     for entry, album_id in zip(entries, ids):
         album = albums_by_id.get(album_id)
         title = entry.get("title", "")
-        if not album:
-            print(f"  keep (no Spotify data): {title}", file=sys.stderr)
+        vouched = "spotify" in entry.get("linkOverrides", [])
+        if not album or vouched:
+            print(f"  keep ({'chosen by a maintainer' if vouched else 'no Spotify data'}): {title}", file=sys.stderr)
             subsection_items(category, target_subsection_id(title)).append(entry)
             continue
         ok, reason = classify_album(album, min_track_share=min_track_share)
@@ -2157,7 +2164,7 @@ def add_single_to_film(film, entry, language):
     single = {"title": entry.get("title", "")}
     if language:
         single["language"] = language
-    for key in ("date", "links", "sources", "providers"):
+    for key in ("date", "links", "linkOverrides", "sources", "providers"):
         if entry.get(key):
             single[key] = entry[key]
     singles = film.setdefault("singles", [])

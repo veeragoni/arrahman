@@ -169,7 +169,7 @@ The automation scripts, all with `--dry-run` and `--help`:
 | Script | Purpose |
 |---|---|
 | `scripts/wikipedia_discography.py` | Extract the Wikipedia discography and reconcile the film list. No credentials. |
-| `scripts/discover_albums.py` | Spotify discovery and the link, date, cover and credit backfills. Searches accept only A. R. Rahman's own artist ID on each provider, never just his name, because other profiles share it (the IDs are in `scripts/build.py`). Needs `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`; Apple Music and YouTube Music need none. |
+| `scripts/discover_albums.py` | Spotify discovery and the link, date, cover and credit backfills. Searches accept only A. R. Rahman's own artist ID on each provider, never just his name, because other profiles share it (the IDs are in `scripts/build.py`). A link a maintainer chose through a GitHub suggestion is kept whoever it is credited to (`linkOverrides` on the entry). Needs `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`; Apple Music and YouTube Music need none. |
 | `scripts/apply_link_issue.py` | Apply a "Suggest a link or fix" issue to `data/source`; run by [`apply-suggestion.yml`](.github/workflows/apply-suggestion.yml). No credentials. |
 | `scripts/youtube_tracks.py` | Each song's YouTube video, for the site's player, through the official YouTube Data API: reads album playlists, and searches for an album page's playlist (checked to be that same album, and against its song titles). Needs `YOUTUBE_API_KEY`; keeps each run under the free daily quota (`--budget`) and picks up the rest the next week. |
 | `scripts/build.py --resolve-spotify-albums` | Resolve missing film Spotify album links during a build. Needs the same Spotify credentials. |

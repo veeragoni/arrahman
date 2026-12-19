@@ -220,6 +220,14 @@ class ApplyTests(unittest.TestCase):
         telugu = self.films()["subsections"][0]["items"][0]["versions"][1]
         self.assertNotIn("linkOverrides", telugu)
 
+    def test_every_link_a_maintainer_chooses_is_recorded(self) -> None:
+        album = "https://open.spotify.com/album/4EwNouPLy2CIcrDovEsoBx"
+        fields = apply_link_issue.parse_issue_form(ISSUE_BODY)
+        fields.update({"spotify link": album, "youtube link": ""})
+        apply_link_issue.apply_suggestion(fields, source_dir=self.source_dir, trusted=True)
+        telugu = self.films()["subsections"][0]["items"][0]["versions"][1]
+        self.assertEqual((telugu["links"]["spotify"], telugu["linkOverrides"]), (album, ["spotify"]))
+
     def test_an_override_still_needs_the_right_site(self) -> None:
         fields = apply_link_issue.parse_issue_form(ISSUE_BODY)
         fields.update({"spotify link": "https://evil.example/playlist/x", "youtube link": ""})

@@ -774,7 +774,8 @@ def drop_mismatched_pending_links(sections=(), source_dir=SOURCE_DIR, dry_run=Fa
             film_year = pending_film_year(item, sections, today)
             touched = False
             # A pending entry's date came with its link: it is the album's.
-            if item.get("links") and not release_fits_pending_film(build.extract_year(item.get("date")), film_year, today):
+            # A link a maintainer vouched for stays.
+            if item.get("links") and not item.get("linkOverrides") and not release_fits_pending_film(build.extract_year(item.get("date")), film_year, today):
                 print(f"  unlink ({subsection['id']}): {title} — album from {item.get('date')} "
                       f"does not fit {film_year or 'TBA'}", file=sys.stderr)
                 item.pop("links")
@@ -907,6 +908,8 @@ def graduated_film_item(entry, pending_item, sections=()):
     first = item["versions"][0]
     if pending_item.get("links"):
         first["links"] = dict(pending_item["links"])
+    if pending_item.get("linkOverrides"):
+        first["linkOverrides"] = list(pending_item["linkOverrides"])
     for source in pending_item.get("sources", []):
         if source not in first["sources"]:
             first["sources"].append(source)

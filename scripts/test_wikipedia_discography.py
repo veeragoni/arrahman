@@ -399,6 +399,16 @@ class SnapshotTests(unittest.TestCase):
         changed[0]["entries"].append({"year": 2026, "title": "New Film"})
         self.assertEqual(wiki.build_snapshot(changed, 102, first)["revisionId"], 102)
 
+    def test_a_pending_films_link_chosen_by_a_maintainer_stays(self) -> None:
+        links = {"spotify": "https://open.spotify.com/album/old"}
+        category = films_category(forthcoming=[
+            {"type": "work", "title": "Dilkashi", "links": links, "linkOverrides": ["spotify"], "date": "06-10-2024"}])
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "01-films.json"
+            path.write_text(json.dumps(category), encoding="utf-8")
+            wiki.drop_mismatched_pending_links(source_dir=Path(tmp), today=date(2026, 12, 14))
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8")), category)
+
     def test_pending_films_lose_releases_from_the_wrong_year(self) -> None:
         today = date(2026, 12, 14)
         fits = wiki.release_fits_pending_film
