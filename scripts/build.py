@@ -142,9 +142,12 @@ def names_rahman(text):
     return bool(RAHMAN_NAME_PATTERN.search(normalize_search_text(text)))
 
 
-# His Spotify profile. Other profiles carry the same name (for one,
-# 6jMPDgDop4FIHMm642o27B, "Ar Rahman"), so on Spotify he is told by id.
+# His profile on each provider. Every provider has other profiles with the
+# same name (Spotify 6jMPDgDop4FIHMm642o27B, Apple Music 1892019945, YouTube
+# Music UCQX_TMHDcecSFW3HReIs7-A, ...), so he is told by id, not by name.
 RAHMAN_SPOTIFY_ARTIST_ID = "1mYsTxnqsietFxj1OgoGbG"
+RAHMAN_APPLE_ARTIST_ID = "3249567"
+RAHMAN_YTMUSIC_CHANNEL_ID = "UCtJe0RYzgPddQXKtWduxz_w"
 
 
 def spotify_credits_rahman(artists):
@@ -361,6 +364,9 @@ def provider_candidate_score(provider, subject, item):
         item.get("snippet", ""),
         url,
     ])
+    # Web results carry no artist id; the least they must do is name him.
+    if not names_rahman(haystack):
+        return -1
     if provider == "spotify":
         expected_language = spotify_expected_language(subject)
         detected_languages = detected_spotify_languages(haystack)
@@ -377,8 +383,7 @@ def provider_candidate_score(provider, subject, item):
     normalized_label = normalize_search_text(subject.get("label", ""))
     if normalized_label and normalized_label in normalized_haystack:
         score += 30
-    if names_rahman(haystack):
-        score += 25
+    score += 25
     if subject.get("year") and str(subject["year"]) in normalized_haystack:
         score += 10
     if provider == "spotify" and "/album/" in url:

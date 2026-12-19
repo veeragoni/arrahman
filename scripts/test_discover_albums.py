@@ -11,6 +11,9 @@ from unittest import mock
 import discover_albums
 
 
+HIS_CHANNEL = "UCtJe0RYzgPddQXKtWduxz_w"
+
+
 def spotify_album(**overrides):
     album = {
         "id": "abc123",
@@ -74,6 +77,7 @@ class AppleTermSearchTests(unittest.TestCase):
         results = [
             {
                 "collectionName": "Ponniyin Selvan Part - 1 (Original Motion Picture Soundtrack)",
+                "artistId": 3249567,
                 "artistName": "A.R. Rahman",
                 "releaseDate": "2022-09-05T07:00:00Z",
                 "collectionViewUrl": "https://music.apple.com/in/album/ps1/1734620250?uo=4",
@@ -101,10 +105,34 @@ class AppleTermSearchTests(unittest.TestCase):
         ]
         self.assertEqual(discover_albums.pick_apple_term_search_link(self.subject, results), "")
 
+    def test_a_profile_sharing_his_name_is_not_him(self) -> None:
+        def result(artist_id, artist, number):
+            return {"collectionName": "Ponniyin Selvan Part - 1", "artistId": artist_id, "artistName": artist,
+                    "releaseDate": "2022-09-05T07:00:00Z",
+                    "collectionViewUrl": f"https://music.apple.com/in/album/ps1/{number}"}
+        url = "https://music.apple.com/in/album/ps1/{}".format
+        fake = result(1892019945, "A. R. Rahman", 1)
+        shared = result(454295032, "Hans Zimmer & A.R. Rahman", 2)
+        fake_shared = result(454295032, "Hans Zimmer & A. R. Rahman", 3)
+        pages = {url(1): {"1892019945"}, url(2): {"454295032", "3249567"}, url(3): {"454295032", "1892019945"}}
+
+        def pick(*results, **kwargs):
+            with contextlib.redirect_stderr(io.StringIO()):
+                return discover_albums.pick_apple_term_search_link(self.subject, list(results), **kwargs)
+
+        self.assertEqual(pick(fake, page_artist_ids=pages.get), "")
+        self.assertEqual(pick(fake, result(3249567, "A.R. Rahman", 4), page_artist_ids=pages.get), url(4))
+        # Named second, he is looked for among the page's credited artists.
+        self.assertEqual(pick(fake, fake_shared, shared, page_artist_ids=pages.get), url(2))
+        self.assertEqual(pick(fake_shared, page_artist_ids=pages.get), "")
+        self.assertEqual(pick(shared), "")
+        self.assertEqual(pick(shared, page_artist_ids=lambda _url: set()), "")
+
     def test_rejects_wrong_language_release(self) -> None:
         results = [
             {
                 "collectionName": "Ponniyin Selvan Part - 1 (Telugu) [Original Motion Picture Soundtrack]",
+                "artistId": 3249567,
                 "artistName": "A.R. Rahman",
                 "releaseDate": "2022-09-05T07:00:00Z",
                 "collectionViewUrl": "https://music.apple.com/in/album/ps1-telugu/4",
@@ -116,6 +144,7 @@ class AppleTermSearchTests(unittest.TestCase):
         results = [
             {
                 "collectionName": "Ponniyin Selvan Part - 1",
+                "artistId": 3249567,
                 "artistName": "A.R. Rahman",
                 "collectionViewUrl": "https://music.apple.com/in/album/ps1/5",
             }
@@ -386,13 +415,17 @@ class PromotionTests(unittest.TestCase):
 
 
 class YouTubeMusicTests(unittest.TestCase):
-    def _payload(self):
+    def _payload(self, his_channel=HIS_CHANNEL):
+        channels = {"A.R. Rahman": his_channel, "Someone Else": "UCother"}
+
         def item(browse_id, title, subtitle_runs):
             return {"musicResponsiveListItemRenderer": {
                 "navigationEndpoint": {"browseEndpoint": {"browseId": browse_id}},
                 "flexColumns": [
                     {"musicResponsiveListItemFlexColumnRenderer": {"text": {"runs": [{"text": title}]}}},
-                    {"musicResponsiveListItemFlexColumnRenderer": {"text": {"runs": [{"text": t} for t in subtitle_runs]}}},
+                    {"musicResponsiveListItemFlexColumnRenderer": {"text": {"runs": [
+                        {"text": t, "navigationEndpoint": {"browseEndpoint": {"browseId": channels[t]}}} if t in channels else {"text": t}
+                        for t in subtitle_runs]}}},
                 ],
             }}
         return {"contents": {"sectionListRenderer": {"contents": [
@@ -423,6 +456,13 @@ class YouTubeMusicTests(unittest.TestCase):
             discover_albums.pick_ytmusic_link(subject, albums),
             "https://music.youtube.com/browse/MPREb_roja",
         )
+
+    def test_a_channel_sharing_his_name_is_not_him(self) -> None:
+        subject = {"categoryId": "films", "type": "filmVersion", "label": "Roja", "language": "Tamil",
+                   "year": 1992, "versionYear": 1992}
+        albums = discover_albums.ytmusic_albums_from_payload(self._payload("UCQX_TMHDcecSFW3HReIs7-A"))
+        self.assertIn("A.R. Rahman", albums[0]["subtitle"])
+        self.assertEqual(discover_albums.pick_ytmusic_link(subject, albums), "")
 
     def test_rejects_wrong_language_and_non_rahman(self) -> None:
         subject = {
@@ -645,12 +685,12 @@ class SequelTitleMatchTests(unittest.TestCase):
                 "categoryId": "films", "type": "filmVersion"}
 
     def test_album_without_the_sequel_marker_is_accepted(self) -> None:
-        telugu = {"title": "“Namit Malhotra’s Ramayana” (Telugu)", "subtitle": "EP • A.R. Rahman • 2026",
+        telugu = {"title": "“Namit Malhotra’s Ramayana” (Telugu)", "subtitle": "EP • A.R. Rahman • 2026", "artistIds": [HIS_CHANNEL],
                   "url": "https://music.youtube.com/browse/MPREb_te"}
-        tamil = {"title": "“Namit Malhotra’s Ramayana” (Tamil)", "subtitle": "EP • A.R. Rahman • 2026",
+        tamil = {"title": "“Namit Malhotra’s Ramayana” (Tamil)", "subtitle": "EP • A.R. Rahman • 2026", "artistIds": [HIS_CHANNEL],
                  "url": "https://music.youtube.com/browse/MPREb_ta"}
         self.assertEqual(discover_albums.pick_ytmusic_link(self.subject("Telugu"), [tamil, telugu]), telugu["url"])
-        apple = {"wrapperType": "collection", "artistName": "A.R. Rahman & Rakendu Mouli",
+        apple = {"wrapperType": "collection", "artistId": 3249567, "artistName": "A.R. Rahman & Rakendu Mouli",
                  "collectionName": "Ramayana (Original Motion Picture Soundtrack) - Telugu",
                  "releaseDate": "2026-10-21T07:00:00Z",
                  "collectionViewUrl": "https://music.apple.com/in/album/ramayana-telugu/1?uo=4"}
@@ -986,15 +1026,15 @@ class FilmSinglesTests(unittest.TestCase):
     def test_search_never_gives_a_single_another_languages_release(self) -> None:
         single = {"type": "filmSingle", "label": 'Yethu (From "Moonwalk")', "language": "Hindi", "year": 2026,
                   "versionYear": 2026, "languageEvidenceRequired": True}
-        tamil = {"artistName": "A.R. Rahman & Vivek", "releaseDate": "2026-02-24T08:00:00Z",
+        tamil = {"artistId": 3249567, "artistName": "A.R. Rahman & Vivek", "releaseDate": "2026-02-24T08:00:00Z",
                  "collectionName": 'Yethu (From "Moonwalk (Original Motion Picture Soundtrack)") - Single',
                  "collectionViewUrl": "https://music.apple.com/in/album/yethu/1"}
         pick = discover_albums.pick_apple_term_search_link
         self.assertEqual(pick(single, [tamil]), "")
         self.assertEqual(pick({**single, "language": ""}, [tamil]), "")
         self.assertTrue(pick({**single, "languageEvidenceRequired": False}, [tamil]))
-        film = {"title": "Moonwalk (Original Motion Picture Soundtrack)", "subtitle": "EP • A.R. Rahman • 2026", "url": "album"}
-        song = {"title": 'Yethu (From "Moonwalk")', "subtitle": "Single • A.R. Rahman • 2026", "url": "song"}
+        film = {"title": "Moonwalk (Original Motion Picture Soundtrack)", "subtitle": "EP • A.R. Rahman • 2026", "artistIds": [HIS_CHANNEL], "url": "album"}
+        song = {"title": 'Yethu (From "Moonwalk")', "subtitle": "Single • A.R. Rahman • 2026", "artistIds": [HIS_CHANNEL], "url": "song"}
         one_language = {**single, "languageEvidenceRequired": False}
         self.assertEqual(discover_albums.pick_ytmusic_link(one_language, [film]), "")
         self.assertEqual(discover_albums.pick_ytmusic_link(one_language, [film, song]), "song")

@@ -97,6 +97,7 @@ def urlopen_json_with_retry(request, timeout=15, attempts=HTTP_MAX_ATTEMPTS):
         time.sleep(delay)
     raise RuntimeError("urlopen_json_with_retry exhausted attempts without raising")
 YTMUSIC_SEARCH_ENDPOINT = "https://music.youtube.com/youtubei/v1/search?prettyPrint=false"
+YTMUSIC_BROWSE_ENDPOINT = "https://music.youtube.com/youtubei/v1/browse?prettyPrint=false"
 YTMUSIC_CONTEXT = {"client": {"clientName": "WEB_REMIX", "clientVersion": "1.20250101.00.00", "hl": "en", "gl": "IN"}}
 YTMUSIC_REQUEST_DELAY = 1.0
 YTMUSIC_MINIMUM_SCORE = 60
@@ -169,6 +170,11 @@ def wrong_release_for_single(subject, name, expected_language, detected_language
     )
 
 
+def apple_lead_is_rahman(result):
+    """iTunes gives the id of a release's first-named artist only."""
+    return str(result.get("artistId") or "") == build.RAHMAN_APPLE_ARTIST_ID
+
+
 def apple_candidate_score(subject, result):
     """Score a fuzzy iTunes term-search result against a subject."""
     url = clean_apple_url(result.get("collectionViewUrl", ""))
@@ -180,8 +186,9 @@ def apple_candidate_score(subject, result):
         result.get("artistName", ""),
     ])
     normalized_haystack = normalize_search_text(haystack)
-    # His album, not another artist's that shares the title.
-    if not build.names_rahman(result.get("artistName", "")):
+    # His album, not another artist's that shares the title. A credit by name
+    # alone still has to be proven (pick_apple_term_search_link).
+    if not apple_lead_is_rahman(result) and not build.names_rahman(result.get("artistName", "")):
         return -1
 
     expected_language = build.spotify_expected_language(subject)
@@ -217,15 +224,21 @@ def apple_candidate_score(subject, result):
     return score
 
 
-def pick_apple_term_search_link(subject, results, minimum_score=APPLE_TERM_SEARCH_MINIMUM_SCORE):
-    best_url = ""
-    best_score = -1
-    for result in results:
-        score = apple_candidate_score(subject, result)
-        if score > best_score:
-            best_score = score
-            best_url = clean_apple_url(result.get("collectionViewUrl", ""))
-    return best_url if best_url and best_score >= minimum_score else ""
+def pick_apple_term_search_link(subject, results, minimum_score=APPLE_TERM_SEARCH_MINIMUM_SCORE, page_artist_ids=None):
+    """The best-scoring release that is his by artist id. Where another
+    artist is named first ("Hans Zimmer & A.R. Rahman"), ``page_artist_ids``
+    reads every credited artist's id off the album's page."""
+    scored = [(apple_candidate_score(subject, result), result) for result in results]
+    for score, result in sorted(scored, key=lambda pair: pair[0], reverse=True):
+        if score < max(minimum_score, 0):
+            break
+        url = clean_apple_url(result.get("collectionViewUrl", ""))
+        if apple_lead_is_rahman(result):
+            return url
+        if page_artist_ids and build.RAHMAN_APPLE_ARTIST_ID in page_artist_ids(url):
+            return url
+        print(f"      not his Apple Music profile: {result.get('collectionName', '')} — {result.get('artistName', '')}", file=sys.stderr)
+    return ""
 
 
 def ytmusic_album_playlist_id(renderer):
@@ -278,9 +291,15 @@ def ytmusic_albums_from_payload(payload):
             continue
         seen.add(browse_id)
         texts = []
+        artist_ids = []
         for column in renderer.get("flexColumns", []):
             runs = ((column.get("musicResponsiveListItemFlexColumnRenderer") or {}).get("text") or {}).get("runs", [])
-            texts.append("".join(run.get("text", "") for run in runs if isinstance(run, dict)))
+            runs = [run for run in runs if isinstance(run, dict)]
+            texts.append("".join(run.get("text", "") for run in runs))
+            for run in runs:
+                linked = ((run.get("navigationEndpoint") or {}).get("browseEndpoint") or {}).get("browseId", "")
+                if linked.startswith("UC"):
+                    artist_ids.append(linked)
         playlist_id = ytmusic_album_playlist_id(renderer)
         browse_url = f"https://music.youtube.com/browse/{browse_id}"
         albums.append({
@@ -288,6 +307,7 @@ def ytmusic_albums_from_payload(payload):
             "playlistId": playlist_id,
             "title": texts[0] if texts else "",
             "subtitle": " ".join(texts[1:]),
+            "artistIds": artist_ids,
             "browseUrl": browse_url,
             "url": f"https://music.youtube.com/playlist?list={playlist_id}" if playlist_id else browse_url,
         })
@@ -297,7 +317,8 @@ def ytmusic_albums_from_payload(payload):
 def ytmusic_candidate_score(subject, album):
     haystack = " ".join([album.get("title", ""), album.get("subtitle", "")])
     normalized_haystack = normalize_search_text(haystack)
-    if not build.names_rahman(album.get("subtitle", "")):
+    # Credited to his own channel, not to another of the same name.
+    if build.RAHMAN_YTMUSIC_CHANNEL_ID not in album.get("artistIds", []):
         return -1
 
     expected_language = build.spotify_expected_language(subject)
@@ -923,6 +944,9 @@ class SpotifyCatalogClient(SpotifyAlbumResolver):
         return albums
 
 
+APPLE_PAGE_ARTIST_PATTERN = re.compile(r"music\.apple\.com/\w+/artist/(?:[^\"/]+/)?(\d+)")
+
+
 class ItunesClient:
     def __init__(self, delay=ITUNES_REQUEST_DELAY):
         self.delay = delay
@@ -963,6 +987,18 @@ class ItunesClient:
         })
         return itunes_collections(payload)
 
+    def page_artist_ids(self, url):
+        """Ids of every artist credited on an album's Apple Music page; none
+        if it cannot be read, which leaves the album for another week."""
+        request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                page = response.read().decode("utf-8", "replace")
+        except OSError as exc:
+            print(f"      WARNING: Apple Music page could not be read: {exc}", file=sys.stderr)
+            return set()
+        return set(APPLE_PAGE_ARTIST_PATTERN.findall(page))
+
 
 class YouTubeMusicClient:
     """Unauthenticated search against YouTube Music's own InnerTube endpoint —
@@ -973,13 +1009,20 @@ class YouTubeMusicClient:
         self._last_request = 0.0
 
     def search_albums(self, query):
+        return ytmusic_albums_from_payload(self._post(YTMUSIC_SEARCH_ENDPOINT, {"query": query}))
+
+    def playlist_album_ids(self, playlist_id):
+        """Album page ids (MPREb…) that a playlist's songs belong to."""
+        payload = self._post(YTMUSIC_BROWSE_ENDPOINT, {"browseId": "VL" + playlist_id})
+        return set(re.findall(r"MPREb_[\w-]+", json.dumps(payload)))
+
+    def _post(self, endpoint, query):
         wait = self.delay - (time.monotonic() - self._last_request)
         if wait > 0:
             time.sleep(wait)
-        body = json.dumps({"context": YTMUSIC_CONTEXT, "query": query}).encode("utf-8")
         request = urllib.request.Request(
-            YTMUSIC_SEARCH_ENDPOINT,
-            data=body,
+            endpoint,
+            data=json.dumps({"context": YTMUSIC_CONTEXT, **query}).encode("utf-8"),
             headers={
                 "Content-Type": "application/json",
                 "Origin": "https://music.youtube.com",
@@ -988,10 +1031,9 @@ class YouTubeMusicClient:
             },
         )
         try:
-            payload = urlopen_json_with_retry(request)
+            return urlopen_json_with_retry(request)
         finally:
             self._last_request = time.monotonic()
-        return ytmusic_albums_from_payload(payload)
 
 
 def provider_backfill_targets(provider, require_provider=None):
@@ -1512,7 +1554,7 @@ def resolve_apple_link(itunes, subject, upc=""):
         except (urllib.error.URLError, OSError) as exc:
             print(f"      WARNING: iTunes term search failed: {exc}", file=sys.stderr)
             return "", ""
-        url = pick_apple_term_search_link(subject, results)
+        url = pick_apple_term_search_link(subject, results, page_artist_ids=itunes.page_artist_ids)
         if url:
             return url, f"search:{country}"
     return "", ""

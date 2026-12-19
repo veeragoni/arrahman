@@ -15,7 +15,8 @@ link, like the other caches):
   playlist's videos and their titles. 1 quota unit per 50 songs.
 - An album page link (music.youtube.com/browse/MPREb_…), which the API
   cannot open: a search for the album's official playlist (100 units),
-  checked against the album's song titles before it is trusted. The
+  checked to be that very album, and against its song titles, before it is
+  trusted (another artist's album can share both names). The
   weekly update replaces such links with playlist links where it can
   (discover_albums.py --upgrade-youtube-music-links), so this is rare.
 - A single-song watch link needs nothing; the site reads the video id from
@@ -41,6 +42,7 @@ import urllib.parse
 import urllib.request
 
 import build
+import discover_albums
 
 CACHE = build.CACHE_DIR / "youtube-tracks.json"
 API = "https://www.googleapis.com/youtube/v3/"
@@ -143,9 +145,12 @@ def official(pid):
     return pid.startswith("OLAK5uy_")
 
 
-def find_album_playlist(subject, target, key, budget):
+def find_album_playlist(url, subject, target, key, budget, ytmusic):
     """Search for the album's official playlist and keep the first one
-    whose songs are the album's songs."""
+    whose songs are the album's songs, on the very album page we link."""
+    album = discover_albums.YTMUSIC_BROWSE_PATTERN.match(url)
+    if not album:
+        return "", []
     title = target.get("title") or subject.get("label", "")
     ours = target.get("tracks", [])
     query = f"{title} A. R. Rahman {target.get('language', '')}".strip()
@@ -155,6 +160,8 @@ def find_album_playlist(subject, target, key, budget):
         pid = result.get("id", {}).get("playlistId", "")
         name = song_key(result.get("snippet", {}).get("title", ""))
         if not pid or not official(pid) or wanted not in name:
+            continue
+        if album.group(1) not in ytmusic.playlist_album_ids(pid):
             continue
         items = playlist_items(pid, key, budget)
         if not items:
@@ -216,6 +223,7 @@ def update(cache, targets, key, budget, pause=0.2):
     """Fetch what is due, playlists (cheap) before searches. Returns
     (found, missing, stopped early for quota)."""
     by_url = cache["byUrl"]
+    ytmusic = discover_albums.YouTubeMusicClient()
     due_targets = [(url, subject, target) for url, subject, target in targets if due(by_url.get(url))]
     due_targets.sort(key=lambda entry: (not playlist_id(entry[0]), entry[0] in by_url))
     found = missing = 0
@@ -226,7 +234,7 @@ def update(cache, targets, key, budget, pause=0.2):
             if pid:
                 items, source = playlist_items(pid, key, budget), "playlist"
             else:
-                pid, items = find_album_playlist(subject, target, key, budget)
+                pid, items = find_album_playlist(url, subject, target, key, budget, ytmusic)
                 source = "search"
         except QuotaExceeded:
             return found, missing, True

@@ -49,6 +49,25 @@ ROJA = [("vid00000001", "Chinna Chinna Aasai"), ("vid00000002", "Kadhal Rojave (
 
 
 class FetchTests(unittest.TestCase):
+    def setUp(self) -> None:
+        # Which album page each playlist belongs to, as YouTube Music tells it.
+        self.albums = {"OLAK5uy_roja": {"MPREb_roja"}, "OLAK5uy_fake": {"MPREb_fake"}}
+        patcher = mock.patch.object(youtube_tracks.discover_albums.YouTubeMusicClient, "playlist_album_ids",
+                                    lambda _client, pid: self.albums[pid])
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_another_artists_album_of_the_same_name_is_not_taken(self) -> None:
+        url = "https://music.youtube.com/browse/MPREb_roja"
+        target = {"title": "Roja", "language": "Tamil", "tracks": ["Chinna Chinna Aasai", "Kadhal Rojave"]}
+        fakes = [("OLAK5uy_fake", "Album - Roja")]
+        for found, expected in ((fakes, None), (fakes + [("OLAK5uy_roja", "Album - Roja")], "OLAK5uy_roja")):
+            fake = FakeApi({"OLAK5uy_fake": ROJA, "OLAK5uy_roja": ROJA}, {"Roja A. R. Rahman Tamil": found})
+            cache = {"byUrl": {}}
+            with mock.patch.object(youtube_tracks, "api_get", fake):
+                youtube_tracks.update(cache, [(url, {"label": "Roja"}, target)], "key", youtube_tracks.Budget(1000), pause=0)
+            self.assertEqual(cache["byUrl"][url].get("playlistId"), expected)
+
     def test_playlist_links_are_read_and_deleted_videos_left_out(self) -> None:
         url = "https://music.youtube.com/playlist?list=OLAK5uy_roja"
         cache = {"byUrl": {}}

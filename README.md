@@ -169,9 +169,9 @@ The automation scripts, all with `--dry-run` and `--help`:
 | Script | Purpose |
 |---|---|
 | `scripts/wikipedia_discography.py` | Extract the Wikipedia discography and reconcile the film list. No credentials. |
-| `scripts/discover_albums.py` | Spotify discovery and the link, date, cover and credit backfills. Needs `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`; Apple Music and YouTube Music need none. |
+| `scripts/discover_albums.py` | Spotify discovery and the link, date, cover and credit backfills. Searches accept only A. R. Rahman's own artist ID on each provider, never just his name, because other profiles share it (the IDs are in `scripts/build.py`). Needs `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`; Apple Music and YouTube Music need none. |
 | `scripts/apply_link_issue.py` | Apply a "Suggest a link or fix" issue to `data/source`; run by [`apply-suggestion.yml`](.github/workflows/apply-suggestion.yml). No credentials. |
-| `scripts/youtube_tracks.py` | Each song's YouTube video, for the site's player, through the official YouTube Data API: reads album playlists, and searches for an album page's playlist (checked against the album's song titles). Needs `YOUTUBE_API_KEY`; keeps each run under the free daily quota (`--budget`) and picks up the rest the next week. |
+| `scripts/youtube_tracks.py` | Each song's YouTube video, for the site's player, through the official YouTube Data API: reads album playlists, and searches for an album page's playlist (checked to be that same album, and against its song titles). Needs `YOUTUBE_API_KEY`; keeps each run under the free daily quota (`--budget`) and picks up the rest the next week. |
 | `scripts/build.py --resolve-spotify-albums` | Resolve missing film Spotify album links during a build. Needs the same Spotify credentials. |
 
 Deployment is [`pages.yml`](.github/workflows/pages.yml): on every push to `main` it builds, validates and publishes to GitHub Pages. The two Spotify values are repository secrets; without them the build still publishes, just without resolving new Spotify links. So is `YOUTUBE_API_KEY` (a Google Cloud API key restricted to the YouTube Data API v3), used by the weekly update; without it songs simply do not get YouTube videos.
