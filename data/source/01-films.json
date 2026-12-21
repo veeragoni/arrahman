@@ -3434,7 +3434,7 @@
               "links": {
                 "spotify": "https://open.spotify.com/album/6haBl2H3dApFPOIfacu1lO",
                 "appleMusic": "https://music.apple.com/in/album/cobra-telugu-original-motion-picture-soundtrack/1643166541",
-                "youtubeMusic": "https://music.youtube.com/browse/MPREb_m8lRuZ35bcm"
+                "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lYGB6CdPG6hbqTh78k5z-bOwsibkTLXn4"
               }
             },
             {
@@ -4415,6 +4415,18 @@
           ],
           "singles": [
             {
+              "title": "Ilagi Nirkiren (From \"Moonwalk\")",
+              "language": "Tamil",
+              "date": "19-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/1ptFkS4X0z1VOCC9uKCWUZ",
+                "appleMusic": "https://music.apple.com/in/album/ilagi-nirkiren-from-moonwalk-single/6849535786"
+              },
+              "sources": [
+                "https://open.spotify.com/album/1ptFkS4X0z1VOCC9uKCWUZ"
+              ]
+            },
+            {
               "title": "Do It Again (From \"Moonwalk\")",
               "language": "Hindi",
               "date": "15-12-2026",
@@ -5374,7 +5386,10 @@
           "note": "Dir. Venkat Prabhu · Announced · Auto-added from Wikipedia discography",
           "sources": [
             "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
-          ]
+          ],
+          "links": {
+            "spotify": "https://open.spotify.com/album/7wM2aLlIePNSsKZqI7LCZs"
+          }
         },
         {
           "type": "work",
@@ -5409,7 +5424,16 @@
           ],
           "links": {
             "spotify": "https://open.spotify.com/album/3bqIzWWbArrjJ963HKeZcd"
-          }
+          },
+          "date": "13-08-1999"
+        },
+        {
+          "type": "work",
+          "title": "Untitled Bhanushali Studios Limited X Michael Bay Next",
+          "note": "Dir. Anthony D Souza · Announced · Auto-added from Wikipedia discography",
+          "sources": [
+            "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+          ]
         }
       ]
     },
@@ -5499,24 +5523,21 @@
           "title": "Slumdog Millionaire [Sequel]",
           "links": {
             "spotify": "https://open.spotify.com/album/28tUf89XzjZ5O5yOnvVTqM"
-          },
-          "date": "12-01-2009"
+          }
         },
         {
           "type": "work",
           "title": "Slumdog Millionaire [Musical]",
           "links": {
             "spotify": "https://open.spotify.com/album/28tUf89XzjZ5O5yOnvVTqM"
-          },
-          "date": "12-01-2009"
+          }
         },
         {
           "type": "work",
           "title": "Slumdog Millionaire [TV Series]",
           "links": {
             "spotify": "https://open.spotify.com/album/28tUf89XzjZ5O5yOnvVTqM"
-          },
-          "date": "12-01-2009"
+          }
         },
         {
           "type": "work",

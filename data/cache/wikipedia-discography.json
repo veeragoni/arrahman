@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://en.wikipedia.org/wiki/A._R._Rahman_discography",
-  "revisionId": 1391667525,
+  "revisionId": 1392366365,
   "sections": [
     {
       "id": "original-scores/1990s",
@@ -1408,7 +1408,7 @@
           "title": "VP13 x ARR",
           "director": "Venkat Prabhu",
           "language": "Tamil",
-          "notes": "Announced"
+          "notes": "Filming"
         },
         {
           "yearText": "TBA",
@@ -1419,7 +1419,7 @@
         },
         {
           "yearText": "TBA",
-          "title": "Massoom: Next Generation",
+          "title": "Massoom: The Next Generation",
           "director": "Shekhar Kapur",
           "language": "Hindi",
           "notes": "Pre-Production"
@@ -1427,7 +1427,7 @@
         {
           "yearText": "TBA",
           "title": "Kamal Aur Meena",
-          "director": "Sidharth Malhotra",
+          "director": "Siddharth P. Malhotra",
           "language": "Hindi",
           "notes": "Pre-Production"
         },
@@ -1435,6 +1435,20 @@
           "yearText": "TBA",
           "title": "Taal 2",
           "director": "TBA",
+          "language": "Hindi",
+          "notes": "Announced"
+        },
+        {
+          "yearText": "TBA",
+          "title": "Karna",
+          "director": "Rakeysh Omprakash Mehra",
+          "language": "Hindi",
+          "notes": "Announced"
+        },
+        {
+          "yearText": "TBA",
+          "title": "Untitled Bhanushali Studios Limited X Michael Bay Next",
+          "director": "Anthony D Souza",
           "language": "Hindi",
           "notes": "Announced"
         },

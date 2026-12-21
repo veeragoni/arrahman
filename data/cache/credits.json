@@ -1098,7 +1098,7 @@
     "Deepthi Suresh",
     "Freek"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Mayssa Karaa",
@@ -1608,7 +1608,7 @@
     "Arijit Singh",
     "Jonita Gandhi"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Mohit Chauhan",
@@ -3641,7 +3641,7 @@
     "Mahsa Ahmadi",
     "Nooshin Ghayoor"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -3714,7 +3714,7 @@
     "Mahsa Ahmadi",
     "Nooshin Ghayoor"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -5535,7 +5535,7 @@
     "Khatija Rahman",
     "Avadhoot Gupte"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Rahul Deshpande",
@@ -5594,7 +5594,7 @@
     "Vishwadeep Zeest",
     "Kavikaar"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Arijit Singh",
@@ -7533,7 +7533,7 @@
     "Narayanan Ravishankar",
     "K.J Iyenar"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Aravind Srinivas",
@@ -7891,7 +7891,7 @@
     "Shreya Ghoshal",
     "Shruti Haasan"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -7940,7 +7940,7 @@
     "Suba",
     "Sireesha Bhagavatula"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -7987,7 +7987,7 @@
     "Suba",
     "Deepthi Suresh"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -8039,7 +8039,7 @@
     "Suba",
     "Sireesha Bhagavatula"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A.R. Ameen",
@@ -8078,7 +8078,7 @@
   },
   "https://music.apple.com/in/album/kadhalikka-neramillai-ost-original-motion-picture-soundtrack/1828930313": {
    "artists": [],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman"
@@ -13118,7 +13118,7 @@
     "Rakshita Suresh",
     "Vishal Mishra"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -14331,7 +14331,7 @@
     "ADK",
     "Ganavya Doraiswamy"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -14385,7 +14385,7 @@
     "Ganavya Doraiswamy",
     "Kalpradah"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Hemachandra",
@@ -17520,7 +17520,7 @@
     "Dhanush",
     "Amina Rafiq"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -17611,7 +17611,7 @@
     "Guru Priya",
     "Amina Rafiq"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -17698,7 +17698,7 @@
     "Shankar Mahadevan",
     "Dhanush"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -18539,7 +18539,7 @@
     "Thoughtsfornow",
     "Vijay Yesudas"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Mangli",
@@ -18637,7 +18637,7 @@
     "Thoughtsfornow",
     "Chinmayi Sripada"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Vaishali Samant",
@@ -18882,7 +18882,7 @@
     "Benny Dayal",
     "Nomi Gene"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "A. R. Rahman",
@@ -20542,7 +20542,7 @@
     "Sreekanth Hariharan",
     "Madrashe"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Mohammad Aslam",
@@ -20598,7 +20598,7 @@
     "Jithin Raj",
     "Khatija Rahman"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Abhilash Venkitachalam",
@@ -20656,7 +20656,7 @@
     "Srisha Vijayasekar",
     "Poorna Chary"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Nivas",
@@ -21168,7 +21168,7 @@
     "Runaa Rizvii Shivamani",
     "Nirmika Singh"
    ],
-   "schema": 2,
+   "schema": 3,
    "trackArtists": [
     [
      "Sukhwinder Singh",
@@ -26572,6 +26572,26 @@
    ],
    "tracks": [
     "One love"
+   ]
+  },
+  "https://open.spotify.com/album/1ptFkS4X0z1VOCC9uKCWUZ": {
+   "artists": [
+    "Sai Smriti",
+    "Mashook Rahman"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Sai Smriti",
+     "Mashook Rahman"
+    ]
+   ],
+   "trackIds": [
+    "1yfopaeyXubtPiuyg6e9hU"
+   ],
+   "tracks": [
+    "Ilagi Nirkiren"
    ]
   },
   "https://open.spotify.com/album/1q6GzjsUS9kyQmEDH7D1Ak": {
@@ -47254,6 +47274,21 @@
     "Gunzukunnaa",
     "Mamathe Neevule",
     "Magidi Magidi"
+   ]
+  },
+  "https://open.spotify.com/album/7wM2aLlIePNSsKZqI7LCZs": {
+   "artists": [],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman"
+    ]
+   ],
+   "trackIds": [
+    "6CpZTSUa0j50V01EduQhcu"
+   ],
+   "tracks": [
+    "VP13 - Vp X Arr Announcement Theme"
    ]
   },
   "https://open.spotify.com/album/7wdYLj7GQIeNon7USxAQGt": {

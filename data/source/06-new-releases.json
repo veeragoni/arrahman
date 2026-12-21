@@ -18,6 +18,20 @@
       "items": [
         {
           "type": "work",
+          "title": "VP13 (Vp X Arr Announcement Theme)",
+          "note": "Single · Auto-added via weekly Spotify discovery",
+          "links": {
+            "spotify": "https://open.spotify.com/album/7wM2aLlIePNSsKZqI7LCZs",
+            "appleMusic": "https://music.apple.com/in/album/vp13-vp-x-arr-announcement-theme-single/6848714692"
+          },
+          "sources": [
+            "https://open.spotify.com/album/7wM2aLlIePNSsKZqI7LCZs"
+          ],
+          "year": 2026,
+          "date": "18-12-2026"
+        },
+        {
+          "type": "work",
           "title": "Kaatre En Vaasal - RnB Flip",
           "note": "Single · Auto-added via weekly Spotify discovery",
           "links": {
