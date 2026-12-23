@@ -2620,7 +2620,8 @@
    "languages": {
     "": [
      "Ilango Krishnan",
-     "Vinayak Sasikumar"
+     "Vinayak Sasikumar",
+     "Isai"
     ],
     "Malayalam": [
      "Vinayak Sasikumar"
@@ -2634,6 +2635,13 @@
       "Vinayak Sasikumar"
      ],
      "title": "Aachi Aachi"
+    },
+    {
+     "language": "",
+     "lyricists": [
+      "Isai"
+     ],
+     "title": "Cuckoo"
     }
    ]
   },

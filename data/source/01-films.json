@@ -539,6 +539,20 @@
                 "appleMusic": "https://music.apple.com/in/album/bombay-original-motion-picture-soundtrack/1577791234"
               }
             }
+          ],
+          "singles": [
+            {
+              "title": "Kehna Hi Kya (From \"Bombay\" / Remix)",
+              "language": "Hindi",
+              "date": "24-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/7igeuBKNERHGmx850CHpXq",
+                "appleMusic": "https://music.apple.com/in/album/kehna-hi-kya-from-bombay-remix-single/6851343490"
+              },
+              "sources": [
+                "https://open.spotify.com/album/7igeuBKNERHGmx850CHpXq"
+              ]
+            }
           ]
         },
         {
@@ -5322,6 +5336,18 @@
             "spotify": "https://open.spotify.com/album/1kh5N4HNo4AnNstoL8q2PT"
           },
           "singles": [
+            {
+              "title": "Cuckoo (From \"Inji Vellam\")",
+              "language": "Tamil",
+              "date": "23-12-2026",
+              "links": {
+                "spotify": "https://open.spotify.com/album/6i4g7t7QpGurQwbUwBGonu",
+                "appleMusic": "https://music.apple.com/in/album/cuckoo-from-inji-vellam-single/6851029462"
+              },
+              "sources": [
+                "https://open.spotify.com/album/6i4g7t7QpGurQwbUwBGonu"
+              ]
+            },
             {
               "title": "Achchi Achchi [From \"Inji Vellam (Hindi)\"]",
               "language": "Hindi",

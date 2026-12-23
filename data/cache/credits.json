@@ -8524,6 +8524,28 @@
     "Kay Sera Sera (Remix)"
    ]
   },
+  "https://music.apple.com/in/album/kehna-hi-kya-from-bombay-remix-single/6851343490": {
+   "artists": [
+    "Chitra",
+    "Mehboob",
+    "Sachin Gupta"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "Chitra",
+     "A. R. Rahman",
+     "Mehboob",
+     "Sachin Gupta"
+    ]
+   ],
+   "trackIds": [
+    "6851343491"
+   ],
+   "tracks": [
+    "Kehna Hi Kya \" / Remix)"
+   ]
+  },
   "https://music.apple.com/in/album/kehna-hi-kya-instrumental-single/6808570429": {
    "artists": [
     "Hannah V",
@@ -43609,6 +43631,24 @@
     "Yalo Yedu Sundara"
    ]
   },
+  "https://open.spotify.com/album/6i4g7t7QpGurQwbUwBGonu": {
+   "artists": [
+    "Isai"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "A. R. Rahman",
+     "Isai"
+    ]
+   ],
+   "trackIds": [
+    "3x1CG2U3MUKYjSPZCkef5k"
+   ],
+   "tracks": [
+    "Cuckoo"
+   ]
+  },
   "https://open.spotify.com/album/6mW0HmYHf0zKjpo7fcmtkl": {
    "artists": [
     "Hariharan",
@@ -46324,6 +46364,28 @@
     "Maagaani Gattumeeda",
     "Bandenaka Bandi",
     "O'silku Papa"
+   ]
+  },
+  "https://open.spotify.com/album/7igeuBKNERHGmx850CHpXq": {
+   "artists": [
+    "Chitra",
+    "Mehboob",
+    "Sachin Gupta"
+   ],
+   "schema": 3,
+   "trackArtists": [
+    [
+     "Chitra",
+     "A. R. Rahman",
+     "Mehboob",
+     "Sachin Gupta"
+    ]
+   ],
+   "trackIds": [
+    "2KKkqAPBysGXQG7YyHs9aj"
+   ],
+   "tracks": [
+    "Kehna Hi Kya - From \"Bombay\" / Remix"
    ]
   },
   "https://open.spotify.com/album/7lBR9rkxi63RrNz9aWvAgK": {
